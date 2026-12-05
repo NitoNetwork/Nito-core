@@ -143,6 +143,11 @@ Wait for the chain and required indexes to synchronize before using the
 wallet. The [quick-start guide](doc/nito/quick-start.md) covers Windows,
 Linux, macOS and the available networks.
 
+When syncing a new mainnet node, you can import historical blocks from the
+official Nito bootstrap archive. Nito Core validates the blocks locally and
+downloads newer blocks from peers.
+[Download and verification instructions](https://github.com/NitoNetwork/nito-bootstrap/blob/main/README.md).
+
 ## Wallets And Bech32x
 
 Bech32 remains the default receive type. Bech32x is an explicit private receive
