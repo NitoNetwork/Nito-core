@@ -15,6 +15,7 @@
 
 class ClientModel;
 class TransactionFilterProxy;
+class TransactionOverviewProxy;
 class TxViewDelegate;
 class PlatformStyle;
 class WalletModel;
@@ -72,6 +73,7 @@ private:
 
     TxViewDelegate *txdelegate;
     std::unique_ptr<TransactionFilterProxy> filter;
+    std::unique_ptr<TransactionOverviewProxy> m_recent_transactions;
     bool m_out_of_sync_warning{true};
     bool m_wallet_scan_in_progress{false};
     bool m_available_balance_sync_pending{false};
@@ -81,7 +83,6 @@ private:
     void updateAlertLabel();
 
 private Q_SLOTS:
-    void LimitTransactionRows();
     void updateDisplayUnit();
     void handleTransactionClicked(const QModelIndex &index);
     void updateAlerts(const QString &warnings);

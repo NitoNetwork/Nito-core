@@ -24,6 +24,7 @@
 #include <algorithm>
 #include <functional>
 #include <set>
+#include <utility>
 
 #include <QColor>
 #include <QDateTime>
@@ -243,6 +244,26 @@ public:
                 interfaces::WalletTx wtx = wallet.getWalletTx(hash);
                 if (wtx.tx) {
                     QList<TransactionRecord> updated_records = TransactionRecord::decomposeTransaction(wtx);
+                    // Keep indexes and proxy mappings stable for status and
+                    // metadata changes. Only rebuild rows if their identities
+                    // or count changed (for example after history recovery).
+                    const bool same_rows = updated_records.size() == upperIndex - lowerIndex &&
+                        std::equal(lower, upper, updated_records.cbegin(), [](const auto& old_rec, const auto& new_rec) {
+                            return old_rec.hash == new_rec.hash && old_rec.idx == new_rec.idx &&
+                                old_rec.is_private_note_only == new_rec.is_private_note_only &&
+                                old_rec.private_note_cmx == new_rec.private_note_cmx;
+                        });
+                    if (same_rows) {
+                        for (int i = 0; i < updated_records.size(); ++i) {
+                            auto& current = cachedWallet[lowerIndex + i];
+                            updated_records[i].status = current.status;
+                            updated_records[i].status.needsUpdate = true;
+                            current = std::move(updated_records[i]);
+                        }
+                        Q_EMIT parent->dataChanged(parent->index(lowerIndex, 0),
+                            parent->index(upperIndex - 1, parent->columnCount({}) - 1));
+                        break;
+                    }
                     parent->beginRemoveRows(QModelIndex(), lowerIndex, upperIndex - 1);
                     cachedWallet.erase(lower, upper);
                     parent->endRemoveRows();

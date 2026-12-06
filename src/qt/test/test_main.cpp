@@ -14,6 +14,7 @@
 #include <qt/test/apptests.h>
 #include <qt/test/optiontests.h>
 #include <qt/test/rpcnestedtests.h>
+#include <qt/test/transactionoverviewtests.h>
 #include <qt/test/uritests.h>
 #include <test/util/setup_common.h>
 #include <util/chaintype.h>
@@ -111,6 +112,9 @@ int main(int argc, char* argv[])
 
     RPCNestedTests test3(app.node());
     num_test_failures += run_test(test3, "RPCNestedTests");
+
+    TransactionOverviewTests overview_tests;
+    num_test_failures += run_test(overview_tests, "TransactionOverviewTests");
 
 #ifdef ENABLE_WALLET
     WalletTests test5(app.node());

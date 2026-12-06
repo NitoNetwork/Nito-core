@@ -74,6 +74,7 @@
 #include <QObject>
 #include <QPushButton>
 #include <QPointer>
+#include <QPersistentModelIndex>
 #include <QSignalSpy>
 #include <QTimer>
 #include <QTranslator>
@@ -822,7 +823,23 @@ void TestGUI(interfaces::Node& node, const std::shared_ptr<CWallet>& wallet)
     const int rows_before_send = transactionTableModel->rowCount({});
     QVERIFY(rows_before_send > 0);
     const QString existing_hash = transactionTableModel->index(0, 0).data(TransactionTableModel::TxHashRole).toString();
-    transactionTableModel->updateTransaction(existing_hash, CT_UPDATED, /*showTransaction=*/true);
+    {
+        QSignalSpy inserted{transactionTableModel, &QAbstractItemModel::rowsInserted};
+        QSignalSpy removed{transactionTableModel, &QAbstractItemModel::rowsRemoved};
+        QSignalSpy changed{transactionTableModel, &QAbstractItemModel::dataChanged};
+        const QPersistentModelIndex original{transactionTableModel->index(0, 0)};
+        // Repeated status notifications must not churn rows or invalidate
+        // selection/click indexes in the history and overview proxies.
+        for (int i = 0; i < 40; ++i) {
+            transactionTableModel->updateTransaction(existing_hash, CT_UPDATED, /*showTransaction=*/true);
+        }
+        QCOMPARE(inserted.count(), 0);
+        QCOMPARE(removed.count(), 0);
+        QCOMPARE(changed.count(), 40);
+        QVERIFY(original.isValid());
+        QCOMPARE(original.data(TransactionTableModel::TxHashRole).toString(), existing_hash);
+        QCOMPARE(transactionTableModel->rowCount({}), rows_before_send);
+    }
     QCOMPARE(incoming_transaction_spy.count(), 0);
     uint256 txid1 = SendCoins(*wallet.get(), sendCoinsDialog, PKHash(), 5 * COIN, /*rbf=*/false);
     uint256 txid2 = SendCoins(*wallet.get(), sendCoinsDialog, PKHash(), 10 * COIN, /*rbf=*/true);
@@ -886,11 +903,21 @@ void TestGUI(interfaces::Node& node, const std::shared_ptr<CWallet>& wallet)
     CompareBalance(walletModel, walletModel.wallet().getBalance(), overviewPage.findChild<QLabel*>("labelBalance"), NitoUnits::SeparatorStyle::ALWAYS);
     auto* recent_transactions = overviewPage.findChild<QListView*>("listTransactions");
     QVERIFY(recent_transactions);
-    QVERIFY(recent_transactions->model()->rowCount() > 5);
+    QVERIFY(transactionTableModel->rowCount({}) > 5);
     auto check_recent_transaction_limit = [&] {
+        QCOMPARE(recent_transactions->model()->rowCount(), 5);
+        QVERIFY(!recent_transactions->model()->index(5, 0).isValid());
         for (int row = 0; row < recent_transactions->model()->rowCount(); ++row) {
-            QCOMPARE(recent_transactions->isRowHidden(row), row >= 5);
+            QVERIFY(!recent_transactions->isRowHidden(row));
         }
+        const QModelIndex recent_index = recent_transactions->model()->index(0, TransactionTableModel::ToAddress);
+        QSignalSpy clicked{&overviewPage, &OverviewPage::transactionClicked};
+        QVERIFY(QMetaObject::invokeMethod(recent_transactions, "clicked", Qt::DirectConnection, Q_ARG(QModelIndex, recent_index)));
+        QCOMPARE(clicked.count(), 1);
+        const QModelIndex wallet_index = qvariant_cast<QModelIndex>(clicked.at(0).at(0));
+        QVERIFY(wallet_index.isValid());
+        QCOMPARE(wallet_index.model(), transactionTableModel);
+        QCOMPARE(wallet_index.data(TransactionTableModel::TxHashRole), recent_index.data(TransactionTableModel::TxHashRole));
     };
     check_recent_transaction_limit();
     transactionTableModel->refreshWallet();

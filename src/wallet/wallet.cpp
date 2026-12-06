@@ -3419,7 +3419,7 @@ CWallet::ScanResult CWallet::ScanPrivateNotesFromIndex(const uint256& start_bloc
     return result;
 }
 
-util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock()
+util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_if_idle)
 {
     if (!HaveChain()) return {};
 
@@ -3440,7 +3440,10 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock()
         WITH_LOCK(cs_wallet, chain().requestMempoolTransactions(*this));
     };
     if (!restore_obligation.IsPending() && !locked_live_obligation.IsPending()) {
-        replay_mempool();
+        // The maintenance timer also reaches this path for ordinary unlocked
+        // wallets. Do not replay unchanged transactions every ten seconds.
+        // Explicit unlocks still need to discover private mempool notes.
+        if (replay_mempool_if_idle) replay_mempool();
         return {};
     }
 
@@ -3728,9 +3731,9 @@ util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_
     return util::Error{_("Automatic wallet history recovery was interrupted.")};
 }
 
-util::Result<void> CWallet::CatchUpWalletAfterUnlock()
+util::Result<void> CWallet::CatchUpWalletAfterUnlock(bool replay_mempool_if_idle)
 {
-    if (auto private_catchup = CatchUpPrivateNotesAfterUnlock(); !private_catchup) {
+    if (auto private_catchup = CatchUpPrivateNotesAfterUnlock(replay_mempool_if_idle); !private_catchup) {
         return private_catchup;
     }
     return RestoreSeedHistory(/*wait_for_indexes=*/false, /*show_progress=*/false);
@@ -4650,7 +4653,7 @@ void MaybeCatchUpPrivateWallets(WalletContext& context)
 {
     for (const std::shared_ptr<CWallet>& wallet : GetWallets(context)) {
         if (wallet->IsLocked()) continue;
-        if (auto catchup = wallet->CatchUpWalletAfterUnlock(); !catchup) {
+        if (auto catchup = wallet->CatchUpWalletAfterUnlock(/*replay_mempool_if_idle=*/false); !catchup) {
             wallet->WalletLogPrintf("Periodic wallet recovery remains pending: %s\n", util::ErrorString(catchup).original);
         }
     }

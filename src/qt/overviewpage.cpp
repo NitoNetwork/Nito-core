@@ -19,6 +19,7 @@
 #include <qt/optionsmodel.h>
 #include <qt/platformstyle.h>
 #include <qt/transactionfilterproxy.h>
+#include <qt/transactionoverviewproxy.h>
 #include <qt/transactionoverviewwidget.h>
 #include <qt/transactiontablemodel.h>
 #include <qt/walletmodel.h>
@@ -263,8 +264,9 @@ void OverviewPage::paintEvent(QPaintEvent* e)
 
 void OverviewPage::handleTransactionClicked(const QModelIndex &index)
 {
-    if(filter)
-        Q_EMIT transactionClicked(filter->mapToSource(index));
+    if (filter && m_recent_transactions) {
+        Q_EMIT transactionClicked(filter->mapToSource(m_recent_transactions->mapToSource(index)));
+    }
 }
 
 void OverviewPage::setPrivacy(bool privacy)
@@ -379,6 +381,7 @@ void OverviewPage::setWalletModel(WalletModel *model)
     if(model && model->getOptionsModel())
     {
         // Set up transaction list
+        m_recent_transactions.reset();
         filter.reset(new TransactionFilterProxy());
         filter->setSourceModel(model->getTransactionTableModel());
         filter->setDynamicSortFilter(true);
@@ -386,15 +389,12 @@ void OverviewPage::setWalletModel(WalletModel *model)
         filter->setShowInactive(false);
         filter->sort(TransactionTableModel::Date, Qt::DescendingOrder);
 
-        ui->listTransactions->setModel(filter.get());
+        // Limit the presentation model, rather than hiding every historical
+        // row whenever the sorted source changes.
+        m_recent_transactions = std::make_unique<TransactionOverviewProxy>(NUM_ITEMS);
+        m_recent_transactions->setSourceModel(filter.get());
+        ui->listTransactions->setModel(m_recent_transactions.get());
         ui->listTransactions->setModelColumn(TransactionTableModel::ToAddress);
-
-        connect(filter.get(), &TransactionFilterProxy::rowsInserted, this, &OverviewPage::LimitTransactionRows);
-        connect(filter.get(), &TransactionFilterProxy::rowsRemoved, this, &OverviewPage::LimitTransactionRows);
-        connect(filter.get(), &TransactionFilterProxy::rowsMoved, this, &OverviewPage::LimitTransactionRows);
-        connect(filter.get(), &QAbstractItemModel::modelReset, this, &OverviewPage::LimitTransactionRows);
-        connect(filter.get(), &QAbstractItemModel::layoutChanged, this, &OverviewPage::LimitTransactionRows);
-        LimitTransactionRows();
         // Keep up to date with wallet
         setBalance(model->getCachedBalance());
         connect(model, &WalletModel::balanceChanged, this, &OverviewPage::setBalance);
@@ -427,16 +427,6 @@ void OverviewPage::changeEvent(QEvent* e)
     }
 
     QWidget::changeEvent(e);
-}
-
-// Only show most recent NUM_ITEMS rows
-void OverviewPage::LimitTransactionRows()
-{
-    if (filter && ui->listTransactions && ui->listTransactions->model() && filter.get() == ui->listTransactions->model()) {
-        for (int i = 0; i < filter->rowCount(); ++i) {
-            ui->listTransactions->setRowHidden(i, i >= NUM_ITEMS);
-        }
-    }
 }
 
 void OverviewPage::updateDisplayUnit()

@@ -9,6 +9,7 @@ TEST_QT_MOC_CPP = \
   qt/test/moc_apptests.cpp \
   qt/test/moc_optiontests.cpp \
   qt/test/moc_rpcnestedtests.cpp \
+  qt/test/moc_transactionoverviewtests.cpp \
   qt/test/moc_uritests.cpp
 
 if ENABLE_WALLET
@@ -22,6 +23,7 @@ TEST_QT_H = \
   qt/test/apptests.h \
   qt/test/optiontests.h \
   qt/test/rpcnestedtests.h \
+  qt/test/transactionoverviewtests.h \
   qt/test/uritests.h \
   qt/test/util.h \
   qt/test/wallettests.h
@@ -34,6 +36,7 @@ qt_test_test_nito_qt_SOURCES = \
   qt/test/apptests.cpp \
   qt/test/optiontests.cpp \
   qt/test/rpcnestedtests.cpp \
+  qt/test/transactionoverviewtests.cpp \
   qt/test/test_main.cpp \
   qt/test/uritests.cpp \
   qt/test/util.cpp \

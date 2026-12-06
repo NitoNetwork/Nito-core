@@ -2177,6 +2177,35 @@ BOOST_FIXTURE_TEST_CASE(CreateWallet, TestChain100Setup)
     TestUnloadWallet(std::move(wallet));
 }
 
+BOOST_FIXTURE_TEST_CASE(periodic_idle_recovery_does_not_replay_mempool, TestChain100Setup)
+{
+    std::shared_ptr<CWallet> wallet = CreateSyncedWallet(*m_node.chain, WITH_LOCK(Assert(m_node.chainman)->GetMutex(), return m_node.chainman->ActiveChain()), coinbaseKey);
+    WalletContext context;
+    context.args = &m_args;
+    context.chain = m_node.chain.get();
+    BOOST_REQUIRE(AddWallet(context, wallet));
+
+    const auto tx = TestSimpleSpend(*m_coinbase_txns[0], 0, coinbaseKey, GetScriptForRawPubKey(coinbaseKey.GetPubKey()));
+    std::string error;
+    BOOST_REQUIRE(m_node.chain->broadcastTransaction(MakeTransactionRef(tx), DEFAULT_TRANSACTION_MAXFEE, false, error));
+    SyncWithValidationInterfaceQueue();
+
+    // Explicit unlock/recovery still discovers transactions already in the
+    // mempool, including transactions received while the wallet was locked.
+    BOOST_REQUIRE(wallet->CatchUpWalletAfterUnlock());
+    BOOST_CHECK(WITH_LOCK(wallet->cs_wallet, return wallet->mapWallet.count(tx.GetHash()) == 1));
+    int updates{0};
+    const auto connection = wallet->NotifyTransactionChanged.connect([&](const uint256& hash, ChangeType) {
+        if (hash == tx.GetHash()) ++updates;
+    });
+    for (int i = 0; i < 12; ++i) MaybeCatchUpPrivateWallets(context);
+    BOOST_CHECK_EQUAL(updates, 0);
+    BOOST_REQUIRE(wallet->CatchUpWalletAfterUnlock());
+    BOOST_CHECK_EQUAL(updates, 1);
+    connection.disconnect();
+    BOOST_CHECK(RemoveWallet(context, wallet, /*load_on_start=*/std::nullopt));
+}
+
 BOOST_FIXTURE_TEST_CASE(CreateWalletWithoutChain, BasicTestingSetup)
 {
     WalletContext context;

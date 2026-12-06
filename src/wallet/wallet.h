@@ -734,9 +734,11 @@ public:
     ScanResult ScanPrivateNotesFromIndex(const uint256& start_block, int start_height, std::optional<int> max_height, const WalletRescanReserver& reserver, bool require_private_index = true, bool show_progress = false, bool hydrate_wallet_history = false, ScanProgressFn progress_fn = {}, const uint256& expected_stop_block = {});
     bool MarkPrivateScanPending(int start_height, int target_height, const uint256& target_block);
     bool MarkPrivateLockedScanPending(int start_height, int target_height, const uint256& target_block);
-    util::Result<void> CatchUpPrivateNotesAfterUnlock();
+    // Explicit unlocks replay the mempool even when no block scan is pending.
+    // Periodic maintenance may skip that idle replay, but never pending recovery.
+    util::Result<void> CatchUpPrivateNotesAfterUnlock(bool replay_mempool_if_idle = true);
     util::Result<void> RestoreSeedHistory(bool wait_for_indexes = false, bool show_progress = false, ScanProgressFn progress_fn = {});
-    util::Result<void> CatchUpWalletAfterUnlock();
+    util::Result<void> CatchUpWalletAfterUnlock(bool replay_mempool_if_idle = true);
     ScanResult ScanTransparentHistoryFromIndex(const uint256& start_block, int start_height, int stop_height, const uint256& stop_block, const WalletRescanReserver& reserver, bool fUpdate, bool show_progress = false, ScanProgressFn progress_fn = {});
     ScanResult ScanWalletHistoryFromIndexes(const uint256& start_block, int start_height, int stop_height, const uint256& stop_block, const WalletRescanReserver& reserver, bool fUpdate, bool show_progress = true, ScanProgressFn progress_fn = {});
     ScanResult ScanForWalletTransactions(const uint256& start_block, int start_height, std::optional<int> max_height, const WalletRescanReserver& reserver, bool fUpdate, const bool save_progress, bool require_filter_index = false, bool require_private_index = false, bool show_progress = true, ScanProgressFn progress_fn = {}, PrivateRescanMode private_rescan_mode = PrivateRescanMode::REQUIRE_UNLOCKED);
