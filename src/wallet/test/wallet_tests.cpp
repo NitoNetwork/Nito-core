@@ -2202,6 +2202,16 @@ BOOST_FIXTURE_TEST_CASE(periodic_idle_recovery_does_not_replay_mempool, TestChai
     BOOST_CHECK_EQUAL(updates, 0);
     BOOST_REQUIRE(wallet->CatchUpWalletAfterUnlock());
     BOOST_CHECK_EQUAL(updates, 1);
+    auto* manager = wallet->GetScriptPubKeyMan(OutputType::BECH32, /*internal=*/false);
+    BOOST_REQUIRE(manager);
+    const unsigned int larger_keypool = manager->GetKeyPoolSize() + 1;
+    BOOST_REQUIRE(wallet->TopUpKeyPool(larger_keypool));
+    MaybeCatchUpPrivateWallets(context);
+    BOOST_CHECK_EQUAL(updates, 2);
+    // Refilling to the same size adds no addresses and must leave maintenance idle.
+    BOOST_REQUIRE(wallet->TopUpKeyPool(larger_keypool));
+    MaybeCatchUpPrivateWallets(context);
+    BOOST_CHECK_EQUAL(updates, 2);
     connection.disconnect();
     BOOST_CHECK(RemoveWallet(context, wallet, /*load_on_start=*/std::nullopt));
 }

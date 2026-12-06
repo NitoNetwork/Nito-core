@@ -1289,9 +1289,6 @@ bool LegacyScriptPubKeyMan::TopUp(unsigned int kpSize)
     }
     if (!batch.TxnCommit()) throw std::runtime_error(strprintf("Error during keypool top up. Cannot commit changes for wallet %s", m_storage.GetDisplayName()));
     NotifyCanGetAddressesChanged();
-    // Note: Unlike with DescriptorSPKM, LegacySPKM does not need to call
-    // m_storage.TopUpCallback() as we do not know what new scripts the LegacySPKM is
-    // watching for. CWallet's scriptPubKey cache is not used for LegacySPKMs.
     return true;
 }
 
@@ -1338,6 +1335,8 @@ bool LegacyScriptPubKeyMan::TopUpChain(WalletBatch& batch, CHDChain& chain, unsi
         }
     }
     if (missingInternal + missingExternal > 0) {
+        // Legacy ownership is determined from keys, without a descriptor script cache.
+        m_storage.TopUpCallback({}, this);
         if (chain == m_hd_chain) {
             WalletLogPrintf("keypool added %d keys (%d internal), size=%u (%u internal)\n", missingInternal + missingExternal, missingInternal, setInternalKeyPool.size() + setExternalKeyPool.size() + set_pre_split_keypool.size(), setInternalKeyPool.size());
         } else {
@@ -2213,7 +2212,7 @@ bool DescriptorScriptPubKeyMan::TopUpWithDB(WalletBatch& batch, unsigned int siz
     // By this point, the cache size should be the size of the entire range
     assert(m_wallet_descriptor.range_end - 1 == m_max_cached_index);
 
-    m_storage.TopUpCallback(new_spks, this);
+    if (!new_spks.empty()) m_storage.TopUpCallback(new_spks, this);
     NotifyCanGetAddressesChanged();
     return true;
 }
@@ -2673,7 +2672,7 @@ void DescriptorScriptPubKeyMan::SetCache(const DescriptorCache& cache)
         m_max_cached_index++;
     }
     // Make sure the wallet knows about our new spks
-    m_storage.TopUpCallback(new_spks, this);
+    if (!new_spks.empty()) m_storage.TopUpCallback(new_spks, this);
 }
 
 bool DescriptorScriptPubKeyMan::AddKey(const CKeyID& key_id, const CKey& key)

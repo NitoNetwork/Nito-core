@@ -34,8 +34,35 @@ class KeyPoolTest(NitoTestFramework):
         n.sethdseed()
         n.importprivkey(privkey=n.get_deterministic_priv_key().key, label='coinbase', rescan=True)
 
+    def test_pending_payment_after_refill(self, node):
+        self.log.info("Discover a pending payment when its address enters the keypool")
+        funder = node.get_wallet_rpc(self.default_wallet_name)
+        node.createwallet("lookahead", descriptors=self.options.descriptors)
+        source = node.get_wallet_rpc("lookahead")
+        backup = node.datadir_path / "before_refill.bak"
+        source.backupwallet(backup)
+        # The test node starts with a one-key lookahead.
+        for _ in range(4):
+            address = source.getnewaddress(address_type="bech32")
+        source.unloadwallet()
+        node.restorewallet("observer", backup)
+        observer = node.get_wallet_rpc("observer")
+        assert not observer.getaddressinfo(address)["ismine"]
+
+        txid = funder.sendtoaddress(address, Decimal("0.01"))
+        node.syncwithvalidationinterfacequeue()
+        assert txid in node.getrawmempool()
+        assert_raises_rpc_error(-5, "Invalid or non-wallet transaction id", observer.gettransaction, txid)
+        observer.keypoolrefill(8)
+        assert observer.getaddressinfo(address)["ismine"]
+        node.mockscheduler(11)
+        self.wait_until(lambda: any(tx["txid"] == txid for tx in observer.listtransactions()))
+        assert_equal(observer.gettransaction(txid)["confirmations"], 0)
+        observer.unloadwallet()
+
     def run_test(self):
         nodes = self.nodes
+        self.test_pending_payment_after_refill(nodes[0])
         addr_before_encrypting = nodes[0].getnewaddress()
         addr_before_encrypting_data = nodes[0].getaddressinfo(addr_before_encrypting)
         wallet_info_old = nodes[0].getwalletinfo()

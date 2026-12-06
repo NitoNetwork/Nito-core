@@ -467,6 +467,11 @@ private:
     //! Cache of descriptor ScriptPubKeys used for IsMine. Maps ScriptPubKey to set of spkms
     std::unordered_map<CScript, std::vector<ScriptPubKeyMan*>, SaltedSipHasher> m_cached_spks;
 
+    //! Script managers can extend their keypools while processing a mempool replay.
+    std::atomic<uint64_t> m_keypool_revision{0};
+    uint64_t m_last_replayed_keypool_revision GUARDED_BY(cs_wallet){0};
+    void ReplayMempoolTransactions(bool force = true) EXCLUSIVE_LOCKS_REQUIRED(cs_wallet);
+
     /**
      * Catch wallet up to current chain, scanning new blocks, updating the best
      * block locator and m_last_block_processed, and registering for

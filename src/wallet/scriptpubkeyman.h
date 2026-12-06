@@ -53,7 +53,7 @@ public:
     virtual bool WithEncryptionKey(std::function<bool (const CKeyingMaterial&)> cb) const = 0;
     virtual bool HasEncryptionKeys() const = 0;
     virtual bool IsLocked() const = 0;
-    //! Callback function for after TopUp completes containing any scripts that were added by a SPKMan
+    //! Called when a keypool grows. Descriptor managers supply the new scripts for the wallet cache.
     virtual void TopUpCallback(const std::set<CScript>&, ScriptPubKeyMan*) = 0;
 };
 

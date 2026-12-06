@@ -3179,7 +3179,7 @@ CWallet::ScanResult CWallet::ScanCurrentWalletUtxos(bool update, std::optional<i
         report_scan_progress(100);
     }
 
-    WITH_LOCK(cs_wallet, chain().requestMempoolTransactions(*this));
+    WITH_LOCK(cs_wallet, ReplayMempoolTransactions());
 
     WalletLogPrintf("Current UTXO-set scan found %u matching coins in %15dms\n",
                     static_cast<unsigned>(coins.size()),
@@ -3419,6 +3419,17 @@ CWallet::ScanResult CWallet::ScanPrivateNotesFromIndex(const uint256& start_bloc
     return result;
 }
 
+void CWallet::ReplayMempoolTransactions(bool force)
+{
+    AssertLockHeld(cs_wallet);
+    const uint64_t revision = m_keypool_revision.load();
+    if (!force && revision == m_last_replayed_keypool_revision) return;
+
+    chain().requestMempoolTransactions(*this);
+    // Replaying can reveal another used address. Keep any resulting extension pending.
+    m_last_replayed_keypool_revision = revision;
+}
+
 util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_if_idle)
 {
     if (!HaveChain()) return {};
@@ -3436,14 +3447,10 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_i
         stop_height = m_last_block_processed_height;
         stop_block = m_last_block_processed;
     }
-    auto replay_mempool = [&] {
-        WITH_LOCK(cs_wallet, chain().requestMempoolTransactions(*this));
-    };
     if (!restore_obligation.IsPending() && !locked_live_obligation.IsPending()) {
-        // The maintenance timer also reaches this path for ordinary unlocked
-        // wallets. Do not replay unchanged transactions every ten seconds.
-        // Explicit unlocks still need to discover private mempool notes.
-        if (replay_mempool_if_idle) replay_mempool();
+        // Newly watched addresses can already have payments in the mempool.
+        // Explicit unlocks also need to discover private notes received while locked.
+        WITH_LOCK(cs_wallet, ReplayMempoolTransactions(replay_mempool_if_idle));
         return {};
     }
 
@@ -3560,7 +3567,7 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_i
     if (auto scanned = scan_obligation(locked_live_obligation, /*hydrate_wallet_history=*/true); !scanned) return scanned;
     if (auto committed = commit_completion(/*locked_live=*/true, locked_live_obligation); !committed) return committed;
 
-    replay_mempool();
+    WITH_LOCK(cs_wallet, ReplayMempoolTransactions());
     WalletLogPrintf("Private wallet obligations completed on exact target %d after unlock (block identifier redacted)\n", stop_height);
     return {};
 }
@@ -3666,7 +3673,7 @@ util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_
                 if (!SetSeedHistoryState(SeedHistoryState::FullHistory(stop_height, stop_block, has_private_seed))) {
                     return util::Error{_("Wallet history was restored, but its completion state could not be saved.")};
                 }
-                chain().requestMempoolTransactions(*this);
+                ReplayMempoolTransactions();
                 if (progress_fn) progress_fn(100);
                 return {};
             }
@@ -3714,7 +3721,7 @@ util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_
                 if (!SetSeedHistoryState(SeedHistoryState::FullHistory(stop_height, stop_block, has_private_seed))) {
                     return util::Error{_("Wallet history was restored, but its completion state could not be saved.")};
                 }
-                chain().requestMempoolTransactions(*this);
+                ReplayMempoolTransactions();
                 WalletLogPrintf("Automatic wallet history recovery completed through height %d (block identifier redacted)\n", stop_height);
                 if (progress_fn) progress_fn(100);
                 return {};
@@ -4499,7 +4506,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
     private_rescan_keys.Clear();
     if (!max_height) {
         WalletLogPrintf("Scanning current mempool transactions.\n");
-        WITH_LOCK(cs_wallet, chain().requestMempoolTransactions(*this));
+        WITH_LOCK(cs_wallet, ReplayMempoolTransactions());
     }
     if (show_progress || progress_fn) {
         report_rescan_progress(100); // hide progress dialog in GUI
@@ -6790,7 +6797,7 @@ void CWallet::postInitProcess()
     ResubmitWalletTransactions(/*relay=*/false, /*force=*/true);
 
     // Update wallet transactions with current mempool transactions.
-    WITH_LOCK(cs_wallet, chain().requestMempoolTransactions(*this));
+    WITH_LOCK(cs_wallet, ReplayMempoolTransactions());
     RefreshInputAddresses();
 }
 
@@ -8356,7 +8363,7 @@ void CWallet::CacheNewScriptPubKeys(const std::set<CScript>& spks, ScriptPubKeyM
 
 void CWallet::TopUpCallback(const std::set<CScript>& spks, ScriptPubKeyMan* spkm)
 {
-    // Update scriptPubKey cache
     CacheNewScriptPubKeys(spks, spkm);
+    ++m_keypool_revision;
 }
 } // namespace wallet

@@ -8,15 +8,16 @@
 #include <QAbstractProxyModel>
 #include <QList>
 #include <QMetaObject>
+#include <QPersistentModelIndex>
 
 #include <algorithm>
 #include <cassert>
+#include <utility>
 
 /** Present only the first few rows of an already sorted, flat transaction model.
  *
- * Source structural changes reset this small presentation model. Forwarding
- * the source's row insertion/removal ranges unchanged would violate the model
- * contract when those ranges extend beyond the visible prefix.
+ * Track the visible source rows by identity so changes elsewhere in the history
+ * preserve the view's persistent indexes, including a mouse press in progress.
  */
 class TransactionOverviewProxy final : public QAbstractProxyModel
 {
@@ -30,27 +31,31 @@ public:
         beginResetModel();
         for (const auto& connection : m_connections) disconnect(connection);
         m_connections.clear();
+        m_rows.clear();
         QAbstractProxyModel::setSourceModel(source);
         if (source) {
+            m_rows = firstRows();
             auto before = [this] { if (m_reset_depth++ == 0) beginResetModel(); };
             auto after = [this] {
                 assert(m_reset_depth > 0);
-                if (--m_reset_depth == 0) endResetModel();
+                if (--m_reset_depth == 0) {
+                    m_rows = firstRows();
+                    endResetModel();
+                }
             };
-            m_connections << connect(source, &QAbstractItemModel::rowsAboutToBeInserted, this, before)
-                          << connect(source, &QAbstractItemModel::rowsInserted, this, after)
-                          << connect(source, &QAbstractItemModel::rowsAboutToBeRemoved, this, before)
-                          << connect(source, &QAbstractItemModel::rowsRemoved, this, after)
-                          << connect(source, &QAbstractItemModel::rowsAboutToBeMoved, this, before)
-                          << connect(source, &QAbstractItemModel::rowsMoved, this, after)
+            auto rows_changed = [this](const QModelIndex& parent, int first, int) {
+                if (!parent.isValid() && first < m_row_limit) refreshRows();
+            };
+            m_connections << connect(source, &QAbstractItemModel::rowsInserted, this, rows_changed)
+                          << connect(source, &QAbstractItemModel::rowsRemoved, this, rows_changed)
+                          << connect(source, &QAbstractItemModel::rowsMoved, this, &TransactionOverviewProxy::refreshRows)
                           << connect(source, &QAbstractItemModel::columnsAboutToBeInserted, this, before)
                           << connect(source, &QAbstractItemModel::columnsInserted, this, after)
                           << connect(source, &QAbstractItemModel::columnsAboutToBeRemoved, this, before)
                           << connect(source, &QAbstractItemModel::columnsRemoved, this, after)
                           << connect(source, &QAbstractItemModel::columnsAboutToBeMoved, this, before)
                           << connect(source, &QAbstractItemModel::columnsMoved, this, after)
-                          << connect(source, &QAbstractItemModel::layoutAboutToBeChanged, this, before)
-                          << connect(source, &QAbstractItemModel::layoutChanged, this, after)
+                          << connect(source, &QAbstractItemModel::layoutChanged, this, &TransactionOverviewProxy::refreshRows)
                           << connect(source, &QAbstractItemModel::modelAboutToBeReset, this, before)
                           << connect(source, &QAbstractItemModel::modelReset, this, after)
                           << connect(source, &QAbstractItemModel::dataChanged, this,
@@ -67,13 +72,14 @@ public:
     {
         if (!sourceModel() || !proxy_index.isValid() || proxy_index.model() != this ||
             proxy_index.row() >= rowCount() || proxy_index.column() >= columnCount()) return {};
-        return sourceModel()->index(proxy_index.row(), proxy_index.column());
+        return QModelIndex(m_rows.at(proxy_index.row())).siblingAtColumn(proxy_index.column());
     }
 
     QModelIndex mapFromSource(const QModelIndex& source_index) const override
     {
         if (!source_index.isValid() || source_index.model() != sourceModel() || source_index.parent().isValid()) return {};
-        return index(source_index.row(), source_index.column());
+        const auto row = m_rows.indexOf(source_index.siblingAtColumn(0));
+        return row < 0 ? QModelIndex{} : index(static_cast<int>(row), source_index.column());
     }
 
     QModelIndex index(int row, int column, const QModelIndex& parent = {}) const override
@@ -85,7 +91,7 @@ public:
 
     int rowCount(const QModelIndex& parent = {}) const override
     {
-        return !parent.isValid() && sourceModel() ? std::min(m_row_limit, sourceModel()->rowCount()) : 0;
+        return !parent.isValid() && sourceModel() ? static_cast<int>(m_rows.size()) : 0;
     }
 
     int columnCount(const QModelIndex& parent = {}) const override
@@ -94,8 +100,28 @@ public:
     }
 
 private:
+    QList<QPersistentModelIndex> firstRows() const
+    {
+        QList<QPersistentModelIndex> rows;
+        const int count = std::min(m_row_limit, sourceModel()->rowCount());
+        rows.reserve(count);
+        for (int i = 0; i < count; ++i) rows.append(sourceModel()->index(i, 0));
+        return rows;
+    }
+
+    void refreshRows()
+    {
+        if (m_reset_depth) return;
+        auto rows = firstRows();
+        if (rows == m_rows) return;
+        beginResetModel();
+        m_rows = std::move(rows);
+        endResetModel();
+    }
+
     const int m_row_limit;
     int m_reset_depth{0};
+    QList<QPersistentModelIndex> m_rows;
     QList<QMetaObject::Connection> m_connections;
 };
 

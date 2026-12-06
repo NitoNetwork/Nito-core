@@ -14,6 +14,7 @@ private Q_SLOTS:
     void boundedRowsAndMapping();
     void insertRemoveMoveAndReset();
     void sortingAndFiltering();
+    void clickSurvivesHiddenChanges();
     void sourceReplacementAndDestruction();
     void largeHistoryDoesNotScanHiddenRows();
 };

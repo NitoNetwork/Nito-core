@@ -7,6 +7,7 @@
 
 #include <QAbstractItemModelTester>
 #include <QAbstractTableModel>
+#include <QListView>
 #include <QPersistentModelIndex>
 #include <QSignalSpy>
 #include <QSortFilterProxyModel>
@@ -108,6 +109,39 @@ void TransactionOverviewTests::sortingAndFiltering()
     QCOMPARE(recent.rowCount(), 2);
     sorted.setFilterRegularExpression("");
     QCOMPARE(recent.rowCount(), 5);
+}
+
+void TransactionOverviewTests::clickSurvivesHiddenChanges()
+{
+    QStringListModel source{{"a", "b", "c", "d", "e", "f", "g"}};
+    QSortFilterProxyModel sorted;
+    sorted.setSourceModel(&source);
+    sorted.sort(0, Qt::DescendingOrder);
+    TransactionOverviewProxy recent{5};
+    recent.setSourceModel(&sorted);
+    QListView view;
+    view.setModel(&recent);
+    view.setSelectionMode(QAbstractItemView::NoSelection);
+    view.show();
+    QVERIFY(QTest::qWaitForWindowExposed(&view));
+
+    QSignalSpy clicked{&view, &QListView::clicked};
+    QSignalSpy resets{&recent, &QAbstractItemModel::modelReset};
+    const QPersistentModelIndex first{recent.index(0, 0)};
+    const QPoint point = view.visualRect(first).center();
+    QTest::mousePress(view.viewport(), Qt::LeftButton, Qt::NoModifier, point);
+    const int hidden_row = source.rowCount();
+    QVERIFY(source.insertRow(hidden_row));
+    QVERIFY(source.setData(source.index(hidden_row, 0), "aa"));
+    QVERIFY(source.removeRow(hidden_row));
+    QCoreApplication::processEvents();
+    QTest::mouseRelease(view.viewport(), Qt::LeftButton, Qt::NoModifier, point);
+
+    QCOMPARE(clicked.count(), 1);
+    QCOMPARE(resets.count(), 0);
+    QVERIFY(first.isValid());
+    QCOMPARE(clicked.constFirst().constFirst().toModelIndex(), QModelIndex(first));
+    QCOMPARE(first.data().toString(), QString{"g"});
 }
 
 void TransactionOverviewTests::sourceReplacementAndDestruction()
