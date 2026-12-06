@@ -88,8 +88,6 @@ configure_and_run() {
     local config_log="${LOG_DIR}/${profile}-configure.log"
     local build_log="${LOG_DIR}/${profile}-build.log"
     local symbols_log="${LOG_DIR}/${profile}-symbols.log"
-    local app_log="${LOG_DIR}/${profile}-apptests.log"
-    local wallet_log="${LOG_DIR}/${profile}-wallettests.log"
 
     if [[ -f Makefile ]]; then
         make distclean >"${LOG_DIR}/${profile}-preclean.log" 2>&1
@@ -161,14 +159,29 @@ configure_and_run() {
         fi
     fi
 
-    env "${runtime_env[@]}" NITO_QT_TEST_SUITE=AppTests \
-        WARNING_CLEAN_LOG="${app_log}" \
-        "${test_guard[@]+${test_guard[@]}}" \
-        bash .github/scripts/warning-clean-run.sh src/qt/test/test_nito-qt
-    env "${runtime_env[@]}" NITO_QT_TEST_SUITE=WalletTests \
-        WARNING_CLEAN_LOG="${wallet_log}" \
-        "${test_guard[@]+${test_guard[@]}}" \
-        bash .github/scripts/warning-clean-run.sh src/qt/test/test_nito-qt
+    local suite log case_name
+    local -a required_cases
+    for suite in AppTests WalletTests TransactionOverviewTests; do
+        case "$suite" in
+            AppTests) required_cases=(appTests) ;;
+            WalletTests) required_cases=(walletTests) ;;
+            TransactionOverviewTests) required_cases=(largeHistoryDoesNotScanHiddenRows clickSurvivesHiddenChanges) ;;
+        esac
+        log="${LOG_DIR}/${profile}-$(echo "$suite" | tr '[:upper:]' '[:lower:]').log"
+        env "${runtime_env[@]}" NITO_QT_TEST_SUITE="$suite" WARNING_CLEAN_LOG="$log" \
+            "${test_guard[@]+${test_guard[@]}}" \
+            bash .github/scripts/warning-clean-run.sh src/qt/test/test_nito-qt
+        if ! grep -Eq '^Totals:[[:space:]]+[1-9][0-9]* passed, 0 failed, 0 skipped, 0 blacklisted,' "$log"; then
+            echo "Missing complete passing QtTest report for $suite" >&2
+            exit 1
+        fi
+        for case_name in "${required_cases[@]}"; do
+            if ! grep -Eq "^PASS[[:space:]]+:[[:space:]]+${suite}::${case_name}\\(\\)" "$log"; then
+                echo "Missing passing test ${suite}::${case_name}" >&2
+                exit 1
+            fi
+        done
+    done
 }
 
 configure_and_run asan-ubsan address,undefined \
