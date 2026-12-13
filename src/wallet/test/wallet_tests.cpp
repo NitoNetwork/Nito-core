@@ -14,6 +14,7 @@
 #include <vector>
 
 #include <addresstype.h>
+#include <index/orchardindex.h>
 #include <interfaces/chain.h>
 #include <key_io.h>
 #include <kernel/chain.h>
@@ -671,6 +672,65 @@ BOOST_AUTO_TEST_CASE(passphrase_rescan_unlock_lease)
 
     BOOST_CHECK(m_wallet.IsLocked());
     BOOST_CHECK_EQUAL(WITH_LOCK(m_wallet.cs_wallet, return m_wallet.nRelockTime), 0);
+}
+
+BOOST_FIXTURE_TEST_CASE(private_display_cache_mempool_note_after_reorg, TestChain100Setup)
+{
+    BOOST_REQUIRE(InitOrchardIndex([&] { return interfaces::MakeChain(m_node); }, 1 << 20, true));
+    const auto destroy_index = [](OrchardIndex*) { DestroyOrchardIndex(); };
+    std::unique_ptr<OrchardIndex, decltype(destroy_index)> index{GetOrchardIndex(), destroy_index};
+    WalletContext context;
+    context.chain = m_node.chain.get();
+    context.args = m_node.args;
+    auto wallet = std::make_shared<CWallet>(context.chain, "private-display-reorg", CreateMockableWalletDatabase());
+    {
+        LOCK(wallet->cs_wallet);
+        auto* spkm = wallet->GetOrCreateLegacyScriptPubKeyMan();
+        BOOST_REQUIRE(spkm && spkm->SetupGeneration(true));
+    }
+    BOOST_REQUIRE(wallet->EncryptWallet("display cache test"));
+    BOOST_REQUIRE(wallet->Unlock("display cache test"));
+    BOOST_REQUIRE(wallet->LockForDisplay());
+    BOOST_REQUIRE(wallet->IsLocked());
+    auto interface = interfaces::MakeWallet(context, wallet);
+    interface->setPrivateDataDisplayAuthorized(true);
+
+    CPrivateWalletNote note;
+    note.cmx = InsecureRand256();
+    note.nullifier = InsecureRand256();
+    note.value = COIN;
+    note.block_height = 100;
+    note.block_hash = context.chain->getBlockHash(note.block_height);
+    note.commitment_index = 0;
+    note.decrypted = true;
+    note.recipient_raw = note.rho = note.rseed = {1};
+    CMutableTransaction tx;
+    tx.m_private_bundle.emplace().effects.actions.emplace_back().cmx = note.cmx;
+    const auto received = MakeTransactionRef(tx);
+    note.txid = received->GetHash();
+    {
+        LOCK(wallet->cs_wallet);
+        wallet->SetLastBlockProcessed(note.block_height, note.block_hash);
+        wallet->mapWallet.try_emplace(note.txid, received, TxStateConfirmed{note.block_hash, note.block_height, 1});
+        BOOST_REQUIRE(wallet->LoadPrivateNote(note));
+    }
+    BOOST_REQUIRE_EQUAL(interface->getBalances().private_balance, note.value);
+
+    // The transaction has returned to the mempool, but the display cache still
+    // holds a witness and the confirmation from the disconnected block.
+    {
+        LOCK(wallet->cs_wallet);
+        wallet->mapWallet.at(note.txid).m_state = TxStateInMempool{};
+        wallet->mapPrivateNotes.at(note.cmx).block_hash = InsecureRand256();
+    }
+    const auto balances = interface->getBalances();
+    BOOST_CHECK_EQUAL(balances.private_total_unspent, note.value);
+    BOOST_CHECK_EQUAL(balances.unconfirmed_private_balance, note.value);
+    BOOST_CHECK_EQUAL(balances.private_balance, 0);
+    CCoinControl control;
+    control.m_private_tx_source = CCoinControl::PrivateTxSource::PRIVATE_NOTES;
+    control.SelectPrivateNote(note.cmx);
+    BOOST_CHECK_EQUAL(interface->getAvailableBalance(control), 0);
 }
 
 BOOST_AUTO_TEST_CASE(private_note_encrypted_at_rest)

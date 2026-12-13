@@ -87,34 +87,27 @@ const bilingual_str& WalletSyncPendingMessage()
     return WALLET_SYNC_PENDING_MESSAGE;
 }
 
-static bool PrivateNoteTxIsActive(const CWallet& wallet, const CPrivateWalletNote& note) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+// No depth means inactive. A transaction back in the mempool has depth zero,
+// even if a reloaded encrypted note still refers to its former block.
+static std::optional<int> GetActivePrivateNoteDepth(const CWallet& wallet, const CPrivateWalletNote& note) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
 {
     const auto it = wallet.mapWallet.find(note.txid);
     if (it != wallet.mapWallet.end()) {
         const CWalletTx& wtx = it->second;
-        if (wtx.state<TxStateInMempool>()) return true;
+        if (wtx.state<TxStateInMempool>()) return 0;
 
         const auto* confirmed = wtx.state<TxStateConfirmed>();
-        if (confirmed == nullptr) return false;
-        if (confirmed->confirmed_block_hash != note.block_hash || confirmed->confirmed_block_height != note.block_height) return false;
+        if (!confirmed || confirmed->confirmed_block_hash != note.block_hash ||
+            confirmed->confirmed_block_height != note.block_height) return std::nullopt;
     }
 
-    if (!note.IsConfirmed()) return false;
-    if (!wallet.HaveChain()) return false;
+    if (!note.IsConfirmed() || !wallet.HaveChain()) return std::nullopt;
 
     bool active{false};
     int height{-1};
-    return wallet.chain().findBlock(note.block_hash, FoundBlock().inActiveChain(active).height(height)) &&
-           active && height == note.block_height;
-}
-
-static int GetPrivateNoteDepthForBalance(const CWallet& wallet, const CPrivateWalletNote& note) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
-{
-    if (!note.IsConfirmed()) return 0;
-    if (!PrivateNoteTxIsActive(wallet, note)) return 0;
-
-    const int depth = wallet.GetLastBlockHeight() - note.block_height + 1;
-    return std::max(depth, 0);
+    if (!wallet.chain().findBlock(note.block_hash, FoundBlock().inActiveChain(active).height(height)) ||
+        !active || height != note.block_height) return std::nullopt;
+    return std::max(wallet.GetLastBlockHeight() - height + 1, 0);
 }
 
 static bool CanExposePrivateWalletData(const CWallet& wallet, bool display_authorized = false) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
@@ -135,10 +128,10 @@ static void FillPrivateBalances(CWallet& wallet, WalletBalances& result, bool di
     wallet.RefreshPrivateCommitmentIndexes();
     for (const auto& [cmx, note] : wallet.mapPrivateNotes) {
         if (note.spent || note.value <= 0) continue;
-        if (!PrivateNoteTxIsActive(wallet, note)) continue;
+        const auto depth = GetActivePrivateNoteDepth(wallet, note);
+        if (!depth) continue;
         result.private_total_unspent += note.value;
-        // Activity was already checked above; do not look up the block twice.
-        if (note.IsConfirmed() && wallet.GetLastBlockHeight() >= note.block_height && note.IsSpendable()) {
+        if (*depth > 0 && note.IsSpendable()) {
             result.private_balance += note.value;
         } else {
             result.unconfirmed_private_balance += note.value;
@@ -257,15 +250,15 @@ WalletTxStatus MakeWalletTxStatus(const CWallet& wallet, const CWalletTx& wtx)
     return result;
 }
 
-WalletTxStatus MakePrivateNoteStatus(const CWallet& wallet, const CPrivateWalletNote& note)
+WalletTxStatus MakePrivateNoteStatus(const CWallet& wallet, const CPrivateWalletNote& note, int depth)
     EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
 {
     AssertLockHeld(wallet.cs_wallet);
 
     WalletTxStatus result;
-    result.block_height = note.block_height >= 0 ? note.block_height : std::numeric_limits<int>::max();
+    result.block_height = depth > 0 ? note.block_height : std::numeric_limits<int>::max();
     result.blocks_to_maturity = 0;
-    result.depth_in_main_chain = GetPrivateNoteDepthForBalance(wallet, note);
+    result.depth_in_main_chain = depth;
     const int64_t display_time{GetPrivateNoteDisplayTime(wallet, note)};
     result.time_received =
         display_time > 0 && display_time <= std::numeric_limits<unsigned int>::max()
@@ -629,13 +622,12 @@ public:
             return false;
         }
         const CPrivateWalletNote& note = note_it->second;
-        if (!PrivateNoteTxIsActive(*m_wallet, note)) {
-            return false;
-        }
+        const auto depth = GetActivePrivateNoteDepth(*m_wallet, note);
+        if (!depth) return false;
         num_blocks = m_wallet->GetLastBlockHeight();
         block_time = -1;
         CHECK_NONFATAL(m_wallet->chain().findBlock(m_wallet->GetLastBlockHash(), FoundBlock().time(block_time)));
-        tx_status = MakePrivateNoteStatus(*m_wallet, note);
+        tx_status = MakePrivateNoteStatus(*m_wallet, note, *depth);
         return true;
     }
     WalletTx getWalletTxDetails(const uint256& txid,
@@ -715,7 +707,7 @@ public:
                     const auto it = m_wallet->mapPrivateNotes.find(cmx);
                     if (it == m_wallet->mapPrivateNotes.end()) continue;
                     const CPrivateWalletNote& note = it->second;
-                    if (!note.IsSpendable() || GetPrivateNoteDepthForBalance(*m_wallet, note) <= 0) continue;
+                    if (!note.IsSpendable() || GetActivePrivateNoteDepth(*m_wallet, note).value_or(0) <= 0) continue;
                     if (!MoneyAddSigned(total_amount, note.value, total_amount)) {
                         return 0;
                     }
@@ -798,15 +790,16 @@ public:
         result.reserve(m_wallet->mapPrivateNotes.size());
         for (const auto& [cmx, note] : m_wallet->mapPrivateNotes) {
             if (note.spent || note.value <= 0) continue;
-            if (!PrivateNoteTxIsActive(*m_wallet, note)) continue;
+            const auto depth = GetActivePrivateNoteDepth(*m_wallet, note);
+            if (!depth) continue;
 
             WalletPrivateNote out;
             out.cmx = note.cmx;
             out.txid = note.txid;
-            out.block_hash = note.block_hash;
+            out.block_hash = *depth > 0 ? note.block_hash : uint256{};
             out.amount = note.value;
-            out.block_height = note.block_height;
-            out.depth_in_main_chain = GetPrivateNoteDepthForBalance(*m_wallet, note);
+            out.block_height = *depth > 0 ? note.block_height : -1;
+            out.depth_in_main_chain = *depth;
             out.account = note.account;
             out.internal = note.internal;
             out.diversifier_index = note.diversifier_index;

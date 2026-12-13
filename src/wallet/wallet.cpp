@@ -1813,15 +1813,11 @@ bool CWallet::SyncPrivateBundle(const uint256& txid, const CPrivateBundle& bundl
             CPrivateWalletNote& current = existing->second;
             if (current.txid != note.txid || current.out_ciphertext != note.out_ciphertext) current.m_is_change.reset();
             current.txid = note.txid;
-            if (confirmed) {
-                current.block_hash = note.block_hash;
-                current.block_height = note.block_height;
-            } else {
-                current.block_hash.SetNull();
-                current.block_height = -1;
-                current.commitment_index = std::numeric_limits<uint64_t>::max();
+            if (!confirmed || current.block_hash != note.block_hash || note.HasWitnessPosition()) {
+                current.commitment_index = note.commitment_index;
             }
-            if (note.HasWitnessPosition()) current.commitment_index = note.commitment_index;
+            current.block_hash = note.block_hash;
+            current.block_height = note.block_height;
             RemovePrivateNoteNullifierIndex(current);
             current.nullifier = note.nullifier;
             current.value = note.value;
@@ -1858,6 +1854,11 @@ bool CWallet::SyncPrivateBundle(const uint256& txid, const CPrivateBundle& bundl
         if (current.txid != txid || current.out_ciphertext != action.out_ciphertext) current.m_is_change.reset();
         current.txid = txid;
         if (confirmed) {
+            // A re-mined note can have a different position. Never retain the
+            // old witness while the index is catching up to the new block.
+            if (current.block_hash != confirmed->confirmed_block_hash) {
+                current.commitment_index = std::numeric_limits<uint64_t>::max();
+            }
             current.block_hash = confirmed->confirmed_block_hash;
             current.block_height = confirmed->confirmed_block_height;
             uint64_t commitment_index{0};
@@ -2059,15 +2060,11 @@ CWallet::PrivateCompactProbeResult CWallet::SyncPrivateCompactEffects(const uint
             CPrivateWalletNote& current = existing->second;
             if (current.txid != note.txid) current.m_is_change.reset();
             current.txid = note.txid;
-            if (confirmed) {
-                current.block_hash = note.block_hash;
-                current.block_height = note.block_height;
-            } else {
-                current.block_hash.SetNull();
-                current.block_height = -1;
-                current.commitment_index = std::numeric_limits<uint64_t>::max();
+            if (!confirmed || current.block_hash != note.block_hash || note.HasWitnessPosition()) {
+                current.commitment_index = note.commitment_index;
             }
-            if (note.HasWitnessPosition()) current.commitment_index = note.commitment_index;
+            current.block_hash = note.block_hash;
+            current.block_height = note.block_height;
             RemovePrivateNoteNullifierIndex(current);
             current.nullifier = note.nullifier;
             current.value = note.value;
