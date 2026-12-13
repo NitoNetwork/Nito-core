@@ -117,6 +117,13 @@ RPCHelpMan walletpassphrase()
 }
 
 
+// Reject immediately during a long scan, then recheck after acquiring the
+// locks in case a scan reserved the wallet between the two operations.
+static void EnsureNoPassphraseScan(const CWallet& wallet, const char* message)
+{
+    if (wallet.IsScanningWithPassphrase()) throw JSONRPCError(RPC_WALLET_ERROR, message);
+}
+
 RPCHelpMan walletpassphrasechange()
 {
     return RPCHelpMan{"walletpassphrasechange",
@@ -138,11 +145,10 @@ RPCHelpMan walletpassphrasechange()
         throw JSONRPCError(RPC_WALLET_WRONG_ENC_STATE, "Error: running with an unencrypted wallet, but walletpassphrasechange was called.");
     }
 
-    if (pwallet->IsScanningWithPassphrase()) {
-        throw JSONRPCError(RPC_WALLET_ERROR, "Error: the wallet is currently being used to rescan the blockchain for related transactions. Please call `abortrescan` before changing the passphrase.");
-    }
-
+    static constexpr auto scan_error = "Error: the wallet is currently being used to rescan the blockchain for related transactions. Please call `abortrescan` before changing the passphrase.";
+    EnsureNoPassphraseScan(*pwallet, scan_error);
     LOCK2(pwallet->m_relock_mutex, pwallet->cs_wallet);
+    EnsureNoPassphraseScan(*pwallet, scan_error);
 
     SecureString strOldWalletPass;
     strOldWalletPass.reserve(100);
@@ -202,11 +208,10 @@ RPCHelpMan walletlock()
         throw JSONRPCError(RPC_WALLET_WRONG_ENC_STATE, "Error: running with an unencrypted wallet, but walletlock was called.");
     }
 
-    if (pwallet->IsScanningWithPassphrase()) {
-        throw JSONRPCError(RPC_WALLET_ERROR, "Error: the wallet is currently being used to rescan the blockchain for related transactions. Please call `abortrescan` before locking the wallet.");
-    }
-
+    static constexpr auto scan_error = "Error: the wallet is currently being used to rescan the blockchain for related transactions. Please call `abortrescan` before locking the wallet.";
+    EnsureNoPassphraseScan(*pwallet, scan_error);
     LOCK2(pwallet->m_relock_mutex, pwallet->cs_wallet);
+    EnsureNoPassphraseScan(*pwallet, scan_error);
 
     pwallet->Lock();
     pwallet->nRelockTime = 0;
@@ -255,11 +260,10 @@ RPCHelpMan encryptwallet()
         throw JSONRPCError(RPC_WALLET_WRONG_ENC_STATE, "Error: running with an encrypted wallet, but encryptwallet was called.");
     }
 
-    if (pwallet->IsScanningWithPassphrase()) {
-        throw JSONRPCError(RPC_WALLET_ERROR, "Error: the wallet is currently being used to rescan the blockchain for related transactions. Please call `abortrescan` before encrypting the wallet.");
-    }
-
+    static constexpr auto scan_error = "Error: the wallet is currently being used to rescan the blockchain for related transactions. Please call `abortrescan` before encrypting the wallet.";
+    EnsureNoPassphraseScan(*pwallet, scan_error);
     LOCK2(pwallet->m_relock_mutex, pwallet->cs_wallet);
+    EnsureNoPassphraseScan(*pwallet, scan_error);
 
     SecureString strWalletPass;
     strWalletPass.reserve(100);

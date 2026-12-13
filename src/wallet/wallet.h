@@ -332,10 +332,13 @@ private:
 
     bool Unlock(const CKeyingMaterial& vMasterKeyIn, bilingual_str* error = nullptr);
 
-    std::atomic<bool> fAbortRescan{false};
-    std::atomic<bool> fScanningWallet{false}; // controlled by WalletRescanReserver
+    // Publish ownership, the unlock lease and cancellation as one state.
+    // A previous owner must never clear a flag belonging to the next scan.
+    static constexpr unsigned SCAN_ACTIVE{1U << 0};
+    static constexpr unsigned SCAN_WITH_PASSPHRASE{1U << 1};
+    static constexpr unsigned SCAN_ABORT{1U << 2};
+    std::atomic<unsigned> m_scan_state{0};
     std::atomic<bool> m_attaching_chain{false};
-    std::atomic<bool> m_scanning_with_passphrase{false};
     std::atomic<SteadyClock::time_point> m_scanning_start{SteadyClock::time_point{}};
     std::atomic<double> m_scanning_progress{0};
     friend class WalletRescanReserver;
@@ -649,12 +652,17 @@ public:
     /*
      * Rescan abort properties
      */
-    void AbortRescan() { fAbortRescan = true; }
-    bool IsAbortingRescan() const { return fAbortRescan; }
-    bool IsScanning() const { return fScanningWallet; }
-    bool IsScanningWithPassphrase() const { return m_scanning_with_passphrase; }
-    SteadyClock::duration ScanningDuration() const { return fScanningWallet ? SteadyClock::now() - m_scanning_start.load() : SteadyClock::duration{}; }
-    double ScanningProgress() const { return fScanningWallet ? (double) m_scanning_progress : 0; }
+    bool AbortRescan()
+    {
+        unsigned state{m_scan_state.load()};
+        if (!(state & SCAN_ACTIVE) || (state & SCAN_ABORT)) return false;
+        return m_scan_state.compare_exchange_strong(state, state | SCAN_ABORT);
+    }
+    bool IsAbortingRescan() const { return m_scan_state.load() & SCAN_ABORT; }
+    bool IsScanning() const { return m_scan_state.load() & SCAN_ACTIVE; }
+    bool IsScanningWithPassphrase() const { return m_scan_state.load() & SCAN_WITH_PASSPHRASE; }
+    SteadyClock::duration ScanningDuration() const { return IsScanning() ? SteadyClock::now() - m_scanning_start.load() : SteadyClock::duration{}; }
+    double ScanningProgress() const { return IsScanning() ? (double) m_scanning_progress : 0; }
 
     //! Upgrade stored CKeyMetadata objects to store key origin info as KeyOriginInfo
     void UpgradeKeyMetadata() EXCLUSIVE_LOCKS_REQUIRED(cs_wallet);
@@ -1247,15 +1255,18 @@ private:
     NowFn m_now;
 public:
     explicit WalletRescanReserver(CWallet& w) : m_wallet(w) {}
+    WalletRescanReserver(const WalletRescanReserver&) = delete;
+    WalletRescanReserver& operator=(const WalletRescanReserver&) = delete;
 
     bool reserve(bool with_passphrase = false)
     {
         assert(!m_could_reserve);
-        if (m_wallet.fScanningWallet.exchange(true)) {
+        unsigned idle{0};
+        const unsigned state{CWallet::SCAN_ACTIVE | (with_passphrase ? CWallet::SCAN_WITH_PASSPHRASE : 0U)};
+        if (!m_wallet.m_scan_state.compare_exchange_strong(idle, state)) {
             return false;
         }
         m_with_passphrase = with_passphrase;
-        m_wallet.m_scanning_with_passphrase.exchange(with_passphrase);
         m_wallet.m_scanning_start = SteadyClock::now();
         m_wallet.m_scanning_progress = 0;
         m_could_reserve = true;
@@ -1264,7 +1275,7 @@ public:
 
     bool isReserved() const
     {
-        return (m_could_reserve && m_wallet.fScanningWallet);
+        return m_could_reserve && m_wallet.IsScanning();
     }
 
     Clock::time_point now() const { return m_now ? m_now() : Clock::now(); };
@@ -1276,8 +1287,7 @@ public:
         if (!m_could_reserve) return;
 
         if (!m_with_passphrase) {
-            m_wallet.fScanningWallet = false;
-            m_wallet.m_scanning_with_passphrase = false;
+            m_wallet.m_scan_state = 0;
             return;
         }
 
@@ -1286,12 +1296,11 @@ public:
         // If the timeout expired during the scan, perform the deferred relock
         // as the lease is released.
         LOCK2(m_wallet.m_relock_mutex, m_wallet.cs_wallet);
-        m_wallet.fScanningWallet = false;
-        m_wallet.m_scanning_with_passphrase = false;
         if (m_wallet.nRelockTime != 0 && m_wallet.nRelockTime <= GetTime()) {
             m_wallet.Lock();
             m_wallet.nRelockTime = 0;
         }
+        m_wallet.m_scan_state = 0;
     }
 };
 

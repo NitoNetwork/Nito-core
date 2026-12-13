@@ -3292,14 +3292,13 @@ CWallet::ScanResult CWallet::ScanPrivateNotesFromIndex(const uint256& start_bloc
         return result;
     }
 
-    fAbortRescan = false;
     if (progress_fn || show_progress) {
         report_scan_progress(0);
     }
 
     WalletLogPrintf("Private note recovery started from height %d using private wallet index (block identifier redacted)\n", block_height);
 
-    while (!fAbortRescan && !chain().shutdownRequested()) {
+    while (!IsAbortingRescan() && !chain().shutdownRequested()) {
         update_scan_progress();
 
         if (reserver.now() >= current_time + INTERVAL_TIME) {
@@ -3394,7 +3393,7 @@ CWallet::ScanResult CWallet::ScanPrivateNotesFromIndex(const uint256& start_bloc
     }
 
     private_rescan_keys.Clear();
-    if (fAbortRescan || chain().shutdownRequested()) {
+    if (IsAbortingRescan() || chain().shutdownRequested()) {
         result.status = ScanResult::USER_ABORT;
     }
     if (result.status == ScanResult::SUCCESS && max_height &&
@@ -3599,7 +3598,6 @@ util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_
     if (!reserver.reserve(/*with_passphrase=*/true)) {
         return util::Error{_("Wallet is currently rescanning; automatic history recovery remains pending.")};
     }
-    fAbortRescan = false;
     if (!TopUpSeedRestoreKeyPool()) {
         return util::Error{_("Could not prepare wallet address discovery for automatic history recovery.")};
     }
@@ -3885,7 +3883,6 @@ CWallet::ScanResult CWallet::ScanTransparentHistoryFromIndex(const uint256& star
         return result;
     }
 
-    fAbortRescan = false;
     report_scan_progress(0);
 
     if (fUpdate && !TopUpSeedRestoreKeyPool()) {
@@ -3962,7 +3959,7 @@ CWallet::ScanResult CWallet::ScanTransparentHistoryFromIndex(const uint256& star
 
         const int progress_range{std::max(1, stop_height - start_height + 1)};
         for (const auto& [height, match] : matched_blocks) {
-            if (fAbortRescan || chain().shutdownRequested()) {
+            if (IsAbortingRescan() || chain().shutdownRequested()) {
                 result.status = ScanResult::USER_ABORT;
                 break;
             }
@@ -4196,7 +4193,6 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
                     fast_rescan_filter ? "fast variant using block filters" : "slow variant inspecting all blocks",
                     private_rescan_cache_prepared ? "cached" : "uncached");
 
-    fAbortRescan = false;
     auto report_rescan_progress = [&](int progress) {
         const int clamped_progress{std::max(0, std::min(100, progress))};
         if (progress_fn) progress_fn(clamped_progress);
@@ -4218,7 +4214,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
         static constexpr int FILTER_RANGE_CHUNK{10000};
         int next_height{range_start};
 
-        while (next_height <= range_stop && !fAbortRescan && !chain().shutdownRequested()) {
+        while (next_height <= range_stop && !IsAbortingRescan() && !chain().shutdownRequested()) {
             const int chunk_stop{std::min(range_stop, next_height + FILTER_RANGE_CHUNK - 1)};
             fast_rescan_filter->UpdateIfNeeded();
             const auto matches{fast_rescan_filter->MatchBlockRange(next_height, chunk_stop)};
@@ -4232,7 +4228,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
 
             bool restart_chunk{false};
             for (const auto& match : *matches) {
-                if (fAbortRescan || chain().shutdownRequested()) return false;
+                if (IsAbortingRescan() || chain().shutdownRequested()) return false;
 
                 CBlock block;
                 bool block_still_active{false};
@@ -4272,7 +4268,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
             next_height = chunk_stop + 1;
         }
 
-        return !fAbortRescan && !chain().shutdownRequested() && result.status != ScanResult::FAILURE;
+        return !IsAbortingRescan() && !chain().shutdownRequested() && result.status != ScanResult::FAILURE;
     };
 
     if (fast_rescan_filter && max_height) {
@@ -4294,7 +4290,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
         }
     }
 
-    while (!skip_main_loop && !fAbortRescan && !chain().shutdownRequested()) {
+    while (!skip_main_loop && !IsAbortingRescan() && !chain().shutdownRequested()) {
         if (progress_end - progress_begin > 0.0) {
             m_scanning_progress = (progress_current - progress_begin) / (progress_end - progress_begin);
         } else { // avoid divide-by-zero for single block scan range (i.e. start and stop hashes are equal)
@@ -4330,7 +4326,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
         }
         if (fast_rescan_filter) {
             auto matches_block{fast_rescan_filter->MatchesBlock(block_hash)};
-            while (!matches_block.has_value() && require_block_filter_for_block && !fAbortRescan && !chain().shutdownRequested()) {
+            while (!matches_block.has_value() && require_block_filter_for_block && !IsAbortingRescan() && !chain().shutdownRequested()) {
                 if (reserver.now() >= current_time + INTERVAL_TIME) {
                     current_time = reserver.now();
                     WalletLogPrintf("Waiting for block filter index at block %d [%s]\n", block_height, block_hash.ToString());
@@ -4346,7 +4342,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
                     LogPrint(BCLog::SCAN, "Fast rescan: inspect block %d [%s] (filter matched)\n", block_height, block_hash.ToString());
                 } else if (scan_private_activation_range) {
                     indexed_private_txs = chain().getOrchardBlockTransactions(block_hash);
-                    while (!indexed_private_txs.has_value() && require_indexed_private_range && !fAbortRescan && !chain().shutdownRequested()) {
+                    while (!indexed_private_txs.has_value() && require_indexed_private_range && !IsAbortingRescan() && !chain().shutdownRequested()) {
                         if (reserver.now() >= current_time + INTERVAL_TIME) {
                             current_time = reserver.now();
                             WalletLogPrintf("Waiting for private wallet index at block %d (block identifier redacted)\n", block_height);
@@ -4522,7 +4518,7 @@ CWallet::ScanResult CWallet::ScanForWalletTransactions(const uint256& start_bloc
     if (show_progress || progress_fn) {
         report_rescan_progress(100); // hide progress dialog in GUI
     }
-    if (block_height && fAbortRescan) {
+    if (IsAbortingRescan()) {
         WalletLogPrintf("Rescan aborted at block %d. Progress=%f\n", block_height, progress_current);
         result.status = ScanResult::USER_ABORT;
     } else if (block_height && chain().shutdownRequested()) {
