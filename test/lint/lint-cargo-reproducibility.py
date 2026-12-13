@@ -19,11 +19,28 @@ RELEASE_WORKFLOW = ROOT / ".github/workflows/build-release.yml"
 
 EXPECTED_DIRECT_DEPENDENCIES = {
     "chacha20": "0.9.1",
+    "getrandom": "0.4.3",
     "incrementalmerkletree": "0.8.2",
     "nonempty": "0.11.0",
     "orchard": "0.15.0",
     "rand_core": "0.6.4",
-    "zcash_note_encryption": "0.4.1",
+    "rayon": "1.12.0",
+    "rand_core_10": "0.10.1",
+    "zakura_orchard": "2.1.0",
+    "zcash_note_encryption": "0.4.2",
+}
+
+PACKAGE_ALIASES = {
+    "rand_core_10": "rand_core",
+    "zakura_orchard": "zakura-orchard",
+}
+
+EXPECTED_PROOF_DEPENDENCIES = {
+    "ff": "0.13.1",
+    "halo2_gadgets": "0.5.0",
+    "halo2_proofs": "0.3.2",
+    "zakura-halo2-gadgets": "2.2.0",
+    "zakura-halo2-proofs": "2.2.0",
 }
 
 
@@ -99,6 +116,11 @@ for variable in ("RUSTFLAGS", "CARGO_ENCODED_RUSTFLAGS"):
 for name, version in EXPECTED_DIRECT_DEPENDENCIES.items():
     manifest_pattern = rf'^{re.escape(name)}\s*=.*(?:version\s*=\s*)?"={re.escape(version)}"'
     require(manifest_pattern, manifest, f"exact {name} {version} manifest pin")
+    if name in PACKAGE_ALIASES:
+        require(rf'^{name}\s*=.*package\s*=\s*"{PACKAGE_ALIASES[name]}"', manifest, f"{name} package alias")
+
+for name, version in {**EXPECTED_DIRECT_DEPENDENCIES, **EXPECTED_PROOF_DEPENDENCIES}.items():
+    name = PACKAGE_ALIASES.get(name, name)
     lock_pattern = (
         rf'(?ms)^\[\[package\]\]\s*\nname\s*=\s*"{re.escape(name)}"\s*\n'
         rf'version\s*=\s*"{re.escape(version)}"\s*$'

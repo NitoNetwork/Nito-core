@@ -7,6 +7,8 @@ src/clientversion.cpp export-subst
 *.patch text eol=lf -whitespace
 # Preserve the final blank line in verbatim upstream Apache license texts.
 contrib/release/extra-notices/*/LICENSE-APACHE whitespace=-blank-at-eof
+# Keep the upstream FROST licence byte-for-byte for the release manifest hash.
+contrib/release/extra-notices/frost-3.0.0/LICENCE whitespace=-blank-at-eol
 Cargo.lock text eol=lf
 *.cpp text eol=lf
 *.h text eol=lf

@@ -68,5 +68,63 @@
         "sha256": "4fd70c448a560ab3226168373907c277e610a6cc21f8d618decee144421070ca"
       }
     ]
+  },
+  "ff_derive-0.14.0": {
+    "repository": "https://github.com/zkcrypto/ff",
+    "commit": "8cf62cd9c7a37ee8c4abb0b89308df8e873b21c3",
+    "files": [
+      {
+        "path": "contrib/release/extra-notices/ff_derive-0.14.0/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/zkcrypto/ff/8cf62cd9c7a37ee8c4abb0b89308df8e873b21c3/LICENSE-MIT",
+        "sha256": "8d0c1d1d4b2bebf5b9211f0e883d5a482b7808f3ed31320da14ddee95811f4ef"
+      },
+      {
+        "path": "contrib/release/extra-notices/ff_derive-0.14.0/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/zkcrypto/ff/8cf62cd9c7a37ee8c4abb0b89308df8e873b21c3/LICENSE-APACHE",
+        "sha256": "3708458dee7f359ac6c9c5558023ed481be87e5372c43ebd7f2ca7ad23c12026"
+      }
+    ]
+  },
+  "frost-core-3.0.0": {
+    "repository": "https://github.com/ZcashFoundation/frost",
+    "commit": "2016e44ba4a4757a996300350063b937a2ad33e8",
+    "files": [
+      {
+        "path": "contrib/release/extra-notices/frost-3.0.0/LICENCE.MIT",
+        "url": "https://raw.githubusercontent.com/ZcashFoundation/frost/2016e44ba4a4757a996300350063b937a2ad33e8/LICENCE.MIT",
+        "sha256": "eac2aa02c57c21016c6f3f9987a743b8986922d1388d85e99d4518c4aab6707e"
+      },
+      {
+        "path": "contrib/release/extra-notices/frost-3.0.0/LICENCE",
+        "url": "https://raw.githubusercontent.com/ZcashFoundation/frost/2016e44ba4a4757a996300350063b937a2ad33e8/LICENCE",
+        "sha256": "8b854f5567a4de6abad82bb4f0f2b771b9053f5a2295e014734b043b11dff550"
+      },
+      {
+        "path": "contrib/release/extra-notices/frost-3.0.0/LICENSE.Apache-2.0",
+        "url": "https://raw.githubusercontent.com/ZcashFoundation/frost/2016e44ba4a4757a996300350063b937a2ad33e8/LICENSE.Apache-2.0",
+        "sha256": "04cc45eb3e3689bff30987f394d7dcbe14dd34f569be47f4de8e21f876a43074"
+      }
+    ]
+  },
+  "frost-rerandomized-3.0.0": {
+    "repository": "https://github.com/ZcashFoundation/frost",
+    "commit": "2016e44ba4a4757a996300350063b937a2ad33e8",
+    "files": [
+      {
+        "path": "contrib/release/extra-notices/frost-3.0.0/LICENCE.MIT",
+        "url": "https://raw.githubusercontent.com/ZcashFoundation/frost/2016e44ba4a4757a996300350063b937a2ad33e8/LICENCE.MIT",
+        "sha256": "eac2aa02c57c21016c6f3f9987a743b8986922d1388d85e99d4518c4aab6707e"
+      },
+      {
+        "path": "contrib/release/extra-notices/frost-3.0.0/LICENCE",
+        "url": "https://raw.githubusercontent.com/ZcashFoundation/frost/2016e44ba4a4757a996300350063b937a2ad33e8/LICENCE",
+        "sha256": "8b854f5567a4de6abad82bb4f0f2b771b9053f5a2295e014734b043b11dff550"
+      },
+      {
+        "path": "contrib/release/extra-notices/frost-3.0.0/LICENSE.Apache-2.0",
+        "url": "https://raw.githubusercontent.com/ZcashFoundation/frost/2016e44ba4a4757a996300350063b937a2ad33e8/LICENSE.Apache-2.0",
+        "sha256": "04cc45eb3e3689bff30987f394d7dcbe14dd34f569be47f4de8e21f876a43074"
+      }
+    ]
   }
 }
