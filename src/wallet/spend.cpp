@@ -13,9 +13,11 @@
 #include <consensus/validation.h>
 #include <hash.h>
 #include <interfaces/chain.h>
+#include <interfaces/wallet.h>
 #include <numeric>
 #include <policy/policy.h>
 #include <private/orchard_verifier.h>
+#include <private/private_address.h>
 #include <private/private_state.h>
 #include <primitives/private_transaction.h>
 #include <primitives/transaction.h>
@@ -1374,6 +1376,32 @@ bool GetPrivateSpendCandidates(
     return true;
 }
 
+// Only publish a round once all of its independent self-payments are viable.
+struct PrivateConsolidationRound {
+    std::vector<interfaces::PrivateConsolidationBatch> batches;
+    CAmount fees{0};
+    size_t reduction{0};
+
+    bool Add(const std::vector<const CPrivateWalletNote*>& group, std::optional<CAmount> fee)
+    {
+        if (group.size() < 2 || group.size() > PRIVATE_WALLET_MAX_ACTIONS || !fee) return false;
+        const auto address = GetDominantPrivateChangeRecipient(group);
+        if (!address) return false;
+        interfaces::PrivateConsolidationBatch batch;
+        batch.address = EncodeNitoPrivateAddress(*address, Params());
+        batch.fee = *fee;
+        batch.notes.reserve(group.size());
+        for (const auto* note : group) {
+            if (!MoneyAddSigned(batch.amount, note->value, batch.amount)) return false;
+            batch.notes.push_back(note->cmx);
+        }
+        if (batch.amount <= batch.fee || !MoneyAddSigned(fees, batch.fee, fees)) return false;
+        reduction += group.size() - 1;
+        batches.push_back(std::move(batch));
+        return true;
+    }
+};
+
 } // namespace
 
 bool SelectPrivateNotes(
@@ -1397,6 +1425,203 @@ bool SelectPrivateNotes(
         if (!has_preselected_private_notes && selected_value >= target) return true;
     }
     return selected_value >= target;
+}
+
+interfaces::PrivateSpendPlan PlanPrivateSpend(const CWallet& wallet, const std::vector<CRecipient>& recipients,
+    const CCoinControl& coin_control) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+{
+    AssertLockHeld(wallet.cs_wallet);
+    interfaces::PrivateSpendPlan plan;
+    constexpr size_t limit{PRIVATE_WALLET_MAX_ACTIONS};
+    if (coin_control.m_private_tx_source != CCoinControl::PrivateTxSource::PRIVATE_NOTES ||
+        coin_control.HasSelected() || coin_control.m_allow_spent_private_note_replacement) return {};
+
+    const bool manual = coin_control.HasSelectedPrivateNotes();
+    if (manual && coin_control.ListSelectedPrivateNotes().size() > limit) {
+        plan.selection_too_large = true;
+        return plan;
+    }
+    const bool consolidate = coin_control.m_private_consolidation;
+    if (consolidate && (manual || !recipients.empty())) {
+        plan.consolidation_unavailable = true;
+        return plan;
+    }
+
+    CMutableTransaction payment;
+    size_t outputs{recipients.empty() ? 1U : 0U};
+    CAmount amount{0};
+    bool subtract{recipients.empty()};
+    for (const auto& recipient : recipients) {
+        if (!MoneyRange(recipient.nAmount) || !MoneyAddSigned(amount, recipient.nAmount, amount)) return {};
+        subtract |= recipient.fSubtractFeeFromAmount;
+        if (recipient.IsPrivate()) {
+            ++outputs;
+        } else {
+            if (!IsValidDestination(recipient.dest)) return {};
+            payment.vout.emplace_back(recipient.nAmount, GetScriptForDestination(recipient.dest));
+        }
+    }
+    if (outputs > limit) {
+        plan.too_many_outputs = true;
+        return plan;
+    }
+
+    std::vector<const CPrivateWalletNote*> notes;
+    if (!GetPrivateSpendCandidates(wallet, coin_control, notes, &plan.pending_confirmation, /*single_payment_only=*/!consolidate)) return {};
+    plan.note_count = plan.remaining_notes = notes.size();
+    for (const auto* note : notes) {
+        if (!MoneyAddSigned(plan.available, note->value, plan.available)) {
+            plan.available = 0;
+            plan.consolidation_unavailable = true;
+            return plan;
+        }
+    }
+    if (notes.empty()) return plan;
+    const bool can_group = consolidate && notes.size() > 1 && !plan.pending_confirmation;
+    const CAmount available = plan.available;
+    FeeCalculation calc;
+    const CFeeRate rate = GetMinimumFeeRate(wallet, coin_control, &calc);
+    // Keep the confirmed count so callers can distinguish an unavailable
+    // estimate from a wallet with no eligible notes.
+    if ((coin_control.m_feerate && rate > *coin_control.m_feerate) ||
+        (calc.reason == FeeReason::FALLBACK && !wallet.m_allow_fallback_fee)) {
+        plan.consolidation_unavailable = can_group || (!consolidate && notes.size() > limit);
+        return plan;
+    }
+    // Apply the same proof-size, verification-cost and wallet policy as the builder.
+    const auto estimate = [&](const CMutableTransaction& tx, size_t actions) -> std::optional<CAmount> {
+        const auto size = EstimatePrivateTransactionSize(tx, actions, uint256{}, 0);
+        if (size.weight > MAX_STANDARD_TX_WEIGHT || size.vsize <= 0 ||
+            rate.GetFeePerK() > std::numeric_limits<int64_t>::max() / size.vsize) return {};
+        const CAmount fee = rate.GetFee(size.vsize);
+        if (!MoneyRange(fee) || fee > wallet.m_default_max_tx_fee) return {};
+        return fee;
+    };
+
+    // Estimate the immediate maximum even on consolidation requests. Pending
+    // notes may prevent regrouping while a smaller payment remains possible.
+    size_t capacity = std::min(notes.size(), limit);
+    for (size_t i = 0; i < capacity; ++i) plan.maximum += notes[i]->value;
+    while (capacity > 0) {
+        const auto fee = estimate(payment, EstimatePrivateBundleActions(capacity, outputs));
+        if (fee && plan.maximum > *fee) {
+            plan.fee = *fee;
+            break;
+        }
+        if (manual) {
+            plan.maximum = 0;
+            return plan;
+        }
+        plan.maximum -= notes[--capacity]->value;
+    }
+    if (capacity == 0) {
+        plan.consolidation_unavailable = can_group || (!consolidate && notes.size() > limit);
+        return plan;
+    }
+    // Keep the full prefix for payment and consolidation decisions. For a net
+    // maximum, the last note can cost more to spend than it contributes.
+    const CAmount full_amount = plan.maximum;
+    const CAmount payment_fee = plan.fee;
+    if (!manual) {
+        CAmount prefix = full_amount;
+        for (size_t count = capacity - 1; count > 0; --count) {
+            prefix -= notes[count]->value;
+            if (prefix <= plan.maximum - plan.fee) break;
+            const auto fee = estimate(payment, EstimatePrivateBundleActions(count, outputs));
+            if (fee && prefix - *fee > plan.maximum - plan.fee) {
+                plan.maximum = prefix;
+                plan.fee = *fee;
+            }
+        }
+    }
+
+    if (consolidate) {
+        if (!can_group) return plan;
+        // Bound each approval to at most one action limit's worth of batches.
+        const size_t round_limit = std::min(notes.size(), limit * limit);
+        std::array<std::optional<CAmount>, limit + 1> fees{};
+        const auto batch_fee = [&](size_t count) {
+            auto& fee = fees[count];
+            if (!fee) fee = estimate(CMutableTransaction{}, count);
+            return fee;
+        };
+        PrivateConsolidationRound round;
+        // Never pay to rewrite a singleton. Keep the notes largest-first
+        // within each batch so signing selects exactly the reviewed order.
+        plan.consolidation_unavailable = true;
+        const size_t used = round_limit - (round_limit % limit == 1 ? 1 : 0);
+        const size_t groups = (used + limit - 1) / limit;
+        const auto make_round = [&](bool distribute) {
+            std::vector<std::vector<const CPrivateWalletNote*>> inputs(groups);
+            if (distribute) {
+                // A tail of small notes may not cover its own fee. Spread
+                // large notes across the same group sizes before giving up.
+                size_t index{0};
+                for (size_t row = 0; row < limit; ++row) {
+                    for (size_t i = 0; i < groups; ++i) {
+                        if (i * limit + row < used) inputs[i].push_back(notes[index++]);
+                    }
+                }
+            } else {
+                for (size_t i = 0; i < used; ++i) inputs[i / limit].push_back(notes[i]);
+            }
+            round = {};
+            for (const auto& group : inputs) {
+                if (!round.Add(group, batch_fee(group.size()))) return false;
+            }
+            return true;
+        };
+        if (!make_round(false) && (groups == 1 || !make_round(true))) return plan;
+        plan.consolidation_unavailable = false;
+        plan.remaining_notes = notes.size() - round.reduction;
+        plan.needs_another_round = notes.size() > round_limit;
+        plan.batches = std::move(round.batches);
+        return plan;
+    }
+
+    if (recipients.empty()) amount = available;
+    // An empty field or an insufficient balance still has a useful maximum.
+    if (amount == 0 || amount > available - (subtract ? 0 : payment_fee)) return plan;
+    CAmount target{amount};
+    if (!subtract && !MoneyAddSigned(amount, payment_fee, target)) return {};
+
+    // With all action output slots in use, even one change note is too many.
+    if (outputs == limit && target <= available) {
+        CAmount selected{0};
+        for (const auto* note : notes) {
+            selected += note->value;
+            if (!manual && selected >= target) break;
+        }
+        if (selected != target || (target > full_amount && target != available)) {
+            plan.too_many_outputs = true;
+            return plan;
+        }
+    }
+    if (manual || target <= full_amount || notes.size() <= limit) return plan;
+    // A shorter prefix can cover the payment at a lower fee.
+    if (!subtract && amount <= plan.maximum - plan.fee) return plan;
+    if (capacity != limit) {
+        // A shorter affordable prefix is not evidence that the full balance
+        // can be spent. Respect a fee or weight cap on the final payment.
+        plan.consolidation_unavailable = true;
+        return plan;
+    }
+    // A payment that cannot cover a recipient's fees or would create dust
+    // should not prompt a paid consolidation.
+    const auto values = PrivateRecipientValues(recipients, payment_fee);
+    if (!values) {
+        plan.recipient_too_small = true;
+        return plan;
+    }
+    for (size_t i = 0; i < recipients.size(); ++i) {
+        if (!recipients[i].IsPrivate() &&
+            IsDust(CTxOut((*values)[i], GetScriptForDestination(recipients[i].dest)), wallet.chain().relayDustFee())) {
+            plan.recipient_too_small = true;
+            return plan;
+        }
+    }
+    plan.fragmented = true;
+    return plan;
 }
 
 namespace {

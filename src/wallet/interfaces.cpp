@@ -771,6 +771,15 @@ public:
         return result;
     }
 
+    interfaces::PrivateSpendPlan planPrivateSpend(const std::vector<CRecipient>& recipients,
+        const CCoinControl& coin_control) override
+    {
+        LOCK(m_wallet->cs_wallet);
+        if (!CanExposePrivateWalletData(*m_wallet, m_private_data_display_authorized.load())) return {};
+        m_wallet->RefreshPrivateCommitmentIndexes();
+        return PlanPrivateSpend(*m_wallet, recipients, coin_control);
+    }
+
     std::vector<WalletPrivateNote> listPrivateCoins() override
     {
         LOCK(m_wallet->cs_wallet);

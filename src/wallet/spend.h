@@ -18,7 +18,17 @@
 #include <optional>
 #include <vector>
 
+namespace interfaces {
+struct PrivateSpendPlan;
+}
+
 namespace wallet {
+/** Preview private funding. Empty recipients estimate a private send-all.
+ * Only m_private_consolidation requests batches, with no recipients or manual selection.
+ * Never fetches witnesses, derives keys, creates proofs or reserves notes. */
+interfaces::PrivateSpendPlan PlanPrivateSpend(const CWallet& wallet, const std::vector<CRecipient>& recipients,
+    const CCoinControl& coin_control) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet);
+
 /** Select confirmed private notes within the Orchard action limit. Explicit
  * coin control consumes exactly the requested set, including for consolidation. */
 bool SelectPrivateNotes(const CWallet& wallet, CAmount target, const CCoinControl& coin_control,

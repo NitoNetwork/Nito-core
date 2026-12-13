@@ -74,6 +74,35 @@ struct WalletPrivateNote
     bool spendable{false};
 };
 
+//! A proposed self-payment. The amount is gross and its fee must be subtracted.
+struct PrivateConsolidationBatch
+{
+    std::vector<uint256> notes;
+    std::string address;
+    CAmount amount{0};
+    CAmount fee{0};
+
+    bool operator==(const PrivateConsolidationBatch&) const = default;
+};
+
+//! Local preview only. The notes are not reserved and no transaction is signed.
+struct PrivateSpendPlan
+{
+    bool fragmented{false};
+    bool too_many_outputs{false};
+    bool selection_too_large{false};
+    bool recipient_too_small{false};
+    bool pending_confirmation{false};       //!< A private note is waiting for confirmation.
+    bool consolidation_unavailable{false}; //!< Cannot produce the requested set of self-payments.
+    bool needs_another_round{false};       //!< More notes remain beyond the per-review batch limit.
+    CAmount available{0}; //!< Gross sum of the eligible confirmed notes.
+    CAmount maximum{0}; //!< Gross funding amount. Deduct fee for the net single-payment maximum.
+    CAmount fee{0};     //!< Estimated fee deducted from that sum.
+    size_t note_count{0};
+    size_t remaining_notes{0}; //!< Projected count after all proposed batches confirm.
+    std::vector<PrivateConsolidationBatch> batches;
+};
+
 using WalletOrderForm = std::vector<std::pair<std::string, std::string>>;
 using WalletValueMap = std::map<std::string, std::string>;
 
@@ -292,6 +321,10 @@ public:
 
     //! Return locally decrypted, unspent private notes.
     virtual std::vector<WalletPrivateNote> listPrivateCoins() = 0;
+
+    //! Preview a private payment or explicitly request disjoint self-payments with no recipients.
+    virtual PrivateSpendPlan planPrivateSpend(const std::vector<wallet::CRecipient>& recipients,
+        const wallet::CCoinControl& coin_control) = 0;
 
     //! Return wallet transaction output information.
     virtual std::vector<WalletTxOut> getCoins(const std::vector<COutPoint>& outputs) = 0;

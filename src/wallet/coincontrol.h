@@ -96,6 +96,8 @@ public:
     CTxDestination destChange = CNoDestination();
     //! Runtime wallet source policy for Nito.network private transaction creation.
     PrivateTxSource m_private_tx_source{PrivateTxSource::AUTO};
+    //! Explicitly request a private consolidation plan without any payment recipients.
+    bool m_private_consolidation{false};
     //! Allow preselected spent private notes only when rebuilding an unconfirmed private RBF replacement.
     bool m_allow_spent_private_note_replacement{false};
     //! Override the default change type if set, ignored if destChange is set
