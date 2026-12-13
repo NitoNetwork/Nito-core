@@ -33,8 +33,10 @@
 #include <QLatin1Char>
 #include <QLatin1String>
 #include <QList>
+#include <QLoggingCategory>
 
 namespace {
+Q_LOGGING_CATEGORY(logTransactions, "nito.qt.transactions", QtInfoMsg)
 constexpr const char* AVAILABLE_BALANCE_CURRENT_TX_KEY{"nito_available_balance_current"};
 } // namespace
 
@@ -76,7 +78,7 @@ public:
     void invoke(QObject *ttm)
     {
         QString strHash = QString::fromStdString(hash.GetHex());
-        qDebug() << "NotifyTransactionChanged: " + strHash + " status= " + QString::number(status);
+        qCDebug(logTransactions) << "NotifyTransactionChanged: " + strHash + " status= " + QString::number(status);
         bool invoked = QMetaObject::invokeMethod(ttm, "updateTransaction", Qt::QueuedConnection,
                                   Q_ARG(QString, strHash),
                                   Q_ARG(int, status),
@@ -149,7 +151,7 @@ public:
      */
     void updateWallet(interfaces::Wallet& wallet, const uint256 &hash, int status, bool showTransaction)
     {
-        qDebug() << "TransactionTablePriv::updateWallet: " + QString::fromStdString(hash.ToString()) + " " + QString::number(status);
+        qCDebug(logTransactions) << "TransactionTablePriv::updateWallet: " + QString::fromStdString(hash.ToString()) + " " + QString::number(status);
         const bool notify_new_transaction = status == CT_NEW;
 
         // Find bounds of this transaction in model
@@ -164,6 +166,14 @@ public:
             showTransaction = false;
         }
 
+        // A refresh can load the full transaction before its queued CT_NEW
+        // arrives. Update those rows in place. Private-note placeholders
+        // still need the normal insertion path when the full record arrives.
+        if (status == CT_NEW && showTransaction && inModel &&
+            std::any_of(lower, upper, [](const TransactionRecord& rec) { return !rec.is_private_note_only; })) {
+            status = CT_UPDATED;
+        }
+
         if(status == CT_UPDATED)
         {
             if(showTransaction && !inModel)
@@ -172,7 +182,7 @@ public:
                 status = CT_DELETED; /* In model, but want to hide, treat as deleted */
         }
 
-        qDebug() << "    inModel=" + QString::number(inModel) +
+        qCDebug(logTransactions) << "    inModel=" + QString::number(inModel) +
                     " Index=" + QString::number(lowerIndex) + "-" + QString::number(upperIndex) +
                     " showTransaction=" + QString::number(showTransaction) + " derivedStatus=" + QString::number(status);
 

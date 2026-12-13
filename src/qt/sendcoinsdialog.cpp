@@ -21,6 +21,7 @@
 #include <qt/sendcoinsentry.h>
 
 #include <chainparams.h>
+#include <consensus/private_tx_verify.h>
 #include <interfaces/node.h>
 #include <node/interface_ui.h>
 #include <policy/fees.h>
@@ -31,15 +32,21 @@
 #include <wallet/fees.h>
 #include <wallet/wallet.h>
 
+#include <algorithm>
 #include <array>
 #include <chrono>
+#include <exception>
 #include <memory>
 
+#include <QCoreApplication>
 #include <QFontMetrics>
 #include <QCheckBox>
+#include <QComboBox>
+#include <QLabel>
 #include <QLayout>
 #include <QPalette>
 #include <QProgressDialog>
+#include <QPushButton>
 #include <QScrollBar>
 #include <QSettings>
 #include <QSignalBlocker>
@@ -49,6 +56,18 @@
 
 using wallet::CCoinControl;
 using wallet::DEFAULT_PAY_TX_FEE;
+
+// This is a display threshold. Payment selection and the 50-action limit
+// remain independent of the number of notes in the wallet.
+static constexpr size_t MIN_NOTES_FOR_CONSOLIDATION_BUTTON{11};
+
+struct SendCoinsDialog::Consolidation {
+    std::vector<interfaces::PrivateConsolidationBatch> batches;
+    CCoinControl control;
+    bool needs_another_round;
+    bool for_payment;
+    size_t submitted{0};
+};
 
 static constexpr std::array confTargets{2, 4, 6, 12, 24, 48, 144, 504, 1008};
 int getConfTargetForIndex(int index) {
@@ -91,6 +110,13 @@ SendCoinsDialog::SendCoinsDialog(const PlatformStyle *_platformStyle, QWidget *p
     platformStyle(_platformStyle)
 {
     ui->setupUi(this);
+    ui->reviewConsolidation->hide();
+    ui->privateSpendSummary->hide();
+    ui->privateSpendWarning->hide();
+    m_private_preview_timer.setSingleShot(true);
+    m_private_preview_timer.setInterval(100);
+    connect(&m_private_preview_timer, &QTimer::timeout, this, &SendCoinsDialog::updatePrivatePreview);
+    connect(ui->reviewConsolidation, &QPushButton::clicked, this, &SendCoinsDialog::reviewConsolidation);
     m_prepare_timer.setInterval(25);
     connect(&m_prepare_timer, &QTimer::timeout, this, &SendCoinsDialog::pollPrivatePreparation);
 
@@ -172,6 +198,8 @@ void SendCoinsDialog::setClientModel(ClientModel *_clientModel)
 
 void SendCoinsDialog::setModel(WalletModel *_model)
 {
+    if (model != _model && (m_private_review || m_prepare_task || m_consolidation || !fNewRecipientAllowed)) clear();
+    if (model != _model) ui->reviewConsolidation->hide();
     this->model = _model;
     m_model_guard = _model;
 
@@ -310,14 +338,25 @@ bool SendCoinsDialog::PrepareSendText(QString& question_string, QString& informa
     }
     if (!valid || recipients.isEmpty()) return false;
 
-    fNewRecipientAllowed = false;
-    m_current_transaction = std::make_unique<WalletModelTransaction>(recipients);
     updateCoinControlState();
     CCoinControl coin_control = *m_coin_control;
     coin_control.m_allow_other_inputs = !coin_control.HasSelected();
 
+    if (coin_control.m_private_tx_source == CCoinControl::PrivateTxSource::PRIVATE_NOTES) {
+        // A keyboard shortcut can arrive before the debounced form update.
+        m_private_preview_timer.stop();
+        updatePrivatePreview();
+        if (m_private_send_blocked) return false;
+    }
+
+    fNewRecipientAllowed = false;
+    m_current_transaction = std::make_unique<WalletModelTransaction>(recipients);
     if (IsPrivateSendFlow(recipients, coin_control)) {
-        m_send_unlock_context = model->requestUnlockContext();
+        const QPointer<SendCoinsDialog> guard{this};
+        const auto revision = m_form_revision;
+        auto unlock = model->requestUnlockContext();
+        if (!guard || !m_model_guard || revision != m_form_revision) return false;
+        m_send_unlock_context = std::move(unlock);
         if (!m_send_unlock_context->isValid()) {
             m_send_unlock_context.reset();
             fNewRecipientAllowed = true;
@@ -326,19 +365,8 @@ bool SendCoinsDialog::PrepareSendText(QString& question_string, QString& informa
         const auto async = model->prepareTransactionAsync(*m_current_transaction, coin_control, m_send_unlock_context);
         if (!async.task) return finalizePreparedTransaction(async.status, question_string, informative_text, detailed_text);
 
-        m_prepare_task = async.task;
-        m_prepare_cancelled = false;
-        ui->sendButton->setEnabled(false);
-        ui->entries->setEnabled(false);
-        ui->frameCoinControl->setEnabled(false);
-        ui->frameFee->setEnabled(false);
-        m_prepare_progress = new QProgressDialog(tr("Creating private transaction proof..."), tr("Cancel"), 0, 0, this);
-        GUIUtil::PolishProgressDialog(m_prepare_progress);
-        m_prepare_progress->setWindowModality(Qt::WindowModal);
-        m_prepare_progress->setMinimumDuration(0);
-        connect(m_prepare_progress, &QProgressDialog::canceled, this, &SendCoinsDialog::cancelPrivatePreparation);
-        m_prepare_progress->show();
-        m_prepare_timer.start();
+        m_prepare_elapsed.start();
+        showPreparation(async.task);
         return false;
     }
 
@@ -364,8 +392,27 @@ bool SendCoinsDialog::finalizePreparedTransaction(const WalletModel::SendCoinsRe
 
     CAmount txFee = m_current_transaction->getTransactionFee();
     QStringList formatted;
-    for (const SendCoinsRecipient &rcp : m_current_transaction->getRecipients())
+    auto recipients = m_current_transaction->getRecipients();
+    // Private recipients retain their gross amounts for replacement metadata.
+    // Display the actual net amounts, including the first recipient's remainder,
+    // without modifying the transaction or charging the fee twice in the total.
+    if (m_current_transaction->getWtx()->HasPrivateBundle()) {
+        const auto count = std::count_if(recipients.cbegin(), recipients.cend(), [](const auto& r) {
+            return r.fSubtractFeeFromAmount;
+        });
+        if (count > 0) {
+            CAmount remainder = txFee % count;
+            for (auto& recipient : recipients) {
+                if (!recipient.fSubtractFeeFromAmount) continue;
+                recipient.amount -= txFee / count + remainder;
+                remainder = 0;
+            }
+        }
+    }
+    CAmount totalAmount{txFee};
+    for (const SendCoinsRecipient &rcp : recipients)
     {
+        totalAmount += rcp.amount;
         // generate amount string with wallet name in case of multiwallet
         QString amount = NitoUnits::formatWithUnit(model->getOptionsModel()->getDisplayUnit(), rcp.amount);
         if (model->isMultiwallet()) {
@@ -443,7 +490,6 @@ bool SendCoinsDialog::finalizePreparedTransaction(const WalletModel::SendCoinsRe
 
     // add total amount in all subdivision units
     question_string.append("<hr />");
-    CAmount totalAmount = m_current_transaction->getTotalTransactionAmount() + txFee;
     QStringList alternativeUnits;
     for (const NitoUnit u : NitoUnits::availableUnits()) {
         if(u != model->getOptionsModel()->getDisplayUnit())
@@ -465,6 +511,403 @@ bool SendCoinsDialog::finalizePreparedTransaction(const WalletModel::SendCoinsRe
     return true;
 }
 
+void SendCoinsDialog::schedulePrivatePreview()
+{
+    if (!m_model_guard || !model->getOptionsModel() || !model->privateTxUiEnabled() ||
+        !ui->checkBoxUsePrivateBalance->isChecked()) {
+        m_private_preview_timer.stop();
+        ui->reviewConsolidation->hide();
+        ui->privateSpendSummary->hide();
+        ui->privateSpendWarning->hide();
+        if (m_private_send_blocked) {
+            m_private_send_blocked = false;
+            if (!m_prepare_task && !m_consolidation) ui->sendButton->setEnabled(true);
+        }
+        return;
+    }
+    if (!m_prepare_task && !m_consolidation) m_private_preview_timer.start();
+}
+
+QString SendCoinsDialog::privateSpendSummary(const interfaces::PrivateSpendPlan& plan) const
+{
+    const auto unit = model->getOptionsModel()->getDisplayUnit();
+    const QString maximum = plan.maximum > plan.fee
+        ? tr("Maximum in one transaction after fees: %1").arg(NitoUnits::formatWithUnit(unit, plan.maximum - plan.fee))
+        : tr("Immediate maximum unavailable");
+    // A selected subset or a pending self-transfer changes what can be
+    // spent now, not the total shown for the wallet.
+    const CAmount total = plan.pending_confirmation || m_coin_control->HasSelectedPrivateNotes() ||
+        plan.too_many_outputs || plan.selection_too_large ? model->getCachedBalance().private_total_unspent : plan.available;
+    QString summary = tr("Total private balance: %1").arg(NitoUnits::formatWithUnit(unit, total));
+    if (plan.note_count) summary += QStringLiteral("    ") + tr("Private notes: %1").arg(plan.note_count);
+    return summary + "\n" + maximum;
+}
+
+void SendCoinsDialog::updatePrivatePreview()
+{
+    if (!m_model_guard || !model->getOptionsModel() || m_prepare_task || m_consolidation) return;
+    updateCoinControlState();
+    if (m_coin_control->m_private_tx_source != CCoinControl::PrivateTxSource::PRIVATE_NOTES) {
+        schedulePrivatePreview();
+        return;
+    }
+
+    const auto& control = *m_coin_control;
+    QList<SendCoinsRecipient> recipients;
+    CAmount amount{0};
+    bool subtract{false};
+    bool valid_addresses{true};
+    for (int i = 0; i < ui->entries->count(); ++i) {
+        auto* entry = qobject_cast<SendCoinsEntry*>(ui->entries->itemAt(i)->widget());
+        if (!entry || entry->isHidden()) continue;
+        const auto recipient = entry->getValue();
+        valid_addresses &= model->validateAddress(recipient.address);
+        subtract |= recipient.fSubtractFeeFromAmount;
+        amount = MoneyRange(recipient.amount) && recipient.amount <= MAX_MONEY - amount
+            ? amount + recipient.amount : MAX_MONEY;
+        recipients.append(recipient);
+    }
+    // A blank address gives a generic send-all estimate. Never treat it as
+    // evidence that a smaller payment needs a consolidation.
+    const auto plan = model->planPrivateSpend(recipients, control);
+    updateConsolidationButton(plan);
+    ui->privateSpendSummary->setText(privateSpendSummary(plan));
+    ui->privateSpendSummary->show();
+    QString warning;
+    if (plan.selection_too_large) {
+        warning = tr("Select at most %1 confirmed private notes.").arg(MAX_PRIVATE_ORCHARD_ACTIONS);
+    } else if (plan.too_many_outputs) {
+        warning = tr("Reduce the number of private recipients.");
+    } else if (plan.recipient_too_small) {
+        warning = QCoreApplication::translate("nito-core", "The transaction amount is too small to pay the fee");
+    } else if (amount > 0) {
+        const CAmount net = plan.maximum - plan.fee;
+        if (plan.pending_confirmation && amount > plan.available) {
+            warning = tr("Wait for pending private transactions to confirm, then review the plan again.");
+        } else if (amount > plan.available) {
+            warning = tr("The amount exceeds your balance.");
+        } else if (plan.maximum <= plan.fee) {
+            warning = tr("Immediate maximum unavailable");
+        } else if (!subtract && amount > plan.available - plan.fee) {
+            warning = tr("The total exceeds your balance when the %1 transaction fee is included.")
+                .arg(NitoUnits::formatWithUnit(model->getOptionsModel()->getDisplayUnit(), plan.fee));
+        } else if (plan.fragmented && (valid_addresses || amount > (subtract ? plan.maximum : net))) {
+            warning = tr("Consolidate notes or reduce the amount to send this payment.");
+        } else if (!subtract && amount > net) {
+            warning = tr("The amount exceeds your balance.");
+        }
+    }
+    ui->privateSpendWarning->setText(warning);
+    ui->privateSpendWarning->setVisible(!warning.isEmpty());
+    m_private_send_blocked = !warning.isEmpty();
+    ui->sendButton->setEnabled(!m_private_send_blocked);
+}
+
+bool SendCoinsDialog::allowsConsolidation() const
+{
+    return m_model_guard && model->getOptionsModel() && ui->checkBoxUsePrivateBalance->isChecked() &&
+           model->privateTxUiEnabled() && !model->wallet().hasExternalSigner() &&
+           !model->wallet().privateKeysDisabled() && !model->getOptionsModel()->getEnablePSBTControls();
+}
+
+void SendCoinsDialog::updateConsolidationButton(const interfaces::PrivateSpendPlan& payment)
+{
+    if (!allowsConsolidation()) {
+        ui->reviewConsolidation->hide();
+        return;
+    }
+    // Count confirmed notes across the wallet, even when coin control
+    // restricts this payment to a smaller selection.
+    const bool manual = m_coin_control->HasSelected() || m_coin_control->HasSelectedPrivateNotes();
+    size_t confirmed = payment.note_count;
+    bool pending = payment.pending_confirmation;
+    if (manual || payment.too_many_outputs) {
+        auto control = *m_coin_control;
+        control.UnSelectAll();
+        const auto all = model->planPrivateSpend({}, control);
+        confirmed = all.note_count;
+        pending = all.pending_confirmation;
+    }
+    ui->reviewConsolidation->setVisible(confirmed >= MIN_NOTES_FOR_CONSOLIDATION_BUTTON);
+    ui->reviewConsolidation->setEnabled(!manual && !pending);
+    ui->reviewConsolidation->setToolTip(pending ? tr("Wait for pending private transactions to confirm, then review the plan again.") : QString{});
+}
+
+void SendCoinsDialog::reviewConsolidation()
+{
+    if (!allowsConsolidation() || m_prepare_task || m_private_review || m_consolidation || !fNewRecipientAllowed) return;
+    updateCoinControlState();
+    const CCoinControl control = *m_coin_control;
+    if (control.HasSelected() || control.HasSelectedPrivateNotes()) return;
+    SendCoinsEntry* entry{nullptr};
+    QList<SendCoinsRecipient> recipients;
+    if (ui->entries->count() == 1) {
+        entry = qobject_cast<SendCoinsEntry*>(ui->entries->itemAt(0)->widget());
+        if (entry) {
+            auto recipient = entry->getValue();
+            recipient.amount = 0;
+            recipient.fSubtractFeeFromAmount = true;
+            recipients.append(recipient);
+        }
+    }
+    const auto payment = model->planPrivateSpend(recipients, control);
+    updateConsolidationButton(payment);
+    if (payment.note_count < MIN_NOTES_FOR_CONSOLIDATION_BUTTON || payment.pending_confirmation) return;
+    reviewPrivateSpend(payment, control, entry, 0, /*for_payment=*/false);
+}
+
+struct SendCoinsDialog::ConsolidationReview {
+    CCoinControl control;
+    interfaces::PrivateSpendPlan plan;
+    QString summary;
+    bool for_payment{false};
+};
+
+bool SendCoinsDialog::reviewPrivateSpend(const interfaces::PrivateSpendPlan& plan, const CCoinControl& control,
+                                         SendCoinsEntry* entry, CAmount other_amount, bool for_payment)
+{
+    if (plan.selection_too_large || plan.too_many_outputs) {
+        Q_EMIT message(tr("Private notes"), plan.selection_too_large
+            ? tr("Select at most %1 confirmed private notes.").arg(MAX_PRIVATE_ORCHARD_ACTIONS)
+            : tr("Reduce the number of private recipients."), CClientUIInterface::MSG_WARNING);
+        return true;
+    }
+    if (for_payment && plan.note_count <= MAX_PRIVATE_ORCHARD_ACTIONS) return false;
+
+    // Neither choice pays the recipient. The original form is preserved for a
+    // separate, explicit review after any self-payments have confirmed.
+    const auto unit = model->getOptionsModel()->getDisplayUnit();
+    enum Choice { UseMaximum = 2, Consolidate };
+    auto* box = new QDialog(this, GUIUtil::dialog_flags);
+    box->setWindowTitle(tr("Private notes"));
+    box->setAttribute(Qt::WA_DeleteOnClose);
+    box->setWindowModality(Qt::WindowModal);
+    box->setObjectName("privateSpendReview");
+    auto* layout = new QVBoxLayout(box);
+    layout->setContentsMargins(18, 16, 18, 16);
+    layout->setSpacing(12);
+    auto label = [box, layout](const QString& text) {
+        auto* line = new QLabel(text, box);
+        line->setTextFormat(Qt::PlainText);
+        line->setWordWrap(true);
+        layout->addWidget(line);
+        return line;
+    };
+    auto* heading = label(tr("Consolidate notes"));
+    auto font = heading->font();
+    font.setBold(true);
+    heading->setFont(font);
+    auto add_choice = [box, layout](const QString& text, const QString& name, Choice choice) {
+        auto* button = new QPushButton(text, box);
+        button->setObjectName(name);
+        button->setAutoDefault(false);
+        layout->addWidget(button);
+        connect(button, &QPushButton::clicked, box, [box, choice] { box->done(choice); });
+        return button;
+    };
+    label(privateSpendSummary(plan));
+    if (entry && plan.maximum - plan.fee > other_amount) {
+        add_choice(tr("Use maximum"), "usePrivateMaximum", UseMaximum);
+    }
+
+    const int width = std::clamp(39 * box->fontMetrics().horizontalAdvance(QLatin1Char('M')), 460, 620);
+    std::shared_ptr<ConsolidationReview> review;
+    if (allowsConsolidation() && !control.HasSelectedPrivateNotes() && !control.HasSelected() &&
+        plan.note_count >= MIN_NOTES_FOR_CONSOLIDATION_BUTTON) {
+        auto grouping = control;
+        grouping.m_private_consolidation = true;
+        auto preview = model->planPrivateSpend({}, grouping);
+        label(tr("Combine confirmed notes in groups of up to %1. Keep any single note.").arg(MAX_PRIVATE_ORCHARD_ACTIONS));
+        auto* details = label({});
+        details->setObjectName("consolidationDetails");
+        if (preview.pending_confirmation) {
+            details->setText(tr("Wait for pending private transactions to confirm, then review the plan again."));
+        } else if (preview.note_count != plan.note_count || preview.available != plan.available) {
+            details->setText(tr("The fee or selected notes changed. Review the remaining balance before trying again."));
+        } else if (preview.batches.empty()) {
+            details->setText(tr("Cannot consolidate at the current fee rate. Check the fees and available notes."));
+        } else {
+            CAmount fees{0};
+            for (const auto& batch : preview.batches) fees += batch.fee;
+            const auto counts = QStringLiteral("%1 → %2").arg(preview.note_count).arg(preview.remaining_notes);
+            const auto summary = tr("Private notes: %1").arg(counts) + "\n" +
+                                 tr("Transactions to your own wallet: %1").arg(preview.batches.size()) + "\n" +
+                                 tr("Total consolidation fees: %1").arg(NitoUnits::formatWithUnit(unit, fees));
+            details->setText(summary);
+            review = std::make_shared<ConsolidationReview>(ConsolidationReview{grouping, std::move(preview), summary, for_payment});
+        }
+        add_choice(tr("Continue"), "consolidateNotes", Consolidate)->setEnabled(bool(review));
+    }
+    auto* cancel = new QPushButton(tr("Cancel"), box);
+    connect(cancel, &QPushButton::clicked, box, &QDialog::reject);
+    layout->addWidget(cancel, 0, Qt::AlignRight);
+    cancel->setDefault(true);
+    cancel->setFocus();
+    box->resize(width, layout->totalHeightForWidth(width));
+    m_private_review = box;
+    connect(box, &QDialog::finished, this, [this, box, value = plan.maximum - other_amount,
+                                            target = QPointer<SendCoinsEntry>{entry}, review](int result) {
+        if (m_private_review != box) return;
+        m_private_review = nullptr;
+        if (!m_model_guard || m_prepare_task || !model->privateTxUiEnabled() || !ui->checkBoxUsePrivateBalance->isChecked()) return;
+        if (result == UseMaximum && target) {
+            target->checkSubtractFeeFromAmount();
+            target->setAmount(value);
+        } else if (result == Consolidate && review && allowsConsolidation()) {
+            confirmConsolidation(review);
+        }
+    });
+    box->open();
+    return true;
+}
+
+void SendCoinsDialog::confirmConsolidation(const std::shared_ptr<ConsolidationReview>& review)
+{
+    auto* confirmation = new SendConfirmationDialog(tr("Confirm consolidation"),
+        tr("The wallet will sign each transfer to itself. No recipient will be paid."),
+        review->summary, {}, SEND_CONFIRM_DELAY, true, false, this, tr("Sign and send"));
+    confirmation->setObjectName("confirmConsolidation");
+    confirmation->setTextFormat(Qt::PlainText);
+    confirmation->setAttribute(Qt::WA_DeleteOnClose);
+    m_private_review = confirmation;
+    connect(confirmation, &QDialog::finished, this, [this, confirmation, review](int result) {
+        if (m_private_review != confirmation) return;
+        m_private_review = nullptr;
+        auto* yes = confirmation->button(QMessageBox::Yes);
+        if (result != QMessageBox::Yes || confirmation->clickedButton() != yes || !yes->isEnabled() ||
+            !allowsConsolidation() || m_prepare_task || m_consolidation) return;
+        fNewRecipientAllowed = false;
+        const QPointer<SendCoinsDialog> guard{this};
+        const auto revision = m_form_revision;
+        auto unlock = model->requestUnlockContext();
+        if (!guard || !m_model_guard || revision != m_form_revision) return;
+        if (!unlock->isValid()) {
+            fNewRecipientAllowed = true;
+            return;
+        }
+        // Unlocking can run an event loop. Recheck every approved batch and
+        // fee before creating the first proof.
+        const auto current = model->planPrivateSpend({}, review->control);
+        const auto& approved = review->plan;
+        if (current.available != approved.available || current.note_count != approved.note_count ||
+            current.needs_another_round != approved.needs_another_round ||
+            current.remaining_notes != approved.remaining_notes || current.batches != approved.batches ||
+            !allowsConsolidation() || m_coin_control->HasSelected() || m_coin_control->HasSelectedPrivateNotes()) {
+            unlock.reset();
+            if (!guard || !m_model_guard || revision != m_form_revision) return;
+            fNewRecipientAllowed = true;
+            Q_EMIT message(tr("Private notes"), tr("The fee or selected notes changed. Review the remaining balance before trying again."), CClientUIInterface::MSG_WARNING);
+            return;
+        }
+        m_send_unlock_context = std::move(unlock);
+        m_consolidation = std::make_unique<Consolidation>(Consolidation{std::move(review->plan.batches), review->control,
+            approved.needs_another_round, review->for_payment});
+        m_prepare_elapsed.start();
+        startConsolidationBatch();
+    });
+    confirmation->open();
+}
+
+void SendCoinsDialog::startConsolidationBatch()
+{
+    if (model->wallet().isLocked()) {
+        finishConsolidation(tr("The wallet is locked. Unlock it and review the plan again before signing."));
+        return;
+    }
+    const auto& batch = m_consolidation->batches.at(m_consolidation->submitted);
+    CCoinControl control = m_consolidation->control;
+    control.m_private_consolidation = false;
+    control.UnSelectAll();
+    control.m_allow_other_inputs = false;
+    for (const auto& note : batch.notes) control.SelectPrivateNote(note);
+
+    // Only the wallet-derived destination for this exact set of notes may
+    // receive funds. Never reuse an address or amount from the payment form.
+    SendCoinsRecipient self{QString::fromStdString(batch.address), {}, batch.amount, {}};
+    self.fSubtractFeeFromAmount = true;
+    if (!model->privateTxUiEnabled() || !model->isPrivateAddress(self.address) ||
+        model->getOptionsModel()->getEnablePSBTControls() ||
+        model->getAvailableBalance(&control) != batch.amount) {
+        finishConsolidation(tr("The fee or selected notes changed. Review the remaining balance before trying again."));
+        return;
+    }
+    m_current_transaction = std::make_unique<WalletModelTransaction>(QList<SendCoinsRecipient>{self});
+    const auto async = model->prepareTransactionAsync(*m_current_transaction, control, m_send_unlock_context);
+    if (!async.task) {
+        finishConsolidation(tr("The fee or selected notes changed. Review the remaining balance before trying again."));
+        return;
+    }
+    showPreparation(async.task);
+}
+
+void SendCoinsDialog::finishConsolidation(const QString& error)
+{
+    const auto summary = tr("Consolidation transactions submitted: %1 of %2.")
+        .arg(m_consolidation->submitted).arg(m_consolidation->batches.size());
+    const bool submitted = m_consolidation->submitted != 0;
+    const bool stopped = m_consolidation->submitted < m_consolidation->batches.size();
+    const bool more = m_consolidation->needs_another_round;
+    const bool for_payment = m_consolidation->for_payment;
+    m_consolidation.reset();
+    m_current_transaction.reset();
+    m_send_unlock_context.reset();
+    fNewRecipientAllowed = true;
+    setPreparationControlsEnabled(true);
+    QStringList lines;
+    if (!error.isEmpty()) lines << error;
+    lines << summary;
+    if (stopped) {
+        lines << tr("Consolidation stopped. Transfers already submitted cannot be cancelled.");
+        lines << tr("Check the transaction history before trying again.");
+    }
+    if (submitted && more) {
+        lines << tr("Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.");
+    } else if (submitted && for_payment) {
+        lines << tr("The recipient will not be paid. Wait for confirmation, then review your payment again.");
+    }
+    Q_EMIT message(tr("Private notes"), lines.join('\n'), error.isEmpty() ? CClientUIInterface::MSG_INFORMATION : CClientUIInterface::MSG_WARNING);
+}
+
+void SendCoinsDialog::setPreparationControlsEnabled(bool enabled)
+{
+    if (enabled) schedulePrivatePreview();
+    else m_private_preview_timer.stop();
+    ui->sendButton->setEnabled(enabled && !m_private_send_blocked);
+    ui->entries->setEnabled(enabled);
+    ui->frameCoinControl->setEnabled(enabled);
+    ui->frameFee->setEnabled(enabled);
+    ui->addButton->setEnabled(enabled);
+    ui->clearButton->setEnabled(enabled);
+}
+
+void SendCoinsDialog::showPreparation(const std::shared_ptr<WalletModel::PrepareTransactionTask>& task)
+{
+    m_prepare_task = task;
+    m_prepare_cancelled = false;
+    setPreparationControlsEnabled(false);
+    m_prepare_progress = new QProgressDialog({}, tr("Cancel"), 0, 0, this);
+    GUIUtil::PolishProgressDialog(m_prepare_progress);
+    m_prepare_progress->setWindowModality(Qt::WindowModal);
+    m_prepare_progress->setMinimumDuration(0);
+    m_last_elapsed_second = -1;
+    updatePreparationLabel();
+    connect(m_prepare_progress, &QProgressDialog::canceled, this, &SendCoinsDialog::cancelPrivatePreparation);
+    m_prepare_progress->show();
+    m_prepare_timer.start();
+}
+
+void SendCoinsDialog::updatePreparationLabel()
+{
+    const qint64 seconds = m_prepare_elapsed.elapsed() / 1000;
+    if (!m_prepare_progress || seconds == m_last_elapsed_second) return;
+    m_last_elapsed_second = seconds;
+    const auto elapsed = QStringLiteral("%1:%2").arg(seconds / 60).arg(seconds % 60, 2, 10, QChar('0'));
+    const auto step = m_consolidation
+        ? tr("Consolidating private notes (%1/%2)…").arg(m_consolidation->submitted + 1).arg(m_consolidation->batches.size())
+        : tr("Preparing private transaction…");
+    m_prepare_progress->setLabelText(step + "\n" + tr("Elapsed time: %1").arg(elapsed));
+}
+
 void SendCoinsDialog::cancelPrivatePreparation()
 {
     if (!m_prepare_task || !m_model_guard) return;
@@ -477,8 +920,10 @@ void SendCoinsDialog::cancelPrivatePreparation()
 void SendCoinsDialog::pollPrivatePreparation()
 {
     if (!m_prepare_task || !m_model_guard || !m_current_transaction) return;
-    const auto status = m_model_guard->finishPrepareTransaction(m_prepare_task, *m_current_transaction);
-    if (!status) return;
+    if (!m_model_guard->isPrepareTransactionFinished(m_prepare_task)) {
+        if (!m_prepare_cancelled) updatePreparationLabel();
+        return;
+    }
 
     m_prepare_timer.stop();
     if (m_prepare_progress) {
@@ -487,11 +932,62 @@ void SendCoinsDialog::pollPrivatePreparation()
         m_prepare_progress->deleteLater();
         m_prepare_progress = nullptr;
     }
-    m_prepare_task.reset();
-    ui->sendButton->setEnabled(true);
-    ui->entries->setEnabled(true);
-    ui->frameCoinControl->setEnabled(true);
-    ui->frameFee->setEnabled(true);
+    // finishPrepareTransaction can report a modal error. Remove progress first.
+    const auto task = std::move(m_prepare_task);
+    const QPointer<SendCoinsDialog> guard{this};
+    const auto revision = m_form_revision;
+    const auto status = m_model_guard->finishPrepareTransaction(task, *m_current_transaction, !m_consolidation);
+    if (!guard || !m_model_guard || revision != m_form_revision) return;
+    assert(status);
+    if (m_consolidation) {
+        if (m_prepare_cancelled) {
+            finishConsolidation();
+            return;
+        }
+        if (model->wallet().isLocked()) {
+            finishConsolidation(tr("The wallet is locked. Unlock it and review the plan again before signing."));
+            return;
+        }
+        if (status->status != WalletModel::OK) {
+            finishConsolidation(tr("Transaction creation failed!"));
+            return;
+        }
+        const auto& batch = m_consolidation->batches.at(m_consolidation->submitted);
+        const auto& tx = m_current_transaction->getWtx();
+        if (!tx || !tx->m_private_bundle || !tx->vin.empty() || !tx->vout.empty() ||
+            tx->m_private_bundle->GetValueBalance() != batch.fee ||
+            m_current_transaction->isPrivatePSBTDraft() || m_current_transaction->getTransactionFee() != batch.fee ||
+            !model->privateTxUiEnabled()) {
+            finishConsolidation(tr("The fee or selected notes changed. Review the remaining balance before trying again."));
+            return;
+        }
+        // A synchronous coinsSent or balanceChanged listener can clear the form.
+        // Keep this transaction alive and never continue a superseded plan.
+        auto transaction = std::move(m_current_transaction);
+        QString error;
+        bool sent{false};
+        try {
+            sent = model->sendCoins(*transaction, &error);
+        } catch (const std::exception&) {
+            // A wallet database error may throw on commit. Do not retry
+            // automatically or expose backend exception text to the user.
+            error = tr("Transaction creation failed!");
+        }
+        if (!guard || !m_model_guard || revision != m_form_revision) return;
+        if (!sent) {
+            finishConsolidation(model->wallet().isLocked()
+                ? tr("The wallet is locked. Unlock it and review the plan again before signing.")
+                : tr("Transaction creation failed!"));
+            return;
+        }
+        if (++m_consolidation->submitted == m_consolidation->batches.size()) {
+            finishConsolidation();
+        } else {
+            startConsolidationBatch();
+        }
+        return;
+    }
+    setPreparationControlsEnabled(true);
 
     if (m_prepare_cancelled) {
         m_send_unlock_context.reset();
@@ -589,7 +1085,7 @@ bool SendCoinsDialog::fillCurrentTransactionPSBT(PartiallySignedTransaction& psb
 
 void SendCoinsDialog::sendButtonClicked([[maybe_unused]] bool checked)
 {
-    if(!model || !model->getOptionsModel())
+    if (!m_model_guard || !model->getOptionsModel() || m_prepare_task || m_private_review || m_consolidation || !fNewRecipientAllowed)
         return;
 
     QString question_string, informative_text, detailed_text;
@@ -686,16 +1182,21 @@ void SendCoinsDialog::showSendConfirmation(const QString& question_string, const
 
 void SendCoinsDialog::clear()
 {
+    ++m_form_revision;
+    if (m_private_review) {
+        auto* review = m_private_review.data();
+        m_private_review = nullptr;
+        review->reject();
+    }
     if (m_prepare_task && m_model_guard) {
         m_prepare_timer.stop();
         m_prepare_cancelled = true;
         m_model_guard->cancelAndJoinPrepareTransaction(m_prepare_task);
         m_prepare_task.reset();
     }
-    ui->sendButton->setEnabled(true);
-    ui->entries->setEnabled(true);
-    ui->frameCoinControl->setEnabled(true);
-    ui->frameFee->setEnabled(true);
+    m_consolidation.reset();
+    fNewRecipientAllowed = true;
+    setPreparationControlsEnabled(true);
     if (m_prepare_progress) {
         m_prepare_progress->hide();
         m_prepare_progress->deleteLater();
@@ -743,6 +1244,7 @@ SendCoinsEntry *SendCoinsDialog::addEntry()
     ui->entries->addWidget(entry);
     connect(entry, &SendCoinsEntry::removeEntry, this, &SendCoinsDialog::removeEntry);
     connect(entry, &SendCoinsEntry::useAvailableBalance, this, &SendCoinsDialog::useAvailableBalance);
+    connect(entry, &SendCoinsEntry::payAddressChanged, this, &SendCoinsDialog::schedulePrivatePreview);
     connect(entry, &SendCoinsEntry::payAmountChanged, this, &SendCoinsDialog::coinControlUpdateLabels);
     connect(entry, &SendCoinsEntry::subtractFeeFromAmountChanged, this, &SendCoinsDialog::coinControlUpdateLabels);
 
@@ -801,6 +1303,7 @@ QWidget *SendCoinsDialog::setupTabChain(QWidget *prev)
 
 void SendCoinsDialog::setAddress(const QString &address)
 {
+    if (!fNewRecipientAllowed || m_private_review) return;
     SendCoinsEntry *entry = nullptr;
     // Replace the first entry if it is still unused
     if(ui->entries->count() == 1)
@@ -821,7 +1324,7 @@ void SendCoinsDialog::setAddress(const QString &address)
 
 void SendCoinsDialog::pasteEntry(const SendCoinsRecipient &rv)
 {
-    if(!fNewRecipientAllowed)
+    if (!fNewRecipientAllowed || m_private_review)
         return;
 
     SendCoinsEntry *entry = nullptr;
@@ -845,6 +1348,7 @@ void SendCoinsDialog::pasteEntry(const SendCoinsRecipient &rv)
 
 bool SendCoinsDialog::handlePaymentRequest(const SendCoinsRecipient &rv)
 {
+    if (!fNewRecipientAllowed || m_private_review) return false;
     // Just paste the entry, all pre-checks
     // are done in paymentserver.cpp.
     pasteEntry(rv);
@@ -871,7 +1375,7 @@ void SendCoinsDialog::setBalance(const interfaces::WalletBalances& balances)
             show_private_balances = false;
             ui->labelBalanceName->setText(tr("Watch-only balance:"));
         } else {
-            ui->labelBalanceName->setText(tr("Total balance:"));
+            ui->labelBalanceName->setText(tr("Available:"));
         }
         ui->labelBalance->setText(NitoUnits::formatWithUnit(model->getOptionsModel()->getDisplayUnit(), balance));
         ui->labelTransparentBalanceName->setVisible(show_private_balances);
@@ -880,6 +1384,7 @@ void SendCoinsDialog::setBalance(const interfaces::WalletBalances& balances)
         ui->labelPrivateBalance->setVisible(show_private_balances);
         ui->labelTransparentBalance->setText(NitoUnits::formatWithUnit(model->getOptionsModel()->getDisplayUnit(), transparent_balance));
         ui->labelPrivateBalance->setText(NitoUnits::formatWithUnit(model->getOptionsModel()->getDisplayUnit(), private_balance));
+        schedulePrivatePreview();
     }
 }
 
@@ -931,6 +1436,7 @@ void SendCoinsDialog::processSendCoinsReturn(const WalletModel::SendCoinsReturn 
         msgParams.first = tr("The total exceeds your balance when the %1 transaction fee is included.").arg(msgArg);
         break;
     case WalletModel::TransactionCreationFailed:
+        if (!sendCoinsReturn.reasonCommitFailed.isEmpty()) return; // Already reported by WalletModel.
         msgParams.first = tr("Transaction creation failed!");
         msgParams.second = CClientUIInterface::MSG_ERROR;
         break;
@@ -975,6 +1481,7 @@ void SendCoinsDialog::on_buttonMinimizeFee_clicked()
 
 void SendCoinsDialog::useAvailableBalance(SendCoinsEntry* entry)
 {
+    if (!m_model_guard || m_private_review || !fNewRecipientAllowed) return;
     updateCoinControlState();
     // Include watch-only for wallets without private key
     m_coin_control->fAllowWatchOnly = model->wallet().privateKeysDisabled() && !model->wallet().hasExternalSigner();
@@ -985,7 +1492,8 @@ void SendCoinsDialog::useAvailableBalance(SendCoinsEntry* entry)
     coin_control.m_allow_other_inputs = !coin_control.HasSelected();
 
     // Calculate available amount to send.
-    CAmount amount = model->getAvailableBalance(&coin_control);
+    const bool private_source = coin_control.m_private_tx_source == CCoinControl::PrivateTxSource::PRIVATE_NOTES;
+    CAmount other{0};
     QList<SendCoinsRecipient> recipients;
     int target_recipient_index{-1};
     for (int i = 0; i < ui->entries->count(); ++i) {
@@ -993,7 +1501,8 @@ void SendCoinsDialog::useAvailableBalance(SendCoinsEntry* entry)
         if (e && !e->isHidden() && e != entry) {
             const SendCoinsRecipient recipient{e->getValue()};
             recipients.append(recipient);
-            amount -= recipient.amount;
+            other = MoneyRange(recipient.amount) && recipient.amount <= MAX_MONEY - other
+                ? other + recipient.amount : MAX_MONEY;
         } else if (e && !e->isHidden()) {
             target_recipient_index = recipients.size();
             SendCoinsRecipient recipient{e->getValue()};
@@ -1002,9 +1511,25 @@ void SendCoinsDialog::useAvailableBalance(SendCoinsEntry* entry)
         }
     }
 
+    if (target_recipient_index < 0) return;
+    if (private_source) {
+        // Only the destination types and other recipients matter for the
+        // maximum. A stale cached balance must not skip the choice of modes.
+        recipients[target_recipient_index].amount = 0;
+        const auto plan = model->planPrivateSpend(recipients, coin_control);
+        if (reviewPrivateSpend(plan, coin_control, entry, other, /*for_payment=*/true)) return;
+        if (plan.maximum - plan.fee > other) {
+            entry->checkSubtractFeeFromAmount();
+            entry->setAmount(plan.maximum - other);
+        } else {
+            entry->setAmount(0);
+        }
+        return;
+    }
+    const CAmount amount = model->getAvailableBalance(&coin_control) - other;
     if (amount > 0) {
         entry->checkSubtractFeeFromAmount();
-        const CAmount single_tx_amount{model->getMaximumSingleTransactionAmount(recipients, target_recipient_index, coin_control, amount)};
+        const CAmount single_tx_amount{model->getMaximumTransparentAmount(recipients, target_recipient_index, coin_control, amount)};
         if (single_tx_amount > 0 && single_tx_amount < amount) {
             Q_EMIT message(
                 tr("Send Coins"),
@@ -1059,6 +1584,8 @@ void SendCoinsDialog::updateCoinControlState()
         m_coin_control->UnSelectAll();
     }
     m_coin_control->m_private_tx_source = private_tx_source;
+    // A positive decision needs a fresh count from updatePrivatePreview().
+    if (!allowsConsolidation()) ui->reviewConsolidation->hide();
     m_coin_control->destChange = CNoDestination();
     // Include watch-only for wallets without private key
     m_coin_control->fAllowWatchOnly = model->wallet().privateKeysDisabled() && !model->wallet().hasExternalSigner();
@@ -1100,6 +1627,7 @@ void SendCoinsDialog::updateSmartFeeLabel()
     }
 
     updateFeeMinimizedLabel();
+    schedulePrivatePreview();
 }
 
 // Coin Control: copy label "Quantity" to clipboard
@@ -1165,6 +1693,7 @@ void SendCoinsDialog::coinControlUpdateLabels()
     if (!model || !model->getOptionsModel())
         return;
 
+    schedulePrivatePreview();
     updateCoinControlState();
 
     // set pay amounts
@@ -1201,7 +1730,7 @@ void SendCoinsDialog::coinControlUpdateLabels()
     }
 }
 
-SendConfirmationDialog::SendConfirmationDialog(const QString& title, const QString& text, const QString& informative_text, const QString& detailed_text, int _secDelay, bool enable_send, bool always_show_unsigned, QWidget* parent)
+SendConfirmationDialog::SendConfirmationDialog(const QString& title, const QString& text, const QString& informative_text, const QString& detailed_text, int _secDelay, bool enable_send, bool always_show_unsigned, QWidget* parent, const QString& confirm_text)
     : QMessageBox(parent), secDelay(_secDelay), m_enable_send(enable_send)
 {
     setIcon(QMessageBox::Question);
@@ -1213,6 +1742,7 @@ SendConfirmationDialog::SendConfirmationDialog(const QString& title, const QStri
     if (always_show_unsigned || !enable_send) addButton(QMessageBox::Save);
     setDefaultButton(QMessageBox::Cancel);
     yesButton = button(QMessageBox::Yes);
+    if (!confirm_text.isEmpty()) confirmButtonText = confirm_text;
     if (confirmButtonText.isEmpty()) {
         confirmButtonText = yesButton->text();
     }
@@ -1220,16 +1750,19 @@ SendConfirmationDialog::SendConfirmationDialog(const QString& title, const QStri
     m_cancel_button = button(QMessageBox::Cancel);
     localizeButtons();
     updateButtons();
+    // Reserve room for the localized action and the initial countdown.
+    if (!confirm_text.isEmpty()) yesButton->setMinimumWidth(yesButton->sizeHint().width());
+    countDownTimer.setTimerType(Qt::PreciseTimer);
     connect(&countDownTimer, &QTimer::timeout, this, &SendConfirmationDialog::countDown);
 }
 
-int SendConfirmationDialog::exec()
+void SendConfirmationDialog::showEvent(QShowEvent* event)
 {
+    QMessageBox::showEvent(event);
     localizeButtons();
     updateButtons();
     QTimer::singleShot(0, this, [this] { localizeButtons(); });
-    countDownTimer.start(1s);
-    return QMessageBox::exec();
+    if (secDelay > 0) countDownTimer.start(1s);
 }
 
 void SendConfirmationDialog::localizeButtons()

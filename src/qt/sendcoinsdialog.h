@@ -10,6 +10,7 @@
 #include <qt/walletmodel.h>
 
 #include <QDialog>
+#include <QElapsedTimer>
 #include <QMessageBox>
 #include <QPointer>
 #include <QString>
@@ -77,6 +78,12 @@ private:
     // Keep private replacement metadata writable through confirmation and commit.
     std::shared_ptr<WalletModel::UnlockContext> m_send_unlock_context;
     QPointer<QProgressDialog> m_prepare_progress;
+    QElapsedTimer m_prepare_elapsed;
+    qint64 m_last_elapsed_second{-1};
+    struct Consolidation;
+    std::unique_ptr<Consolidation> m_consolidation;
+    QPointer<QDialog> m_private_review;
+    quint64 m_form_revision{0};
     QTimer m_prepare_timer;
     bool m_prepare_cancelled{false};
     bool fNewRecipientAllowed{true};
@@ -95,6 +102,23 @@ private:
     bool finalizePreparedTransaction(const WalletModel::SendCoinsReturn& prepare_status, QString& question_string, QString& informative_text, QString& detailed_text);
     void showSendConfirmation(const QString& question_string, const QString& informative_text, const QString& detailed_text);
     void cancelPrivatePreparation();
+    QTimer m_private_preview_timer;
+    bool m_private_send_blocked{false};
+    struct ConsolidationReview;
+    QString privateSpendSummary(const interfaces::PrivateSpendPlan& plan) const;
+    void schedulePrivatePreview();
+    void updatePrivatePreview();
+    void confirmConsolidation(const std::shared_ptr<ConsolidationReview>& review);
+    bool allowsConsolidation() const;
+    void updateConsolidationButton(const interfaces::PrivateSpendPlan& payment);
+    void reviewConsolidation();
+    bool reviewPrivateSpend(const interfaces::PrivateSpendPlan& plan, const wallet::CCoinControl& control,
+                            SendCoinsEntry* entry, CAmount other_amount, bool for_payment);
+    void startConsolidationBatch();
+    void finishConsolidation(const QString& error = {});
+    void showPreparation(const std::shared_ptr<WalletModel::PrepareTransactionTask>& task);
+    void updatePreparationLabel();
+    void setPreparationControlsEnabled(bool enabled);
     /* Sign PSBT using external signer.
      *
      * @param[in,out] psbtx the PSBT to sign
@@ -143,10 +167,10 @@ class SendConfirmationDialog : public QMessageBox
     Q_OBJECT
 
 public:
-    SendConfirmationDialog(const QString& title, const QString& text, const QString& informative_text = "", const QString& detailed_text = "", int secDelay = SEND_CONFIRM_DELAY, bool enable_send = true, bool always_show_unsigned = true, QWidget* parent = nullptr);
-    /* Returns QMessageBox::Cancel, QMessageBox::Yes when "Send" is
-       clicked and QMessageBox::Save when "Create Unsigned" is clicked. */
-    int exec() override;
+    SendConfirmationDialog(const QString& title, const QString& text, const QString& informative_text = "", const QString& detailed_text = "", int secDelay = SEND_CONFIRM_DELAY, bool enable_send = true, bool always_show_unsigned = true, QWidget* parent = nullptr, const QString& confirm_text = {});
+
+protected:
+    void showEvent(QShowEvent* event) override;
 
 private Q_SLOTS:
     void countDown();

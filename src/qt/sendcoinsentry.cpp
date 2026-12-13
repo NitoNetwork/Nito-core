@@ -65,6 +65,7 @@ void SendCoinsEntry::on_addressBookButton_clicked()
 
 void SendCoinsEntry::on_payTo_textChanged(const QString &address)
 {
+    Q_EMIT payAddressChanged();
     updateLabel(address);
 }
 

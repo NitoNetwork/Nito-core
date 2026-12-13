@@ -107,8 +107,9 @@ public:
     // prepare transaction for getting txfee before sending coins
     SendCoinsReturn prepareTransaction(WalletModelTransaction &transaction, const wallet::CCoinControl& coinControl);
 
-    // Send coins to a list of recipients
-    bool sendCoins(WalletModelTransaction& transaction);
+    // With batch_error, report errors to the consolidation controller and
+    // never start a second modal unlock during an authorized batch.
+    bool sendCoins(WalletModelTransaction& transaction, QString* batch_error = nullptr);
 
     // Wallet encryption
     bool setWalletEncrypted(const SecureString& passphrase);
@@ -157,7 +158,7 @@ public:
                                                      const wallet::CCoinControl& coin_control,
                                                      std::shared_ptr<UnlockContext> unlock_context);
     std::optional<SendCoinsReturn> finishPrepareTransaction(const std::shared_ptr<PrepareTransactionTask>& task,
-                                                             WalletModelTransaction& transaction);
+                                                             WalletModelTransaction& transaction, bool report_error = true);
     void cancelPrepareTransaction(const std::shared_ptr<PrepareTransactionTask>& task);
     void cancelAndJoinPrepareTransaction(const std::shared_ptr<PrepareTransactionTask>& task);
     bool isPrepareTransactionFinished(const std::shared_ptr<PrepareTransactionTask>& task) const;
@@ -190,7 +191,8 @@ public:
     // If coin control has selected outputs, searches the total amount inside the wallet.
     // Otherwise, uses the wallet's cached available balance.
     CAmount getAvailableBalance(const wallet::CCoinControl* control);
-    CAmount getMaximumSingleTransactionAmount(const QList<SendCoinsRecipient>& recipients, int recipient_index, const wallet::CCoinControl& coin_control, CAmount upper_bound);
+    CAmount getMaximumTransparentAmount(const QList<SendCoinsRecipient>& recipients, int recipient_index, const wallet::CCoinControl& coin_control, CAmount upper_bound);
+    interfaces::PrivateSpendPlan planPrivateSpend(const QList<SendCoinsRecipient>& recipients, const wallet::CCoinControl& control) const;
 
 private:
     std::shared_ptr<interfaces::Wallet> m_wallet;

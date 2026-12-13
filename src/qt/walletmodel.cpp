@@ -39,6 +39,7 @@
 #include <stdexcept>
 #include <thread>
 
+#include <QCoreApplication>
 #include <QDebug>
 #include <QMessageBox>
 #include <QTimer>
@@ -85,6 +86,21 @@ public:
 
     void start()
     {
+        if (!cancelled()) {
+            try {
+                startWorker();
+                return;
+            } catch (const std::exception&) {
+                // Report thread creation failure through the usual GUI result path.
+            }
+        }
+        m_result.emplace();
+        m_finished.store(true, std::memory_order_release);
+    }
+
+private:
+    void startWorker()
+    {
         m_thread = std::thread([this] {
             Result result;
             try {
@@ -111,6 +127,7 @@ public:
         });
     }
 
+public:
     void cancel() { m_cancelled.store(true, std::memory_order_release); }
     bool cancelled() const { return m_cancelled.load(std::memory_order_acquire); }
     bool finished() const { return m_finished.load(std::memory_order_acquire); }
@@ -491,9 +508,9 @@ WalletModel::AsyncPrepareTransaction WalletModel::prepareTransactionAsync(
     auto task = std::make_shared<PrepareTransactionTask>(m_wallet, std::move(request), std::move(unlock_context),
                                                           m_prepare_transaction_test_hook);
     m_prepare_tasks.push_back(task);
-    try {
-        task->start();
-    } catch (const std::exception&) {
+    // Let queued unlock and previous-transaction notifications read the wallet
+    // before the next proof takes cs_wallet. Never run a nested event loop here.
+    if (!QMetaObject::invokeMethod(this, [task] { task->start(); }, Qt::QueuedConnection)) {
         m_prepare_tasks.pop_back();
         task->releaseUnlockContext();
         return {SendCoinsReturn(TransactionCreationFailed), {}};
@@ -502,7 +519,7 @@ WalletModel::AsyncPrepareTransaction WalletModel::prepareTransactionAsync(
 }
 
 std::optional<WalletModel::SendCoinsReturn> WalletModel::finishPrepareTransaction(
-    const std::shared_ptr<PrepareTransactionTask>& task, WalletModelTransaction& transaction)
+    const std::shared_ptr<PrepareTransactionTask>& task, WalletModelTransaction& transaction, bool report_error)
 {
     if (!task || !task->finished()) return {};
     task->join();
@@ -526,8 +543,8 @@ std::optional<WalletModel::SendCoinsReturn> WalletModel::finishPrepareTransactio
             return SendCoinsReturn(AmountWithFeeExceedsBalance);
         }
         const QString error = result.error.empty() ? tr("Transaction creation failed!") : QString::fromStdString(result.error);
-        Q_EMIT message(tr("Send Coins"), error, CClientUIInterface::MSG_ERROR);
-        return SendCoinsReturn(TransactionCreationFailed);
+        if (report_error) Q_EMIT message(tr("Send Coins"), error, CClientUIInterface::MSG_ERROR);
+        return SendCoinsReturn(TransactionCreationFailed, error);
     }
     if (!request.has_private_recipient && !request.use_private_source && request.f_subtract_fee) {
         transaction.reassignAmounts(result.change_pos);
@@ -560,13 +577,22 @@ void WalletModel::setPrepareTransactionTestHook(std::function<void()> hook)
     m_prepare_transaction_test_hook = std::move(hook);
 }
 
-bool WalletModel::sendCoins(WalletModelTransaction& transaction)
+bool WalletModel::sendCoins(WalletModelTransaction& transaction, QString* batch_error)
 {
     QByteArray transaction_array; /* store serialized transaction */
     std::unique_ptr<UnlockContext> unlock_context;
     if (transaction.getWtx()->m_private_bundle) {
-        unlock_context = requestUnlockContext();
-        if (!unlock_context->isValid()) return false;
+        if (batch_error) {
+            // A consolidation already holds its unlock context. If another
+            // interface locked the wallet, stop before committing this batch.
+            if (getEncryptionStatus() == Locked) {
+                *batch_error = QCoreApplication::translate("nito-core", "Wallet is locked.");
+                return false;
+            }
+        } else {
+            unlock_context = requestUnlockContext();
+            if (!unlock_context->isValid()) return false;
+        }
     }
 
     {
@@ -590,8 +616,12 @@ bool WalletModel::sendCoins(WalletModelTransaction& transaction)
         auto& newTx = transaction.getWtx();
         const auto commit_result = wallet().commitTransaction(newTx, /*value_map=*/{}, std::move(vOrderForm), &recipients);
         if (!commit_result) {
-            Q_EMIT message(tr("Send Coins"), QString::fromStdString(util::ErrorString(commit_result).translated),
-                CClientUIInterface::MSG_ERROR);
+            const auto error = QString::fromStdString(util::ErrorString(commit_result).translated);
+            if (batch_error) {
+                *batch_error = error;
+            } else {
+                Q_EMIT message(tr("Send Coins"), error, CClientUIInterface::MSG_ERROR);
+            }
             return false;
         }
 
@@ -1034,15 +1064,30 @@ CAmount WalletModel::getAvailableBalance(const CCoinControl* control)
     return wallet().getAvailableBalance(*control);
 }
 
-CAmount WalletModel::getMaximumSingleTransactionAmount(const QList<SendCoinsRecipient>& recipients, int recipient_index, const CCoinControl& coin_control, CAmount upper_bound)
+interfaces::PrivateSpendPlan WalletModel::planPrivateSpend(const QList<SendCoinsRecipient>& recipients, const CCoinControl& control) const
+{
+    if (!privateTxActive() || control.m_private_tx_source != CCoinControl::PrivateTxSource::PRIVATE_NOTES) return {};
+    std::vector<CRecipient> outputs;
+    for (const auto& recipient : recipients) {
+        std::array<unsigned char, NITO_ORCHARD_RAW_ADDRESS_SIZE> raw{};
+        std::string error;
+        const auto address = recipient.address.toStdString();
+        if (wallet::DecodeNitoPrivateAddress(address, Params(), raw, error)) {
+            outputs.push_back({CNoDestination{}, recipient.amount, recipient.fSubtractFeeFromAmount, raw});
+        } else if (IsValidDestinationString(address)) {
+            outputs.push_back({DecodeDestination(address), recipient.amount, recipient.fSubtractFeeFromAmount});
+        } else {
+            // A user may press "Use available balance" before entering an address.
+            return m_wallet->planPrivateSpend({}, control);
+        }
+    }
+    return m_wallet->planPrivateSpend(outputs, control);
+}
+
+CAmount WalletModel::getMaximumTransparentAmount(const QList<SendCoinsRecipient>& recipients, int recipient_index, const CCoinControl& coin_control, CAmount upper_bound)
 {
     if (upper_bound <= 0 || recipient_index < 0 || recipient_index >= recipients.size()) return 0;
-
-    // Keep this helper scoped to transparent send-all ergonomics. Private-note
-    // and shielding flows have proof construction and note-specific selection.
-    if (coin_control.m_private_tx_source == wallet::CCoinControl::PrivateTxSource::PRIVATE_NOTES) {
-        return upper_bound;
-    }
+    assert(coin_control.m_private_tx_source != CCoinControl::PrivateTxSource::PRIVATE_NOTES);
 
     auto build_recipients = [&](CAmount candidate_amount, std::vector<CRecipient>& out) {
         out.clear();
