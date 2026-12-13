@@ -40,6 +40,16 @@ static const RPCResult RESULT_LAST_PROCESSED_BLOCK { RPCResult::Type::OBJ, "last
 std::shared_ptr<CWallet> GetWalletForJSONRPCRequest(const JSONRPCRequest& request);
 bool GetWalletNameFromJSONRPCRequest(const JSONRPCRequest& request, std::string& wallet_name);
 
+struct PrivateBalanceSnapshot {
+    CAmount trusted{0};
+    CAmount untrusted{0};
+    CAmount total_unspent{0};
+    int64_t notes_count{0};
+    int spendable_notes{0};
+};
+
+PrivateBalanceSnapshot GetPrivateBalanceSnapshot(CWallet& wallet) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet);
+
 void EnsureWalletIsUnlocked(const CWallet&);
 bool IsPrivateTxActiveForWallet(const CWallet& wallet) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet);
 std::string PrivateTxActivationErrorMessage(const CWallet& wallet) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet);

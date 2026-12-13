@@ -12,9 +12,11 @@
 #include <chainparams.h>
 #include <interfaces/wallet.h>
 #include <key_io.h>
+#include <private/orchard_verifier.h>
 #include <rpc/server.h>
 #include <rpc/util.h>
 #include <util/fs.h>
+#include <util/strencodings.h>
 #include <util/time.h>
 #include <util/translation.h>
 #include <wallet/bip39.h>
@@ -95,6 +97,50 @@ HDSeedInput GetSeedKeyFromRPCArgument(const UniValue& value)
         throw JSONRPCError(RPC_INVALID_ADDRESS_OR_KEY, error);
     }
     return {std::move(*mnemonic_key), /*bip39_mnemonic=*/true, /*generated_random=*/false};
+}
+
+static RPCHelpMan getorchardproverinfo()
+{
+    return RPCHelpMan{"getorchardproverinfo",
+        "Show the local Orchard proving thread budget shared by all wallets. No wallet unlock is required.",
+        {},
+        RPCResult{RPCResult::Type::OBJ, "", "", {
+            {RPCResult::Type::NUM, "requested", "Requested thread limit, or 0 for automatic selection"},
+            {RPCResult::Type::NUM, "effective", "Threads available to the local proving pool"},
+            {RPCResult::Type::NUM, "maximum", "Maximum for this build and CPU (at most 16)"},
+        }},
+        RPCExamples{HelpExampleCli("getorchardproverinfo", "") + HelpExampleRpc("getorchardproverinfo", "")},
+        [](const RPCHelpMan&, const JSONRPCRequest&) -> UniValue {
+            const auto threads = GetOrchardProverThreads();
+            UniValue result{UniValue::VOBJ};
+            result.pushKV("requested", threads.requested);
+            result.pushKV("effective", threads.effective);
+            result.pushKV("maximum", threads.maximum);
+            return result;
+        }};
+}
+
+static RPCHelpMan setorchardthreads()
+{
+    return RPCHelpMan{"setorchardthreads",
+        "Set the local Orchard proof generation limit for all wallets until restart. "
+        "Changing the limit during a proof fails. Use -orchardthreads for a persistent setting. "
+        "This does not change transaction verification.",
+        {
+            {"threads", RPCArg::Type::NUM, RPCArg::Optional::NO, "0 for automatic selection, or 1 to 16 capped at available CPUs"},
+        },
+        RPCResult{RPCResult::Type::BOOL, "", "True if the limit was accepted"},
+        RPCExamples{HelpExampleCli("setorchardthreads", "4") + HelpExampleRpc("setorchardthreads", "0")},
+        [](const RPCHelpMan&, const JSONRPCRequest& request) -> UniValue {
+            const auto threads = ToIntegral<int>(request.params[0].getValStr());
+            if (!threads || *threads < 0 || *threads > MAX_ORCHARD_PROVER_THREADS) {
+                throw JSONRPCError(RPC_INVALID_PARAMETER, "threads must be an integer from 0 to 16");
+            }
+            if (!SetOrchardProverThreads(*threads)) {
+                throw JSONRPCError(RPC_WALLET_ERROR, "Orchard proof generation is in progress. Try again when it finishes.");
+            }
+            return true;
+        }};
 }
 
 static RPCHelpMan getwalletinfo()
@@ -1236,6 +1282,8 @@ RPCHelpMan encryptwallet();
 RPCHelpMan sendtoaddress();
 RPCHelpMan shieldtoaddress();
 RPCHelpMan sendprivate();
+RPCHelpMan planprivateconsolidation();
+RPCHelpMan consolidateprivatenotes();
 RPCHelpMan sendmany();
 RPCHelpMan settxfee();
 RPCHelpMan fundrawtransaction();
@@ -1291,6 +1339,8 @@ Span<const CRPCCommand> GetWalletRPCCommands()
         {"wallet", &getunconfirmedbalance},
         {"wallet", &getbalances},
         {"wallet", &getwalletinfo},
+        {"wallet", &getorchardproverinfo},
+        {"wallet", &setorchardthreads},
         {"wallet", &importaddress},
         {"wallet", &importdescriptors},
         {"wallet", &importmulti},
@@ -1321,6 +1371,8 @@ Span<const CRPCCommand> GetWalletRPCCommands()
         {"wallet", &send},
         {"wallet", &sendmany},
         {"wallet", &sendprivate},
+        {"wallet", &planprivateconsolidation},
+        {"wallet", &consolidateprivatenotes},
         {"wallet", &sendtoaddress},
         {"wallet", &shieldtoaddress},
         {"wallet", &sethdseed},

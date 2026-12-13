@@ -64,14 +64,6 @@ public:
     }
 };
 
-struct PrivateBalanceSnapshot {
-    CAmount trusted{0};
-    CAmount untrusted{0};
-    CAmount total_unspent{0};
-    int64_t notes_count{0};
-    int spendable_notes{0};
-};
-
 bool PrivateNoteTxIsActive(const CWallet& wallet, const CPrivateWalletNote& note) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
 {
     const auto it = wallet.mapWallet.find(note.txid);
@@ -91,26 +83,6 @@ bool PrivateNoteTxIsActive(const CWallet& wallet, const CPrivateWalletNote& note
     int height{-1};
     return wallet.chain().findBlock(note.block_hash, FoundBlock().inActiveChain(active).height(height)) &&
            active && height == note.block_height;
-}
-
-PrivateBalanceSnapshot GetPrivateBalanceSnapshot(CWallet& wallet) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
-{
-    wallet.RefreshPrivateCommitmentIndexes();
-    PrivateBalanceSnapshot snapshot;
-    for (const auto& [cmx, note] : wallet.mapPrivateNotes) {
-        if (note.spent || note.value <= 0) continue;
-        if (!PrivateNoteTxIsActive(wallet, note)) continue;
-        ++snapshot.notes_count;
-        snapshot.total_unspent += note.value;
-        // The active-chain test above already verified this note's block.
-        if (note.IsConfirmed() && wallet.GetLastBlockHeight() >= note.block_height && note.IsSpendable()) {
-            snapshot.trusted += note.value;
-            ++snapshot.spendable_notes;
-        } else {
-            snapshot.untrusted += note.value;
-        }
-    }
-    return snapshot;
 }
 
 std::array<unsigned char, NITO_ORCHARD_RAW_ADDRESS_SIZE> RawPrivateAddressArray(const std::vector<unsigned char>& raw)
@@ -205,6 +177,26 @@ CPrivateNoteDisclosureProof MakePrivateNoteProof(const CPrivateWalletNote& note)
     return proof;
 }
 } // namespace
+
+PrivateBalanceSnapshot GetPrivateBalanceSnapshot(CWallet& wallet) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+{
+    wallet.RefreshPrivateCommitmentIndexes();
+    PrivateBalanceSnapshot snapshot;
+    for (const auto& [cmx, note] : wallet.mapPrivateNotes) {
+        if (note.spent || note.value <= 0) continue;
+        if (!PrivateNoteTxIsActive(wallet, note)) continue;
+        ++snapshot.notes_count;
+        snapshot.total_unspent += note.value;
+        // The active-chain test above already verified this note's block.
+        if (note.IsConfirmed() && wallet.GetLastBlockHeight() >= note.block_height && note.IsSpendable()) {
+            snapshot.trusted += note.value;
+            ++snapshot.spendable_notes;
+        } else {
+            snapshot.untrusted += note.value;
+        }
+    }
+    return snapshot;
+}
 
 static CAmount GetReceived(const CWallet& wallet, const UniValue& params, bool by_label) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
 {

@@ -3,9 +3,12 @@
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
+#include <consensus/private_tx_verify.h>
 #include <consensus/validation.h>
 #include <core_io.h>
 #include <chainparams.h>
+#include <hash.h>
+#include <interfaces/wallet.h>
 #include <key_io.h>
 #include <policy/policy.h>
 #include <private/private_address.h>
@@ -14,6 +17,7 @@
 #include <script/script.h>
 #include <util/fees.h>
 #include <util/rbf.h>
+#include <util/time.h>
 #include <util/translation.h>
 #include <util/vector.h>
 #include <wallet/coincontrol.h>
@@ -285,6 +289,17 @@ static void PreventOutdatedOptions(const UniValue& options)
     }
 }
 
+// Preserve the original RPC code and reason. A failed payment must never
+// authorize a separate self-payment or expose the recipient in the error.
+static std::string PaymentError(CWallet& wallet, const CCoinControl& control, const std::vector<CRecipient>& recipients, std::string error)
+{
+    if (control.m_private_tx_source != CCoinControl::PrivateTxSource::PRIVATE_NOTES || control.HasSelectedPrivateNotes()) return error;
+    LOCK(wallet.cs_wallet);
+    if (wallet.IsLocked() || !PlanPrivateSpend(wallet, recipients, control).fragmented) return error;
+    return error + " Reduce the amount or review fees with planprivateconsolidation."
+        " Consolidation only sends funds back to your wallet. Review the payment separately after confirmation.";
+}
+
 UniValue SendMoney(CWallet& wallet, const CCoinControl &coin_control, std::vector<CRecipient> &recipients, mapValue_t map_value, bool verbose)
 {
     EnsureWalletIsUnlocked(wallet);
@@ -301,7 +316,7 @@ UniValue SendMoney(CWallet& wallet, const CCoinControl &coin_control, std::vecto
     // Send
     auto res = CreateTransaction(wallet, recipients, /*change_pos=*/std::nullopt, coin_control, true);
     if (!res) {
-        throw JSONRPCError(RPC_WALLET_INSUFFICIENT_FUNDS, util::ErrorString(res).original);
+        throw JSONRPCError(RPC_WALLET_INSUFFICIENT_FUNDS, PaymentError(wallet, coin_control, recipients, util::ErrorString(res).original));
     }
     const CTransactionRef& tx = res->tx;
     if (tx->HasPrivateBundle()) {
@@ -532,6 +547,264 @@ RPCHelpMan sendprivate()
         [&](const RPCHelpMan& self, const JSONRPCRequest& request) -> UniValue
 {
     return SendAddressWithPrivateSource(request, CCoinControl::PrivateTxSource::PRIVATE_NOTES);
+},
+    };
+}
+
+// An authorization covers one confirmed set of inputs. New notes from these
+// transfers can only be used after confirmation and a fresh review.
+struct ConsolidationReview {
+    CCoinControl control;
+    interfaces::PrivateSpendPlan plan;
+    CAmount total_unspent{0};
+    uint256 plan_id;
+};
+
+static std::vector<RPCArg> ConsolidationArgs(bool submit)
+{
+    std::vector<RPCArg> args;
+    if (submit) {
+        args.emplace_back("plan_id", RPCArg::Type::STR_HEX, RPCArg::Optional::NO, "The plan_id from planprivateconsolidation approving all listed transfers.");
+    }
+    args.emplace_back("fee_rate", RPCArg::Type::AMOUNT, RPCArg::DefaultHint{"wallet estimate"}, "Fee rate in " + CURRENCY_ATOM + "/vB.");
+    return args;
+}
+
+static void CheckConsolidationAccess(const CWallet& wallet) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+{
+    AssertLockHeld(wallet.cs_wallet);
+    EnsurePrivateTxActiveForWallet(wallet);
+    EnsureWalletIsUnlocked(wallet);
+    // A long proof may outlast the unlock timeout while holding cs_wallet,
+    // preventing the normal relock callback from running until after commit.
+    if (wallet.nRelockTime != 0 && wallet.nRelockTime <= GetTime()) {
+        throw JSONRPCError(RPC_WALLET_UNLOCK_NEEDED, "Wallet unlock expired. Check submitted transactions, unlock the wallet and review a new plan.");
+    }
+    EnsurePrivateWalletIndexAvailable(wallet);
+    if (wallet.IsWalletFlagSet(WALLET_FLAG_DISABLE_PRIVATE_KEYS) || wallet.IsWalletFlagSet(WALLET_FLAG_EXTERNAL_SIGNER)) {
+        throw JSONRPCError(RPC_WALLET_ERROR, "Private consolidation requires a wallet that signs locally.");
+    }
+    if (wallet.IsAvailableBalanceSyncPending()) {
+        throw JSONRPCError(RPC_WALLET_ERROR, "Wait for the restored wallet to finish synchronizing.");
+    }
+}
+
+static ConsolidationReview GetConsolidationReview(CWallet& wallet, const UniValue& fee_rate, bool submit)
+{
+    wallet.BlockUntilSyncedToCurrentChain();
+    LOCK(wallet.cs_wallet);
+    CheckConsolidationAccess(wallet);
+    ConsolidationReview review;
+    auto& control = review.control;
+    control.m_private_tx_source = CCoinControl::PrivateTxSource::PRIVATE_NOTES;
+    control.m_private_consolidation = true;
+    SetFeeEstimateMode(wallet, control, NullUniValue, NullUniValue, fee_rate, /*override_min_fee=*/false);
+    if (control.m_feerate && *control.m_feerate < GetRequiredFeeRate(wallet)) {
+        throw JSONRPCError(RPC_INVALID_PARAMETER, "Fee rate is below the required minimum.");
+    }
+
+    // The balance snapshot refreshes the same indexes and includes pending
+    // notes. Submission only needs the confirmed plan, never the display total.
+    if (submit) {
+        wallet.RefreshPrivateCommitmentIndexes();
+    } else {
+        review.total_unspent = GetPrivateBalanceSnapshot(wallet).total_unspent;
+    }
+    auto& plan = review.plan;
+    plan = PlanPrivateSpend(wallet, {}, control);
+    if (plan.batches.empty()) {
+        if (submit && !plan.pending_confirmation && plan.consolidation_unavailable) {
+            throw JSONRPCError(RPC_WALLET_ERROR, "Unable to consolidate these notes at the current fee rate.");
+        }
+        return review;
+    }
+
+    // One approval covers exactly the listed self-transfers. A new domain
+    // prevents replay of identifiers from the old single-transfer API.
+    HashWriter writer;
+    writer << std::string{"nito/private-consolidation/v3"} << wallet.GetName()
+           << (control.m_feerate ? control.m_feerate->GetFeePerK() : CAmount{-1})
+           << plan.available << uint64_t{plan.note_count} << uint64_t{plan.batches.size()};
+    for (const auto& batch : plan.batches) {
+        writer << batch.notes << batch.address << batch.amount << batch.fee;
+    }
+    review.plan_id = writer.GetHash();
+    return review;
+}
+
+RPCHelpMan planprivateconsolidation()
+{
+    return RPCHelpMan{"planprivateconsolidation",
+        "Preview transfers of up to 50 confirmed private notes each back to your wallet. A single leftover note stays untouched.\n"
+        "Review all transfers and their fees before approving the plan. This preview neither reserves nor spends notes.\n" + HELP_REQUIRING_PASSPHRASE,
+        ConsolidationArgs(/*submit=*/false),
+        RPCResult{RPCResult::Type::OBJ, "", "", {
+            {RPCResult::Type::STR, "status", "ready, waiting_confirmation, not_needed or unavailable. If consolidation is unavailable at this fee rate, max_amount still shows what can be sent directly."},
+            {RPCResult::Type::STR_AMOUNT, "total_unspent", "Total private balance including pending notes in " + CURRENCY_UNIT + "."},
+            {RPCResult::Type::STR_AMOUNT, "max_amount", "Maximum private payment after fees in one transaction in " + CURRENCY_UNIT + ", or zero if unavailable."},
+            {RPCResult::Type::NUM, "spendable_notes", "Number of eligible confirmed notes."},
+            {RPCResult::Type::NUM, "remaining_notes", "Projected note count after these transfers confirm, excluding other pending transfers."},
+            {RPCResult::Type::NUM, "batch_count", "Number of proposed transfers."},
+            {RPCResult::Type::STR_AMOUNT, "total_fee", "Estimated fees for all listed transfers in " + CURRENCY_UNIT + "."},
+            {RPCResult::Type::BOOL, "needs_another_round", "More notes than one plan can process. Wait for confirmation and review a new plan."},
+            {RPCResult::Type::STR_HEX, "plan_id", /*optional=*/true, "Approves all listed transfers with consolidateprivatenotes. Only present when ready."},
+            {RPCResult::Type::ARR, "batches", "Transfers in submission order.", {
+                {RPCResult::Type::OBJ, "", "", {
+                    {RPCResult::Type::NUM, "inputs", "Number of notes combined into one."},
+                    {RPCResult::Type::STR_AMOUNT, "amount", "Input amount in " + CURRENCY_UNIT + "."},
+                    {RPCResult::Type::STR_AMOUNT, "fee", "Fee for this transfer in " + CURRENCY_UNIT + "."},
+                    {RPCResult::Type::STR_AMOUNT, "net_amount", "Amount returned to this wallet after fees in " + CURRENCY_UNIT + "."},
+                }},
+            }},
+        }},
+        RPCExamples{HelpExampleCli("planprivateconsolidation", "") +
+                    HelpExampleCli("planprivateconsolidation", "1")},
+        [&](const RPCHelpMan&, const JSONRPCRequest& request) -> UniValue
+{
+    const auto wallet = GetWalletForJSONRPCRequest(request);
+    if (!wallet) return UniValue::VNULL;
+    const auto review = GetConsolidationReview(*wallet, request.params[0], /*submit=*/false);
+    const auto& plan = review.plan;
+    UniValue result{UniValue::VOBJ};
+    const char* status = "not_needed";
+    if (!plan.batches.empty()) {
+        status = "ready";
+    } else if (plan.pending_confirmation) {
+        status = "waiting_confirmation";
+    } else if (plan.consolidation_unavailable) {
+        status = "unavailable";
+    }
+    result.pushKV("status", status);
+    result.pushKV("total_unspent", ValueFromAmount(review.total_unspent));
+    result.pushKV("max_amount", ValueFromAmount(plan.maximum > plan.fee ? plan.maximum - plan.fee : 0));
+    result.pushKV("spendable_notes", uint64_t{plan.note_count});
+    result.pushKV("remaining_notes", uint64_t{plan.remaining_notes});
+    result.pushKV("batch_count", uint64_t{plan.batches.size()});
+    result.pushKV("needs_another_round", plan.needs_another_round);
+    CAmount total_fee{0};
+    UniValue batches{UniValue::VARR};
+    for (const auto& batch : plan.batches) {
+        UniValue item{UniValue::VOBJ};
+        item.pushKV("inputs", uint64_t{batch.notes.size()});
+        item.pushKV("amount", ValueFromAmount(batch.amount));
+        item.pushKV("fee", ValueFromAmount(batch.fee));
+        item.pushKV("net_amount", ValueFromAmount(batch.amount - batch.fee));
+        batches.push_back(std::move(item));
+        total_fee += batch.fee;
+    }
+    result.pushKV("total_fee", ValueFromAmount(total_fee));
+    if (!plan.batches.empty()) result.pushKV("plan_id", review.plan_id.GetHex());
+    result.pushKV("batches", std::move(batches));
+    return result;
+},
+    };
+}
+
+struct ConsolidationSubmission {
+    std::string txid;
+    bool uncertain{false};
+};
+
+static ConsolidationSubmission SubmitConsolidationBatch(CWallet& wallet, CCoinControl control, const interfaces::PrivateConsolidationBatch& batch)
+{
+    // Release the wallet between independent batches. An explicit lock,
+    // a timeout or a change to the selected notes must stop the round.
+    wallet.BlockUntilSyncedToCurrentChain();
+    LOCK(wallet.cs_wallet);
+    CheckConsolidationAccess(wallet);
+    if (!wallet.GetBroadcastTransactions()) {
+        throw JSONRPCError(RPC_WALLET_ERROR, "Private consolidation requires transaction broadcasting.");
+    }
+    std::array<unsigned char, NITO_ORCHARD_RAW_ADDRESS_SIZE> raw{};
+    std::string error;
+    if (!DecodeNitoPrivateAddress(batch.address, Params(), raw, error)) {
+        throw JSONRPCError(RPC_WALLET_ERROR, "Invalid wallet consolidation address.");
+    }
+    control.m_allow_other_inputs = false;
+    for (const auto& cmx : batch.notes) control.SelectPrivateNote(cmx);
+    const std::vector<CRecipient> recipients{{CNoDestination{}, batch.amount, /*fSubtractFeeFromAmount=*/true, raw}};
+    const auto built = CreateTransaction(wallet, recipients, std::nullopt, control);
+    if (!built) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(built).original);
+    const auto& tx = built->tx;
+    if (!tx->HasPrivateBundle() || !tx->vin.empty() || !tx->vout.empty() ||
+        built->private_spend_note_ids != batch.notes || built->fee != batch.fee || tx->m_private_bundle->GetValueBalance() != batch.fee) {
+        throw JSONRPCError(RPC_WALLET_ERROR, "Private transaction differs from the reviewed consolidation plan.");
+    }
+    mapValue_t metadata;
+    auto bump = feebumper::AddPrivateBumpMetadata(wallet, tx->GetHash(), metadata, control, recipients, built->private_spend_note_ids);
+    if (!bump) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(bump).original);
+    CheckConsolidationAccess(wallet);
+    // CommitTransaction can throw during wallet updates after mempool
+    // acceptance. Keep the attempted ID separate from known submissions.
+    ConsolidationSubmission submission{tx->GetHash().GetHex()};
+    try {
+        auto committed = wallet.CommitTransaction(tx, std::move(metadata), /*orderForm=*/{});
+        if (!committed) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(committed).original);
+    } catch (const std::exception&) {
+        submission.uncertain = true;
+    }
+    return submission;
+}
+
+RPCHelpMan consolidateprivatenotes()
+{
+    return RPCHelpMan{"consolidateprivatenotes",
+        "Sign and submit all transfers in the reviewed plan using the same fee rate as the preview. No external recipient is paid.\n"
+        "A plan is not atomic. Check returned transaction IDs before retrying. Unsubmitted transfers require a new preview and approval.\n" + HELP_REQUIRING_PASSPHRASE,
+        ConsolidationArgs(/*submit=*/true),
+        RPCResult{RPCResult::Type::OBJ, "", "", {
+            {RPCResult::Type::STR, "status", "submitted, partial or uncertain. Check uncertain_txid in wallet history before retrying."},
+            {RPCResult::Type::ARR, "txids", "Transaction IDs in submission order.", {
+                {RPCResult::Type::STR_HEX, "", "Transaction ID."},
+            }},
+            {RPCResult::Type::NUM, "submitted", "Number of known submissions, excluding any uncertain transfer."},
+            {RPCResult::Type::STR_AMOUNT, "total_fee", "Fees for known submissions in " + CURRENCY_UNIT + "."},
+            {RPCResult::Type::BOOL, "needs_another_round", "A fresh plan and separate approval are required to finish after confirmation."},
+            {RPCResult::Type::STR, "error", /*optional=*/true, "Reason the round stopped."},
+            {RPCResult::Type::STR_HEX, "uncertain_txid", /*optional=*/true, "Transfer that may have been broadcast before a wallet error. Check its status before retrying."},
+            {RPCResult::Type::STR_AMOUNT, "uncertain_fee", /*optional=*/true, "Possible extra fee for uncertain_txid in " + CURRENCY_UNIT + ", excluded from total_fee."},
+        }},
+        RPCExamples{HelpExampleCli("consolidateprivatenotes", "\"plan_id\"") +
+                    HelpExampleCli("consolidateprivatenotes", "\"plan_id\" 1")},
+        [&](const RPCHelpMan&, const JSONRPCRequest& request) -> UniValue
+{
+    const auto wallet = GetWalletForJSONRPCRequest(request);
+    if (!wallet) return UniValue::VNULL;
+    const auto id = ParseHashV(request.params[0], "plan_id");
+    const auto review = GetConsolidationReview(*wallet, request.params[1], /*submit=*/true);
+    const auto& plan = review.plan;
+    if (plan.batches.empty() || id != review.plan_id) {
+        throw JSONRPCError(RPC_INVALID_PARAMETER, "Consolidation plan changed or unavailable. Run planprivateconsolidation again.");
+    }
+
+    UniValue result{UniValue::VOBJ};
+    UniValue txids{UniValue::VARR};
+    CAmount fees{0};
+    try {
+        for (const auto& batch : plan.batches) {
+            auto submission = SubmitConsolidationBatch(*wallet, review.control, batch);
+            if (submission.uncertain) {
+                result.pushKV("uncertain_txid", std::move(submission.txid));
+                result.pushKV("uncertain_fee", ValueFromAmount(batch.fee));
+                result.pushKV("error", "A transfer may have been broadcast. Check uncertain_txid in wallet history before retrying.");
+                break;
+            }
+            txids.push_back(std::move(submission.txid));
+            fees += batch.fee;
+        }
+    } catch (const UniValue& error) {
+        if (txids.empty()) throw;
+        result.pushKV("error", error["message"]);
+    } catch (const std::exception&) {
+        if (txids.empty()) throw;
+        result.pushKV("error", "Wallet operation interrupted. Check transaction history before requesting a new plan.");
+    }
+    result.pushKV("status", result.exists("uncertain_txid") ? "uncertain" : txids.size() == plan.batches.size() ? "submitted" : "partial");
+    result.pushKV("submitted", uint64_t{txids.size()});
+    result.pushKV("total_fee", ValueFromAmount(fees));
+    result.pushKV("needs_another_round", plan.needs_another_round || txids.size() < plan.batches.size());
+    result.pushKV("txids", std::move(txids));
+    return result;
 },
     };
 }
@@ -950,7 +1223,7 @@ CreatedTransactionResult FundTransaction(CWallet& wallet, const CMutableTransact
 
     auto txr = FundTransaction(wallet, tx, recipients, change_position, lockUnspents, coinControl, sign);
     if (!txr) {
-        throw JSONRPCError(RPC_WALLET_ERROR, ErrorString(txr).original);
+        throw JSONRPCError(RPC_WALLET_ERROR, PaymentError(wallet, coinControl, recipients, ErrorString(txr).original));
     }
     return *txr;
 }
