@@ -39,6 +39,7 @@ void DummyWalletInit::AddWalletOptions(ArgsManager& argsman) const
         "-maxapsfee=<n>",
         "-maxtxfee=<amt>",
         "-mintxfee=<amt>",
+        "-orchardthreads=<n>",
         "-paytxfee=<amt>",
         "-signer=<cmd>",
         "-spendzeroconfchange",

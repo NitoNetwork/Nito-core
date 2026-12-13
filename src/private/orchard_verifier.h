@@ -22,6 +22,20 @@ struct CMutableTransaction;
 class CTransaction;
 class uint256;
 
+inline constexpr int DEFAULT_ORCHARD_PROVER_THREADS{0};
+inline constexpr int MAX_ORCHARD_PROVER_THREADS{16};
+
+struct OrchardProverThreads {
+    int requested;
+    int effective;
+    int maximum;
+};
+
+//! One budget for local proof generation across all wallets in this process.
+OrchardProverThreads GetOrchardProverThreads();
+//! Refuse to replace an active proving pool. Verification uses its own workers.
+bool SetOrchardProverThreads(int threads);
+
 enum class PrivateOrchardVerifyResult {
     OK,
     BadEncoding,

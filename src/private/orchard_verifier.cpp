@@ -21,6 +21,17 @@
 #include <utility>
 #include <vector>
 
+OrchardProverThreads GetOrchardProverThreads()
+{
+    const auto settings = nito_orchard_get_threads();
+    return {settings.requested, settings.effective, settings.maximum};
+}
+
+bool SetOrchardProverThreads(int threads)
+{
+    return threads >= 0 && threads <= MAX_ORCHARD_PROVER_THREADS && nito_orchard_set_threads(threads);
+}
+
 namespace {
 static constexpr int32_t NITO_PRIVATE_OK = 0;
 static constexpr int32_t NITO_PRIVATE_ERR_NULL_PTR = 1;

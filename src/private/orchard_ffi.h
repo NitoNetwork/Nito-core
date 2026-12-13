@@ -13,6 +13,15 @@
 extern "C" {
 #endif
 
+typedef struct NitoOrchardThreads {
+    int32_t requested;
+    int32_t effective;
+    int32_t maximum;
+} NitoOrchardThreads;
+
+NitoOrchardThreads nito_orchard_get_threads(void);
+bool nito_orchard_set_threads(int32_t requested);
+
 typedef struct NitoOrchardAction {
     const uint8_t* cv_net;
     const uint8_t* nullifier;

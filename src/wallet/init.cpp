@@ -17,9 +17,11 @@
 #include <node/context.h>
 #include <node/interface_ui.h>
 #include <outputtype.h>
+#include <private/orchard_verifier.h>
 #include <univalue.h>
 #include <util/check.h>
 #include <util/moneystr.h>
+#include <util/strencodings.h>
 #include <util/translation.h>
 #ifdef USE_BDB
 #include <wallet/bdb.h>
@@ -61,6 +63,7 @@ void WalletInit::AddWalletOptions(ArgsManager& argsman) const
                                                                 "Note: An output is discarded if it is dust at this rate, but we will always discard up to the dust relay fee and a discard fee above that is limited by the fee estimate for the longest target",
                                                               CURRENCY_UNIT, FormatMoney(DEFAULT_DISCARD_FEE)), ArgsManager::ALLOW_ANY, OptionsCategory::WALLET);
 
+    argsman.AddArg("-orchardthreads=<n>", strprintf("Limit local Orchard proof generation across all wallets to this many threads (0 = automatic, 1 to %d, capped at available CPUs, default: %d). Does not affect verification.", MAX_ORCHARD_PROVER_THREADS, DEFAULT_ORCHARD_PROVER_THREADS), ArgsManager::ALLOW_ANY | ArgsManager::DISALLOW_NEGATION, OptionsCategory::WALLET);
     argsman.AddArg("-fallbackfee=<amt>", strprintf("A fee rate (in %s/kvB) that will be used when fee estimation has insufficient data. 0 to entirely disable the fallbackfee feature. (default: %s)",
                                                                CURRENCY_UNIT, FormatMoney(DEFAULT_FALLBACK_FEE)), ArgsManager::ALLOW_ANY, OptionsCategory::WALLET);
     argsman.AddArg("-keypool=<n>", strprintf("Set key pool size to <n> (default: %u). Warning: Smaller sizes may increase the risk of losing funds when restoring from an old backup, if none of the addresses in the original keypool have been used.", DEFAULT_KEYPOOL_SIZE), ArgsManager::ALLOW_ANY, OptionsCategory::WALLET);
@@ -116,6 +119,11 @@ bool WalletInit::ParameterInteraction() const
         }
 
         return true;
+    }
+
+    const auto threads = ToIntegral<int>(gArgs.GetArg("-orchardthreads", std::to_string(DEFAULT_ORCHARD_PROVER_THREADS)));
+    if (!threads || !SetOrchardProverThreads(*threads)) {
+        return InitError(_("Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit."));
     }
 
     if (gArgs.GetBoolArg("-blocksonly", DEFAULT_BLOCKSONLY) && gArgs.SoftSetBoolArg("-walletbroadcast", false)) {
