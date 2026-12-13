@@ -67,6 +67,7 @@ public:
         CoinControlFeatures,    // bool
         SubFeeFromAmount,       // bool
         ThreadsScriptVerif,     // int
+        OrchardThreads,         // int, 0 selects the automatic limit
         Prune,                  // bool
         PruneSize,              // int
         DatabaseCache,          // int

@@ -19,6 +19,7 @@
 #include <net.h>
 #include <netbase.h>
 #include <node/chainstatemanager_args.h>
+#include <private/orchard_verifier.h>
 #include <txdb.h> // for -dbcache defaults
 #include <util/string.h>
 #include <validation.h>    // For DEFAULT_SCRIPTCHECK_THREADS
@@ -42,6 +43,7 @@ static const char* SettingName(OptionsModel::OptionID option)
     switch (option) {
     case OptionsModel::DatabaseCache: return "dbcache";
     case OptionsModel::ThreadsScriptVerif: return "par";
+    case OptionsModel::OrchardThreads: return "orchardthreads";
     case OptionsModel::SpendZeroConfChange: return "spendzeroconfchange";
     case OptionsModel::ExternalSignerPath: return "signer";
     case OptionsModel::MapPortUPnP: return "upnp";
@@ -228,7 +230,7 @@ bool OptionsModel::Init(bilingual_str& error)
 
     // These are shared with the core or have a command-line parameter
     // and we want command-line parameters to overwrite the GUI settings.
-    for (OptionID option : {DatabaseCache, ThreadsScriptVerif, SpendZeroConfChange, ExternalSignerPath, MapPortUPnP,
+    for (OptionID option : {DatabaseCache, ThreadsScriptVerif, OrchardThreads, SpendZeroConfChange, ExternalSignerPath, MapPortUPnP,
                             MapPortNatpmp, Listen, Server, Prune, ProxyUse, ProxyUseTor, Language}) {
         std::string setting = SettingName(option);
         if (node().isSettingIgnored(setting)) addOverriddenOption("-" + setting);
@@ -495,6 +497,11 @@ QVariant OptionsModel::getOption(OptionID option, const std::string& suffix) con
         return qlonglong(SettingToInt(setting(), nDefaultDbCache));
     case ThreadsScriptVerif:
         return qlonglong(SettingToInt(setting(), DEFAULT_SCRIPTCHECK_THREADS));
+    case OrchardThreads:
+        if (node().isSettingIgnored(SettingName(option))) {
+            return qlonglong(gArgs.GetIntArg("-orchardthreads", DEFAULT_ORCHARD_PROVER_THREADS));
+        }
+        return qlonglong(SettingToInt(setting(), DEFAULT_ORCHARD_PROVER_THREADS));
     case Listen:
         return SettingToBool(setting(), DEFAULT_LISTEN);
     case Server:
@@ -710,6 +717,15 @@ bool OptionsModel::setOption(OptionID option, const QVariant& value, const std::
     case ThreadsScriptVerif:
         if (changed()) {
             update(static_cast<int64_t>(value.toLongLong()));
+            setRestartRequired(true);
+        }
+        break;
+    case OrchardThreads:
+        if (changed()) {
+            bool ok;
+            const auto threads = value.toLongLong(&ok);
+            if (!ok || threads < 0 || threads > MAX_ORCHARD_PROVER_THREADS || node().isSettingIgnored(SettingName(option))) return false;
+            update(static_cast<int64_t>(threads));
             setRestartRequired(true);
         }
         break;

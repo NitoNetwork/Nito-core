@@ -9,12 +9,18 @@
 
 #include <common/args.h>
 #include <init.h>
+#include <interfaces/node.h>
+#include <private/orchard_verifier.h>
 #include <qt/nito.h>
 #include <qt/guiutil.h>
+#include <qt/optionsdialog.h>
 #include <qt/test/optiontests.h>
 #include <test/util/setup_common.h>
 
+#include <QDataWidgetMapper>
+#include <QLabel>
 #include <QSettings>
+#include <QSpinBox>
 #include <QTest>
 
 #include <univalue.h>
@@ -164,6 +170,72 @@ void OptionTests::parametersInteraction()
     settings.remove("fListen");
     QVERIFY(!settings.contains("fListen"));
     gArgs.ClearPathCache();
+}
+
+void OptionTests::orchardThreadSettings()
+{
+    ClearPersistentSettings(m_node, {"orchardthreads", "par"});
+    OptionsModel options{m_node};
+    bilingual_str error;
+    QVERIFY(options.Init(error));
+    OptionsDialog dialog{nullptr, /*enableWallet=*/true};
+    dialog.setModel(&options);
+    auto* spin = dialog.findChild<QSpinBox*>("orchardThreads");
+    auto* label = dialog.findChild<QLabel*>("orchardThreadsLabel");
+    auto* mapper = dialog.findChild<QDataWidgetMapper*>();
+    QVERIFY(spin && label && mapper);
+    QVERIFY(label->buddy() == spin);
+    QCOMPARE(mapper->mappedSection(spin), int{OptionsModel::OrchardThreads});
+    QCOMPARE(spin->minimum(), 0);
+    QCOMPARE(spin->maximum(), MAX_ORCHARD_PROVER_THREADS);
+    QCOMPARE(spin->value(), DEFAULT_ORCHARD_PROVER_THREADS);
+    QVERIFY(!spin->specialValueText().isEmpty());
+    QVERIFY(!spin->toolTip().contains("%1"));
+    QVERIFY(spin->isEnabled());
+    QVERIFY(!options.isRestartRequired());
+
+    spin->stepUp();
+    QCOMPARE(spin->value(), 1);
+    QVERIFY(m_node.getPersistentSetting("orchardthreads").isNull());
+    mapper->revert();
+    QCOMPARE(spin->value(), DEFAULT_ORCHARD_PROVER_THREADS);
+    // Submit only this mapping. Other options can affect system startup.
+    mapper->clearMapping();
+    mapper->addMapping(spin, OptionsModel::OrchardThreads);
+    mapper->toFirst();
+    spin->setValue(4);
+    QVERIFY(mapper->submit());
+    QVERIFY(options.isRestartRequired());
+    QCOMPARE(gArgs.GetArg("-orchardthreads", ""), std::string{"4"});
+    QVERIFY(m_node.getPersistentSetting("par").isNull());
+    QVERIFY(!options.setOption(OptionsModel::OrchardThreads, -1));
+    QVERIFY(!options.setOption(OptionsModel::OrchardThreads, MAX_ORCHARD_PROVER_THREADS + 1));
+    QCOMPARE(options.getOption(OptionsModel::OrchardThreads).toInt(), 4);
+    QVERIFY(options.setOption(OptionsModel::OrchardThreads, 0));
+    QCOMPARE(gArgs.GetArg("-orchardthreads", ""), std::string{"0"});
+    ClearPersistentSettings(m_node, {"orchardthreads"});
+}
+
+void OptionTests::orchardThreadOverride()
+{
+    ClearPersistentSettings(m_node, {"orchardthreads"});
+    gArgs.LockSettings([](common::Settings& settings) {
+        settings.ro_config[""]["orchardthreads"].emplace_back("4");
+        settings.command_line_options["orchardthreads"].emplace_back("2");
+    });
+    OptionsModel options{m_node};
+    bilingual_str error;
+    QVERIFY(options.Init(error));
+    OptionsDialog dialog{nullptr, /*enableWallet=*/true};
+    dialog.setModel(&options);
+    auto* spin = dialog.findChild<QSpinBox*>("orchardThreads");
+    QVERIFY(spin && !spin->isEnabled());
+    QCOMPARE(spin->value(), 2);
+    QVERIFY(options.getOverriddenByCommandLine().contains("-orchardthreads=2"));
+    QVERIFY(!options.setOption(OptionsModel::OrchardThreads, 8));
+    QCOMPARE(m_node.getPersistentSetting("orchardthreads").get_str(), std::string{"4"});
+    QVERIFY(!options.isRestartRequired());
+    ClearPersistentSettings(m_node, {"orchardthreads"});
 }
 
 void OptionTests::extractFilter()

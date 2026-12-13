@@ -22,6 +22,7 @@
 #include <interfaces/node.h>
 #include <node/chainstatemanager_args.h>
 #include <netbase.h>
+#include <private/orchard_verifier.h>
 #include <txdb.h>
 
 #include <algorithm>
@@ -102,6 +103,9 @@ OptionsDialog::OptionsDialog(QWidget* parent, bool enableWallet)
     ui->databaseCache->setMaximum(nMaxDbCache);
     ui->threadsScriptVerif->setMinimum(-GetNumCores());
     ui->threadsScriptVerif->setMaximum(MAX_SCRIPTCHECK_THREADS);
+    ui->orchardThreads->setRange(0, MAX_ORCHARD_PROVER_THREADS);
+    ui->orchardThreads->setToolTip(ui->orchardThreads->toolTip().arg(MAX_ORCHARD_PROVER_THREADS));
+    ui->orchardThreadsLabel->setToolTip(ui->orchardThreads->toolTip());
     ui->pruneWarning->setVisible(false);
     ui->pruneWarning->setStyleSheet("QLabel { color: red; }");
 
@@ -250,6 +254,7 @@ void OptionsDialog::setModel(OptionsModel *_model)
         if (strLabel.isEmpty())
             strLabel = tr("none");
         ui->overriddenByCommandLineLabel->setText(strLabel);
+        ui->orchardThreads->setEnabled(!_model->node().isSettingIgnored("orchardthreads"));
 
         mapper->setModel(_model);
         setMapper();
@@ -272,6 +277,7 @@ void OptionsDialog::setModel(OptionsModel *_model)
     connect(ui->externalSignerPath, &QLineEdit::textChanged, [this]{ showRestartWarning(); });
     connect(ui->threadsScriptVerif, qOverload<int>(&QSpinBox::valueChanged), this, &OptionsDialog::showRestartWarning);
     /* Wallet */
+    connect(ui->orchardThreads, qOverload<int>(&QSpinBox::valueChanged), this, [this] { showRestartWarning(); });
     connect(ui->spendZeroConfChange, &QCheckBox::clicked, this, &OptionsDialog::showRestartWarning);
     /* Network */
     connect(ui->allowIncoming, &QCheckBox::clicked, this, &OptionsDialog::showRestartWarning);
@@ -303,6 +309,7 @@ void OptionsDialog::setMapper()
     mapper->addMapping(ui->pruneSize, OptionsModel::PruneSize);
 
     /* Wallet */
+    mapper->addMapping(ui->orchardThreads, OptionsModel::OrchardThreads);
     mapper->addMapping(ui->spendZeroConfChange, OptionsModel::SpendZeroConfChange);
     mapper->addMapping(ui->coinControlFeatures, OptionsModel::CoinControlFeatures);
     mapper->addMapping(ui->subFeeFromAmount, OptionsModel::SubFeeFromAmount);

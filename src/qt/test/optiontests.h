@@ -23,6 +23,8 @@ private Q_SLOTS:
     void migrateSettings();
     void integerGetArgBug();
     void parametersInteraction();
+    void orchardThreadSettings();
+    void orchardThreadOverride();
     void extractFilter();
 
 private:
