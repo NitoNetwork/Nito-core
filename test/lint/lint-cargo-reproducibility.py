@@ -176,3 +176,24 @@ require_locked_fetch_before_offline_build(windows_job, "Windows x86_64")
 
 macos_job = workflow_job(release_workflow, "macos-arm64")
 require_locked_fetch_before_offline_build(macos_job, "macOS arm64")
+
+# Native dependencies compiled by cc-rs must use the same Darwin minimum as
+# Qt, even when building a sanitizer profile or running Cargo tests directly.
+require(
+    r"^NITO_ORCHARD_FFI_CARGO_ENV \+= .*MACOSX_DEPLOYMENT_TARGET=\$\(NITO_ORCHARD_FFI_MACOS_MIN\)",
+    makefile,
+    "Darwin deployment target for native Cargo dependencies",
+)
+sanitizer_workflow = (ROOT / ".github/workflows/qt-sanitizers.yml").read_text(encoding="utf-8")
+for job, label, steps in (
+    (macos_job, "release", ("Build Nito", "Run native macOS release tests")),
+    (workflow_job(sanitizer_workflow, "macos-arm64"), "sanitizer", ("Run instrumented Qt suites",)),
+):
+    require(r"minimum=.*OSX_MIN_VERSION=.*depends/hosts/darwin\.mk", job, f"macOS {label} minimum from depends")
+    target = r"\$\{\{ steps\.macos_rust\.outputs\.minimum \}\}"
+    for step in steps:
+        section = job.partition(f"- name: {step}\n")[2].split("\n      - name:", 1)[0]
+        require(rf"MACOSX_DEPLOYMENT_TARGET: {target}", section, f"macOS {label} target for {step}")
+    cache_prefix = rf"nito\.network-cargo-macos-arm64-min{target}-"
+    require(rf"^\s+key: {cache_prefix}", job, f"macOS {label} Cargo cache key")
+    require(rf"^\s+{cache_prefix}$", job, f"macOS {label} Cargo cache restore prefix")

@@ -1349,10 +1349,14 @@ jobs:
           echo "::endgroup::"
 
       - name: Install Rust
+        id: macos_rust
         if: env.RUN_TARGET == 'true' && env.RUN_DEPENDS == 'true'
         shell: bash
         run: |
           set -euo pipefail
+          minimum="$(sed -n 's/^OSX_MIN_VERSION=//p' depends/hosts/darwin.mk)"
+          [[ "$minimum" =~ ^[0-9]+\.[0-9]+$ ]]
+          echo "minimum=$minimum" >> "$GITHUB_OUTPUT"
           echo "::group::[NITO.NETWORK] Install Rust macOS toolchain"
           export PATH="$HOME/.cargo/bin:$PATH"
           rm -f "$HOME/.rustup/settings.toml"
@@ -1382,9 +1386,9 @@ jobs:
             ~/.cargo/registry
             ~/.cargo/git
             src/private/orchard_ffi/target
-          key: nito.network-cargo-macos-arm64-${{ env.RUST_TOOLCHAIN }}-${{ hashFiles('src/private/orchard_ffi/Cargo.lock') }}
+          key: nito.network-cargo-macos-arm64-min${{ steps.macos_rust.outputs.minimum }}-${{ env.RUST_TOOLCHAIN }}-${{ hashFiles('src/private/orchard_ffi/Cargo.lock') }}
           restore-keys: |
-            nito.network-cargo-macos-arm64-
+            nito.network-cargo-macos-arm64-min${{ steps.macos_rust.outputs.minimum }}-
 
       - name: Cache macOS
         if: env.RUN_TARGET == 'true' && env.RUN_DEPENDS == 'true'
@@ -1528,6 +1532,7 @@ jobs:
         continue-on-error: true
         env:
           CARGO_NET_OFFLINE: "true"
+          MACOSX_DEPLOYMENT_TARGET: ${{ steps.macos_rust.outputs.minimum }}
         shell: bash
         run: |
           set -uo pipefail
@@ -1571,6 +1576,8 @@ jobs:
       - name: Run native macOS release tests
         if: always() && env.RUN_TARGET == 'true' && env.RUN_BUILD == 'true' && steps.macos_build.outputs.ready == 'true'
         id: macos_tests
+        env:
+          MACOSX_DEPLOYMENT_TARGET: ${{ steps.macos_rust.outputs.minimum }}
         continue-on-error: true
         shell: bash
         run: |

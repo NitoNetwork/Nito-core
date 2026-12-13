@@ -94,6 +94,109 @@ jobs:
             fi
           } >> "$GITHUB_STEP_SUMMARY"
 
+  orchard:
+    name: Native Orchard proofs and wallet checks
+    needs: source
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CARGO_TERM_COLOR: never
+    steps:
+      - name: Checkout the same source as the Qt suites
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+        with:
+          ref: ${{ needs.source.outputs.commit }}
+          persist-credentials: false
+
+      - name: Check wallet translations and pinned dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 test/lint/lint-qt-translation.py
+          python3 test/lint/lint-cargo-reproducibility.py
+          rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --component rustfmt
+          rustup run "$RUST_TOOLCHAIN" cargo fetch --locked --manifest-path src/private/orchard_ffi/Cargo.toml
+
+      # The C++ sanitizers exercise Qt at the FFI boundary. These separate
+      # native Rust tests cover both feature sets used by those builds.
+      - name: Verify the Orchard circuit and exercise private consolidation
+        shell: bash
+        env:
+          RUSTUP_TOOLCHAIN: ${{ env.RUST_TOOLCHAIN }}
+          CARGO_NET_OFFLINE: "true"
+        run: |
+          set -euo pipefail
+          mkdir -p orchard-logs
+          crate=src/private/orchard_ffi
+          args=(--locked --offline --manifest-path "$crate/Cargo.toml")
+          tests=(cargo test "${args[@]}" --release --lib)
+          vector=fixed_circuit_vectors::verifies_only_the_pinned_upstream_orchard_circuit
+          spend=tests::builds_multi_spend_bundle_that_verifies
+          proof=tests::benchmark_private_consolidation
+          cold=prover::tests::concurrent_first_use_shares_one_proving_key
+          full_builder=tests::signed_zakura_bundle_matches_orchard_effects
+          limits=threads::tests::bounded_prover_settings
+          single_tests=("$vector" "$spend")
+          if [[ -f "$crate/src/threads.rs" ]]; then
+            single_tests+=("$full_builder" "$limits" threads::tests::changes_only_between_proofs)
+          fi
+          packages=(orchard)
+          # A signed historical tag may predate the separate prover.
+          if [[ -f "$crate/src/prover.rs" ]] || grep -Fxq 'name = "zakura-orchard"' "$crate/Cargo.lock"; then
+            packages+=(zakura-orchard)
+          fi
+
+          check_features() {
+            local profile="$1" features="$2" package
+            shift 2
+            cargo tree "${args[@]}" "$@" --edges normal --depth 1 --prefix none --format '{p} [{f}]' |
+              tee "orchard-logs/$profile-dependencies.log"
+            for package in "${packages[@]}"; do
+              grep -Eq "^${package} v[^ ]+ \\[${features}\\]$" "orchard-logs/$profile-dependencies.log" ||
+                { echo "::error::Unexpected $package features for $profile"; exit 1; }
+            done
+          }
+          require_pass() {
+            grep -Fxq "test $2 ... ok" "orchard-logs/$1.log" ||
+              { echo "::error::Missing passing $1 test $2"; exit 1; }
+          }
+          check_features multicore circuit,multicore,std
+          check_features single-core circuit,std --no-default-features
+          WARNING_CLEAN_LOG=orchard-logs/format.log bash .github/scripts/warning-clean-run.sh \
+            cargo fmt --manifest-path "$crate/Cargo.toml" --check
+          if [[ -f "$crate/src/threads.rs" ]]; then
+            # Use a fresh process so the shared proving key is still cold.
+            WARNING_CLEAN_LOG=orchard-logs/cold.log bash .github/scripts/warning-clean-run.sh \
+              "${tests[@]}" -- --exact "$cold"
+            require_pass cold "$cold"
+          fi
+          WARNING_CLEAN_LOG=orchard-logs/multicore.log bash .github/scripts/warning-clean-run.sh \
+            "${tests[@]}" -- --test-threads=1
+          WARNING_CLEAN_LOG=orchard-logs/single-core.log bash .github/scripts/warning-clean-run.sh \
+            "${tests[@]}" --no-default-features -- --exact "${single_tests[@]}" --test-threads=1
+          for profile in multicore single-core; do
+            for test in "${single_tests[@]}"; do
+              require_pass "$profile" "$test"
+            done
+          done
+          if [[ ${#packages[@]} -gt 1 ]]; then
+            if [[ ! -f "$crate/src/threads.rs" ]]; then
+              require_pass multicore prover::tests::proof_request_preserves_effects_without_signing_material
+            fi
+            WARNING_CLEAN_LOG=orchard-logs/consolidation.log bash .github/scripts/warning-clean-run.sh \
+              "${tests[@]}" -- --exact "$proof" --ignored --show-output
+            require_pass consolidation "$proof"
+          fi
+
+      - name: Upload native Rust test results
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: orchard-native-${{ needs.source.outputs.commit }}
+          path: orchard-logs
+          if-no-files-found: warn
+          retention-days: 7
+
   linux-x86_64:
     name: Linux x86_64 Qt ASan/UBSan + TSan
     needs: source
@@ -450,9 +553,13 @@ jobs:
           done
 
       - name: Install pinned Rust
+        id: macos_rust
         shell: bash
         run: |
           set -euo pipefail
+          minimum="$(sed -n 's/^OSX_MIN_VERSION=//p' depends/hosts/darwin.mk)"
+          [[ "$minimum" =~ ^[0-9]+\.[0-9]+$ ]]
+          echo "minimum=$minimum" >> "$GITHUB_OUTPUT"
           export PATH="$HOME/.cargo/bin:$PATH"
           if command -v rustup >/dev/null 2>&1; then
             rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal
@@ -484,9 +591,9 @@ jobs:
             ~/.cargo/registry
             ~/.cargo/git
             src/private/orchard_ffi/target
-          key: nito.network-cargo-macos-arm64-${{ env.RUST_TOOLCHAIN }}-${{ hashFiles('src/private/orchard_ffi/Cargo.lock') }}
+          key: nito.network-cargo-macos-arm64-min${{ steps.macos_rust.outputs.minimum }}-${{ env.RUST_TOOLCHAIN }}-${{ hashFiles('src/private/orchard_ffi/Cargo.lock') }}
           restore-keys: |
-            nito.network-cargo-macos-arm64-
+            nito.network-cargo-macos-arm64-min${{ steps.macos_rust.outputs.minimum }}-
 
       - name: Build pinned native dependencies
         shell: bash
@@ -517,6 +624,7 @@ jobs:
         shell: bash
         env:
           NITO_HOST: arm64-apple-darwin
+          MACOSX_DEPLOYMENT_TARGET: ${{ steps.macos_rust.outputs.minimum }}
           NITO_QT_PLATFORM: cocoa
           NITO_CONFIGURE_EXTRA: "--with-qt-translationdir=${{ github.workspace }}/depends/arm64-apple-darwin/translations --with-miniupnpc --with-natpmp"
         run: |
