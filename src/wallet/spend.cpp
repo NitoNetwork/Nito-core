@@ -1294,33 +1294,56 @@ static int GetPrivateNoteDepthForSpend(const CWallet& wallet, const CPrivateWall
     return std::max(depth, 0);
 }
 
-} // namespace
+// The first recipient paying fees absorbs the indivisible remainder.
+util::Result<std::vector<CAmount>> PrivateRecipientValues(const std::vector<CRecipient>& recipients, CAmount fee)
+{
+    const auto count = std::count_if(recipients.begin(), recipients.end(), [](const CRecipient& r) {
+        return r.fSubtractFeeFromAmount;
+    });
+    std::vector<CAmount> values;
+    values.reserve(recipients.size());
+    CAmount remainder = count ? fee % count : 0;
+    for (const auto& recipient : recipients) {
+        CAmount value = recipient.nAmount;
+        if (recipient.fSubtractFeeFromAmount) {
+            value -= fee / count + remainder;
+            remainder = 0;
+        }
+        if (value <= 0 || !MoneyRange(value)) {
+            return util::Error{_("The transaction amount is too small to pay the fee")};
+        }
+        values.push_back(value);
+    }
+    return values;
+}
 
-bool SelectPrivateNotes(
+// Keep preview and signing on exactly the same eligibility and ordering rules.
+bool GetPrivateSpendCandidates(
     const CWallet& wallet,
-    CAmount target,
     const CCoinControl& coin_control,
-    std::vector<const CPrivateWalletNote*>& selected,
-    CAmount& selected_value) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+    std::vector<const CPrivateWalletNote*>& candidates,
+    bool* pending_confirmation = nullptr,
+    bool single_payment_only = false) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
 {
     AssertLockHeld(wallet.cs_wallet);
-    selected.clear();
-    selected_value = 0;
-
     const std::vector<uint256> selected_private_notes = coin_control.ListSelectedPrivateNotes();
     const bool has_preselected_private_notes = !selected_private_notes.empty();
     if (has_preselected_private_notes && selected_private_notes.size() > PRIVATE_WALLET_MAX_ACTIONS) {
         return false;
     }
 
-    std::vector<const CPrivateWalletNote*> candidates;
     candidates.reserve(has_preselected_private_notes ? selected_private_notes.size() : wallet.mapPrivateNotes.size());
-    auto consider = [&](const CPrivateWalletNote& note, bool is_preselected) {
+    auto consider = [&](const CPrivateWalletNote& note, bool is_preselected) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet) {
         const bool spendable = note.IsSpendable() ||
             (coin_control.m_allow_spent_private_note_replacement && is_preselected &&
                 note.HasNullifier() && note.HasWitnessPosition() && note.HasSpendSecrets() && note.value > 0);
         if (spendable && GetPrivateNoteDepthForSpend(wallet, note) > 0) {
             candidates.push_back(&note);
+        } else if (pending_confirmation && !*pending_confirmation && !note.spent && note.value > 0 && note.HasSpendSecrets()) {
+            // A mempool output has no witness yet. Ignore stale outputs of
+            // replaced, conflicted or abandoned transactions.
+            const auto tx = wallet.mapWallet.find(note.txid);
+            *pending_confirmation = tx == wallet.mapWallet.end() ? !note.IsConfirmed() : tx->second.state<TxStateInMempool>() != nullptr;
         }
     };
     if (has_preselected_private_notes) {
@@ -1335,13 +1358,37 @@ bool SelectPrivateNotes(
     if (has_preselected_private_notes && candidates.size() != selected_private_notes.size()) {
         return false;
     }
-    std::sort(candidates.begin(), candidates.end(), [](const CPrivateWalletNote* a, const CPrivateWalletNote* b) {
+    const auto largest_first = [](const CPrivateWalletNote* a, const CPrivateWalletNote* b) {
         // Minimize the number of actions. In particular, never exhaust the
         // action budget on small notes while a larger usable note is available.
         if (a->value != b->value) return a->value > b->value;
         if (a->commitment_index != b->commitment_index) return a->commitment_index < b->commitment_index;
         return a->cmx < b->cmx;
-    });
+    };
+    if (single_payment_only && candidates.size() > PRIVATE_WALLET_MAX_ACTIONS) {
+        // A live maximum needs the full balance but only the best funding prefix.
+        std::partial_sort(candidates.begin(), candidates.begin() + PRIVATE_WALLET_MAX_ACTIONS, candidates.end(), largest_first);
+    } else {
+        std::sort(candidates.begin(), candidates.end(), largest_first);
+    }
+    return true;
+}
+
+} // namespace
+
+bool SelectPrivateNotes(
+    const CWallet& wallet,
+    CAmount target,
+    const CCoinControl& coin_control,
+    std::vector<const CPrivateWalletNote*>& selected,
+    CAmount& selected_value) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+{
+    AssertLockHeld(wallet.cs_wallet);
+    selected.clear();
+    selected_value = 0;
+    std::vector<const CPrivateWalletNote*> candidates;
+    if (!GetPrivateSpendCandidates(wallet, coin_control, candidates)) return false;
+    const bool has_preselected_private_notes = coin_control.HasSelectedPrivateNotes();
 
     for (const CPrivateWalletNote* note : candidates) {
         if (selected.size() >= PRIVATE_WALLET_MAX_ACTIONS) break;
@@ -1491,36 +1538,6 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
         return std::count_if(vecSend.begin(), vecSend.end(), [](const CRecipient& recipient) {
             return recipient.IsPrivate();
         });
-    };
-    auto calculate_recipient_values = [&vecSend](CAmount fee) -> util::Result<std::vector<CAmount>> {
-        std::vector<CAmount> recipient_values;
-        recipient_values.reserve(vecSend.size());
-        const size_t subtract_count = std::count_if(vecSend.begin(), vecSend.end(), [](const CRecipient& recipient) {
-            return recipient.fSubtractFeeFromAmount;
-        });
-        if (subtract_count == 0) {
-            for (const CRecipient& recipient : vecSend) {
-                recipient_values.push_back(recipient.nAmount);
-            }
-            return recipient_values;
-        }
-
-        size_t subtract_seen{0};
-        for (const CRecipient& recipient : vecSend) {
-            CAmount value = recipient.nAmount;
-            if (recipient.fSubtractFeeFromAmount) {
-                value -= fee / static_cast<CAmount>(subtract_count);
-                if (subtract_seen == 0) {
-                    value -= fee % static_cast<CAmount>(subtract_count);
-                }
-                ++subtract_seen;
-            }
-            if (value <= 0 || !MoneyRange(value)) {
-                return util::Error{_("The private transaction amount is too small to pay the fee.")};
-            }
-            recipient_values.push_back(value);
-        }
-        return recipient_values;
     };
     auto sum_recipient_values = [&vecSend](Span<const CAmount> recipient_values, bool private_outputs) -> util::Result<CAmount> {
         CAmount total{0};
@@ -1696,15 +1713,9 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
                 return util::Error{private_selection_error(selection_target)};
             }
 
-            CleansePreparedPrivateSpends(prepared);
-            prepared.clear();
-            if (!PreparePrivateSpends(selected, derived_seed, wallet.chain(), private_root, prepared, private_error)) {
-                CleansePreparedPrivateSpends(prepared);
-                return util::Error{Untranslated(private_error.empty() ? "failed to prepare private spends" : private_error)};
-            }
             select_ms += Ticks<std::chrono::milliseconds>(SteadyClock::now() - select_start);
 
-            auto recipient_values_res = calculate_recipient_values(fee);
+            auto recipient_values_res = PrivateRecipientValues(vecSend, fee);
             if (!recipient_values_res) {
                 CleansePreparedPrivateSpends(prepared);
                 return util::Error{util::ErrorString(recipient_values_res)};
@@ -1755,21 +1766,6 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
                 change_raw = *change_recipient_res;
             }
 
-            std::vector<PrivateOrchardSpendInfo> spend_infos;
-            spend_infos.reserve(prepared.size());
-            for (const PreparedPrivateSpend& spend : prepared) {
-                const CPrivateWalletNote& note = *spend.note;
-                spend_infos.push_back(PrivateOrchardSpendInfo{
-                    Span<const unsigned char>{spend.spending_key.data(), spend.spending_key.size()},
-                    Span<const unsigned char>{note.recipient_raw.data(), note.recipient_raw.size()},
-                    note.value,
-                    Span<const unsigned char>{note.rho.data(), note.rho.size()},
-                    Span<const unsigned char>{note.rseed.data(), note.rseed.size()},
-                    static_cast<uint32_t>(note.commitment_index),
-                    Span<const unsigned char>{spend.merkle_path.data(), spend.merkle_path.size()},
-                });
-            }
-
             std::vector<PrivateOrchardOutputInfo> output_infos;
             output_infos.reserve(private_recipient_count + (uses_change ? 1 : 0));
             for (size_t i = 0; i < vecSend.size(); ++i) {
@@ -1788,7 +1784,15 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
                 });
             }
 
-            const size_t action_count = EstimatePrivateBundleActions(spend_infos.size(), output_infos.size());
+            const size_t action_count = EstimatePrivateBundleActions(selected.size(), output_infos.size());
+            // With all private output slots occupied, the initial 1 kvB fee
+            // guess can create spurious change. Give an exact no-change
+            // payment one selection pass at its actual fee before rejecting it.
+            if (attempt == 0 && !subtract_fee_from_outputs && uses_change &&
+                private_recipient_count == PRIVATE_WALLET_MAX_ACTIONS) {
+                fee = fee_rate.GetFee(EstimatePrivateTransactionSize(txNew, private_recipient_count, private_root, 0).vsize);
+                continue;
+            }
             if (action_count == 0 || action_count > PRIVATE_WALLET_MAX_ACTIONS) {
                 CleansePreparedPrivateSpends(prepared);
                 return util::Error{_("Private transaction would exceed the maximum Orchard action count.")};
@@ -1808,9 +1812,30 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
             estimate_ms += Ticks<std::chrono::milliseconds>(SteadyClock::now() - estimate_start);
             if (fee_needed != fee) {
                 fee = fee_needed;
-                CleansePreparedPrivateSpends(prepared);
-                prepared.clear();
                 continue;
+            }
+
+            // Only the final funding set needs witnesses and spending keys.
+            // All preceding fee iterations use the public action count alone.
+            const auto prepare_start{SteadyClock::now()};
+            if (!PreparePrivateSpends(selected, derived_seed, wallet.chain(), private_root, prepared, private_error)) {
+                CleansePreparedPrivateSpends(prepared);
+                return util::Error{Untranslated(private_error.empty() ? "failed to prepare private spends" : private_error)};
+            }
+            select_ms += Ticks<std::chrono::milliseconds>(SteadyClock::now() - prepare_start);
+            std::vector<PrivateOrchardSpendInfo> spend_infos;
+            spend_infos.reserve(prepared.size());
+            for (const PreparedPrivateSpend& spend : prepared) {
+                const CPrivateWalletNote& note = *spend.note;
+                spend_infos.push_back(PrivateOrchardSpendInfo{
+                    Span<const unsigned char>{spend.spending_key.data(), spend.spending_key.size()},
+                    Span<const unsigned char>{note.recipient_raw.data(), note.recipient_raw.size()},
+                    note.value,
+                    Span<const unsigned char>{note.rho.data(), note.rho.size()},
+                    Span<const unsigned char>{note.rseed.data(), note.rseed.size()},
+                    static_cast<uint32_t>(note.commitment_index),
+                    Span<const unsigned char>{spend.merkle_path.data(), spend.merkle_path.size()},
+                });
             }
 
             auto sighash_callback = [&txNew](const CPrivateBundle& effects_bundle, uint256& sighash_out, std::string& error) {
@@ -2012,7 +2037,7 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
                 return util::Error{_("Private transaction fee is out of range.")};
             }
 
-            auto recipient_values_res = calculate_recipient_values(fee);
+            auto recipient_values_res = PrivateRecipientValues(vecSend, fee);
             if (!recipient_values_res) return util::Error{util::ErrorString(recipient_values_res)};
             const std::vector<CAmount>& recipient_values = *recipient_values_res;
 
