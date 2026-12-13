@@ -48,6 +48,12 @@ NITO_ORCHARD_FFI_LIB=$(NITO_ORCHARD_FFI_TARGET_DIR)/$(NITO_ORCHARD_FFI_TARGET_SU
 # Cargo is one GNU Make job. Keep its internal scheduler single-threaded and
 # independent from the inherited Make jobserver to avoid competing schedulers.
 NITO_ORCHARD_FFI_CARGO_ENV=env -u CARGO_MAKEFLAGS -u MAKEFLAGS -u MFLAGS
+if TARGET_DARWIN
+# cc-rs otherwise targets the SDK when assembling Zakura's ARM64 code.
+# Use the same minimum as the C++ linker, including in headless builds.
+NITO_ORCHARD_FFI_MACOS_MIN=$(patsubst -mmacosx-version-min=%,%,$(lastword $(filter -mmacosx-version-min=%,$(CFLAGS) $(CXXFLAGS))))
+NITO_ORCHARD_FFI_CARGO_ENV += $(if $(NITO_ORCHARD_FFI_MACOS_MIN),MACOSX_DEPLOYMENT_TARGET=$(NITO_ORCHARD_FFI_MACOS_MIN))
+endif
 NITO_ORCHARD_FFI_NATIVE_LIBS=
 if TARGET_LINUX
 NITO_ORCHARD_FFI_NATIVE_LIBS += -ldl -lm
@@ -106,7 +112,7 @@ noinst_LTLIBRARIES += $(LIBBITCOIN_CRYPTO)
 $(LIBSECP256K1): $(wildcard secp256k1/src/*.h) $(wildcard secp256k1/src/*.c) $(wildcard secp256k1/include/*)
 	$(AM_V_at)$(MAKE) $(AM_MAKEFLAGS) -C $(@D) $(@F)
 
-$(NITO_ORCHARD_FFI_LIB): $(wildcard $(NITO_ORCHARD_FFI_DIR)/src/*.rs) $(NITO_ORCHARD_FFI_DIR)/Cargo.toml $(NITO_ORCHARD_FFI_DIR)/Cargo.lock $(top_srcdir)/rust-toolchain.toml
+$(NITO_ORCHARD_FFI_LIB): $(srcdir)/Makefile.am $(wildcard $(NITO_ORCHARD_FFI_DIR)/src/*.rs) $(NITO_ORCHARD_FFI_DIR)/Cargo.toml $(NITO_ORCHARD_FFI_DIR)/Cargo.lock $(top_srcdir)/rust-toolchain.toml
 	+$(AM_V_at)cd "$(NITO_ORCHARD_FFI_DIR)" && $(NITO_ORCHARD_FFI_CARGO_ENV) cargo fetch --locked
 	+$(AM_V_at)cd "$(NITO_ORCHARD_FFI_DIR)" && $(NITO_ORCHARD_FFI_CARGO_ENV) cargo build --jobs 1 --release --locked --offline $(NITO_ORCHARD_FFI_CARGO_TARGET_ARG) --target-dir "$(abspath $(NITO_ORCHARD_FFI_TARGET_DIR))" $(NITO_ORCHARD_FFI_FEATURE_ARGS)
 
