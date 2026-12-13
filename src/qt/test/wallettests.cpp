@@ -1230,13 +1230,16 @@ void TestPrivateConsolidation(MiniGUI& gui, interfaces::Node& node, TestChain100
     QVERIFY(wallet::DecodeNitoPrivateAddress(own_address, Params(), raw, error));
     int change{-1};
     CAmount fee{0};
-    auto confirm = [&] {
+    const auto mine = [&] {
         const auto script = GetScriptForRawPubKey(test.coinbaseKey.GetPubKey());
         const auto block = node::BlockAssembler(test.m_node.chainman->ActiveChainstate(), test.m_node.mempool.get()).CreateNewBlock(script);
         std::vector<CMutableTransaction> transactions;
         for (size_t i = 1; i < block->block.vtx.size(); ++i) transactions.emplace_back(*block->block.vtx[i]);
-        QVERIFY(!transactions.empty());
-        test.CreateAndProcessBlock(transactions, script);
+        return test.CreateAndProcessBlock(transactions, script);
+    };
+    auto confirm = [&] {
+        const auto block = mine();
+        QVERIFY(block.vtx.size() > 1);
         SyncWithValidationInterfaceQueue();
         QTRY_VERIFY_WITH_TIMEOUT(GetOrchardIndex()->BlockUntilSyncedToCurrentChain(), 30000);
         QVERIFY(SetWalletLastProcessedToTip(wallet, node));
@@ -1472,6 +1475,25 @@ void TestPrivateConsolidation(MiniGUI& gui, interfaces::Node& node, TestChain100
     QVERIFY(!details->text().contains("→ 1"));
     QVERIFY(details->text().contains("Total consolidation fees: " + NitoUnits::formatWithUnit(unit, total_fee)));
     QVERIFY(prompt.isEmpty());
+
+    // The fixture detached this wallet from the loader. Restore live block
+    // notifications so a rescan cannot hide a missed confirmation. Mine the
+    // first transfer inside coinsSent, before Qt starts the second proof.
+    const auto notifications = wallet->chain().handleNotifications(wallet);
+    std::vector<uint256> confirmed;
+    const auto confirm_transfer = [&] {
+        const auto block = mine();
+        QCOMPARE(block.vtx.size(), size_t{2});
+        SyncWithValidationInterfaceQueue();
+        const auto txid = block.vtx.back()->GetHash();
+        QCOMPARE(WITH_LOCK(wallet->cs_wallet, return wallet->GetLastBlockHash()), block.GetHash());
+        QVERIFY(WITH_LOCK(wallet->cs_wallet, return wallet->mapWallet.at(txid).isConfirmed()));
+        confirmed.push_back(txid);
+    };
+    QObject confirmation_listener;
+    QObject::connect(&model, &WalletModel::coinsSent, &confirmation_listener, [&] {
+        if (confirmed.empty()) confirm_transfer();
+    });
     ConfirmConsolidation(approve, *wallet, true);
     if (QTest::currentTestFailed()) return;
     QTRY_VERIFY_WITH_TIMEOUT(!reports.isEmpty(), 180000);
@@ -1479,6 +1501,9 @@ void TestPrivateConsolidation(MiniGUI& gui, interfaces::Node& node, TestChain100
     QVERIFY2(report.contains("2 of 2") && !report.contains("next stage"), qPrintable(report));
     QCOMPARE(prompt.size(), 1);
     QCOMPARE(committed.size(), 2);
+    QCOMPARE(confirmed.size(), size_t{1});
+    const auto* history = model.getTransactionTableModel();
+    QTRY_VERIFY(FindTx(*history, confirmed.front()).data(TransactionTableModel::ConfirmedRole).toBool());
     for (int i = 0; i < committed.size(); ++i) {
         QCOMPARE(committed[i].address, QString::fromStdString(first.batches[i].address));
         QCOMPARE(committed[i].amount, first.batches[i].amount);
@@ -1489,14 +1514,40 @@ void TestPrivateConsolidation(MiniGUI& gui, interfaces::Node& node, TestChain100
     QVERIFY(!review());
     QCOMPARE(entry->getValue().address, recipient);
     QVERIFY(sent.isEmpty());
-    QVERIFY(wallet->Unlock(passphrase));
-    confirm();
+
+    // The signing lease has ended. Replay the last mempool notification
+    // after relock, even if the scheduler already delivered it while unlocked.
+    QVERIFY(WITH_LOCK(wallet->cs_wallet, return wallet->CanViewPrivateData()));
+    SyncWithValidationInterfaceQueue();
+    WITH_LOCK(wallet->cs_wallet, wallet->chain().requestMempoolTransactions(*wallet));
+    QVERIFY(wallet->IsLocked());
+    confirm_transfer();
     if (QTest::currentTestFailed()) return;
+    QVERIFY(wallet->IsLocked());
+    model.pollBalanceChanged();
+    QCOMPARE(confirmed.size(), size_t{2});
+    QTRY_VERIFY(FindTx(*history, confirmed.back()).data(TransactionTableModel::ConfirmedRole).toBool());
+    QTRY_COMPARE(model.getCachedBalance().private_balance, first.available - total_fee);
     const auto final_plan = model.planPrivateSpend({}, *dialog.getCoinControl());
     QCOMPARE(final_plan.note_count, first.remaining_notes);
     QCOMPARE(final_plan.available, first.available - total_fee);
     QVERIFY(!final_plan.fragmented);
     QTRY_VERIFY(summary->text().contains(QString("Private notes: %1").arg(first.remaining_notes)));
+
+    // Drop the viewing cache before unlocking. Recovery must reconstruct
+    // the same unspent notes even though the last block arrived while locked.
+    QVERIFY(WITH_LOCK(wallet->cs_wallet, return wallet->GetPrivateChain().private_locked_live_scan.HasExactTarget()));
+    QVERIFY(wallet->Lock());
+    QVERIFY(WITH_LOCK(wallet->cs_wallet, return wallet->mapPrivateNotes.empty()));
+    QVERIFY(wallet->Unlock(passphrase));
+    const auto catchup = wallet->CatchUpPrivateNotesAfterUnlock();
+    QVERIFY2(catchup, util::ErrorString(catchup).original.c_str());
+    QVERIFY(WITH_LOCK(wallet->cs_wallet, return !wallet->GetPrivateChain().private_locked_live_scan.IsPending()));
+    QVERIFY(wallet->LockForDisplay());
+    const auto recovered = model.planPrivateSpend({}, *dialog.getCoinControl());
+    QCOMPARE(recovered.note_count, final_plan.note_count);
+    QCOMPARE(recovered.available, final_plan.available);
+    QVERIFY(!recovered.pending_confirmation);
     QVERIFY(maintenance->isHidden());
     QVERIFY(!review());
     for (auto* confirmation : dialog.findChildren<SendConfirmationDialog*>()) QVERIFY(!confirmation->isVisible());

@@ -2578,7 +2578,10 @@ void CWallet::blockConnected(ChainstateRole role, const interfaces::BlockInfo& b
         [](const CTransactionRef& tx) { return tx && tx->HasPrivateBundle(); })};
     CPrivateWalletChain private_chain{m_orchard_keyman.GetChain()};
     const bool can_view_private_data{CanViewPrivateData()};
-    if (contains_private_bundle && !can_view_private_data && !private_chain.hd_seed_id.IsNull()) {
+    // Display-only wallets can scan into memory, but cannot encrypt new note
+    // records. Record the recovery range before advancing the wallet, so a
+    // full lock or shutdown cannot lose updates made without the master key.
+    if (contains_private_bundle && IsLocked() && !private_chain.hd_seed_id.IsNull()) {
         private_chain.private_locked_live_scan.Mark(block.height, block.hash, block.height, block.hash);
         private_chain.Normalize();
         WalletBatch batch(GetDatabase());
@@ -2586,7 +2589,7 @@ void CWallet::blockConnected(ChainstateRole role, const interfaces::BlockInfo& b
             throw std::runtime_error("DB error recording pending private wallet catch-up target");
         }
         LoadPrivateChain(private_chain);
-        WalletLogPrintf("Private wallet live catch-up deferred at height %d while encrypted keys are locked (generation %u; block identifier redacted)\n",
+        WalletLogPrintf("Private wallet live catch-up recorded at height %d while encrypted keys are locked (generation %u; block identifier redacted)\n",
                         block.height,
                         static_cast<unsigned>(private_chain.private_locked_live_scan.generation));
     }
@@ -3450,7 +3453,11 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_i
     if (!restore_obligation.IsPending() && !locked_live_obligation.IsPending()) {
         // Newly watched addresses can already have payments in the mempool.
         // Explicit unlocks also need to discover private notes received while locked.
-        WITH_LOCK(cs_wallet, ReplayMempoolTransactions(replay_mempool_if_idle));
+        LOCK(cs_wallet);
+        ReplayMempoolTransactions(replay_mempool_if_idle);
+        // An evicted spend is absent from the replay. Reconcile cached spent
+        // flags on explicit unlock, never on an idle maintenance tick.
+        if (replay_mempool_if_idle && IsCrypted() && !IsLocked()) RefreshPrivateSpentState();
         return {};
     }
 
@@ -3475,8 +3482,10 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_i
         if (!obligation.IsPending()) return {};
         const int start_height{std::max(obligation.start_height, private_activation_height)};
         if (start_height > stop_height) return util::Error{_("The private wallet recovery range is invalid.")};
-        const uint256 start_block{chain().getBlockHash(start_height)};
-        if (start_block.IsNull()) return util::Error{_("The private wallet recovery start block is unavailable.")};
+        uint256 start_block;
+        if (!chain().findAncestorByHeight(stop_block, start_height, FoundBlock().hash(start_block)) || start_block.IsNull()) {
+            return util::Error{_("The private wallet recovery start block is unavailable.")};
+        }
 
         LOCK(cs_wallet);
         CPrivateWalletChain private_chain{m_orchard_keyman.GetChain()};
@@ -3528,6 +3537,7 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_i
     auto commit_completion = [&](bool locked_live, const CPrivateScanObligation& completed) -> util::Result<void> {
         if (!completed.IsPending()) return {};
         LOCK(cs_wallet);
+        if (IsLocked()) return util::Error{_("Wallet is locked.")};
         CPrivateWalletChain private_chain{m_orchard_keyman.GetChain()};
         CPrivateScanObligation& current{locked_live ? private_chain.private_locked_live_scan : private_chain.private_restore_scan};
         if (!current.IsPending() || current.generation != completed.generation ||
@@ -3567,7 +3577,11 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_i
     if (auto scanned = scan_obligation(locked_live_obligation, /*hydrate_wallet_history=*/true); !scanned) return scanned;
     if (auto committed = commit_completion(/*locked_live=*/true, locked_live_obligation); !committed) return committed;
 
-    WITH_LOCK(cs_wallet, ReplayMempoolTransactions());
+    {
+        LOCK(cs_wallet);
+        ReplayMempoolTransactions();
+        if (IsCrypted() && !IsLocked()) RefreshPrivateSpentState();
+    }
     WalletLogPrintf("Private wallet obligations completed on exact target %d after unlock (block identifier redacted)\n", stop_height);
     return {};
 }
@@ -5313,7 +5327,10 @@ bool CWallet::WritePrivateNoteRecord(WalletBatch& batch, const CPrivateWalletNot
 {
     AssertLockHeld(cs_wallet);
     if (!IsCrypted()) return batch.WritePrivateNote(note);
-    if (vMasterKey.empty()) return false;
+    // A display-only session updates the in-memory view without retaining a
+    // spending key. On unlock, encrypt the cache or recover discarded changes
+    // from the recorded block range and the current mempool.
+    if (vMasterKey.empty()) return m_private_viewing_only;
 
     std::vector<unsigned char> ciphertext;
     if (!EncryptPrivateNotePayload(vMasterKey, note, ciphertext) ||
