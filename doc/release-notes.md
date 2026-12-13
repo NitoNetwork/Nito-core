@@ -1,35 +1,59 @@
-# Nito Core 4.1.2
+# Nito Core 4.2.0
 
-Nito Core 4.1.2 is a maintenance release for wallets with long transaction
-histories. It reduces delays when using the desktop wallet. The upgrade from
-4.1.1 is optional.
+Nito Core 4.2.0 helps desktop and command-line wallet users spend a
+private balance spread across many notes. Upgrading from 4.1.2 is
+optional. The consensus rules, activation height and limit of 50 Orchard
+actions per transaction are unchanged.
 
-## Changes since 4.1.1
+## Changes since 4.1.2
 
-- **Desktop wallet.** The overview displays the five most recent transactions
-  without walking through the entire history to hide older entries. An update
-  further down the list preserves a click in progress on a recent transaction.
-  When a transaction still has the same rows, the wallet updates them in place.
-- **Pending payments.** An idle wallet skips repeated checks of the same
-  mempool transactions. When it starts watching additional addresses, it picks
-  up payments to them that are already waiting for confirmation. Unlocking an
-  encrypted wallet also checks for pending Orchard payments.
-- **Initial sync.** The README now links to the optional mainnet bootstrap
-  archive. A new node can import the archive and validate the blocks locally.
-  [Bootstrap and verification instructions](https://github.com/NitoNetwork/nito-bootstrap/blob/main/README.md).
+- **Private payments.** Qt shows your private balance, note count and the
+  maximum you can send in one transaction after fees. If the amount needs
+  more than 50 notes, **Send** stays disabled. Reduce the amount or open
+  **Consolidate notes** to review your options.
+- **Note consolidation.** Enable **Use private balance** to see
+  **Consolidate notes** when you have at least 11 eligible confirmed notes.
+  Each transfer combines up to 50 notes. For example, 412 notes become 9
+  after confirmation.
+  Review the total fees, select **Continue** and wait three seconds before
+  choosing **Sign and send**. No further transfers start automatically.
+- **Private transaction performance.** Zakura builds, encrypts, proves and
+  signs Orchard V2 bundles locally. Orchard continues to verify the proofs
+  and signatures independently. The consensus rules are unchanged.
+- **Proof threads.** Choose Automatic or a limit from 1 to 16 in Qt wallet
+  options or with `-orchardthreads`. Check the active limit with
+  `getorchardproverinfo` and change it for this session with `setorchardthreads`.
+- **Command-line consolidation.** `planprivateconsolidation [fee_rate]`
+  shows the private total, the maximum after fees and the proposed transfers.
+  `consolidateprivatenotes plan_id [fee_rate]` approves all listed transfers.
+  RPC users can request a plan with as few as two eligible confirmed notes.
+  [See the CLI example](nito/bech32x-private-wallet.md#consolidation-with-nito-cli).
+- **Translations.** The desktop wallet now displays more private payment
+  errors and controls in your selected language, including French.
 
-Thanks to Presage0007 for tracking down the desktop freezes, adding regression
-tests and checking the improvement with the wallet owner.
-[Pull request #17](https://github.com/NitoNetwork/Nito-core/pull/17).
+**Consolidation does not pay the recipient.** Wait for the transfers to
+confirm, then review and confirm the payment separately. Cancelling stops
+the remaining work. Transfers already submitted still incur fees if they
+confirm. See the [private wallet guide](nito/bech32x-private-wallet.md#when-a-payment-needs-more-than-50-notes)
+for requirements and examples.
+
+## Initial sync
+
+New nodes can use the optional [mainnet bootstrap archive](https://github.com/NitoNetwork/nito-bootstrap/blob/main/README.md)
+to speed up the initial block download. Follow the archive's verification
+instructions before importing it. Your node still validates blocks locally.
 
 ## Downloads and verification
 
-Packages are available for Linux x86_64, Linux ARM64, Windows x64 and macOS
-ARM64. Download the package for your platform, `SHA256SUMS` and
-`SHA256SUMS.minisig`. Verify the index signature with the official public key,
-then compare the SHA-256 hash of your download with its entry in the index.
-The expected Minisign trusted comment is `Nito Core v4.1.2 SHA256SUMS`.
-[Public key](https://nito.network/security/nito-core-release.pub) /
-[Verification instructions](https://github.com/NitoNetwork/Nito-core/blob/v4.1.2/README.md#download-and-verify).
+For the official release, download the package for your platform,
+`SHA256SUMS` and `SHA256SUMS.minisig` from
+[Nito Core v4.2.0](https://github.com/NitoNetwork/Nito-core/releases/tag/v4.2.0).
+Packages target Linux x86_64, Linux ARM64, Windows x64 and macOS ARM64.
 
-[Full change list from v4.1.1](https://github.com/NitoNetwork/Nito-core/compare/v4.1.1...v4.1.2)
+Verify the checksum signature with the
+[official public key](https://nito.network/security/nito-core-release.pub).
+Check that the Minisign trusted comment reads `Nito Core v4.2.0 SHA256SUMS`,
+then compare the SHA-256 hash of your download with its entry in the signed
+index. See the [verification instructions](https://github.com/NitoNetwork/Nito-core/blob/v4.2.0/README.md#download-and-verify).
+
+[Full change list from v4.1.2](https://github.com/NitoNetwork/Nito-core/compare/v4.1.2...v4.2.0)
