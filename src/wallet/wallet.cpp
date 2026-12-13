@@ -3582,8 +3582,9 @@ util::Result<void> CWallet::CatchUpPrivateNotesAfterUnlock(bool replay_mempool_i
     return {};
 }
 
-util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_progress, ScanProgressFn progress_fn)
+util::Result<void> CWallet::RestoreSeedHistory(const WalletRescanReserver& reserver, bool wait_for_indexes, bool show_progress, ScanProgressFn progress_fn)
 {
+    assert(reserver.isReserved());
     if (!HaveChain()) return util::Error{_("Cannot restore wallet history without chain access.")};
 
     {
@@ -3592,12 +3593,7 @@ util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_
         if (m_seed_history_state.m_mode != SeedHistoryMode::AVAILABLE_BALANCE) return {};
     }
 
-    BlockUntilSyncedToCurrentChain();
-
-    WalletRescanReserver reserver(*this);
-    if (!reserver.reserve(/*with_passphrase=*/true)) {
-        return util::Error{_("Wallet is currently rescanning; automatic history recovery remains pending.")};
-    }
+    if (IsAbortingRescan()) return util::Error{_("Automatic wallet history recovery was aborted.")};
     if (!TopUpSeedRestoreKeyPool()) {
         return util::Error{_("Could not prepare wallet address discovery for automatic history recovery.")};
     }
@@ -3678,6 +3674,8 @@ util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_
 
         if (stop_height == 0) {
             LOCK(cs_wallet);
+            if (IsLocked()) return util::Error{_("Wallet is locked.")};
+            if (IsAbortingRescan()) return util::Error{_("Automatic wallet history recovery was aborted.")};
             if (m_last_block_processed_height == stop_height && m_last_block_processed == stop_block) {
                 if (!SetSeedHistoryState(SeedHistoryState::FullHistory(stop_height, stop_block, has_private_seed))) {
                     return util::Error{_("Wallet history was restored, but its completion state could not be saved.")};
@@ -3726,6 +3724,8 @@ util::Result<void> CWallet::RestoreSeedHistory(bool wait_for_indexes, bool show_
 
         {
             LOCK(cs_wallet);
+            if (IsLocked()) return util::Error{_("Wallet is locked.")};
+            if (IsAbortingRescan()) return util::Error{_("Automatic wallet history recovery was aborted.")};
             if (m_last_block_processed_height == stop_height && m_last_block_processed == stop_block) {
                 if (!SetSeedHistoryState(SeedHistoryState::FullHistory(stop_height, stop_block, has_private_seed))) {
                     return util::Error{_("Wallet history was restored, but its completion state could not be saved.")};
@@ -3752,7 +3752,22 @@ util::Result<void> CWallet::CatchUpWalletAfterUnlock(bool replay_mempool_if_idle
     if (auto private_catchup = CatchUpPrivateNotesAfterUnlock(replay_mempool_if_idle); !private_catchup) {
         return private_catchup;
     }
-    return RestoreSeedHistory(/*wait_for_indexes=*/false, /*show_progress=*/false);
+    WalletRescanReserver reserver{*this};
+    {
+        LOCK(cs_wallet);
+        if (m_seed_history_state.m_mode != SeedHistoryMode::AVAILABLE_BALANCE) return {};
+        if (!reserver.reserve(/*with_passphrase=*/true)) {
+            return util::Error{_("Wallet is currently rescanning; automatic history recovery remains pending.")};
+        }
+    }
+    // Periodic recovery shares the scheduler with validation callbacks. It
+    // must yield to queued blocks instead of waiting for its own queue.
+    if (!HaveChain()) return util::Error{_("Cannot restore wallet history without chain access.")};
+    const auto tip = chain().getTipLocator();
+    if (tip.vHave.empty() || tip.vHave.front() != WITH_LOCK(cs_wallet, return m_last_block_processed)) {
+        return util::Error{_("The active chain target is unavailable; automatic wallet history recovery remains pending.")};
+    }
+    return RestoreSeedHistory(reserver, /*wait_for_indexes=*/false, /*show_progress=*/false);
 }
 
 bool CWallet::MarkPrivateScanPending(int start_height, int target_height, const uint256& target_block)
@@ -4666,7 +4681,7 @@ void MaybeResendWalletTxs(WalletContext& context)
 void MaybeCatchUpPrivateWallets(WalletContext& context)
 {
     for (const std::shared_ptr<CWallet>& wallet : GetWallets(context)) {
-        if (wallet->IsLocked()) continue;
+        if (wallet->IsScanning() || wallet->IsLocked()) continue;
         if (auto catchup = wallet->CatchUpWalletAfterUnlock(/*replay_mempool_if_idle=*/false); !catchup) {
             wallet->WalletLogPrintf("Periodic wallet recovery remains pending: %s\n", util::ErrorString(catchup).original);
         }

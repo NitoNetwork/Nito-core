@@ -1040,6 +1040,12 @@ public:
             };
         }
 
+        // CreateWallet has already registered the wallet with maintenance.
+        // Reserve before unlocking and keep ownership through the final scan.
+        WalletRescanReserver reserver{*wallet};
+        if (!reserver.reserve(/*with_passphrase=*/true)) {
+            return util::Error{_("Failed to rescan the wallet during initialization")};
+        }
         const bool relock = wallet->IsCrypted();
         if (relock && !wallet->Unlock(wallet_passphrase)) {
             RemoveWallet(m_context, wallet, /*load_on_start=*/false);
@@ -1050,6 +1056,7 @@ public:
 
         try {
             LOCK(wallet->cs_wallet);
+            if (wallet->IsLocked()) return util::Error{_("Wallet is locked.")};
             wallet->SetupDescriptorScriptPubKeyMans(*seed_key, bip39_passphrase, restore_birth_time);
         } catch (const std::exception& e) {
             ClearSecureString(bip39_passphrase);
@@ -1096,6 +1103,7 @@ public:
 
         report_progress(_("Restoring complete wallet history..."), 5);
         if (auto restored = wallet->RestoreSeedHistory(
+                reserver,
                 /*wait_for_indexes=*/true,
                 /*show_progress=*/false,
                 history_restore_progress);

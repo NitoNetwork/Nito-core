@@ -762,8 +762,15 @@ static RPCHelpMan sethdseed()
                 }
             }
         }
+        // Reserve before mutating a blank wallet. Maintenance must not own
+        // the recovery work published by this call, even during key discovery.
+        WalletRescanReserver reserver{*pwallet};
+        if (!reserver.reserve(/*with_passphrase=*/true)) {
+            throw JSONRPCError(RPC_WALLET_ERROR, "Wallet is currently rescanning. Abort existing rescan or wait.");
+        }
         {
             LOCK(pwallet->cs_wallet);
+            EnsureWalletIsUnlocked(*pwallet);
             if (!pwallet->IsWalletFlagSet(WALLET_FLAG_BLANK_WALLET) || !pwallet->GetActiveScriptPubKeyMans().empty()) {
                 throw JSONRPCError(RPC_WALLET_ERROR, "Descriptor wallet HD seed can only be set on a blank descriptor wallet");
             }
@@ -804,6 +811,7 @@ static RPCHelpMan sethdseed()
             throw JSONRPCError(RPC_WALLET_ERROR, "Could not prepare wallet address discovery after setting HD seed");
         }
         if (auto restored = pwallet->RestoreSeedHistory(
+                reserver,
                 /*wait_for_indexes=*/true,
                 /*show_progress=*/true);
             !restored) {

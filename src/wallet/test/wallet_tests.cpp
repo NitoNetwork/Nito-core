@@ -20,6 +20,7 @@
 #include <kernel/chain.h>
 #include <node/blockstorage.h>
 #include <policy/policy.h>
+#include <rpc/protocol.h>
 #include <rpc/server.h>
 #include <script/solver.h>
 #include <test/util/logging.h>
@@ -35,6 +36,7 @@
 #include <wallet/context.h>
 #include <wallet/feebumper.h>
 #include <wallet/receive.h>
+#include <wallet/rpc/wallet.h>
 #include <wallet/spend.h>
 #include <wallet/test/util.h>
 #include <wallet/test/wallet_test_fixture.h>
@@ -262,6 +264,108 @@ BOOST_AUTO_TEST_CASE(bip39_descriptor_setup_failure_is_restart_safe)
             }
         }
     }
+}
+
+BOOST_FIXTURE_TEST_CASE(sethdseed_rejects_busy_rescan_before_initializing_descriptors, RegTestingSetup)
+{
+    WalletContext context;
+    context.chain = m_node.chain.get();
+    context.args = &m_args;
+    auto wallet = std::make_shared<CWallet>(context.chain, "busy-rescan", CreateMockableWalletDatabase());
+    wallet->SetWalletFlag(WALLET_FLAG_DESCRIPTORS);
+    wallet->SetWalletFlag(WALLET_FLAG_BLANK_WALLET);
+    WITH_LOCK(wallet->cs_wallet, wallet->SetLastBlockProcessed(0, context.chain->getBlockHash(0)));
+    BOOST_REQUIRE(AddWallet(context, wallet));
+    const MockableData baseline{GetMockableDatabase(*wallet).m_records};
+
+    JSONRPCRequest request;
+    request.context = &context;
+    request.strMethod = "sethdseed";
+    request.params.setArray();
+    request.params.push_back(true);
+    request.params.push_back("abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about");
+    const auto commands = GetWalletRPCCommands();
+    const auto command = std::find_if(commands.begin(), commands.end(), [&](const CRPCCommand& cmd) {
+        return cmd.name == request.strMethod;
+    });
+    BOOST_REQUIRE(command != commands.end());
+    UniValue result;
+    {
+        // Hold the same reservation a concurrent rescan would own, without a timing race.
+        WalletRescanReserver scan{*wallet};
+        BOOST_REQUIRE(scan.reserve());
+        BOOST_CHECK_EXCEPTION(command->actor(request, result, /*last_handler=*/true), UniValue, [](const UniValue& error) {
+            return error["code"].getInt<int>() == RPC_WALLET_ERROR &&
+                   error["message"].get_str() == "Wallet is currently rescanning. Abort existing rescan or wait.";
+        });
+        BOOST_CHECK(scan.isReserved());
+        LOCK(wallet->cs_wallet);
+        BOOST_CHECK(wallet->IsWalletFlagSet(WALLET_FLAG_BLANK_WALLET));
+        BOOST_CHECK(wallet->GetAllScriptPubKeyMans().empty());
+        BOOST_CHECK(!wallet->HasCanonicalPrivateHDSeed());
+        BOOST_CHECK(wallet->GetSeedHistoryState().m_mode == SeedHistoryMode::UNKNOWN);
+        BOOST_REQUIRE(GetMockableDatabase(*wallet).m_records == baseline);
+    }
+
+    BOOST_REQUIRE(command->actor(request, result, /*last_handler=*/true));
+    BOOST_CHECK(result.isNull());
+    BOOST_CHECK(!wallet->IsScanning());
+    {
+        LOCK(wallet->cs_wallet);
+        BOOST_CHECK(!wallet->IsWalletFlagSet(WALLET_FLAG_BLANK_WALLET));
+        BOOST_CHECK(!wallet->GetActiveScriptPubKeyMans().empty());
+        BOOST_CHECK(wallet->HasCanonicalPrivateHDSeed());
+        BOOST_CHECK(wallet->GetSeedHistoryState().m_mode == SeedHistoryMode::FULL_HISTORY);
+    }
+    RemoveWallet(context, wallet, /*load_on_start=*/std::nullopt);
+}
+
+BOOST_FIXTURE_TEST_CASE(seed_recovery_yields_to_queued_blocks_and_preserves_cancellation, RegTestingSetup)
+{
+    CWallet wallet{m_node.chain.get(), "pending-history", CreateMockableWalletDatabase()};
+    const uint256 genesis = m_node.chain->getBlockHash(0);
+    BOOST_REQUIRE(wallet.SetSeedHistoryState(SeedHistoryState::AvailableBalance(0, genesis, /*orchard_applicable=*/false)));
+    const auto pending = [&] {
+        return WITH_LOCK(wallet.cs_wallet, return wallet.GetSeedHistoryState().m_mode == SeedHistoryMode::AVAILABLE_BALANCE);
+    };
+
+    // The scheduler has not delivered the wallet tip yet. A maintenance
+    // callback must not wait for the queue on which it is running.
+    std::promise<void> release;
+    CallFunctionInValidationInterfaceQueue([gate = release.get_future().share()] {
+        (void)gate.wait_for(std::chrono::seconds{30});
+    });
+    auto recovery = std::async(std::launch::async, [&] {
+        return wallet.CatchUpWalletAfterUnlock(/*replay_mempool_if_idle=*/false);
+    });
+    const auto status = recovery.wait_for(std::chrono::seconds{5});
+    release.set_value();
+    BOOST_CHECK(status == std::future_status::ready);
+    BOOST_CHECK(!recovery.get());
+    SyncWithValidationInterfaceQueue();
+    BOOST_REQUIRE(pending());
+    BOOST_CHECK(!wallet.IsScanning());
+
+    WITH_LOCK(wallet.cs_wallet, wallet.SetLastBlockProcessed(0, genesis));
+    BOOST_CHECK(!wallet.AbortRescan());
+    {
+        WalletRescanReserver owner{wallet};
+        BOOST_REQUIRE(owner.reserve(/*with_passphrase=*/true));
+        BOOST_REQUIRE(wallet.AbortRescan());
+        BOOST_CHECK(!wallet.AbortRescan());
+        BOOST_CHECK(!wallet.RestoreSeedHistory(owner, /*wait_for_indexes=*/true, /*show_progress=*/false));
+        const auto scan = wallet.ScanForWalletTransactions(genesis, 0, 0, owner, /*fUpdate=*/true, /*save_progress=*/false);
+        BOOST_CHECK(scan.status == CWallet::ScanResult::USER_ABORT);
+        BOOST_CHECK(!scan.last_scanned_height);
+        BOOST_CHECK(wallet.IsScanningWithPassphrase());
+        BOOST_CHECK(wallet.IsAbortingRescan());
+        BOOST_CHECK(pending());
+    }
+    BOOST_CHECK(!wallet.IsAbortingRescan());
+    BOOST_CHECK(!wallet.IsScanningWithPassphrase());
+    BOOST_REQUIRE(wallet.CatchUpWalletAfterUnlock(/*replay_mempool_if_idle=*/false));
+    BOOST_CHECK(!wallet.IsScanning());
+    BOOST_CHECK(WITH_LOCK(wallet.cs_wallet, return wallet.GetSeedHistoryState().m_mode == SeedHistoryMode::FULL_HISTORY));
 }
 
 BOOST_AUTO_TEST_CASE(bip39_encrypt_wallet_failure_is_restart_safe)

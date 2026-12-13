@@ -1907,11 +1907,65 @@ void TestCreateWalletDialogRecoveryEncryption()
     QVERIFY(recovery_phrase->toPlainText().isEmpty());
 }
 
+#ifdef USE_SQLITE
+void TestExclusiveMnemonicRecovery()
+{
+    TestingSetup test{ChainType::REGTEST};
+    auto loader = interfaces::MakeWalletLoader(*test.m_node.chain, *Assert(test.m_node.args));
+    WalletContext& context = *loader->context();
+    const std::string name{"qt-explicit-recovery"};
+    CKey entropy;
+    entropy.MakeNewKey(true);
+    auto mnemonic = wallet::EncodeBIP39Mnemonic(entropy);
+    QVERIFY(mnemonic);
+    SecureString phrase{mnemonic->begin(), mnemonic->end()};
+    memory_cleanse(mnemonic->data(), mnemonic->size());
+
+    // Run maintenance synchronously at the first history progress notification.
+    // At genesis it could otherwise complete the pending scan before Qt starts it.
+    bool maintenance_ran{false};
+    const auto progress = [&](const std::string&, int value) {
+        if (value != 5 || maintenance_ran) return;
+        maintenance_ran = true;
+        const auto restoring = wallet::GetWallet(context, name);
+        QVERIFY(restoring);
+        QVERIFY(!restoring->IsLocked());
+        const auto pending = WITH_LOCK(restoring->cs_wallet, return restoring->GetSeedHistoryState());
+        QVERIFY(pending.m_mode == wallet::SeedHistoryMode::AVAILABLE_BALANCE);
+        QVERIFY(pending.m_orchard.m_explicit_history.m_status == wallet::SeedRecoveryStatus::PENDING);
+        wallet::MaybeCatchUpPrivateWallets(context);
+        const auto after = WITH_LOCK(restoring->cs_wallet, return restoring->GetSeedHistoryState());
+        QVERIFY(after.m_mode == wallet::SeedHistoryMode::AVAILABLE_BALANCE);
+        QVERIFY(after.m_orchard.m_explicit_history.m_status == wallet::SeedRecoveryStatus::PENDING);
+        QVERIFY(restoring->IsScanningWithPassphrase());
+    };
+    std::vector<bilingual_str> warnings;
+    const auto restored = loader->createWalletFromMnemonic(
+        name, SecureString{"qt-recovery-test"}, std::move(phrase), /*bip39_passphrase=*/{},
+        WALLET_FLAG_DESCRIPTORS, warnings, progress);
+    QVERIFY2(restored, util::ErrorString(restored).original.c_str());
+    QVERIFY(maintenance_ran);
+    const auto recovered = wallet::GetWallet(context, name);
+    QVERIFY(recovered);
+    QVERIFY(recovered->IsLocked());
+    QVERIFY(!recovered->IsScanning());
+    QVERIFY(!recovered->IsScanningWithPassphrase());
+    const auto state = WITH_LOCK(recovered->cs_wallet, return recovered->GetSeedHistoryState());
+    QVERIFY(state.m_mode == wallet::SeedHistoryMode::FULL_HISTORY);
+    QCOMPARE(state.m_full_history_height, 0);
+    QCOMPARE(state.m_full_history_block, Params().GenesisBlock().GetHash());
+}
+#endif
+
 } // namespace
 
 void WalletTests::createWalletDialogTests()
 {
     TestCreateWalletDialogRecoveryEncryption();
+#ifdef USE_SQLITE
+    if (QTest::currentTestFailed()) return;
+    TestExclusiveMnemonicRecovery();
+#endif
 }
 
 void WalletTests::transactionSourceAddresses()
