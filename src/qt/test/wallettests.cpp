@@ -73,6 +73,7 @@
 #include <QComboBox>
 #include <QObject>
 #include <QPushButton>
+#include <QProgressDialog>
 #include <QPointer>
 #include <QPersistentModelIndex>
 #include <QSignalSpy>
@@ -780,6 +781,21 @@ void TestGUI(interfaces::Node& node, const std::shared_ptr<CWallet>& wallet)
     QCOMPARE(walletModel.prepareTransaction(overflow_transaction, CCoinControl{}).status, WalletModel::InvalidAmount);
     WalletModelTransaction zero_transaction({TestRecipient(0)});
     QCOMPARE(walletModel.prepareTransaction(zero_transaction, CCoinControl{}).status, WalletModel::InvalidAmount);
+
+    // Cancelling in the same event-loop turn must skip proof work entirely.
+    std::atomic<bool> started{false};
+    walletModel.setPrepareTransactionTestHook([&started] { started.store(true); });
+    WalletModelTransaction early_transaction({TestRecipient(COIN)});
+    const auto early = StartAsyncPreparation(walletModel, early_transaction);
+    QVERIFY(early.task);
+    walletModel.cancelPrepareTransaction(early.task);
+    QTRY_VERIFY_WITH_TIMEOUT(walletModel.isPrepareTransactionFinished(early.task), 5000);
+    const auto early_status = walletModel.finishPrepareTransaction(early.task, early_transaction);
+    QVERIFY(early_status);
+    QCOMPARE(early_status->status, WalletModel::TransactionCreationFailed);
+    QVERIFY(!started.load());
+    QVERIFY(!early_transaction.getWtx());
+
     // The worker hook blocks only C++ code. A GUI timer must still advance
     // while transaction preparation is pending, and cancellation must discard
     // the late result without making it available for commit.
@@ -839,6 +855,26 @@ void TestGUI(interfaces::Node& node, const std::shared_ptr<CWallet>& wallet)
         QVERIFY(original.isValid());
         QCOMPARE(original.data(TransactionTableModel::TxHashRole).toString(), existing_hash);
         QCOMPARE(transactionTableModel->rowCount({}), rows_before_send);
+    }
+    // A wallet refresh can populate a transaction before its queued CT_NEW
+    // arrives. Refresh the existing row without inserting it a second time.
+    {
+        QVERIFY(QMetaObject::invokeMethod(transactionTableModel, "updateTransaction", Qt::QueuedConnection,
+            Q_ARG(QString, existing_hash), Q_ARG(int, CT_NEW), Q_ARG(bool, true)));
+        transactionTableModel->refreshWallet();
+        const QPersistentModelIndex original{transactionTableModel->index(0, 0)};
+        QSignalSpy inserted{transactionTableModel, &QAbstractItemModel::rowsInserted};
+        QSignalSpy removed{transactionTableModel, &QAbstractItemModel::rowsRemoved};
+        QSignalSpy changed{transactionTableModel, &QAbstractItemModel::dataChanged};
+        QSignalSpy notified{transactionTableModel, &TransactionTableModel::transactionInserted};
+        QCoreApplication::sendPostedEvents(transactionTableModel, QEvent::MetaCall);
+        QCOMPARE(changed.count(), 1);
+        QCOMPARE(inserted.count(), 0);
+        QCOMPARE(removed.count(), 0);
+        QCOMPARE(notified.count(), 0);
+        QCOMPARE(transactionTableModel->rowCount({}), rows_before_send);
+        QVERIFY(original.isValid());
+        QCOMPARE(original.data(TransactionTableModel::TxHashRole).toString(), existing_hash);
     }
     QCOMPARE(incoming_transaction_spy.count(), 0);
     uint256 txid1 = SendCoins(*wallet.get(), sendCoinsDialog, PKHash(), 5 * COIN, /*rbf=*/false);
@@ -1136,6 +1172,340 @@ void TestGUIWatchOnly(interfaces::Node& node, TestChain100Setup& test)
     QVERIFY(amount_description->toPlainText().isEmpty());
 }
 
+// Drive the real confirmation buttons and countdown without sleeping or
+// force-enabling the signing button. Never leave a failed check in a modal loop.
+void ConfirmConsolidation(QPushButton* proceed, const CWallet& wallet, bool accept)
+{
+    QVERIFY(proceed && proceed->isEnabled());
+    QCOMPARE(proceed->text(), QString{"Continue"});
+    bool answered{false};
+    bool locked{false};
+    bool cancel_default{false};
+    bool countdown{false};
+    QTimer timer;
+    QObject::connect(&timer, &QTimer::timeout, [&] {
+        for (auto* widget : QApplication::topLevelWidgets()) {
+            auto* dialog = qobject_cast<SendConfirmationDialog*>(widget);
+            if (!dialog || !dialog->isVisible()) continue;
+            timer.stop();
+            locked = wallet.IsLocked();
+            auto* yes = dialog->button(QMessageBox::Yes);
+            auto* cancel = dialog->button(QMessageBox::Cancel);
+            cancel_default = cancel && cancel->isEnabled() && dialog->defaultButton() == cancel;
+            countdown = dialog->objectName() == "confirmConsolidation" && yes && !yes->isEnabled();
+            if (accept) {
+                for (int tick = 1; countdown && tick <= 3; ++tick) {
+                    countdown = QMetaObject::invokeMethod(dialog, "countDown") && yes->isEnabled() == (tick == 3);
+                }
+                countdown = countdown && yes->text().contains("Sign and send");
+            }
+            if (locked && cancel_default && countdown) {
+                (accept ? yes : cancel)->click();
+            } else {
+                dialog->reject();
+            }
+            answered = true;
+            return;
+        }
+    });
+    timer.start(10);
+    proceed->click();
+    QTRY_VERIFY_WITH_TIMEOUT(answered, 5000);
+    QVERIFY(locked);
+    QVERIFY(cancel_default);
+    QVERIFY(countdown);
+}
+
+// Exercise the actual Qt send path with an encrypted wallet and confirmed
+// Orchard notes. The preceding replacement test left one private change note.
+void TestPrivateConsolidation(MiniGUI& gui, interfaces::Node& node, TestChain100Setup& test,
+                              const std::shared_ptr<CWallet>& wallet, const SecureString& passphrase,
+                              const std::string& own_address)
+{
+    auto& model = *gui.walletModel;
+    auto& dialog = gui.sendCoinsDialog;
+    gui.optionsModel.setData(gui.optionsModel.index(OptionsModel::EnablePSBTControls), false);
+    std::array<unsigned char, NITO_ORCHARD_RAW_ADDRESS_SIZE> raw{};
+    std::string error;
+    QVERIFY(wallet::DecodeNitoPrivateAddress(own_address, Params(), raw, error));
+    int change{-1};
+    CAmount fee{0};
+    auto confirm = [&] {
+        const auto script = GetScriptForRawPubKey(test.coinbaseKey.GetPubKey());
+        const auto block = node::BlockAssembler(test.m_node.chainman->ActiveChainstate(), test.m_node.mempool.get()).CreateNewBlock(script);
+        std::vector<CMutableTransaction> transactions;
+        for (size_t i = 1; i < block->block.vtx.size(); ++i) transactions.emplace_back(*block->block.vtx[i]);
+        QVERIFY(!transactions.empty());
+        test.CreateAndProcessBlock(transactions, script);
+        SyncWithValidationInterfaceQueue();
+        QTRY_VERIFY_WITH_TIMEOUT(GetOrchardIndex()->BlockUntilSyncedToCurrentChain(), 30000);
+        QVERIFY(SetWalletLastProcessedToTip(wallet, node));
+        SyncUpWallet(wallet, node);
+        QVERIFY(wallet->LockForDisplay());
+        model.pollBalanceChanged();
+    };
+    const auto addNotes = [&](size_t count) {
+        QVERIFY(wallet->Unlock(passphrase));
+        const std::vector<wallet::CRecipient> outputs(count, wallet::CRecipient{CNoDestination{}, COIN / 100, false, raw});
+        const auto funding = model.wallet().createTransaction(outputs, CCoinControl{}, true, change, fee);
+        QVERIFY2(funding, util::ErrorString(funding).original.c_str());
+        QVERIFY(model.wallet().commitTransaction(*funding, {}, {}, &outputs));
+        confirm();
+    };
+
+    dialog.clear();
+    auto* source = dialog.findChild<QCheckBox*>("checkBoxUsePrivateBalance");
+    auto* maintenance = dialog.findChild<QPushButton*>("reviewConsolidation");
+    auto* summary = dialog.findChild<QLabel*>("privateSpendSummary");
+    QVERIFY(source && maintenance && summary);
+    QVERIFY(!source->isChecked() && maintenance->isHidden());
+    source->setChecked(true);
+    QTRY_VERIFY(!summary->isHidden() && summary->text().contains("Private notes: 1"));
+    QVERIFY(maintenance->isHidden());
+
+    // Cross the visibility threshold with confirmed notes while the form is open.
+    addNotes(9);
+    if (QTest::currentTestFailed()) return;
+    QTRY_VERIFY(summary->text().contains("Private notes: 10"));
+    QVERIFY(maintenance->isHidden());
+    addNotes(1);
+    if (QTest::currentTestFailed()) return;
+    QTRY_VERIFY(summary->text().contains("Private notes: 11"));
+    QTRY_VERIFY(!maintenance->isHidden() && maintenance->isEnabled());
+    source->setChecked(false);
+    QTRY_VERIFY(maintenance->isHidden() && summary->isHidden());
+    addNotes(40);
+    if (QTest::currentTestFailed()) return;
+    QVERIFY(maintenance->isHidden());
+    source->setChecked(true);
+    auto* entry = qobject_cast<SendCoinsEntry*>(dialog.findChild<QVBoxLayout*>("entries")->itemAt(0)->widget());
+    const auto recipient = QString::fromStdString(EncodeDestination(PKHash()));
+    entry->findChild<QValidatedLineEdit*>("payTo")->setText(recipient);
+    const auto plan = model.planPrivateSpend({}, *dialog.getCoinControl());
+    QCOMPARE(plan.note_count, size_t{51});
+    QVERIFY(plan.fragmented);
+    const CAmount before = model.wallet().getBalances().private_balance;
+    const auto tx_count = WITH_LOCK(wallet->cs_wallet, return wallet->mapWallet.size());
+    QSignalSpy prompt(&model, &WalletModel::requireUnlock);
+    auto* send_button = dialog.findChild<QPushButton*>("sendButton");
+    auto* warning = dialog.findChild<QLabel*>("privateSpendWarning");
+    auto* available = entry->findChild<QPushButton*>("useAvailableBalanceButton");
+    QVERIFY(send_button && warning && available);
+    const auto unit = gui.optionsModel.getDisplayUnit();
+    QTRY_VERIFY(!summary->isHidden() && summary->text().contains("Private notes: 51"));
+    QVERIFY(summary->text().contains(NitoUnits::formatWithUnit(unit, before)));
+    auto review = [&]() -> QDialog* {
+        for (auto* box : dialog.findChildren<QDialog*>("privateSpendReview")) {
+            if (box->isVisible()) return box;
+        }
+        return nullptr;
+    };
+    available->click();
+    QVERIFY(review());
+    QVERIFY(!review()->findChild<QComboBox*>());
+    auto* details = review()->findChild<QLabel*>("consolidationDetails");
+    QVERIFY(details && review()->findChild<QPushButton*>("usePrivateMaximum"));
+    QVERIFY2(details->text().contains("51 → 2"), qPrintable(details->text()));
+    QVERIFY(wallet->IsLocked());
+    for (auto* progress : dialog.findChildren<QProgressDialog*>()) QVERIFY(!progress->isVisible());
+    QVERIFY(!dialog.handlePaymentRequest(TestRecipient(COIN)));
+    review()->reject();
+    QCOMPARE(entry->getValue().amount, CAmount{0});
+    available->click();
+    QVERIFY(review());
+    auto* max_button = review()->findChild<QPushButton*>("usePrivateMaximum");
+    QVERIFY(max_button);
+    max_button->click();
+    QCOMPARE(entry->getValue().amount, plan.maximum);
+    QVERIFY(entry->getValue().fSubtractFeeFromAmount);
+    QVERIFY(prompt.isEmpty());
+    QVERIFY(wallet->IsLocked());
+    QCOMPARE(WITH_LOCK(wallet->cs_wallet, return wallet->mapWallet.size()), tx_count);
+
+    // Check the precise net maximum for this destination. A change of
+    // one nitoshi must be caught even before the next preview timer tick.
+    auto* subtract = entry->findChild<QCheckBox*>("checkboxSubtractFeeFromAmount");
+    QVERIFY(subtract);
+    subtract->setChecked(false);
+    const auto direct = model.planPrivateSpend({entry->getValue()}, *dialog.getCoinControl());
+    const auto net_maximum = direct.maximum - direct.fee;
+    QVERIFY(net_maximum > 0 && direct.fee > 0);
+    entry->setAmount(net_maximum);
+    QTRY_VERIFY(send_button->isEnabled() && warning->isHidden());
+    QTRY_VERIFY(summary->text().contains(NitoUnits::formatWithUnit(unit, net_maximum)));
+    entry->setAmount(net_maximum + 1);
+    send_button->click();
+    QVERIFY(!send_button->isEnabled() && !warning->isHidden());
+    QVERIFY(!review() && prompt.isEmpty() && wallet->IsLocked());
+    entry->setAmount(before);
+    QTRY_VERIFY(warning->text().contains("transaction fee is included"));
+    entry->setAmount(COIN / 100);
+    QTRY_VERIFY(send_button->isEnabled() && warning->isHidden());
+    subtract->setChecked(true);
+
+    // The limit concerns the requested amount, not the wallet's note count.
+    entry->setAmount(before);
+    QTRY_VERIFY(!send_button->isEnabled() && !warning->isHidden());
+    QVERIFY(warning->text().contains("Consolidate notes or reduce the amount"));
+    QTRY_VERIFY(!maintenance->isHidden() && maintenance->isEnabled());
+    maintenance->click();
+    QVERIFY(review());
+    max_button = review()->findChild<QPushButton*>("usePrivateMaximum");
+    QVERIFY(max_button && !review()->findChild<QComboBox*>());
+    max_button->click();
+    QTRY_VERIFY(send_button->isEnabled() && warning->isHidden());
+    QCOMPARE(entry->getValue().amount, plan.maximum);
+    QVERIFY(prompt.isEmpty());
+    QVERIFY(wallet->IsLocked());
+
+    // Cancelling the confirmation never asks for an unlock or starts a proof.
+    available->click();
+    QVERIFY(review());
+    ConfirmConsolidation(review()->findChild<QPushButton*>("consolidateNotes"), *wallet, false);
+    if (QTest::currentTestFailed()) return;
+    QVERIFY(prompt.isEmpty());
+    QVERIFY(wallet->IsLocked());
+    QCOMPARE(WITH_LOCK(wallet->cs_wallet, return wallet->mapWallet.size()), tx_count);
+
+    // A wallet-close/clear signal may arrive inside the modal unlock request.
+    // It must invalidate the plan even if the passphrase was accepted.
+    available->click();
+    QVERIFY(review());
+    const auto clear = QObject::connect(&model, &WalletModel::requireUnlock, &dialog, &SendCoinsDialog::clear);
+    ConfirmConsolidation(review()->findChild<QPushButton*>("consolidateNotes"), *wallet, true);
+    QObject::disconnect(clear);
+    if (QTest::currentTestFailed()) return;
+    QCOMPARE(prompt.size(), 1);
+    prompt.clear();
+    QVERIFY(wallet->IsLocked());
+    QCOMPARE(WITH_LOCK(wallet->cs_wallet, return wallet->mapWallet.size()), tx_count);
+    source->setChecked(true);
+    entry = qobject_cast<SendCoinsEntry*>(dialog.findChild<QVBoxLayout*>("entries")->itemAt(0)->widget());
+    entry->findChild<QValidatedLineEdit*>("payTo")->setText(recipient);
+    entry->checkSubtractFeeFromAmount();
+
+    // Cancel an approved consolidation during proof construction. A late worker
+    // result must never commit a transfer.
+    entry->setAmount(before);
+    QSignalSpy sent(&dialog, &SendCoinsDialog::coinsSent);
+    QSignalSpy reports(&dialog, &SendCoinsDialog::message);
+    QList<SendCoinsRecipient> committed;
+    QObject listener;
+    QObject::connect(&model, &WalletModel::coinsSent, &listener, [&](WalletModel*, const SendCoinsRecipient& r, const QByteArray&) {
+        committed.push_back(r);
+    });
+    QTRY_VERIFY(!send_button->isEnabled() && !warning->isHidden());
+    QTRY_VERIFY(!maintenance->isHidden() && maintenance->isEnabled());
+    maintenance->click();
+    QVERIFY(review());
+    ConfirmConsolidation(review()->findChild<QPushButton*>("consolidateNotes"), *wallet, true);
+    if (QTest::currentTestFailed()) return;
+    QCOMPARE(prompt.size(), 1);
+    QProgressDialog* progress{nullptr};
+    for (auto* candidate : dialog.findChildren<QProgressDialog*>()) {
+        if (candidate->isVisible()) progress = candidate;
+    }
+    QVERIFY(progress);
+    QVERIFY(progress->labelText().contains("1/1"));
+    auto* cancel_button = progress->findChild<QPushButton*>();
+    QVERIFY(cancel_button);
+    cancel_button->click();
+    QTRY_VERIFY_WITH_TIMEOUT(!reports.isEmpty(), 180000);
+    QCOMPARE(reports.size(), 1);
+    const auto result = reports.takeFirst().at(1).toString();
+    QVERIFY2(result.contains("0 of 1"), qPrintable(result));
+    QCOMPARE(entry->getValue().address, recipient);
+    QVERIFY(sent.isEmpty());
+    QVERIFY(committed.isEmpty());
+    QVERIFY(wallet->IsLocked());
+    QCOMPARE(WITH_LOCK(wallet->cs_wallet, return wallet->mapWallet.size()), tx_count);
+    prompt.clear();
+
+    // Exactly 50 outputs leave no space for change. The first fee estimate
+    // must not reject an exact spend of the 50 largest notes.
+    QVERIFY(wallet->Unlock(passphrase));
+    const CAmount net = plan.maximum - plan.fee;
+    std::vector<wallet::CRecipient> exact(50, wallet::CRecipient{CNoDestination{}, net / 50, false, raw});
+    exact.front().nAmount += net % 50;
+    CAmount exact_fee{0};
+    int exact_change{-1};
+    const auto draft = model.wallet().createTransaction(exact, *dialog.getCoinControl(), /*sign=*/false, exact_change, exact_fee);
+    QVERIFY(wallet->LockForDisplay());
+    QVERIFY2(draft, util::ErrorString(draft).original.c_str());
+    QCOMPARE(exact_fee, plan.fee);
+    QVERIFY((*draft)->m_private_bundle);
+    QCOMPARE((*draft)->m_private_bundle->effects.actions.size(), size_t{50});
+
+    // The batch path must stop on a relock without opening another unlock
+    // dialog or committing anything. The ordinary payment path is separate.
+    WalletModelTransaction locked({TestRecipient(COIN)});
+    locked.setWtx(*draft);
+    QString batch_error;
+    QVERIFY(!model.sendCoins(locked, &batch_error));
+    QVERIFY(!batch_error.isEmpty());
+    QVERIFY(prompt.isEmpty());
+    QVERIFY(wallet->IsLocked());
+
+    // A single approval covers the independent transfers to this wallet.
+    // Once confirmed, the resulting notes are ready to spend as they are.
+    addNotes(1);
+    if (QTest::currentTestFailed()) return;
+    QTRY_VERIFY(!maintenance->isHidden() && maintenance->isEnabled());
+    CCoinControl grouping = *dialog.getCoinControl();
+    grouping.m_private_consolidation = true;
+    const auto first = model.planPrivateSpend({}, grouping);
+    QCOMPARE(first.note_count, size_t{52});
+    QCOMPARE(first.batches.size(), size_t{2});
+    QCOMPARE(first.remaining_notes, size_t{2});
+    CAmount total_fee{0};
+    for (const auto& batch : first.batches) total_fee += batch.fee;
+    QVERIFY(total_fee > 0);
+    committed.clear();
+    reports.clear();
+    maintenance->click();
+    QVERIFY(review());
+    QVERIFY(!review()->findChild<QComboBox*>());
+    details = review()->findChild<QLabel*>("consolidationDetails");
+    auto* approve = review()->findChild<QPushButton*>("consolidateNotes");
+    QVERIFY(details && approve && approve->isEnabled());
+    QVERIFY2(details->text().contains("52 → 2"), qPrintable(details->text()));
+    QVERIFY(!details->text().contains("→ 1"));
+    QVERIFY(details->text().contains("Total consolidation fees: " + NitoUnits::formatWithUnit(unit, total_fee)));
+    QVERIFY(prompt.isEmpty());
+    ConfirmConsolidation(approve, *wallet, true);
+    if (QTest::currentTestFailed()) return;
+    QTRY_VERIFY_WITH_TIMEOUT(!reports.isEmpty(), 180000);
+    const auto report = reports.takeFirst().at(1).toString();
+    QVERIFY2(report.contains("2 of 2") && !report.contains("next stage"), qPrintable(report));
+    QCOMPARE(prompt.size(), 1);
+    QCOMPARE(committed.size(), 2);
+    for (int i = 0; i < committed.size(); ++i) {
+        QCOMPARE(committed[i].address, QString::fromStdString(first.batches[i].address));
+        QCOMPARE(committed[i].amount, first.batches[i].amount);
+        QVERIFY(committed[i].fSubtractFeeFromAmount);
+    }
+    QVERIFY(wallet->IsLocked());
+    QTRY_VERIFY(maintenance->isHidden());
+    QVERIFY(!review());
+    QCOMPARE(entry->getValue().address, recipient);
+    QVERIFY(sent.isEmpty());
+    QVERIFY(wallet->Unlock(passphrase));
+    confirm();
+    if (QTest::currentTestFailed()) return;
+    const auto final_plan = model.planPrivateSpend({}, *dialog.getCoinControl());
+    QCOMPARE(final_plan.note_count, first.remaining_notes);
+    QCOMPARE(final_plan.available, first.available - total_fee);
+    QVERIFY(!final_plan.fragmented);
+    QTRY_VERIFY(summary->text().contains(QString("Private notes: %1").arg(first.remaining_notes)));
+    QVERIFY(maintenance->isHidden());
+    QVERIFY(!review());
+    for (auto* confirmation : dialog.findChildren<SendConfirmationDialog*>()) QVERIFY(!confirmation->isVisible());
+    QCOMPARE(prompt.size(), 1);
+    QCOMPARE(committed.size(), 2);
+    QVERIFY(wallet->IsLocked());
+    QVERIFY(sent.isEmpty());
+}
+
 void TestPrivateSendReplacement(interfaces::Node& node, TestChain100Setup& test, const std::shared_ptr<CWallet>& wallet)
 {
     QVERIFY(InitOrchardIndex([&] { return interfaces::MakeChain(*node.context()); }, 1 << 20, true));
@@ -1165,6 +1535,19 @@ void TestPrivateSendReplacement(interfaces::Node& node, TestChain100Setup& test,
     model.setDisplayAuthorized(true);
     QVERIFY(model.setWalletLockedForDisplay());
     QVERIFY(wallet->IsLocked());
+    gui.optionsModel.setData(gui.optionsModel.index(OptionsModel::EnableBech32xOrchardReceiveAddresses), true);
+    gui.optionsModel.setData(gui.optionsModel.index(OptionsModel::EnablePSBTControls), false);
+    model.pollBalanceChanged();
+    auto* source = dialog.findChild<QCheckBox*>("checkBoxUsePrivateBalance");
+    auto* maintenance = dialog.findChild<QPushButton*>("reviewConsolidation");
+    auto* summary = dialog.findChild<QLabel*>("privateSpendSummary");
+    QVERIFY(source && maintenance && summary);
+    source->setChecked(true);
+    QTRY_VERIFY(!summary->isHidden());
+    QCOMPARE(model.planPrivateSpend({}, *dialog.getCoinControl()).note_count, size_t{0});
+    QVERIFY(maintenance->isHidden());
+    source->setChecked(false);
+
     int unlock_requests{0};
     QObject::connect(&model, &WalletModel::requireUnlock, &dialog, [&] {
         ++unlock_requests;
@@ -1174,7 +1557,6 @@ void TestPrivateSendReplacement(interfaces::Node& node, TestChain100Setup& test,
     auto send = [&](bool private_source, bool psbt, bool cancel, uint256& sent) {
         dialog.clear();
         gui.optionsModel.setData(gui.optionsModel.index(OptionsModel::EnablePSBTControls), psbt);
-        gui.optionsModel.setData(gui.optionsModel.index(OptionsModel::EnableBech32xOrchardReceiveAddresses), true);
         // Display authorization exposes viewing data without unlocking the
         // spending keys. Every send still requests its own temporary unlock.
         model.pollBalanceChanged();
@@ -1275,6 +1657,8 @@ void TestPrivateSendReplacement(interfaces::Node& node, TestChain100Setup& test,
         QVERIFY(wallet->LockForDisplay());
     }
 
+    TestPrivateConsolidation(gui, node, test, wallet, passphrase, *private_address);
+    if (QTest::currentTestFailed()) return;
     QVERIFY(model.isDisplayAuthorized());
     QVERIFY(model.setWalletLocked(true));
     model.updateStatus();
@@ -1614,6 +1998,14 @@ void WalletTests::prunedRecoveryTranslations()
     for (const auto* locale : {"ar", "de", "en", "es", "fr", "id", "it", "ja", "ko", "nl", "pl", "pt", "pt_BR", "ru", "tr", "uk", "zh", "zh-Hans", "zh_CN"}) {
         QTranslator translator;
         QVERIFY2(translator.load(QStringLiteral(":/translations/") + QLatin1String(locale)), locale);
+        QVERIFY2(!translator.translate("nito-core", "Private transaction would exceed the maximum Orchard action count.").isEmpty(), locale);
+        for (const auto* source : {"Cancel", "Inputs…", "Consolidate notes", "Consolidating private notes (%1/%2)…",
+                                   "Available:", "Total private balance: %1", "Private notes: %1", "Immediate maximum unavailable",
+                                   "Consolidate notes or reduce the amount to send this payment.",
+                                   "Total consolidation fees: %1",
+                                   "Continue", "Confirm consolidation", "Sign and send"}) {
+            QVERIFY2(!translator.translate("SendCoinsDialog", source).isEmpty(), locale);
+        }
         for (const auto* source : {recovery.original.c_str(), index_error, "Wallet loading failed."}) {
             const QString translated{translator.translate("nito-core", source)};
             QVERIFY2(!translated.isEmpty(), locale);
