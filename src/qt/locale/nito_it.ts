@@ -4144,6 +4144,10 @@ Nota: poiché la commissione è calcolata su base per byte, una commissione di "
             <translation>Nota privata Bech32x</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Trasparente verso Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x verso trasparente</translation>
         </message>

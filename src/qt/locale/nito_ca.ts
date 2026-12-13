@@ -3761,6 +3761,10 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Transparent a Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>

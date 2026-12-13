@@ -3931,6 +3931,10 @@ Opomba: Ker se provizija izračuna na bajt, bi provizija "100 satoshijev na kvB"
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>S preglednega naslova na Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>

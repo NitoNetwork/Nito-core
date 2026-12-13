@@ -1846,6 +1846,10 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Şəffaf ünvandan Bech32x ünvanına</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>

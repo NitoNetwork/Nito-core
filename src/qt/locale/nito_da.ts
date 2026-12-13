@@ -3740,6 +3740,10 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Gennemsigtig til Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>

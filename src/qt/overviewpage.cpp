@@ -21,6 +21,7 @@
 #include <qt/transactionfilterproxy.h>
 #include <qt/transactionoverviewproxy.h>
 #include <qt/transactionoverviewwidget.h>
+#include <qt/transactionrecord.h>
 #include <qt/transactiontablemodel.h>
 #include <qt/walletmodel.h>
 
@@ -71,7 +72,8 @@ public:
 
         QDateTime date = index.data(TransactionTableModel::DateRole).toDateTime();
         QString address = index.data(Qt::DisplayRole).toString();
-        qint64 amount = index.data(TransactionTableModel::AmountRole).toLongLong();
+        const QVariant transfer = index.data(TransactionTableModel::PrivateTransferAmountRole);
+        const qint64 amount = transfer.isValid() ? transfer.toLongLong() : index.data(TransactionTableModel::AmountRole).toLongLong();
         bool confirmed = index.data(TransactionTableModel::ConfirmedRole).toBool();
         QVariant value = index.data(Qt::ForegroundRole);
         QColor foreground = option.palette.color(QPalette::Text);
@@ -89,6 +91,17 @@ public:
             addressRect.setLeft(addressRect.left() + watchonlyRect.width() + 5);
         }
 
+        if (transfer.isValid()) {
+            const QString direction = index.siblingAtColumn(TransactionTableModel::Type).data().toString();
+            const auto metrics = painter->fontMetrics();
+            const QString prefix = direction + QStringLiteral(" · ");
+            const int remaining = addressRect.width() - metrics.horizontalAdvance(prefix);
+            if (index.data(TransactionTableModel::TypeRole).toInt() == TransactionRecord::PrivateUnshield && remaining > metrics.horizontalAdvance(QStringLiteral("…"))) {
+                address = prefix + metrics.elidedText(address, Qt::ElideMiddle, remaining);
+            } else {
+                address = metrics.elidedText(direction, Qt::ElideRight, addressRect.width());
+            }
+        }
         painter->setPen(foreground);
         QRect boundingRect;
         painter->drawText(addressRect, Qt::AlignLeft | Qt::AlignVCenter, address, &boundingRect);
@@ -106,7 +119,7 @@ public:
             foreground = option.palette.color(QPalette::Text);
         }
         painter->setPen(foreground);
-        QString amountText = NitoUnits::formatWithUnit(unit, amount, true, NitoUnits::SeparatorStyle::ALWAYS);
+        QString amountText = NitoUnits::formatWithUnit(unit, amount, !transfer.isValid(), NitoUnits::SeparatorStyle::ALWAYS);
         if(!confirmed)
         {
             amountText = QString("[") + amountText + QString("]");

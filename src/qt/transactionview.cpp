@@ -20,6 +20,7 @@
 
 #include <node/interface_ui.h>
 
+#include <algorithm>
 #include <chrono>
 #include <optional>
 
@@ -152,17 +153,6 @@ TransactionView::TransactionView(const PlatformStyle *platformStyle, QWidget *pa
     transactionView->setSortingEnabled(true);
     transactionView->verticalHeader()->hide();
 
-    QSettings settings;
-    if (!transactionView->horizontalHeader()->restoreState(settings.value("TransactionViewHeaderState").toByteArray())) {
-        transactionView->setColumnWidth(TransactionTableModel::Status, STATUS_COLUMN_WIDTH);
-        transactionView->setColumnWidth(TransactionTableModel::Watchonly, WATCHONLY_COLUMN_WIDTH);
-        transactionView->setColumnWidth(TransactionTableModel::Date, DATE_COLUMN_WIDTH);
-        transactionView->setColumnWidth(TransactionTableModel::Type, TYPE_COLUMN_WIDTH);
-        transactionView->setColumnWidth(TransactionTableModel::Amount, AMOUNT_MINIMUM_COLUMN_WIDTH);
-        transactionView->horizontalHeader()->setMinimumSectionSize(MINIMUM_COLUMN_WIDTH);
-        transactionView->horizontalHeader()->setStretchLastSection(true);
-    }
-
     contextMenu = new QMenu(this);
     contextMenu->setObjectName("contextMenu");
     copyAddressAction = contextMenu->addAction(tr("&Copy address"), this, &TransactionView::copyAddress);
@@ -216,6 +206,24 @@ void TransactionView::setModel(WalletModel *_model)
         transactionProxyModel->setFilterCaseSensitivity(Qt::CaseInsensitive);
         transactionProxyModel->setSortRole(Qt::EditRole);
         transactionView->setModel(transactionProxyModel);
+        // Sections exist only after setModel. Respect custom column widths,
+        // including layouts saved before the transfer labels were added.
+        auto* header = transactionView->horizontalHeader();
+        const bool restored = header->restoreState(QSettings().value("TransactionViewHeaderState").toByteArray());
+        if (!restored) {
+            header->setMinimumSectionSize(MINIMUM_COLUMN_WIDTH);
+            transactionView->setColumnWidth(TransactionTableModel::Status, STATUS_COLUMN_WIDTH);
+            transactionView->setColumnWidth(TransactionTableModel::Watchonly, WATCHONLY_COLUMN_WIDTH);
+            transactionView->setColumnWidth(TransactionTableModel::Date, DATE_COLUMN_WIDTH);
+            transactionView->setColumnWidth(TransactionTableModel::Amount, AMOUNT_MINIMUM_COLUMN_WIDTH);
+            header->setStretchLastSection(true);
+        }
+        if (!restored || transactionView->columnWidth(TransactionTableModel::Type) == header->defaultSectionSize()) {
+            const auto metrics = transactionView->fontMetrics();
+            const int width = std::max(metrics.horizontalAdvance(TransactionTableModel::tr("Transparent to Bech32x")),
+                                       metrics.horizontalAdvance(TransactionTableModel::tr("Bech32x to transparent")));
+            transactionView->setColumnWidth(TransactionTableModel::Type, std::max<int>(TYPE_COLUMN_WIDTH, width + 12));
+        }
         transactionView->sortByColumn(TransactionTableModel::Date, Qt::DescendingOrder);
 
         if (_model->getOptionsModel())
@@ -374,7 +382,7 @@ void TransactionView::exportClicked()
     writer.addColumn(tr("Type"), TransactionTableModel::Type, Qt::EditRole);
     writer.addColumn(tr("Label"), 0, TransactionTableModel::LabelRole);
     writer.addColumn(tr("Address"), 0, TransactionTableModel::AddressRole);
-    writer.addColumn(NitoUnits::getAmountColumnTitle(model->getOptionsModel()->getDisplayUnit()), 0, TransactionTableModel::FormattedAmountRole);
+    writer.addColumn(NitoUnits::getAmountColumnTitle(model->getOptionsModel()->getDisplayUnit()), 0, TransactionTableModel::FormattedNetAmountRole);
     writer.addColumn(tr("ID"), 0, TransactionTableModel::TxHashRole);
 
     if(!writer.write()) {

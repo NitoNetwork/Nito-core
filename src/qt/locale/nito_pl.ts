@@ -4103,6 +4103,10 @@ Zwróć uwagę, że poprawnie zweryfikowana wiadomość potwierdza to, że nadaw
             <translation>Prywatna nota Bech32x</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Z adresu przezroczystego na Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x na przezroczysty</translation>
         </message>

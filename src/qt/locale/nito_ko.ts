@@ -4010,6 +4010,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Bech32x 비공개 노트</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>투명에서 Bech32x로</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x에서 투명으로</translation>
         </message>

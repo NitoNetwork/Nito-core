@@ -487,6 +487,8 @@ QString TransactionTableModel::formatTxType(const TransactionRecord *wtx) const
 
     switch(wtx->type)
     {
+    case TransactionRecord::PrivateShield:
+        return tr("Transparent to Bech32x");
     case TransactionRecord::RecvWithAddress:
         return tr("Received with");
     case TransactionRecord::RecvFromOther:
@@ -517,6 +519,7 @@ QVariant TransactionTableModel::txAddressDecoration(const TransactionRecord *wtx
     case TransactionRecord::SendToAddress:
     case TransactionRecord::SendToOther:
         return QIcon(":/icons/tx_output");
+    case TransactionRecord::PrivateShield:
     case TransactionRecord::PrivateUnshield:
     case TransactionRecord::InternalTransfer:
         return QIcon(":/icons/tx_inout");
@@ -591,7 +594,7 @@ QVariant TransactionTableModel::addressColor(const TransactionRecord *wtx) const
 
 QString TransactionTableModel::formatTxAmount(const TransactionRecord *wtx, bool showUnconfirmed, NitoUnits::SeparatorStyle separators) const
 {
-    QString str = NitoUnits::format(walletModel->getOptionsModel()->getDisplayUnit(), wtx->credit + wtx->debit, false, separators);
+    QString str = NitoUnits::format(walletModel->getOptionsModel()->getDisplayUnit(), wtx->displayAmount(), false, separators);
     if(showUnconfirmed)
     {
         if(!wtx->status.countsForBalance)
@@ -712,7 +715,7 @@ QVariant TransactionTableModel::data(const QModelIndex &index, int role) const
         case ToAddress:
             return formatTxToAddress(rec, true);
         case Amount:
-            return qint64(rec->credit + rec->debit);
+            return qint64(rec->displayAmount());
         } // no default case, so the compiler can warn about missing cases
         assert(false);
     case Qt::ToolTipRole:
@@ -757,6 +760,9 @@ QVariant TransactionTableModel::data(const QModelIndex &index, int role) const
         return walletModel->getAddressTableModel()->labelForAddress(QString::fromStdString(rec->address));
     case AmountRole:
         return qint64(rec->credit + rec->debit);
+    case PrivateTransferAmountRole:
+        if (rec->isPrivateTransfer()) return qint64(rec->credit);
+        return {};
     case TxHashRole:
         return rec->getTxHash();
     case TxHexRole:
@@ -791,8 +797,9 @@ QVariant TransactionTableModel::data(const QModelIndex &index, int role) const
         }
     case ConfirmedRole:
         return rec->status.status == TransactionStatus::Status::Confirming || rec->status.status == TransactionStatus::Status::Confirmed;
+    case FormattedNetAmountRole:
+        return NitoUnits::format(walletModel->getOptionsModel()->getDisplayUnit(), rec->credit + rec->debit, false, NitoUnits::SeparatorStyle::NEVER);
     case FormattedAmountRole:
-        // Used for copy/export, so don't include separators
         return formatTxAmount(rec, false, NitoUnits::SeparatorStyle::NEVER);
     case StatusRole:
         return rec->status.status;

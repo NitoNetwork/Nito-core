@@ -1546,6 +1546,10 @@
             <translation>Ghi chú riêng tư Bech32x</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Minh bạch sang Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x sang minh bạch</translation>
         </message>

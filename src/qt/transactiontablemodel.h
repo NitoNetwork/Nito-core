@@ -77,6 +77,10 @@ public:
         RawDecorationRole,
         /** Transaction details with the transparent input address list expanded. */
         ExpandedInputAddressesRole,
+        /** Unsigned amount moved between our private and transparent balances, if applicable. */
+        PrivateTransferAmountRole,
+        /** Net amount for CSV exports, without separators or confirmation brackets. */
+        FormattedNetAmountRole,
     };
 
     int rowCount(const QModelIndex &parent) const override;

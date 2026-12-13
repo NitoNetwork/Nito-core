@@ -3800,6 +3800,10 @@ Napomena: Budući da se naknada računa po bajtu, naknada od "100 satošija po k
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>S transparentne adrese na Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>

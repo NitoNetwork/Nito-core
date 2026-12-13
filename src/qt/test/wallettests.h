@@ -24,6 +24,7 @@ class WalletTests : public QObject
 private Q_SLOTS:
     void createWalletDialogTests();
     void prunedRecoveryTranslations();
+    void privateTransferHistory();
     void privateMixedHistory();
     void transactionSourceAddresses();
     void transactionSourceWithoutAddressBook();

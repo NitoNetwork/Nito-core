@@ -4044,6 +4044,10 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
             <translation>Privé Bech32x-note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Transparant naar Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x naar transparant</translation>
         </message>

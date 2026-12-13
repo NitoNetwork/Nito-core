@@ -4114,6 +4114,10 @@ Note : Les frais étant calculés par octet, un taux de frais de « 100 satoshi
             <translation>Envoyée à</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Transparent vers Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x vers transparent</translation>
         </message>

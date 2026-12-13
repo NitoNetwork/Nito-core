@@ -274,8 +274,8 @@ QString TransactionDesc::toHTML(interfaces::Node& node, interfaces::Wallet& wall
         return strHTML + "</font></html>";
     }
 
-    if (rec->type == TransactionRecord::PrivateUnshield) {
-        if (!rec->address.empty()) {
+    if (rec->type == TransactionRecord::PrivateUnshield || rec->type == TransactionRecord::PrivateShield) {
+        if (rec->type == TransactionRecord::PrivateUnshield && !rec->address.empty()) {
             CTxDestination dest = DecodeDestination(rec->address);
             std::string name;
             strHTML += "<b>" + tr("To") + ":</b> ";
@@ -304,7 +304,9 @@ QString TransactionDesc::toHTML(interfaces::Node& node, interfaces::Wallet& wall
         strHTML += "<b>" + tr("Transaction ID") + ":</b> " + rec->getTxHash() + "<br>";
         strHTML += "<b>" + tr("Transaction total size") + ":</b> " + QString::number(wtx.tx->GetTotalSize()) + " bytes<br>";
         strHTML += "<b>" + tr("Transaction virtual size") + ":</b> " + QString::number(GetVirtualTransactionSize(*wtx.tx)) + " bytes<br>";
-        strHTML += "<b>" + tr("Output index (vout)") + ":</b> " + QString::number(rec->getOutputIndex()) + "<br>";
+        if (rec->type == TransactionRecord::PrivateUnshield) {
+            strHTML += "<b>" + tr("Output index (vout)") + ":</b> " + QString::number(rec->getOutputIndex()) + "<br>";
+        }
         return strHTML + "</font></html>";
     }
 

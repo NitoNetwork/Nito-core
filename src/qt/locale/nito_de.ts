@@ -4216,6 +4216,10 @@ Hinweis: Da die Gebühr auf Basis der Bytes berechnet wird, führt eine Gebühre
             <translation>Private Bech32x-Note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Transparent zu Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x zu transparent</translation>
         </message>

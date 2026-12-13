@@ -4205,6 +4205,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Bech32x プライベートノート</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>透明から Bech32x へ</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x から透明へ</translation>
         </message>

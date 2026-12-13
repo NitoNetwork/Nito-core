@@ -73,6 +73,7 @@ public:
         RecvFromOther,
         PrivateUnshield,
         InternalTransfer,
+        PrivateShield,
     };
 
     /** Number of confirmation recommended for accepting a transaction */
@@ -116,6 +117,15 @@ public:
     bool is_multi_recipient{false};
     uint256 private_note_cmx;
     /**@}*/
+
+    // Both sides of an internal transfer belong to this wallet. Keep the
+    // balanced debit and credit intact for accounting and notifications.
+    bool isPrivateTransfer() const
+    {
+        return (type == PrivateShield || type == PrivateUnshield) && credit > 0 && debit == -credit;
+    }
+
+    CAmount displayAmount() const { return isPrivateTransfer() ? credit : credit + debit; }
 
     /** Subtransaction index, for sort key */
     int idx;

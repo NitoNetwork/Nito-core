@@ -3038,6 +3038,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Transparent to Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>

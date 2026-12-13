@@ -2976,6 +2976,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>வெளிப்படையான முகவரியிலிருந்து Bech32x முகவரிக்கு</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>

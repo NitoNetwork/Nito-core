@@ -4150,6 +4150,10 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
             <translation>Nota privada Bech32x</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Transparente para Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x para transparente</translation>
         </message>

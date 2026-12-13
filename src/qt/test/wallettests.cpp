@@ -2126,6 +2126,60 @@ void WalletTests::prunedRecoveryTranslations()
     }
 }
 
+void WalletTests::privateTransferHistory()
+{
+    const CTxDestination destination{WitnessV0KeyHash{uint160{}}};
+    CMutableTransaction tx;
+    tx.vin.resize(1);
+    tx.vout.emplace_back(COIN, GetScriptForDestination(destination));
+    interfaces::WalletTx wtx{};
+    wtx.tx = MakeTransactionRef(tx);
+    wtx.has_private_bundle = true;
+    wtx.txin_is_mine = {wallet::ISMINE_SPENDABLE};
+    wtx.txout_address = {destination};
+    wtx.txout_is_mine = wtx.txout_address_is_mine = {wallet::ISMINE_SPENDABLE};
+    wtx.txout_is_change = {true};
+    wtx.fee = 1000;
+    wtx.credit = COIN;
+    wtx.debit = 3 * COIN + wtx.fee;
+    wtx.private_value_balance = -2 * COIN;
+    wtx.private_credit = wtx.private_external_credit = 2 * COIN;
+    auto rows = TransactionRecord::decomposeTransaction(wtx);
+    QCOMPARE(rows.size(), 1);
+    QCOMPARE(rows.front().type, TransactionRecord::PrivateShield);
+    QCOMPARE(rows.front().displayAmount(), 2 * COIN);
+    QCOMPARE(rows.front().credit + rows.front().debit, 0);
+
+    // Only some of the notes belong to us. Keep the external payment visible.
+    wtx.private_credit = wtx.private_external_credit = COIN;
+    rows = TransactionRecord::decomposeTransaction(wtx);
+    QCOMPARE(rows.size(), 2);
+    QCOMPARE(rows[0].displayAmount(), -2 * COIN);
+    QCOMPARE(rows[1].displayAmount(), COIN);
+
+    tx.vin.clear();
+    wtx.tx = MakeTransactionRef(tx);
+    wtx.txin_is_mine.clear();
+    wtx.debit = 0;
+    wtx.private_debit = 3 * COIN + wtx.fee;
+    wtx.private_external_credit = 0;
+    wtx.private_credit = wtx.private_internal_credit = 2 * COIN;
+    wtx.private_value_balance = COIN + wtx.fee;
+    wtx.txout_is_change = {false};
+    rows = TransactionRecord::decomposeTransaction(wtx);
+    QCOMPARE(rows.size(), 1);
+    QCOMPARE(rows.front().type, TransactionRecord::PrivateUnshield);
+    QCOMPARE(rows.front().displayAmount(), COIN);
+    QCOMPARE(rows.front().credit + rows.front().debit, 0);
+
+    wtx.txout_is_mine = wtx.txout_address_is_mine = {wallet::ISMINE_NO};
+    wtx.credit = 0;
+    rows = TransactionRecord::decomposeTransaction(wtx);
+    QCOMPARE(rows.size(), 1);
+    QCOMPARE(rows.front().displayAmount(), -COIN);
+    QVERIFY(!rows.front().isPrivateTransfer());
+}
+
 void WalletTests::privateMixedHistory()
 {
     const CTxDestination destination{WitnessV0KeyHash{uint160{}}};

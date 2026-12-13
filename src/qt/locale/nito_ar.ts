@@ -3981,6 +3981,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>ملاحظة خاصة Bech32x</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>من عنوان شفاف إلى Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x إلى شفاف</translation>
         </message>

@@ -127,9 +127,23 @@ QList<TransactionRecord> TransactionRecord::decomposeTransaction(const interface
             }
         }
 
+        // Combine only a fully owned deposit. A partial private credit, a
+        // separate recipient or an unknown input must keep its own rows.
+        if (shield_from_transparent && fAllFromMe == ISMINE_SPENDABLE && !private_from_me &&
+            public_sent == 0 && private_receive_credit == -wtx.private_value_balance &&
+            nDebit - public_received - wtx.fee == private_receive_credit) {
+            TransactionRecord sub(hash, nTime, TransactionRecord::PrivateShield, private_label,
+                                  -private_receive_credit, private_receive_credit);
+            sub.involvesWatchAddress = involvesWatchAddress;
+            sub.is_private = true;
+            parts.append(sub);
+            return parts;
+        }
+
         const CAmount private_sent = private_from_me ? wtx.private_debit - private_change_credit - wtx.fee - public_sent : 0;
         const bool mixed_payment = private_sent > 0 && public_sent > 0;
-        if (unshield_to_transparent && public_received > 0 && !has_external_public_output && !mixed_payment && private_receive_credit == 0) {
+        if (unshield_to_transparent && public_received > 0 && !has_external_public_output &&
+            private_receive_credit == 0 && wtx.private_debit - private_change_credit - wtx.fee == public_received) {
             TransactionRecord sub(hash, nTime);
             sub.involvesWatchAddress = involvesWatchAddress;
             sub.is_private = true;
@@ -383,7 +397,7 @@ void TransactionRecord::updateStatus(const interfaces::WalletTxStatus& wtx, cons
     // Sort order, unrecorded transactions sort to the top
     int typesort;
     switch (type) {
-    case SendToAddress: case SendToOther: case PrivateUnshield:
+    case SendToAddress: case SendToOther: case PrivateUnshield: case PrivateShield:
         typesort = 2; break;
     case RecvWithAddress: case RecvFromOther:
         typesort = 3; break;

@@ -1740,6 +1740,10 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <translation>Catatan privat Bech32x</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Transparan ke Bech32x</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x ke transparan</translation>
         </message>

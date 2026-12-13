@@ -3647,6 +3647,10 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <translation>Özel Bech32x notu</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>Şeffaf adresten Bech32x’e</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x'ten şeffafa</translation>
         </message>

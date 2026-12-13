@@ -2559,6 +2559,10 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <translation>Bech32x private note</translation>
         </message>
         <message>
+            <source>Transparent to Bech32x</source>
+            <translation>شفاف پتے سے Bech32x پر</translation>
+        </message>
+        <message>
             <source>Bech32x to transparent</source>
             <translation>Bech32x to transparent</translation>
         </message>
