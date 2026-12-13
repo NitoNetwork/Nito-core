@@ -1249,6 +1249,18 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Utas untuk bukti Orchard</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Otomatis</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Batasi jumlah utas CPU untuk membuat bukti transaksi privat. Mode otomatis menggunakan hingga %1 utas yang tersedia.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -1495,7 +1507,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Gunakan saldo privat</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -1506,12 +1518,12 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Tersedia:</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Membuat bukti transaksi privat…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -1520,6 +1532,134 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>Untuk meninjau daftar penerima, klik "Tampilkan Detail..."</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Masukan…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Catatan privat</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Jumlah maksimum per transaksi setelah dipotong biaya: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Gunakan maksimum</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Gabungkan catatan</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaksi ke dompet Anda sendiri: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Total biaya penggabungan: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Penerima tidak akan menerima pembayaran. Tunggu konfirmasi, lalu periksa kembali pembayaran Anda.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Pilih maksimal %1 catatan privat yang telah dikonfirmasi.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Kurangi jumlah penerima privat.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Menyiapkan transaksi privat…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Menggabungkan catatan privat (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Waktu berlalu: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transaksi penggabungan yang dikirim: %1 dari %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Biaya atau catatan yang dipilih telah berubah. Periksa sisa saldo sebelum mencoba lagi.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Gabungkan catatan terkonfirmasi dalam kelompok berisi maksimal %1 catatan. Jika tersisa satu catatan, biarkan apa adanya.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Dompet akan menandatangani setiap transfer ke dompet sendiri. Tidak ada pembayaran kepada penerima.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Tandatangani dan kirim</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Tunggu hingga semua transfer terkonfirmasi, lalu buka kembali “Gabungkan catatan”. Tinjau biaya baru sebelum menandatangani tahap berikutnya.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Tunggu hingga transaksi privat yang tertunda terkonfirmasi, lalu tinjau kembali rencana.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Catatan tidak dapat digabungkan dengan tarif saat ini. Periksa biaya dan catatan yang tersedia.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Penggabungan dihentikan. Transfer yang sudah dikirim tidak dapat dibatalkan.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Dompet terkunci. Buka kunci dompet dan tinjau kembali rencana sebelum menandatangani.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Periksa riwayat transaksi sebelum mencoba lagi.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaksi tidak dapat dibuat.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Total saldo privat: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Catatan privat: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Lanjutkan</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Konfirmasi penggabungan</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Gabungkan catatan atau kurangi jumlah untuk mengirim pembayaran ini.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Jumlah maksimum yang dapat langsung dikirim tidak tersedia</translation>
         </message>
     </context>
     <context>
@@ -1669,6 +1809,10 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Transaksi privat Nito.network belum aktif di jaringan ini.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaksi tidak dapat dibuat.</translation>
         </message>
     </context>
     <context>
@@ -2118,31 +2262,31 @@ Tidak dapat memulihkan cadangan dompet..</translation>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
-            <translation>No spendable private notes are available.</translation>
+            <translation>Tidak ada catatan privat yang dapat dibelanjakan.</translation>
         </message>
         <message>
             <source>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</source>
-            <translation>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</translation>
+            <translation>Dana privat menunggu konfirmasi. Tunggu blok berikutnya sebelum membelanjakan catatan privat.</translation>
         </message>
         <message>
             <source>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</source>
-            <translation>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</translation>
+            <translation>Catatan privat yang dipilih menunggu konfirmasi. Tunggu blok berikutnya sebelum membelanjakannya.</translation>
         </message>
         <message>
             <source>The selected private notes do not cover the transaction target.</source>
-            <translation>The selected private notes do not cover the transaction target.</translation>
+            <translation>Nilai catatan privat yang dipilih tidak mencukupi jumlah yang diperlukan untuk transaksi ini.</translation>
         </message>
         <message>
             <source>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</source>
-            <translation>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</translation>
+            <translation>Sebagian dana privat masih menunggu konfirmasi. Tunggu blok berikutnya atau belanjakan lebih sedikit dari saldo yang telah dikonfirmasi.</translation>
         </message>
         <message>
             <source>Insufficient confirmed private funds. Available private balance: %s; required: %s.</source>
-            <translation>Insufficient confirmed private funds. Available private balance: %s; required: %s.</translation>
+            <translation>Dana privat terkonfirmasi tidak mencukupi. Saldo privat tersedia %s, sedangkan jumlah yang diperlukan %s.</translation>
         </message>
         <message>
             <source>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</source>
-            <translation>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</translation>
+            <translation>Salah satu catatan privat yang dipilih telah dibelanjakan dalam transaksi lain. Tunggu hingga dompet tersinkronisasi atau blok berikutnya tersedia, lalu buat transaksi privat baru.</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
@@ -2171,6 +2315,18 @@ Tidak dapat memulihkan cadangan dompet..</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Metadata alamat penerimaan privat belum tersedia untuk dompet terenkripsi ini. Buka kunci dompet sekali atau pulihkan dari frasa pemulihan untuk menyiapkan alamat penerimaan privat.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Transaksi privat ini akan melampaui batas jumlah aksi Orchard.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Transfer ke saldo privat ini akan melampaui batas jumlah aksi Orchard.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Nilai -orchardthreads tidak valid. Gunakan 0 untuk pemilihan otomatis atau 1 hingga 16 untuk batas tetap.</translation>
         </message>
     </context>
     <context>

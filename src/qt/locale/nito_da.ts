@@ -1782,6 +1782,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2792,7 +2804,7 @@ For mere information om brug af denne konsol, skriv %6.
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Brug privat saldo</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2895,8 +2907,8 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Tilgængelig:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3110,6 +3122,126 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Fortryd</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Private noter</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Maksimum i én transaktion efter gebyrer: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Brug maksimum</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Saml noter</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaktioner til din egen tegnebog: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Samlede gebyrer for sammenlægning: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Modtageren får ingen betaling. Vent på bekræftelse, og gennemgå derefter betalingen igen.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Samler private noter (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Forløbet tid: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Indsendte transaktioner til samling af noter: %1 af %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Gebyret eller de valgte noter er ændret. Kontrollér den resterende saldo, før du prøver igen.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Saml bekræftede noter i grupper på højst %1. Behold en eventuel enkelt overskydende note.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Tegnebogen underskriver hver overførsel til sig selv. Der betales ikke til nogen modtager.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Underskriv og send</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Vent, indtil alle overførsler er bekræftet, og åbn derefter “Saml noter” igen. Kontrollér de nye gebyrer, før du underskriver næste trin.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Vent, indtil de afventende private transaktioner er bekræftet, og gennemgå planen igen.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Det er ikke muligt at samle noter med den aktuelle gebyrsats. Kontrollér gebyrerne og de tilgængelige noter.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Samlingen er stoppet. Allerede indsendte overførsler kan ikke annulleres.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Tegnebogen er låst. Lås den op, og gennemgå planen igen, før du underskriver.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Kontrollér transaktionshistorikken, før du prøver igen.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Samlet privat saldo: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Private noter: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Fortsæt</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Bekræft samling</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Saml noter, eller sænk beløbet for at sende denne betaling.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Maksimum for øjeblikkelig afsendelse er ikke tilgængeligt</translation>
         </message>
     </context>
     <context>
@@ -3894,6 +4026,10 @@ Gå til Fil &gt; Åbn Pung for, at indlæse en pung.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -4745,6 +4881,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

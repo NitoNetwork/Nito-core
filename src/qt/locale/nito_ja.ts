@@ -2026,6 +2026,18 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Orchard 証明のスレッド数</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>自動</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>プライベート取引の証明生成に使う CPU スレッド数を制限します。自動設定では利用可能なスレッドを最大 %1 個使用します。</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -3154,7 +3166,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>プライベート残高を使用</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3257,8 +3269,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>利用可能:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3502,7 +3514,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>プライベート取引の証明を作成しています…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3511,6 +3523,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>受取人リストを確認するには「詳細を表示...」をクリックしてください</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>プライベートノート</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>手数料を差し引いた1回の取引の上限額：%1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>上限額を使用</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>ノートを統合</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>自分のウォレットへの取引件数：%1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>統合手数料の合計：%1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>受取人への支払いは行われません。取引が承認されるのを待ってから、支払い内容を再度確認してください。</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>承認済みのプライベートノートを %1 件以内で選択してください。</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>プライベートアドレスの受取人数を減らしてください。</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>プライベート取引を準備しています…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>プライベートノートを統合しています（%1/%2）…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>経過時間：%1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>送信済みの統合取引：全 %2 件中 %1 件。</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>手数料または選択したノートが変更されました。残高を確認してから再試行してください。</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>承認済みのノートを最大 %1 件ずつ統合します。1 件だけ余ったノートはそのまま残します。</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>ウォレットは自分宛ての各送金に署名します。受取人への支払いは行われません。</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>署名して送信</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>すべての送金が承認されたら、「ノートを統合」を再度開いてください。次の段階の送金に署名する前に、新しい手数料を確認してください。</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>保留中のプライベート取引が承認されたら、計画を再度確認してください。</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>現在の手数料率では統合できません。手数料と利用可能なノートを確認してください。</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>統合を停止しました。すでに送信した送金は取り消せません。</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>ウォレットがロックされています。署名する前にロックを解除し、計画を再度確認してください。</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>再試行の前に取引履歴を確認してください。</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>プライベート残高の合計：%1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>プライベートノート：%1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>続ける</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>統合を確定</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>この支払いを行うには、ノートを統合するか、金額を減らしてください。</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>すぐに送金できる上限額を取得できません</translation>
         </message>
     </context>
     <context>
@@ -4372,6 +4504,10 @@ Go to File &gt; Open Wallet to load a wallet.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>取引を作成できませんでした。</translation>
         </message>
     </context>
     <context>
@@ -5517,6 +5653,18 @@ Unable to restore backup of wallet.</source>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>この暗号化ウォレットでは、プライベート受取アドレスのメタデータがまだ利用できません。ウォレットを一度アンロックするか、リカバリーフレーズから復元してプライベート受取アドレスを準備してください。</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>このプライベート取引は Orchard のアクション数の上限を超えます。</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>このプライベート残高への振替は Orchard のアクション数の上限を超えます。</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>-orchardthreads の値が無効です。自動設定には 0、上限を固定するには 1 から 16 の値を指定してください。</translation>
         </message>
     </context>
     <context>

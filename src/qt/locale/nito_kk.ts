@@ -742,6 +742,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -877,7 +889,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Жеке балансты пайдалану</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -888,8 +900,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Қолжетімді:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -902,6 +914,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Бас тарту</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Жеке банкноттар</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Комиссияларды шегергенде бір транзакциямен жіберуге болатын ең көп сома: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Ең көп соманы пайдалану</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Банкноттарды біріктіру</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Өз әмияныңызға жасалатын транзакциялар: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Біріктіру үшін жалпы комиссия: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Алушыға төлем жасалмайды. Расталғанша күтіп, төлеміңізді қайта қарап шығыңыз.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Жеке банкноттар біріктірілуде (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Өткен уақыт: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Біріктіру үшін жіберілген транзакциялар: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Комиссия немесе таңдалған банкноттар өзгерді. Қайталап көрмес бұрын қалған балансты тексеріңіз.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Расталған банкноттарды әр топта ең көбі %1 банкнот болатындай біріктіру. Бір банкнот артық қалса, оны өзгертпеу.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Әмиян өзіне жасалатын әр аударымға қол қояды. Ешбір алушыға төлем жасалмайды.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Қол қойып, жіберу</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Барлық аударымдар расталғанша күтіңіз де, «Банкноттарды біріктіру» бөлімін қайта ашыңыз. Келесі кезеңге қол қоймас бұрын жаңа комиссияларды тексеріңіз.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Күтудегі жеке транзакциялар расталғанша күтіп, жоспарды қайта қарап шығыңыз.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Қазіргі комиссия мөлшерлемесімен біріктіру мүмкін емес. Комиссиялар мен қолжетімді банкноттарды тексеріңіз.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Біріктіру тоқтатылды. Жіберілген аударымдардан бас тарту мүмкін емес.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Әмиян құлыптаулы. Қол қоймас бұрын құлпын ашып, жоспарды қайта қарап шығыңыз.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Қайталап көрмес бұрын транзакциялар тарихын тексеріңіз.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Транзакция жасау мүмкін болмады!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Жеке баланстың жалпы сомасы: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Жеке банкноттар: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Жалғастыру</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Біріктіруді растау</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Осы төлемді жасау үшін банкноттарды біріктіріңіз немесе соманы азайтыңыз.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Бірден жіберуге болатын ең жоғары сома белгісіз</translation>
         </message>
     </context>
     <context>
@@ -1271,6 +1411,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1296,6 +1448,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>

@@ -93,6 +93,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
             <translation>ওয়ালেট ডিক্রিপশনের জন্য পুরানো পাসফ্রেজটি ভুল। এটিতে একটি শূন্য অক্ষর রয়েছে (যেমন - একটি শূন্য বাইট)। যদি পাসফ্রেজটি 25.0 এর আগে এই সফ্টওয়্যারটির একটি সংস্করণের সাথে সেট করা থাকে, অনুগ্রহ করে শুধুমাত্র প্রথম শূন্য অক্ষর পর্যন্ত — কিন্তু অন্তর্ভুক্ত নয় — পর্যন্ত অক্ষর দিয়ে আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>এই কাজের জন্য ওয়ালেটের পাসফ্রেজ দিয়ে ওয়ালেট আনলক করতে হবে।</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>পাসফ্রেজ লিখুন</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>পাসফ্রেজ দেখান</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>ওয়ালেট আনলক করুন</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>ওয়ালেট আনলক করা যায়নি</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>ওয়ালেট ডিক্রিপ্ট করার জন্য দেওয়া পাসফ্রেজটি ভুল ছিল।</translation>
+        </message>
     </context>
     <context>
         <name>NitoApplication</name>
@@ -631,7 +655,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>ব্যক্তিগত ব্যালেন্স ব্যবহার করুন</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -642,8 +666,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>উপলব্ধ:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -656,6 +680,134 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>ব্যক্তিগত নোট</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>ফি বাদ দিয়ে একটি লেনদেনে সর্বোচ্চ পরিমাণ: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>সর্বোচ্চ পরিমাণ ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>নোট একত্র করুন</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>নিজের ওয়ালেটে লেনদেন: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>একত্রীকরণের মোট ফি: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>প্রাপককে অর্থ দেওয়া হবে না। লেনদেন নিশ্চিত হলে অর্থপ্রদানের বিবরণ আবার যাচাই করুন।</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>ব্যক্তিগত নোট একত্র করা হচ্ছে (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>অতিবাহিত সময়: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>নোট একত্র করার জন্য জমা দেওয়া লেনদেন: %2টির মধ্যে %1টি।</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>ফি বা নির্বাচিত নোট পরিবর্তিত হয়েছে। আবার চেষ্টা করার আগে অবশিষ্ট ব্যালেন্স যাচাই করুন।</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>নিশ্চিত নোটগুলো প্রতি দলে সর্বোচ্চ %1টি করে একত্র করুন। একটি নোট আলাদা থাকলে সেটি অপরিবর্তিত রাখুন।</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>ওয়ালেট নিজের ঠিকানায় প্রতিটি স্থানান্তর স্বাক্ষর করবে। কোনো প্রাপককে অর্থ দেওয়া হবে না।</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>স্বাক্ষর করে পাঠান</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>সব স্থানান্তর নিশ্চিত হওয়া পর্যন্ত অপেক্ষা করুন, তারপর আবার “নোট একত্র করুন” খুলুন। পরবর্তী ধাপে স্বাক্ষর করার আগে নতুন ফি যাচাই করুন।</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>অপেক্ষমাণ ব্যক্তিগত লেনদেনগুলো নিশ্চিত হলে পরিকল্পনাটি আবার যাচাই করুন।</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>বর্তমান ফি হারে নোট একত্র করা যাবে না। ফি ও ব্যবহারযোগ্য নোটগুলো যাচাই করুন।</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>নোট একত্র করা বন্ধ হয়েছে। ইতিমধ্যে জমা দেওয়া স্থানান্তর বাতিল করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>ওয়ালেট লক করা আছে। আনলক করে স্বাক্ষরের আগে পরিকল্পনাটি আবার যাচাই করুন।</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>আবার চেষ্টা করার আগে লেনদেনের ইতিহাস দেখুন।</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>লেনদেন তৈরি করা যায়নি!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>মোট ব্যক্তিগত ব্যালেন্স: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>ব্যক্তিগত নোট: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>এগিয়ে যান</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>নোট একত্র করা নিশ্চিত করুন</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>এই অর্থপ্রদানের জন্য নোট একত্র করুন অথবা টাকার পরিমাণ কমান।</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>এখনই পাঠানো যাবে এমন সর্বোচ্চ পরিমাণ জানা যাচ্ছে না</translation>
         </message>
     </context>
     <context>
@@ -1058,6 +1210,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1084,6 +1248,10 @@ Continue?</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>OptionsDialog</name>
@@ -1102,6 +1270,18 @@ Continue?</translation>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
     </context>
     <context>

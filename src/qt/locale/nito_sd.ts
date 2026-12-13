@@ -266,6 +266,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>PSBTOperationsDialog</name>
@@ -327,7 +339,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>خانگي بيلنس استعمال ڪريو</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -338,8 +350,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>دستياب:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -352,6 +364,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>رد ڪريو</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>خانگي نوٽ</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>فيس ڪٽڻ کان پوءِ هڪ ڏيتي ليتي ۾ وڌ ۾ وڌ رقم: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>وڌ ۾ وڌ رقم استعمال ڪريو</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>نوٽ گڏ ڪريو</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>پنهنجي والٽ ڏانهن منتقليون: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>گڏ ڪرڻ جي ڪل فيس: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>وصول ڪندڙ کي ادائيگي نه ٿيندي. تصديق جو انتظار ڪريو، پوءِ پنهنجي ادائيگي ٻيهر ڏسو.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>خانگي نوٽ گڏ ٿي رهيا آهن (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>گذريل وقت: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>نوٽ گڏ ڪرڻ لاءِ موڪليل ڏيتي ليتي: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>فيس يا چونڊيل نوٽ بدلجي ويا آهن. ٻيهر ڪوشش کان اڳ باقي رقم ڏسو.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>تصديق ٿيل نوٽ وڌ ۾ وڌ %1 جي ٽولن ۾ گڏ ڪريو. جيڪڏهن هڪ نوٽ اڪيلو بچي ته ان کي ائين ئي ڇڏيو.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>والٽ پنهنجي ئي پتي تي رقم جي هر منتقلي تي صحيح ڪندو. ڪنهن به وصول ڪندڙ کي ادائيگي نه ٿيندي.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>صحيح ڪري موڪليو</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>سڀني منتقلين جي تصديق جو انتظار ڪريو، پوءِ ”نوٽ گڏ ڪريو“ ٻيهر کوليو. ايندڙ مرحلي تي صحيح ڪرڻ کان اڳ نئين فيس ڏسو.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>باقي خانگي ڏيتي ليتي جي تصديق جو انتظار ڪريو، پوءِ رٿ ٻيهر ڏسو.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>هاڻوڪي فيس جي شرح تي نوٽ گڏ نٿا ڪري سگهجن. فيس ۽ موجود نوٽ ڏسو.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>نوٽ گڏ ڪرڻ جو عمل روڪيو ويو آهي. اڳ ئي موڪليل منتقليون رد نٿيون ڪري سگهجن.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>والٽ کي تالو لڳل آهي. صحيح ڪرڻ کان اڳ تالو کوليو ۽ رٿ ٻيهر ڏسو.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>ٻيهر ڪوشش کان اڳ ڏيتي ليتي جي تاريخ ڏسو.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>ڏيتي ليتي ٺهي نه سگهي!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>ڪل خانگي بيلنس: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>خانگي نوٽ: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>جاري رکو</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>نوٽ گڏ ڪرڻ جي تصديق ڪريو</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>هي ادائيگي ڪرڻ لاءِ نوٽ گڏ ڪريو يا رقم گهٽايو.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>هن وقت موڪلڻ جي وڌ ۾ وڌ رقم موجود ناهي</translation>
         </message>
     </context>
     <context>
@@ -654,6 +794,18 @@
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -712,6 +864,10 @@ Continue?</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -749,5 +905,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>هن ڪم لاءِ والٽ جو تالو کولڻ واسطي ان جو ڳجهو جملو گهربل آهي.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>ڳجهو جملو داخل ڪريو</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>ڳجهو جملو ڏيکاريو</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>والٽ جو تالو کوليو</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>والٽ جو تالو کلي نه سگهيو</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>والٽ جي رمزبندي کولڻ لاءِ داخل ڪيل ڳجهو جملو غلط هو.</translation>
+        </message>
     </context>
 </TS>

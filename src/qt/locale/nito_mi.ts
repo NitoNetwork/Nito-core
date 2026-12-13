@@ -224,6 +224,10 @@ Ko te whakakī i ēnei whakaaronga e taea ana anake ki ngā whakararuraru o te m
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Whakatūpato: Kei te whakakā te pātuhi Caps Lock!</translation>
         </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Whakaaturia te kīanga huna</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -417,7 +421,7 @@ Ko te whakakī i ēnei whakaaronga e taea ana anake ki ngā whakararuraru o te m
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Whakamahia te toenga tūmataiti</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -428,8 +432,8 @@ Ko te whakakī i ēnei whakaaronga e taea ana anake ki ngā whakararuraru o te m
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>E wātea ana:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -442,6 +446,134 @@ Ko te whakakī i ēnei whakaaronga e taea ana anake ki ngā whakararuraru o te m
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Whakakore</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Ngā moni pepa tūmataiti</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Te rahinga mōrahi mō te tauwhitinga kotahi i muri i te tangohanga o ngā utu ratonga: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Whakamahia te rahinga mōrahi</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Whakakotahitia ngā moni pepa</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Ngā tauwhitinga ki tō ake pūkoro: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Tapeke utu whakakotahi: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Kāore e utua te kaiwhiwhi. Taria te whakaūnga, kātahi ka arotake anō i tō utunga.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Kei te whakakotahitia ngā moni pepa tūmataiti (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Te wā kua pahure: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Ngā tauwhitinga whakakotahi kua tukuna: %1 o te %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Kua rerekē te utu ratonga, ngā moni pepa kua tīpakohia rānei. Tirohia te toenga i mua i te whakamātau anō.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Whakakotahitia ngā moni pepa kua whakaūngia ki ngā rōpū, kia kaua e neke ake i te %1 ngā moni pepa i ia rōpū. Ki te toe tētahi anake, waiho noa iho.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Ka waitohu te pūkoro i ia whakawhitinga moni ki a ia anō. Kāore he moni e utua ki tētahi kaiwhiwhi.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Waitohua, tukuna hoki</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Taria kia whakaūngia ngā whakawhitinga katoa, kātahi ka huaki anō i “Whakakotahitia ngā moni pepa”. Arotakehia ngā utu ratonga hou i mua i te waitohu i te wāhanga e whai ake nei.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Taria kia whakaūngia ngā tauwhitinga tūmataiti e tārewa ana, kātahi ka arotake anō i te mahere.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Kāore e taea te whakakotahi i ngā moni pepa i te reiti o nāianei. Tirohia ngā utu ratonga me ngā moni pepa e wātea ana.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Kua mutu te whakakotahi. Kāore e taea te whakakore i ngā whakawhitinga kua tukuna kē.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Kua maukati te pūkoro. Iritia, ā, arotakehia anō te mahere i mua i te waitohu.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Tirohia te hītori o ngā tauwhitinga i mua i te whakamātau anō.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>I rahua te waihanga i te tauwhitinga!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Tapeke o te toenga tūmataiti: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Ngā moni pepa tūmataiti: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Haere tonu</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Whakaū i te whakakotahitanga</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Whakakotahitia ngā moni pepa, whakaitia rānei te rahinga kia tukuna ai tēnei utu.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Kāore i te wātea te rahinga mōrahi ka taea te tuku ināianei</translation>
         </message>
     </context>
     <context>
@@ -1020,6 +1152,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1081,6 +1225,10 @@ Continue?</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>OptionsDialog</name>
@@ -1099,6 +1247,18 @@ Continue?</translation>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
     </context>
     <context>

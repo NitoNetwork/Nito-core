@@ -163,6 +163,10 @@
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Kapabaluan: Makabuklat ya ing Caps Lock key!</translation>
         </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Ipakit ing passphrase</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -557,6 +561,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -767,8 +783,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Malyaring gamitan:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -818,7 +834,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Gamitan ing pribadung balanse</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -831,6 +847,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselan</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Deng pribadung nota</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Pekamaragul a malyaring ipadala king metung a transaksiyun kaybat bawasan ding singil: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Gamitan ing pekamaragul</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Pamisamasaman ding nota</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Ding transaksiyun papunta king sarili mung wallet: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Kabuuang bayad king pamagsama-sama: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>E ya mabayaran ing tatanggap. Panayan ing kumpirmasyun, kaybat surian me pasibayu ing bayad mu.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Pamisamasaman la ding pribadung nota (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Oras a milabas: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Ding transaksiyun para king pamisamasama a mipadala na: %1 king %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Miyalilan ing singil o ding piniling nota. Surian me ing mitagan a balanse bayu ka sumubuk pasibayu.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Pamisamasaman ding kumpirmadung nota king grupung e lalamang king %1 balang metung. Nung ating metung a mitagan, paburen me.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Pirmán ning wallet ing balang pamaglipat pabalik king sarili na. Alang tatanggap a mabayaran.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Pirmán at ipadala</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Panayan ing kumpirmasyun da reng anggang pamaglipat. Buklatan me pasibayu ing “Pamisamasaman ding nota”. Surian mo ding bayung singil bayu me pirmán ing tutuking yugtu.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Panayan ing kumpirmasyun da reng pribadung transaksiyun a makapanaya pa, kaybat surian me pasibayu ing planu.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>E malyaring pamisamasaman ding nota king kasalukuyang singil. Surian mo ding singil at ding notang malyaring gamitan.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Mituknang ing pamisamasama. E na la malyaring kanselan ding pamaglipat a mipadala na.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Makasusi ya ing wallet. Buklatan me at surian me pasibayu ing planu bayu ka pumirma.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Surian me ing kasalesayan da reng transaksiyun bayu ka sumubuk pasibayu.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>E milyari ing pamangawang transaksiyun!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Kabuuang pribadung balanse: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Deng pribadung nota: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Ituluy</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Kumpirmahan ing pamisamasama</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Pamisamasaman ding nota o bawasan ing halaga ban mipadala ing bayad a ini.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Ali makita ing pekamaragul a halagang apadalan ngeni</translation>
         </message>
     </context>
     <context>
@@ -1256,6 +1400,10 @@
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -1505,6 +1653,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

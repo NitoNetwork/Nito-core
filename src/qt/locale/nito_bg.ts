@@ -1891,6 +1891,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2516,8 +2528,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>На разположение:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2616,11 +2628,135 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Използване на поверителния баланс</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Поверителни ноти</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Максимум за една трансакция след приспадане на таксите: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Използване на максимума</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Обединяване на ноти</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Трансакции към собствения ви портфейл: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Общо такси за обединяване: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Получателят няма да получи плащане. Изчакайте потвърждение и прегледайте плащането отново.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Обединяване на поверителни ноти (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Изминало време: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Изпратени трансакции за обединяване: %1 от %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Таксата или избраните ноти са променени. Проверете оставащия баланс, преди да опитате отново.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Обединяване на потвърдените ноти в групи от най-много %1. Ако остане единична нота, тя се запазва.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Портфейлът ще подпише всеки превод към собствения си адрес. Няма да бъде платено на получател.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Подписване и изпращане</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Изчакайте потвърждение на всички преводи, след което отворете отново „Обединяване на ноти“. Прегледайте новите такси, преди да подпишете следващия етап.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Изчакайте потвърждение на чакащите поверителни трансакции и прегледайте плана отново.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Обединяването е невъзможно при текущата тарифа. Проверете таксите и наличните ноти.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Обединяването е спряно. Вече изпратените преводи не могат да бъдат отменени.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Портфейлът е заключен. Отключете го и прегледайте плана отново, преди да подпишете.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Проверете историята на трансакциите, преди да опитате отново.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Общ поверителен баланс: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Поверителни ноти: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Продължи</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Потвърждаване на обединяването</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Обединете ноти или намалете сумата, за да извършите това плащане.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Максималната сума за незабавно изпращане не е налична</translation>
         </message>
     </context>
     <context>
@@ -3168,6 +3304,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -3498,6 +3638,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

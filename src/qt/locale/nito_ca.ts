@@ -1839,6 +1839,18 @@ Això és ideal per a carteres de mode només lectura.</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2806,7 +2818,7 @@ No utilitzeu aquesta consola sense entendre completament les ramificacions d'una
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Utilitza el saldo privat</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2904,8 +2916,8 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Disponible:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3119,6 +3131,126 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Notes privades</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Màxim en una transacció un cop descomptades les comissions: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Utilitza el màxim</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Agrupa les notes</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaccions al vostre moneder: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Comissions totals de consolidació: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>El destinatari no rebrà cap pagament. Espereu la confirmació i torneu a revisar el pagament.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>S’estan agrupant les notes privades (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Temps transcorregut: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transaccions d’agrupació enviades: %1 de %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>La comissió o les notes seleccionades han canviat. Reviseu el saldo restant abans de tornar-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Agrupa les notes confirmades en lots de fins a %1. Si en sobra una, conserva-la.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>El moneder signarà cada transferència a si mateix. No es pagarà a cap destinatari.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Signa i envia</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Espereu que es confirmin totes les transferències i torneu a obrir «Agrupa les notes». Reviseu les noves comissions abans de signar l’etapa següent.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Espereu que es confirmin les transaccions privades pendents i torneu a revisar el pla.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>No es poden agrupar les notes amb la tarifa actual. Comproveu les comissions i les notes disponibles.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>S’ha aturat l’agrupació. Les transferències ja enviades no es poden cancel·lar.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>El moneder està bloquejat. Desbloquegeu-lo i torneu a revisar el pla abans de signar.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Consulteu l’historial de transaccions abans de tornar-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Saldo privat total: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Notes privades: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continua</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Confirma l’agrupació</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Agrupeu les notes o reduïu l’import per fer aquest pagament.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Màxim per a l’enviament immediat no disponible</translation>
         </message>
     </context>
     <context>
@@ -3915,6 +4047,10 @@ Ves a Arxiu &gt; Obrir Cartera per a carregar cartera.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -4715,6 +4851,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

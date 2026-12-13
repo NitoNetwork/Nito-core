@@ -1967,6 +1967,18 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Orchard 증명 스레드 수</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>자동</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>비공개 거래의 증명을 생성할 때 사용하는 CPU 스레드 수를 제한합니다. 자동 모드에서는 사용 가능한 스레드를 최대 %1개까지 사용합니다.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -3004,7 +3016,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>비공개 잔액 사용</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3107,8 +3119,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>사용 가능:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3324,7 +3336,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>비공개 거래 증명 생성 중…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3333,6 +3345,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>수신자 목록을 검토하려면 "세부 정보 표시..."를 클릭하세요.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>비공개 노트</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>수수료를 제외한 단일 거래 최대 금액: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>최대 금액 사용</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>노트 통합</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>본인 지갑으로 보내는 거래 수: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>총 통합 수수료: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>수취인에게는 지급되지 않습니다. 거래가 확정된 후 결제 내용을 다시 검토하세요.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>확정된 비공개 노트를 최대 %1개까지 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>비공개 수취인 수를 줄이세요.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>비공개 거래 준비 중…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>비공개 노트 통합 중(%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>경과 시간: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>제출된 통합 거래: 총 %2건 중 %1건.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>수수료 또는 선택한 노트가 변경되었습니다. 남은 잔액을 확인한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>확인된 노트를 최대 %1개씩 묶어 통합합니다. 하나만 남은 노트는 그대로 둡니다.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>지갑은 자기 지갑으로 보내는 각 이체에 서명합니다. 수취인에게는 결제되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>서명 후 전송</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>모든 이체가 확인되면 ‘노트 통합’을 다시 열어 주세요. 다음 단계에 서명하기 전에 새 수수료를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>대기 중인 비공개 거래가 확인되면 계획을 다시 검토하세요.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>현재 수수료율로는 통합할 수 없습니다. 수수료와 사용 가능한 노트를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>통합을 중지했습니다. 이미 전송한 이체는 취소할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>지갑이 잠겨 있습니다. 서명하기 전에 잠금을 해제하고 계획을 다시 검토하세요.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>다시 시도하기 전에 거래 내역을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>총 비공개 잔액: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>비공개 노트: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>계속</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>통합 확인</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>이 결제를 진행하려면 노트를 통합하거나 금액을 줄이세요.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>즉시 보낼 수 있는 최대 금액을 확인할 수 없습니다</translation>
         </message>
     </context>
     <context>
@@ -4182,6 +4314,10 @@ Go to File &gt; Open Wallet to load a wallet.
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network 비공개 거래는 이 네트워크에서 활성화되어 있지 않습니다.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>거래를 생성할 수 없습니다.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -4909,31 +5045,31 @@ Continue?</source>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
-            <translation>No spendable private notes are available.</translation>
+            <translation>사용 가능한 비공개 노트가 없습니다.</translation>
         </message>
         <message>
             <source>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</source>
-            <translation>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</translation>
+            <translation>비공개 자금이 확정 대기 중입니다. 다음 블록을 기다린 후 비공개 노트를 사용하세요.</translation>
         </message>
         <message>
             <source>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</source>
-            <translation>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</translation>
+            <translation>선택한 비공개 노트가 확정 대기 중입니다. 다음 블록을 기다린 후 사용하세요.</translation>
         </message>
         <message>
             <source>The selected private notes do not cover the transaction target.</source>
-            <translation>The selected private notes do not cover the transaction target.</translation>
+            <translation>선택한 비공개 노트의 금액이 거래에 필요한 금액보다 적습니다.</translation>
         </message>
         <message>
             <source>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</source>
-            <translation>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</translation>
+            <translation>일부 비공개 자금이 아직 확정 대기 중입니다. 다음 블록을 기다리거나 확정된 금액에서 더 적은 금액을 사용하세요.</translation>
         </message>
         <message>
             <source>Insufficient confirmed private funds. Available private balance: %s; required: %s.</source>
-            <translation>Insufficient confirmed private funds. Available private balance: %s; required: %s.</translation>
+            <translation>확정된 비공개 자금이 부족합니다. 사용 가능한 비공개 잔액은 %s이며 필요한 금액은 %s입니다.</translation>
         </message>
         <message>
             <source>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</source>
-            <translation>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</translation>
+            <translation>선택한 비공개 노트 중 하나가 다른 거래에서 이미 사용되었습니다. 지갑 동기화 또는 다음 블록을 기다린 후 새 비공개 거래를 생성하세요.</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
@@ -4962,6 +5098,18 @@ Continue?</source>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>이 암호화된 지갑에는 비공개 수신 주소 메타데이터가 아직 없습니다. 지갑을 한 번 잠금 해제하거나 복구 문구에서 복원하여 비공개 수신 주소를 준비하세요.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>이 비공개 거래는 Orchard 작업 수 한도를 초과합니다.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>비공개 잔액으로 이체하면 Orchard 작업 수 한도를 초과합니다.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>-orchardthreads 값이 잘못되었습니다. 자동 선택은 0을, 고정 한도는 1에서 16 사이의 값을 입력하세요.</translation>
         </message>
     </context>
     <context>

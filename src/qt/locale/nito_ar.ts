@@ -1942,6 +1942,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>مسارات معالجة إثباتات Orchard</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>تلقائي</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>حدّد عدد مسارات المعالج لإنشاء إثباتات المعاملات الخاصة. يستخدم الوضع التلقائي ما يصل إلى %1 من المسارات المتاحة.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2992,7 +3004,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>استخدام الرصيد الخاص</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3095,8 +3107,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>‫متاح:‬</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3313,7 +3325,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>جارٍ إنشاء إثبات المعاملة الخاصة…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3322,6 +3334,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>لمراجعة قائمة المستلمين، انقر على "إظهار التفاصيل..."</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>الأوراق الخاصة</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>الحد الأقصى لمعاملة واحدة بعد خصم الرسوم: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>استخدام الحد الأقصى</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>دمج الأوراق</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>عدد المعاملات إلى محفظتك الخاصة: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>إجمالي رسوم الدمج: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>لن يتلقى المستلم أي دفعة. انتظر التأكيد ثم راجع دفعتك مجددًا.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>اختر ما لا يزيد عن %1 من الأوراق الخاصة المؤكدة.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>قلّل عدد المستلمين بعناوين خاصة.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>جارٍ تحضير المعاملة الخاصة…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>جارٍ دمج الأوراق الخاصة (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>الوقت المنقضي: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>معاملات الدمج المُرسلة: %1 من أصل %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>تغيّرت الرسوم أو الأوراق المختارة. تحقّق من الرصيد المتبقي قبل المحاولة مجددًا.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>دمج الأوراق المؤكدة في مجموعات لا تتجاوز %1 ورقة. تبقى أي ورقة منفردة كما هي.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>ستوقّع المحفظة على كل تحويل إلى نفسها. لن يتلقى أي مستلم دفعة.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>توقيع وإرسال</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>انتظر تأكيد جميع التحويلات، ثم افتح «دمج الأوراق» مرة أخرى. راجع الرسوم الجديدة قبل توقيع تحويلات المرحلة التالية.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>انتظر تأكيد المعاملات الخاصة المعلّقة، ثم راجع الخطة مجددًا.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>يتعذر الدمج بمعدل الرسوم الحالي. تحقّق من الرسوم والأوراق المتاحة.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>توقف الدمج. لا يمكن إلغاء التحويلات التي أُرسلت بالفعل.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>المحفظة مقفلة. افتح قفلها وراجع الخطة مجددًا قبل التوقيع.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>راجع سجل المعاملات قبل المحاولة مجددًا.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>إجمالي الرصيد الخاص: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>الأوراق الخاصة: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>متابعة</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>تأكيد دمج الأوراق</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>ادمج الأوراق أو خفّض المبلغ لإرسال هذه الدفعة.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>الحد الأقصى للإرسال الفوري غير متاح</translation>
         </message>
     </context>
     <context>
@@ -4144,6 +4276,10 @@ Go to File &gt; Open Wallet to load a wallet.
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>معاملات Nito.network الخاصة غير نشطة على هذه الشبكة.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>تعذّر إنشاء المعاملة.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -4805,31 +4941,31 @@ Continue?</source>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
-            <translation>No spendable private notes are available.</translation>
+            <translation>لا توجد أوراق خاصة متاحة للإنفاق.</translation>
         </message>
         <message>
             <source>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</source>
-            <translation>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</translation>
+            <translation>الأموال الخاصة بانتظار التأكيد. انتظر الكتلة التالية قبل إنفاق الأوراق الخاصة.</translation>
         </message>
         <message>
             <source>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</source>
-            <translation>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</translation>
+            <translation>الأوراق الخاصة المختارة بانتظار التأكيد. انتظر الكتلة التالية قبل إنفاقها.</translation>
         </message>
         <message>
             <source>The selected private notes do not cover the transaction target.</source>
-            <translation>The selected private notes do not cover the transaction target.</translation>
+            <translation>لا تغطي الأوراق الخاصة المختارة المبلغ المطلوب للمعاملة.</translation>
         </message>
         <message>
             <source>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</source>
-            <translation>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</translation>
+            <translation>لا يزال جزء من الأموال الخاصة بانتظار التأكيد. انتظر الكتلة التالية أو أنفق مبلغًا مؤكدًا أصغر.</translation>
         </message>
         <message>
             <source>Insufficient confirmed private funds. Available private balance: %s; required: %s.</source>
-            <translation>Insufficient confirmed private funds. Available private balance: %s; required: %s.</translation>
+            <translation>الأموال الخاصة المؤكدة غير كافية. الرصيد الخاص المتاح %s والمبلغ المطلوب %s.</translation>
         </message>
         <message>
             <source>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</source>
-            <translation>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</translation>
+            <translation>أُنفقت إحدى الأوراق الخاصة المختارة في معاملة أخرى. انتظر مزامنة المحفظة أو وصول الكتلة التالية، ثم أنشئ معاملة خاصة جديدة.</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
@@ -4858,6 +4994,18 @@ Continue?</source>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>بيانات عناوين الاستلام الخاصة غير متاحة بعد لهذه المحفظة المشفرة. افتح قفل المحفظة مرة واحدة أو استعدها من عبارة الاسترداد لتحضير عناوين الاستلام الخاصة.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>ستتجاوز هذه المعاملة الخاصة الحد الأقصى لعدد إجراءات Orchard.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>سيتجاوز هذا التحويل إلى الرصيد الخاص الحد الأقصى لعدد إجراءات Orchard.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>قيمة غير صالحة للخيار ‎-orchardthreads. استخدم 0 للاختيار التلقائي أو قيمة من 1 إلى 16 لتعيين حد ثابت.</translation>
         </message>
     </context>
     <context>

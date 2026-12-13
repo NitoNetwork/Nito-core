@@ -1971,6 +1971,18 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -3096,7 +3108,7 @@ Gépeljen %5 az elérhető parancsok áttekintéséhez. Több információért a
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Privát egyenleg használata</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3199,8 +3211,8 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Elérhető:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3435,6 +3447,126 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Privát jegyek</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Egy tranzakcióval küldhető legnagyobb összeg a díjak levonása után: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Maximális összeg használata</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Jegyek összevonása</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Saját tárcába irányuló tranzakciók: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Összes összevonási díj: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>A címzett nem kap pénzt. Várja meg a megerősítést, majd ellenőrizze újra a fizetést.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Privát jegyek összevonása (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Eltelt idő: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Elküldött összevonási tranzakciók: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>A díj vagy a kijelölt jegyek megváltoztak. Újabb próbálkozás előtt ellenőrizze a fennmaradó egyenleget.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>A megerősített jegyek összevonása legfeljebb %1 darabos csoportokban. Az esetleg kimaradó egyetlen jegy változatlan marad.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>A tárca minden saját címére irányuló átutalást aláír. Egyik címzett sem kap pénzt.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Aláírás és küldés</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Várja meg az összes átutalás megerősítését, majd nyissa meg újra a „Jegyek összevonása” lehetőséget. A következő lépés aláírása előtt ellenőrizze az új díjakat.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Várja meg a függőben lévő privát tranzakciók megerősítését, majd nézze át újra a tervet.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>A jelenlegi díjszabás mellett nem végezhető el az összevonás. Ellenőrizze a díjakat és az elérhető jegyeket.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Az összevonás leállt. A már elküldött átutalásokat nem lehet visszavonni.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>A tárca zárolva van. Oldja fel, és aláírás előtt nézze át újra a tervet.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Mielőtt újra próbálkozna, ellenőrizze a tranzakciós előzményeket.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Teljes privát egyenleg: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Privát jegyek: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Tovább</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Összevonás megerősítése</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>A fizetéshez vonja össze a jegyeket, vagy csökkentse az összeget.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Az azonnal küldhető legnagyobb összeg nem érhető el</translation>
         </message>
     </context>
     <context>
@@ -4257,6 +4389,10 @@ A "Fájl &gt; Tárca megnyitása" menüben tölthet be egyet.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -5378,6 +5514,18 @@ A tárca biztonsági mentésének visszaállítása sikertelen.</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

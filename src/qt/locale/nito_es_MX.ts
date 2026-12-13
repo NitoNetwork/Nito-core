@@ -44,6 +44,26 @@
             <source>This operation needs your wallet passphrase to unlock the wallet.</source>
             <translation>Esta operación requiere la frase de contraseña del monedero para desbloquearlo.</translation>
         </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Desbloquear monedero</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>El desbloqueo del monedero ha fallado</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>La frase de contraseña introducida para descifrar el monedero es incorrecta.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Ingresa la frase de contraseña</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Mostrar la frase de contraseña</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -413,6 +433,18 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Hilos para pruebas de Orchard</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automático</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limita los hilos de CPU para generar pruebas de transacciones privadas. El modo automático usa hasta %1 hilos disponibles.</translation>
+        </message>
     </context>
     <context>
         <name>PSBTOperationsDialog</name>
@@ -482,7 +514,7 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Usar el saldo privado</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -493,8 +525,8 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Disponible:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -506,7 +538,135 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Creando la prueba de la transacción privada…</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Entradas…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Notas privadas</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Máximo por transacción tras descontar las comisiones: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Usar el máximo</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Agrupar notas</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transacciones a su propio monedero: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Comisiones totales por agrupación: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>El destinatario no recibirá el pago. Espere la confirmación y vuelva a revisar el pago.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Seleccione como máximo %1 notas privadas confirmadas.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduzca el número de destinatarios privados.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparando la transacción privada…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Agrupando notas privadas (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Tiempo transcurrido: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transacciones de agrupación enviadas: %1 de %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>La comisión o las notas seleccionadas han cambiado. Compruebe el saldo restante antes de volver a intentarlo.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Agrupar las notas confirmadas en lotes de hasta %1. Si queda una nota suelta, se conserva.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>El monedero firmará cada transferencia a sí mismo. No se pagará a ningún destinatario.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Firmar y enviar</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Espere a que se confirmen todas las transferencias y vuelva a abrir «Agrupar notas». Revise las nuevas comisiones antes de firmar la siguiente etapa.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Espere a que se confirmen las transacciones privadas pendientes y vuelva a revisar el plan.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>No se pueden agrupar las notas con la tarifa actual. Compruebe las comisiones y las notas disponibles.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Agrupación detenida. Las transferencias ya enviadas no se pueden cancelar.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>El monedero está bloqueado. Desbloquéelo y vuelva a revisar el plan antes de firmar.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Consulte el historial de transacciones antes de volver a intentarlo.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>No se pudo crear la transacción.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Saldo privado total: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Notas privadas: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuar</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Confirmar agrupación</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Agrupe las notas o reduzca el importe para realizar este pago.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Máximo para envío inmediato no disponible</translation>
         </message>
     </context>
     <context>
@@ -754,6 +914,18 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Esta transacción privada superaría el límite de acciones de Orchard.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Esta transferencia al saldo privado superaría el límite de acciones de Orchard.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Valor no válido para -orchardthreads. Usa 0 para la selección automática o un valor de 1 a 16 para fijar el límite.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -861,6 +1033,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>No se pudo crear la transacción.</translation>
         </message>
     </context>
     <context>

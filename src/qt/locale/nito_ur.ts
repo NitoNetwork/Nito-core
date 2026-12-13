@@ -1444,6 +1444,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2086,8 +2098,8 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>دستیاب:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2229,11 +2241,135 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>نجی بیلنس استعمال کریں</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>منسوخ کریں</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>نجی نوٹ</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>فیس کاٹ کر ایک لین دین میں زیادہ سے زیادہ رقم: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>زیادہ سے زیادہ رقم استعمال کریں</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>نوٹ یکجا کریں</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>اپنے ہی والیٹ میں منتقلیاں: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>یکجا کرنے کی کل فیس: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>وصول کنندہ کو ادائیگی نہیں ہوگی۔ تصدیق کا انتظار کریں، پھر اپنی ادائیگی کا دوبارہ جائزہ لیں۔</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>نجی نوٹ یکجا ہو رہے ہیں (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>گزرا ہوا وقت: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>نوٹ یکجا کرنے کے لیے بھیجے گئے لین دین: %1 / %2۔</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>فیس یا منتخب نوٹ بدل گئے ہیں۔ دوبارہ کوشش کرنے سے پہلے باقی رقم دیکھیں۔</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>تصدیق شدہ نوٹوں کو زیادہ سے زیادہ %1 کے گروپوں میں یکجا کریں۔ اگر ایک نوٹ اکیلا بچے تو اسے رہنے دیں۔</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>والیٹ اپنے ہی پتے پر رقم کی ہر منتقلی پر دستخط کرے گا۔ کسی وصول کنندہ کو ادائیگی نہیں ہوگی۔</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>دستخط کر کے بھیجیں</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>تمام منتقلیوں کی تصدیق کا انتظار کریں، پھر ”نوٹ یکجا کریں“ دوبارہ کھولیں۔ اگلے مرحلے پر دستخط کرنے سے پہلے نئی فیس دیکھیں۔</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>زیر التوا نجی لین دین کی تصدیق کا انتظار کریں، پھر منصوبہ دوبارہ دیکھیں۔</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>فیس کی موجودہ شرح پر نوٹ یکجا نہیں ہو سکتے۔ فیس اور دستیاب نوٹ دیکھیں۔</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>نوٹ یکجا کرنے کا عمل روک دیا گیا ہے۔ پہلے سے بھیجی گئی منتقلیاں منسوخ نہیں کی جا سکتیں۔</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>والیٹ مقفل ہے۔ دستخط سے پہلے اس کا قفل کھولیں اور منصوبہ دوبارہ دیکھیں۔</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>دوبارہ کوشش کرنے سے پہلے لین دین کی تاریخ دیکھیں۔</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>کل نجی بیلنس: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>نجی نوٹ: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>جاری رکھیں</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>نوٹ یکجا کرنے کی تصدیق کریں</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>یہ ادائیگی کرنے کے لیے نوٹ یکجا کریں یا رقم کم کریں۔</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>ابھی بھیجی جا سکنے والی زیادہ سے زیادہ رقم دستیاب نہیں ہے</translation>
         </message>
     </context>
     <context>
@@ -2524,6 +2660,10 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -2741,6 +2881,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

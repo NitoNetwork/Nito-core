@@ -2076,6 +2076,18 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Потоки для доказательств Orchard</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Автоматически</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Ограничивает число потоков процессора для создания доказательств приватных транзакций. В автоматическом режиме используется до %1 доступных потоков.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -3209,7 +3221,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Использовать приватный баланс</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3312,8 +3324,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Доступно:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3545,7 +3557,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Создание доказательства приватной транзакции…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3554,6 +3566,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>Чтобы проверить список получателей, нажмите "Показать подробности..."</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Приватные ноты</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Максимум за одну транзакцию за вычетом комиссии: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Использовать максимум</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Объединить ноты</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Транзакции на свой кошелёк: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Общая комиссия за объединение: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Получатель не получит платёж. Дождитесь подтверждения и снова проверьте платёж.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Выберите не более %1 подтверждённых приватных нот.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Уменьшите число приватных получателей.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Подготовка приватной транзакции…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Объединение приватных нот (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Прошло времени: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Отправлено транзакций объединения: %1 из %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Изменились комиссия или выбранные ноты. Перед повторной попыткой проверьте остаток средств.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Объединить подтверждённые ноты в группы до %1 нот. Одиночная нота останется без изменений.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Кошелёк подпишет каждый перевод на собственный адрес. Ни один получатель не получит платёж.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Подписать и отправить</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Дождитесь подтверждения всех переводов и снова откройте «Объединить ноты». Проверьте новые комиссии перед подписанием переводов следующего этапа.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Дождитесь подтверждения ожидающих приватных транзакций и снова проверьте план.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>При текущей ставке комиссии объединение невозможно. Проверьте комиссии и доступные ноты.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Объединение остановлено. Уже отправленные переводы отменить нельзя.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Кошелёк заблокирован. Разблокируйте его и снова проверьте план перед подписанием.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Перед повторной попыткой проверьте историю транзакций.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Общий приватный баланс: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Приватные ноты: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Продолжить</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Подтвердить объединение</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Объедините ноты или уменьшите сумму, чтобы выполнить этот платёж.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Максимальная сумма для немедленной отправки недоступна</translation>
         </message>
     </context>
     <context>
@@ -4421,6 +4553,10 @@ Go to File &gt; Open Wallet to load a wallet.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Приватные транзакции Nito.network не активны в этой сети.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Не удалось создать транзакцию.</translation>
         </message>
     </context>
     <context>
@@ -5497,31 +5633,31 @@ Unable to restore backup of wallet.</source>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
-            <translation>No spendable private notes are available.</translation>
+            <translation>Нет доступных для расходования приватных нот.</translation>
         </message>
         <message>
             <source>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</source>
-            <translation>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</translation>
+            <translation>Приватные средства ожидают подтверждения. Прежде чем тратить приватные ноты, дождитесь следующего блока.</translation>
         </message>
         <message>
             <source>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</source>
-            <translation>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</translation>
+            <translation>Выбранные приватные ноты ожидают подтверждения. Прежде чем их тратить, дождитесь следующего блока.</translation>
         </message>
         <message>
             <source>The selected private notes do not cover the transaction target.</source>
-            <translation>The selected private notes do not cover the transaction target.</translation>
+            <translation>Выбранных приватных нот недостаточно для этой транзакции.</translation>
         </message>
         <message>
             <source>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</source>
-            <translation>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</translation>
+            <translation>Часть приватных средств ещё ожидает подтверждения. Дождитесь следующего блока или потратьте меньшую подтверждённую сумму.</translation>
         </message>
         <message>
             <source>Insufficient confirmed private funds. Available private balance: %s; required: %s.</source>
-            <translation>Insufficient confirmed private funds. Available private balance: %s; required: %s.</translation>
+            <translation>Недостаточно подтверждённых приватных средств. Доступно %s, требуется %s.</translation>
         </message>
         <message>
             <source>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</source>
-            <translation>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</translation>
+            <translation>Одна из выбранных приватных нот уже потрачена в другой транзакции. Дождитесь синхронизации кошелька или следующего блока, затем создайте новую приватную транзакцию.</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
@@ -5550,6 +5686,18 @@ Unable to restore backup of wallet.</source>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Метаданные приватных адресов получения еще недоступны для этого зашифрованного кошелька. Разблокируйте кошелек один раз или восстановите его из фразы восстановления, чтобы подготовить приватные адреса получения.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Эта приватная транзакция превысила бы лимит действий Orchard.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Этот перевод на приватный баланс превысил бы лимит действий Orchard.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Недопустимое значение -orchardthreads. Укажите 0 для автоматического выбора или число от 1 до 16 для фиксированного ограничения.</translation>
         </message>
     </context>
     <context>

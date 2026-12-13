@@ -1468,6 +1468,18 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2162,7 +2174,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Naudoti privatų likutį</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2241,8 +2253,8 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Galimi:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2384,6 +2396,130 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Privatūs banknotai</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Didžiausia vienos operacijos suma atskaičius mokesčius: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Naudoti didžiausią sumą</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Sujungti banknotus</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Operacijos į savo piniginę: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Bendras sujungimo mokestis: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Gavėjui nebus sumokėta. Sulaukite patvirtinimo, tada dar kartą peržiūrėkite mokėjimą.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Jungiami privatūs banknotai (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Praėjęs laikas: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Pateikta sujungimo operacijų: %1 iš %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Pasikeitė mokestis arba pasirinkti banknotai. Prieš bandydami dar kartą patikrinkite likutį.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Sujungti patvirtintus banknotus grupėmis po ne daugiau kaip %1. Jei lieka vienas banknotas, jo nekeisti.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Piniginė pasirašys kiekvieną pervedimą į tą pačią piniginę. Nė vienam gavėjui nebus sumokėta.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Pasirašyti ir siųsti</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Palaukite, kol visi pervedimai bus patvirtinti, tada vėl atverkite „Sujungti banknotus“. Prieš pasirašydami kitą etapą peržiūrėkite naujus mokesčius.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Palaukite, kol bus patvirtintos laukiančios privačios operacijos, tada dar kartą peržiūrėkite planą.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Taikant dabartinį mokesčio tarifą banknotų sujungti negalima. Patikrinkite mokesčius ir turimus banknotus.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Sujungimas sustabdytas. Jau pateiktų pervedimų atšaukti negalima.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Piniginė užrakinta. Prieš pasirašydami atrakinkite ją ir dar kartą peržiūrėkite planą.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Prieš bandydami dar kartą patikrinkite operacijų istoriją.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Bendras privatus likutis: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Privatūs banknotai: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Tęsti</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Patvirtinti sujungimą</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Norėdami atlikti šį mokėjimą, sujunkite banknotus arba sumažinkite sumą.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Didžiausia suma, kurią galima siųsti iš karto, nežinoma</translation>
         </message>
     </context>
     <context>
@@ -3038,6 +3174,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -3423,6 +3563,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

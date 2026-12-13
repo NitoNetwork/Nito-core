@@ -1471,6 +1471,18 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2296,7 +2308,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Úsáid an t-iarmhéid príobháideach</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2379,8 +2391,8 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Ar fáil:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2548,6 +2560,130 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cealaigh</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Nótaí príobháideacha</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Uasmhéid in idirbheart amháin tar éis táillí: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Úsáid an t-uasmhéid</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Cumaisc nótaí</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Idirbhearta chuig do sparán féin: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Táillí comhdhlúthaithe iomlána: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Ní íocfar an faighteoir. Fan leis an deimhniú agus seiceáil d’íocaíocht arís.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Nótaí príobháideacha á gcumasc (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Am caite: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Idirbhearta cumaisc seolta: %1 as %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>D’athraigh an táille nó na nótaí roghnaithe. Seiceáil an t-iarmhéid atá fágtha sula mbainfidh tú triail eile as.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Cumaisc nótaí deimhnithe i ngrúpaí de %1 ar a mhéad. Má bhíonn nóta amháin fágtha, coinnigh mar atá é.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Síneoidh an sparán gach aistriú chuige féin. Ní íocfar aon fhaighteoir.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Sínigh agus seol</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Fan go ndeimhneofar gach aistriú agus oscail “Cumaisc nótaí” arís. Seiceáil na táillí nua sula síníonn tú an chéad chéim eile.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Fan go ndeimhneofar na hidirbhearta príobháideacha atá ar feitheamh agus seiceáil an plean arís.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Ní féidir nótaí a chumasc ag an ráta táille reatha. Seiceáil na táillí agus na nótaí atá ar fáil.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Cuireadh stop leis an gcumasc. Ní féidir aistrithe a seoladh cheana a chur ar ceal.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Tá an sparán faoi ghlas. Díghlasáil é agus seiceáil an plean arís sula síníonn tú.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Seiceáil stair na n-idirbheart sula mbainfidh tú triail eile as.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Iarmhéid príobháideach iomlán: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Nótaí príobháideacha: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Lean ar aghaidh</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Deimhnigh an cumasc</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Cumaisc nótaí nó laghdaigh an tsuim chun an íocaíocht seo a dhéanamh.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Níl an t-uasmhéid is féidir a sheoladh láithreach ar fáil</translation>
         </message>
     </context>
     <context>
@@ -3278,6 +3414,10 @@ Téigh go Comhad &gt; Oscail Sparán chun sparán a lódáil.
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -3907,6 +4047,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

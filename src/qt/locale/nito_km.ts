@@ -1554,6 +1554,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2297,7 +2309,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>ប្រើសមតុល្យឯកជន</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2368,8 +2380,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>មានៈ</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2522,6 +2534,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ចាកចេញ</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>ក្រដាសប្រាក់ឯកជន</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>ចំនួនប្រាក់អតិបរមាដែលអាចផ្ញើក្នុងមួយប្រតិបត្តិការក្រោយកាត់ថ្លៃសេវា៖ %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>ប្រើចំនួនអតិបរមា</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>បញ្ចូលក្រដាសប្រាក់ចូលគ្នា</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>ប្រតិបត្តិការទៅកាន់កាបូបផ្ទាល់ខ្លួនរបស់អ្នក៖ %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>ថ្លៃសេវារួមបញ្ចូលសរុប៖ %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>អ្នកទទួលនឹងមិនទទួលបានការទូទាត់ទេ។ សូមរង់ចាំការបញ្ជាក់ រួចពិនិត្យការទូទាត់របស់អ្នកម្ដងទៀត។</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>កំពុងបញ្ចូលក្រដាសប្រាក់ឯកជនចូលគ្នា (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>ពេលវេលាដែលបានកន្លងផុត៖ %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>ប្រតិបត្តិការបញ្ចូលក្រដាសប្រាក់ដែលបានផ្ញើ៖ %1 ក្នុងចំណោម %2។</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>ថ្លៃសេវា ឬក្រដាសប្រាក់ដែលបានជ្រើសរើសបានផ្លាស់ប្ដូរ។ សូមពិនិត្យសមតុល្យដែលនៅសល់មុននឹងព្យាយាមម្ដងទៀត។</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>បញ្ចូលក្រដាសប្រាក់ដែលបានបញ្ជាក់ចូលគ្នាជាក្រុម ដែលមួយក្រុមមានច្រើនបំផុត %1 សន្លឹក។ បើសល់មួយសន្លឹក ត្រូវទុកវាដដែល។</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>កាបូបនឹងចុះហត្ថលេខាលើការផ្ទេរនីមួយៗទៅកាន់ខ្លួនឯង។ គ្មានអ្នកទទួលណាម្នាក់ទទួលបានការទូទាត់ទេ។</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>ចុះហត្ថលេខា និងផ្ញើ</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>សូមរង់ចាំឱ្យការផ្ទេរទាំងអស់បានបញ្ជាក់ រួចបើក «បញ្ចូលក្រដាសប្រាក់ចូលគ្នា» ម្ដងទៀត។ ពិនិត្យថ្លៃសេវាថ្មីមុននឹងចុះហត្ថលេខាលើដំណាក់កាលបន្ទាប់។</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>សូមរង់ចាំឱ្យប្រតិបត្តិការឯកជនដែលនៅរង់ចាំទទួលបានការបញ្ជាក់ រួចពិនិត្យផែនការម្ដងទៀត។</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>មិនអាចបញ្ចូលក្រដាសប្រាក់ចូលគ្នាតាមអត្រាថ្លៃសេវាបច្ចុប្បន្នបានទេ។ សូមពិនិត្យថ្លៃសេវា និងក្រដាសប្រាក់ដែលអាចប្រើបាន។</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>ការបញ្ចូលក្រដាសប្រាក់ចូលគ្នាបានឈប់។ មិនអាចបោះបង់ការផ្ទេរដែលបានផ្ញើរួចទេ។</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>កាបូបជាប់សោ។ សូមដោះសោ ហើយពិនិត្យផែនការម្ដងទៀតមុនចុះហត្ថលេខា។</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>សូមពិនិត្យប្រវត្តិប្រតិបត្តិការមុននឹងព្យាយាមម្ដងទៀត។</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>សមតុល្យឯកជនសរុប៖ %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>ក្រដាសប្រាក់ឯកជន៖ %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>បន្ត</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>បញ្ជាក់ការបញ្ចូលគ្នា</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>សូមបញ្ចូលក្រដាសប្រាក់ចូលគ្នា ឬបន្ថយចំនួនទឹកប្រាក់ ដើម្បីធ្វើការទូទាត់នេះ។</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>មិនអាចកំណត់ចំនួនទឹកប្រាក់អតិបរមាដែលអាចផ្ញើភ្លាមៗបានទេ</translation>
         </message>
     </context>
     <context>
@@ -3116,6 +3248,10 @@ Go to File &gt; Open Wallet to load a wallet.
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -3454,6 +3590,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

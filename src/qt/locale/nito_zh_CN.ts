@@ -2054,6 +2054,18 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Orchard 证明线程数</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>自动</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>限制生成隐私交易证明时使用的 CPU 线程数。自动模式最多使用 %1 个可用线程。</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -3194,7 +3206,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>使用私密余额</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3297,8 +3309,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>可使用的余额:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3532,7 +3544,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>正在生成私密交易证明…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3541,6 +3553,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>要检查收款人列表，请点击“显示详情...”</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>私密票据</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>扣除手续费后单笔交易的最高金额：%1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>使用最大金额</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>合并票据</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>转至自己钱包的交易笔数：%1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>合并手续费总计：%1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>此操作不会向收款人付款。请等待交易确认，然后再次核对付款信息。</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>最多可选择 %1 张已确认的私密票据。</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>请减少私密收款人的数量。</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>正在准备私密交易…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>正在合并私密票据（%1/%2）…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>已用时间：%1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>已提交 %1 笔合并交易，共 %2 笔。</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>手续费或所选票据已更改。请检查剩余余额后重试。</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>将已确认的票据分组合并，每组最多 %1 张。若单独剩下一张，则保持不变。</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>钱包会为每笔转给自己的交易签名。不会向任何收款人付款。</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>签名并发送</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>请等待所有转账确认，然后重新打开“合并票据”。为下一阶段签名前，请核对新的手续费。</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>请等待待处理的私密交易确认，然后重新核对合并计划。</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>按当前费率无法合并，请检查手续费和可用票据。</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>合并已停止。已提交的转账无法撤销。</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>钱包已锁定。请先解锁并再次核对计划，然后再签名。</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>重试前请查看交易记录。</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>私密总余额：%1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>私密票据：%1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>继续</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>确认合并</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>请合并票据或减少金额以完成这笔付款。</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>无法获取可立即发送的最大金额</translation>
         </message>
     </context>
     <context>
@@ -4399,6 +4531,10 @@ Go to File &gt; Open Wallet to load a wallet.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>无法创建交易。</translation>
         </message>
     </context>
     <context>
@@ -5576,6 +5712,18 @@ Unable to restore backup of wallet.</source>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>此加密钱包的私密接收地址元数据尚不可用。请解锁钱包一次，或从恢复短语恢复，以准备私密接收地址。</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>此私密交易将超出 Orchard 操作次数上限。</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>这笔转入私密余额的交易将超出 Orchard 操作次数上限。</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>-orchardthreads 的值无效。请使用 0 自动选择，或输入 1 到 16 之间的整数设置固定上限。</translation>
         </message>
     </context>
     <context>

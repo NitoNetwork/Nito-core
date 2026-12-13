@@ -737,6 +737,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -960,7 +972,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>निजी मौज्दात प्रयोग गर्नुहोस्</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -971,8 +983,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>उपलब्ध:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -985,6 +997,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द गर्नुहोस्</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>निजी नोटहरू</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>शुल्क कटाएपछि एक कारोबारमा पठाउन मिल्ने अधिकतम रकम: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>अधिकतम रकम प्रयोग गर्नुहोस्</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>नोटहरू मिलाउनुहोस्</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>आफ्नै वालेटमा गरिने कारोबारहरू: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>एकीकरणको कुल शुल्क: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>प्राप्तकर्तालाई भुक्तानी गरिने छैन। पुष्टि नभएसम्म पर्खनुहोस् र त्यसपछि आफ्नो भुक्तानी फेरि जाँच्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>निजी नोटहरू मिलाइँदै छ (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>बितेको समय: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>नोटहरू मिलाउन पठाइएका कारोबारहरू: %2 मध्ये %1।</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>शुल्क वा छानिएका नोटहरू परिवर्तन भएका छन्। फेरि प्रयास गर्नुअघि बाँकी मौज्दात जाँच्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>पुष्टि भएका नोटहरूलाई बढीमा %1 वटाको समूहमा मिलाउनुहोस्। एउटा नोट बाँकी रहेमा त्यसलाई जस्ताको तस्तै राख्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>वालेटले आफैँलाई पठाइने हरेक स्थानान्तरणमा हस्ताक्षर गर्नेछ। कुनै पनि प्राप्तकर्तालाई भुक्तानी गरिने छैन।</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>हस्ताक्षर गरी पठाउनुहोस्</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>सबै स्थानान्तरणको पुष्टि नभएसम्म पर्खनुहोस्। त्यसपछि “नोटहरू मिलाउनुहोस्” फेरि खोल्नुहोस्। अर्को चरणमा हस्ताक्षर गर्नुअघि नयाँ शुल्क जाँच्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>विचाराधीन निजी कारोबारहरूको पुष्टि नभएसम्म पर्खनुहोस् र त्यसपछि योजना फेरि जाँच्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>हालको शुल्क दरमा नोटहरू मिलाउन सकिँदैन। शुल्क र उपलब्ध नोटहरू जाँच्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>नोटहरू मिलाउने काम रोकियो। पठाइसकेका स्थानान्तरण रद्द गर्न सकिँदैन।</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>वालेट लक छ। हस्ताक्षर गर्नुअघि यसलाई अनलक गरेर योजना फेरि जाँच्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>फेरि प्रयास गर्नुअघि कारोबारको इतिहास जाँच्नुहोस्।</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>कारोबार सिर्जना गर्न सकिएन!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>कुल निजी मौज्दात: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>निजी नोटहरू: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>जारी राख्नुहोस्</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>नोट मिलाउने कार्य पुष्टि गर्नुहोस्</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>यो भुक्तानी गर्न नोटहरू मिलाउनुहोस् वा रकम घटाउनुहोस्।</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>अहिले पठाउन सकिने अधिकतम रकम उपलब्ध छैन</translation>
         </message>
     </context>
     <context>
@@ -1426,6 +1566,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -1436,6 +1588,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>

@@ -188,6 +188,10 @@
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Viðvörun: Kveikt er á HÁSTÖFUM!</translation>
         </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Sýna lykilorð</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -720,6 +724,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -894,7 +910,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Nota einkainneign</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -905,8 +921,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Tiltækt:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -919,6 +935,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hætta við</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Einkaseðlar</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Hámarksupphæð í einni færslu að frádregnum gjöldum: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Nota hámarksupphæð</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Sameina seðla</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Færslur í eigið veski: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Heildargjöld fyrir sameiningu: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Viðtakandinn fær ekki greitt. Bíddu eftir staðfestingu og farðu síðan aftur yfir greiðsluna.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Sameina einkaseðla (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Tími sem er liðinn: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Sendar sameiningarfærslur: %1 af %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Gjaldið eða valdir seðlar hafa breyst. Athugaðu eftirstöðvarnar áður en þú reynir aftur.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Sameina staðfesta seðla í hópum með allt að %1 seðlum. Ef einn seðill er afgangs er hann óbreyttur.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Veskið mun undirrita hverja millifærslu til sjálfs sín. Enginn viðtakandi fær greitt.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Undirrita og senda</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Bíddu þar til allar millifærslur hafa verið staðfestar og opnaðu síðan „Sameina seðla“ aftur. Yfirfarðu nýju gjöldin áður en þú undirritar næsta skref.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Bíddu eftir staðfestingu einkafærslna sem eru í bið og farðu svo aftur yfir áætlunina.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Ekki er hægt að sameina seðla miðað við núverandi gjaldskrá. Athugaðu gjöldin og tiltæka seðla.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Sameining stöðvuð. Ekki er hægt að afturkalla millifærslur sem þegar hafa verið sendar.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Veskið er læst. Opnaðu það og farðu aftur yfir áætlunina áður en þú undirritar.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Athugaðu færslusöguna áður en þú reynir aftur.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Ekki tókst að búa til færslu!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Einkainneign samtals: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Einkaseðlar: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Halda áfram</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Staðfesta sameiningu</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Sameinaðu seðla eða lækkaðu upphæðina til að senda þessa greiðslu.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Hámarksupphæð sem hægt er að senda strax er ekki tiltæk</translation>
         </message>
     </context>
     <context>
@@ -1248,6 +1392,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -1258,6 +1414,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>

@@ -1453,6 +1453,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2198,7 +2210,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>პირადი ბალანსის გამოყენება</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2257,8 +2269,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>ხელმისაწვდომია:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2377,6 +2389,126 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>გაუქმება</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>პირადი კუპიურები</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>მაქსიმალური თანხა ერთ ტრანზაქციაში საკომისიოს გამოკლებით: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>მაქსიმალური თანხის გამოყენება</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>კუპიურების გაერთიანება</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>ტრანზაქციები საკუთარ საფულეში: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>გაერთიანების საკომისიო ჯამში: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>მიმღებს თანხა არ გადაერიცხება. დაელოდეთ დადასტურებას და კვლავ გადახედეთ გადახდას.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>მიმდინარეობს პირადი კუპიურების გაერთიანება (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>გასული დრო: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>გაერთიანებისთვის გაგზავნილი ტრანზაქციები: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>საკომისიო ან არჩეული კუპიურები შეიცვალა. ხელახლა ცდამდე შეამოწმეთ დარჩენილი თანხა.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>გააერთიანეთ დადასტურებული კუპიურები ჯგუფებად, თითოეულში მაქსიმუმ %1 კუპიურით. თუ ერთი კუპიურა ცალკე დარჩება, დატოვეთ უცვლელად.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>საფულე ხელს მოაწერს საკუთარ მისამართზე თითოეულ გადარიცხვას. არცერთ მიმღებს თანხა არ გადაერიცხება.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>ხელმოწერა და გაგზავნა</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>დაელოდეთ ყველა გადარიცხვის დადასტურებას და ხელახლა გახსენით „კუპიურების გაერთიანება“. შემდეგი ეტაპის ხელმოწერამდე შეამოწმეთ ახალი საკომისიო.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>დაელოდეთ მიმდინარე პირადი ტრანზაქციების დადასტურებას და კვლავ გადახედეთ გეგმას.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>საკომისიოს მიმდინარე განაკვეთით კუპიურების გაერთიანება შეუძლებელია. შეამოწმეთ საკომისიო და ხელმისაწვდომი კუპიურები.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>გაერთიანება შეჩერდა. უკვე გაგზავნილ გადარიცხვებს ვერ გააუქმებთ.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>საფულე დაბლოკილია. ხელმოწერამდე განბლოკეთ და კვლავ გადახედეთ გეგმას.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>ხელახლა ცდამდე შეამოწმეთ ტრანზაქციების ისტორია.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>პირადი ბალანსი სულ: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>პირადი კუპიურები: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>გაგრძელება</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>გაერთიანების დადასტურება</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>ამ გადახდისთვის გააერთიანეთ კუპიურები ან შეამცირეთ თანხა.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>დაუყოვნებლივ გასაგზავნი მაქსიმალური თანხა მიუწვდომელია</translation>
         </message>
     </context>
     <context>
@@ -3015,6 +3147,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -3377,6 +3513,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

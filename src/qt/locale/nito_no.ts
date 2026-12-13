@@ -216,7 +216,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Bruk privat saldo</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -227,8 +227,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Tilgjengelig:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -241,6 +241,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Private sedler</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Maksimalt beløp i én transaksjon etter gebyrer: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Bruk maksimumsbeløpet</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Slå sammen sedler</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaksjoner til din egen lommebok: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Samlede gebyrer for sammenslåing: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Mottakeren får ingen betaling. Vent på bekreftelse, og kontroller deretter betalingen på nytt.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Slår sammen private sedler (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Tid som har gått: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Sendte transaksjoner for sammenslåing: %1 av %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Gebyret eller de valgte sedlene er endret. Kontroller gjenværende saldo før du prøver igjen.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Slå sammen bekreftede sedler i grupper på opptil %1. La en eventuell enkeltstående seddel være uendret.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Lommeboken signerer hver overføring til seg selv. Ingen mottakere får noen betaling.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Signer og send</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Vent til alle overføringene er bekreftet. Åpne deretter «Slå sammen sedler» på nytt. Kontroller de nye gebyrene før du signerer neste trinn.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Vent til de ventende private transaksjonene er bekreftet, og se deretter gjennom planen på nytt.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Sedlene kan ikke slås sammen med gjeldende gebyrsats. Kontroller gebyrene og de tilgjengelige sedlene.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Sammenslåingen har stoppet. Overføringer som allerede er sendt, kan ikke avbrytes.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Lommeboken er låst. Lås den opp og se gjennom planen på nytt før du signerer.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Kontroller transaksjonshistorikken før du prøver igjen.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Kunne ikke opprette transaksjonen!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Samlet privat saldo: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Private sedler: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Fortsett</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Bekreft sammenslåing</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Slå sammen sedlene eller reduser beløpet for å gjennomføre betalingen.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Maksbeløpet som kan sendes nå, er utilgjengelig</translation>
         </message>
     </context>
     <context>
@@ -547,6 +675,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -557,6 +697,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -603,6 +747,18 @@ Continue?</translation>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
     </context>
     <context>
@@ -703,5 +859,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Du må låse opp lommeboken med passfrasen for å utføre denne handlingen.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Skriv inn passfrase</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Vis passfrase</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Lås opp lommeboken</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>Kunne ikke låse opp lommeboken</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Passfrasen du oppga for å dekryptere lommeboken, var feil.</translation>
+        </message>
     </context>
 </TS>

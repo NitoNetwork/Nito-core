@@ -292,7 +292,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Sebenzisa ibhalansi yangasese</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -303,8 +303,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Okutholakalayo:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -317,6 +317,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Khansela</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Amanothi emali angasese</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Imali eningi ongayithumela kanye ngemva kwezimali ezikhokhwayo: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Sebenzisa inani eliphezulu</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Hlanganisa amanothi</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Ukuthunyelwa kwemali esikhwameni sakho: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Isamba sezindleko zokuhlanganisa: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Umamukeli ngeke akhokhelwe. Linda ukuqinisekiswa bese uhlola kabusha inkokhelo yakho.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Kuhlanganiswa amanothi angasese (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Isikhathi esidlulile: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Imiyalo yokuhlanganisa ethunyelwe: %1 kwengu-%2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Izindleko noma amanothi akhethiwe kushintshile. Hlola ibhalansi esele ngaphambi kokuzama futhi.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Hlanganisa amanothi aqinisekisiwe ngamaqembu angadluli ku-%1. Uma kusala elilodwa, liyeke linjalo.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Isikhwama sizosayina ukuthunyelwa kwemali ngakunye okubuyela kuso. Akekho umamukeli ozokhokhelwa.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Sayina bese uthumela</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Linda kuqinisekiswe konke ukuthunyelwa kwemali, bese uvula futhi okuthi “Hlanganisa amanothi”. Hlola izindleko ezintsha ngaphambi kokusayina isigaba esilandelayo.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Linda kuqinisekiswe ukuthengiselana kwangasese okulindile, bese uhlola kabusha uhlelo.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Amanothi awakwazi ukuhlanganiswa ngezindleko zamanje. Hlola izindleko namanothi atholakalayo.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Ukuhlanganisa kumisiwe. Imiyalo yokuthumela imali esithunyelwe ayikwazi ukukhanselwa.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Isikhwama sikhiyiwe. Sivule bese uhlola kabusha uhlelo ngaphambi kokusayina.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Hlola umlando wokuthengiselana ngaphambi kokuzama futhi.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Ukudala ukuthengiselana kwehlulekile!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Isamba sebhalansi yangasese: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Amanothi emali angasese: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Qhubeka</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Qinisekisa ukuhlanganisa</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Hlanganisa amanothi noma unciphise isamba ukuze wenze le nkokhelo.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Isamba esiphezulu esingathunyelwa manje asitholakali</translation>
         </message>
     </context>
     <context>
@@ -519,6 +647,18 @@
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -627,6 +767,10 @@ Continue?</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>TransactionTableModel</name>
@@ -673,6 +817,18 @@ Continue?</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -698,5 +854,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Ukuze wenze lokhu, udinga ibinzana eliyimfihlo lokuvula isikhwama sakho.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Faka ibinzana eliyimfihlo</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Bonisa ibinzana eliyimfihlo</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Vula isikhwama</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>Ukuvula isikhwama kuhlulekile</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Ibinzana eliyimfihlo elifakelwe ukususa ukubethela kwesikhwama belingalungile.</translation>
+        </message>
     </context>
 </TS>

@@ -1375,6 +1375,18 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1626,7 +1638,7 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Məxfi balansdan istifadə et</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -1637,12 +1649,140 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Mövcud:</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ləğv et</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Məxfi notlar</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Komissiya çıxıldıqdan sonra bir əməliyyat üzrə maksimum məbləğ: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Maksimumdan istifadə et</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Notları birləşdir</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Öz pul kisənizə köçürmələr: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Birləşdirmə üzrə ümumi komissiya: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Alıcıya ödəniş edilməyəcək. Təsdiqi gözləyin, sonra ödənişi yenidən yoxlayın.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Məxfi notlar birləşdirilir (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Keçən vaxt: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Göndərilmiş birləşdirmə əməliyyatları: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Komissiya və ya seçilmiş notlar dəyişib. Yenidən cəhd etməzdən əvvəl qalan balansı yoxlayın.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Təsdiqlənmiş notları hərəsində ən çox %1 not olan qruplarda birləşdir. Tək qalan notu olduğu kimi saxla.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Pul kisəsi özünə edilən hər köçürməni imzalayacaq. Heç bir alıcıya ödəniş edilməyəcək.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>İmzala və göndər</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Bütün köçürmələrin təsdiqlənməsini gözləyin, sonra “Notları birləşdir” bölməsini yenidən açın. Növbəti mərhələni imzalamazdan əvvəl yeni komissiyaları yoxlayın.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Gözləyən məxfi əməliyyatların təsdiqlənməsini gözləyin, sonra planı yenidən yoxlayın.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Cari tariflə notları birləşdirmək mümkün deyil. Komissiyaları və mövcud notları yoxlayın.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Birləşdirmə dayandırıldı. Artıq göndərilmiş köçürmələri ləğv etmək mümkün deyil.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Pul kisəsi kilidlidir. Kilidi açın və imzalamazdan əvvəl planı yenidən yoxlayın.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Yenidən cəhd etməzdən əvvəl əməliyyat tarixçəsini yoxlayın.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Əməliyyatı yaratmaq mümkün olmadı.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Ümumi məxfi balans: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Məxfi notlar: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Davam et</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Birləşdirməni təsdiqlə</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Bu ödənişi etmək üçün notları birləşdirin və ya məbləği azaldın.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Dərhal göndərilə bilən maksimum məbləğ məlum deyil</translation>
         </message>
     </context>
     <context>
@@ -1798,6 +1938,10 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -2049,6 +2193,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

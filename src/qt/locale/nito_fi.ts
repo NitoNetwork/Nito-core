@@ -1794,6 +1794,18 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2752,7 +2764,7 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Käytä yksityistä saldoa</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2843,8 +2855,8 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Käytettävissä:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3048,6 +3060,126 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Yksityiset setelit</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Yhden siirron enimmäismäärä kulujen jälkeen: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Käytä enimmäismäärää</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Yhdistä setelit</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Siirrot omaan lompakkoosi: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Yhdistämismaksut yhteensä: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Vastaanottajalle ei makseta. Odota vahvistusta ja tarkista sitten maksu uudelleen.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Yhdistetään yksityisiä seteleitä (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Kulunut aika: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Lähetetyt yhdistämistapahtumat: %1/%2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Kulu tai valitut setelit ovat muuttuneet. Tarkista jäljellä oleva saldo ennen kuin yrität uudelleen.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Yhdistä vahvistetut setelit enintään %1 setelin ryhmissä. Jätä yksittäinen ylimääräinen seteli ennalleen.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Lompakko allekirjoittaa jokaisen siirron omaan osoitteeseensa. Yhdellekään vastaanottajalle ei makseta.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Allekirjoita ja lähetä</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Odota kaikkien siirtojen vahvistusta ja avaa sitten ”Yhdistä setelit” uudelleen. Tarkista uudet kulut ennen seuraavan vaiheen allekirjoittamista.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Odota keskeneräisten yksityisten siirtojen vahvistusta ja tarkista sitten suunnitelma uudelleen.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Seteleitä ei voi yhdistää nykyisellä kulutasolla. Tarkista kulut ja käytettävissä olevat setelit.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Yhdistäminen keskeytettiin. Jo lähetettyjä siirtoja ei voi peruuttaa.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Lompakko on lukittu. Avaa lukitus ja tarkista suunnitelma uudelleen ennen allekirjoittamista.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Tarkista tapahtumahistoria ennen kuin yrität uudelleen.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Yksityinen saldo yhteensä: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Yksityiset setelit: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Jatka</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Vahvista yhdistäminen</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Yhdistä seteleitä tai pienennä summaa, jotta voit lähettää maksun.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Heti lähetettävä enimmäismäärä ei ole saatavilla</translation>
         </message>
     </context>
     <context>
@@ -3816,6 +3948,10 @@ Siirry osioon Tiedosto &gt; Avaa lompakko ladataksesi lompakon.
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -4554,6 +4690,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

@@ -178,6 +178,10 @@ Alihkan fail data ke dalam tab semasa</translation>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Amaran: Kunci Caps Lock buka!</translation>
         </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Tunjukkan frasa laluan</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -533,6 +537,18 @@ Alihkan fail data ke dalam tab semasa</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -575,8 +591,8 @@ Alihkan fail data ke dalam tab semasa</translation>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Tersedia:</translation>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
@@ -594,7 +610,7 @@ Alihkan fail data ke dalam tab semasa</translation>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Gunakan baki peribadi</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -607,6 +623,134 @@ Alihkan fail data ke dalam tab semasa</translation>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Nota peribadi</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Jumlah maksimum dalam satu transaksi selepas ditolak fi: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Gunakan jumlah maksimum</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Gabungkan nota</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaksi ke dompet anda sendiri: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Jumlah yuran penggabungan: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Penerima tidak akan dibayar. Tunggu pengesahan, kemudian semak semula bayaran anda.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Sedang menggabungkan nota peribadi (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Masa berlalu: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transaksi penggabungan yang telah dihantar: %1 daripada %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Fi atau nota yang dipilih telah berubah. Semak baki yang tinggal sebelum mencuba lagi.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Gabungkan nota yang telah disahkan dalam kumpulan yang mengandungi sehingga %1 nota setiap satu. Jika satu nota berbaki, biarkan seperti sedia ada.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Dompet akan menandatangani setiap pindahan kepada dirinya sendiri. Tiada penerima akan dibayar.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Tandatangani dan hantar</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Tunggu sehingga semua pindahan disahkan, kemudian buka semula “Gabungkan nota”. Semak fi baharu sebelum menandatangani peringkat seterusnya.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Tunggu sehingga semua transaksi peribadi yang belum selesai disahkan, kemudian semak semula pelan.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Nota tidak dapat digabungkan pada kadar fi semasa. Semak fi dan nota yang tersedia.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Penggabungan dihentikan. Pindahan yang telah dihantar tidak boleh dibatalkan.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Dompet dikunci. Buka kunci dompet dan semak semula pelan sebelum menandatangani.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Semak sejarah transaksi sebelum mencuba lagi.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaksi gagal dibuat!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Jumlah baki peribadi: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Nota peribadi: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Teruskan</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Sahkan penggabungan</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Gabungkan nota atau kurangkan amaun untuk membuat bayaran ini.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Amaun maksimum untuk penghantaran segera tidak tersedia</translation>
         </message>
     </context>
     <context>
@@ -705,6 +849,10 @@ Alihkan fail data ke dalam tab semasa</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -924,6 +1072,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

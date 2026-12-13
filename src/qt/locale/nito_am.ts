@@ -677,6 +677,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -774,7 +786,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>የግል ቀሪ ሂሳብ ተጠቀም</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -785,8 +797,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>የሚገኝ:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -799,6 +811,134 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ሰርዝ</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>የግል የገንዘብ ኖቶች</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>የአገልግሎት ክፍያ ከተቀነሰ በኋላ በአንድ ግብይት መላክ የሚቻለው ከፍተኛ መጠን፦ %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>ከፍተኛውን መጠን ተጠቀም</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>ኖቶችን አዋህድ</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>ወደ ራስዎ ቦርሳ የሚደረጉ ግብይቶች፦ %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>ጠቅላላ የማዋሃድ ክፍያዎች፦ %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>ለተቀባዩ ገንዘብ አይከፈልም። ማረጋገጫውን ይጠብቁና ክፍያዎን እንደገና ይመልከቱ።</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>የግል ኖቶች እየተዋሃዱ ነው (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>ያለፈው ጊዜ፦ %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>የተላኩ የማዋሃጃ ግብይቶች፦ ከ%2 ውስጥ %1።</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>የአገልግሎት ክፍያው ወይም የተመረጡት ኖቶች ተለውጠዋል። እንደገና ከመሞከርዎ በፊት ቀሪ ሂሳቡን ያረጋግጡ።</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>የተረጋገጡ ኖቶችን በእያንዳንዱ ቡድን እስከ %1 በማድረግ አዋህድ። አንድ ኖት ብቻውን ቢቀር እንዳለ ተወው።</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>የገንዘብ ቦርሳው ወደ ራሱ ለሚያደርገው እያንዳንዱ ዝውውር ይፈርማል። ለማንኛውም ተቀባይ ገንዘብ አይከፈልም።</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>ፈርመው ይላኩ</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>ሁሉም ዝውውሮች እስኪረጋገጡ ይጠብቁ። ከዚያ «ኖቶችን አዋህድ» እንደገና ይክፈቱ። ለቀጣዩ ደረጃ ከመፈረምዎ በፊት አዲሱን የአገልግሎት ክፍያ ይመልከቱ።</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>በመጠባበቅ ላይ ያሉት የግል ግብይቶች እስኪረጋገጡ ይጠብቁና ዕቅዱን እንደገና ይመልከቱ።</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>አሁን ባለው ተመን ኖቶችን ማዋሃድ አይቻልም። የአገልግሎት ክፍያውንና ያሉትን ኖቶች ያረጋግጡ።</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>ማዋሃዱ ቆሟል። አስቀድመው የተላኩ ዝውውሮችን መሰረዝ አይቻልም።</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>ቦርሳው ተቆልፏል። ከመፈረምዎ በፊት መቆለፊያውን ይክፈቱና ዕቅዱን እንደገና ይመልከቱ።</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>እንደገና ከመሞከርዎ በፊት የግብይት ታሪኩን ይመልከቱ።</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>ግብይቱን መፍጠር አልተቻለም!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>ጠቅላላ የግል ቀሪ ሂሳብ፦ %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>የግል የገንዘብ ኖቶች፦ %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>ቀጥል</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>የኖቶችን ውህደት አረጋግጥ</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>ይህን ክፍያ ለመፈጸም ኖቶችን ያዋህዱ ወይም መጠኑን ይቀንሱ።</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>አሁን መላክ የሚቻለው ከፍተኛ መጠን አይገኝም</translation>
         </message>
     </context>
     <context>
@@ -930,6 +1070,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -1179,6 +1323,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

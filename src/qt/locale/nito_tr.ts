@@ -1812,6 +1812,18 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Orchard kanıtları için iş parçacıkları</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Otomatik</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Gizli işlemlerin kanıtlarını oluşturmak için kullanılan işlemci iş parçacığı sayısını sınırlar. Otomatik mod en fazla %1 kullanılabilir iş parçacığı kullanır.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2731,7 +2743,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Gizli bakiyeyi kullan</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2802,8 +2814,8 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Mevcut:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2959,7 +2971,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Gizli işlem kanıtı oluşturuluyor…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -2968,6 +2980,126 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>Alıcı listesini incelemek için "Ayrıntıları Göster..." seçeneğine tıklayın</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Gizli notlar</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Ücretler düşüldükten sonra tek işlemde gönderilebilecek en yüksek tutar: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>En yüksek tutarı kullan</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Notları birleştir</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Kendi cüzdanınıza yapılan işlemlerin sayısı: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Toplam birleştirme ücreti: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Alıcıya ödeme yapılmayacak. Onayı bekleyin ve ardından ödemenizi yeniden gözden geçirin.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>En fazla %1 onaylanmış gizli not seçin.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Gizli alıcı sayısını azaltın.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Gizli işlem hazırlanıyor…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Gizli notlar birleştiriliyor (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Geçen süre: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Gönderilen birleştirme işlemleri: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Ücret veya seçilen notlar değişti. Tekrar denemeden önce kalan bakiyeyi kontrol edin.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Onaylanmış notları en fazla %1 not içeren gruplar hâlinde birleştir. Tek kalan notu olduğu gibi bırak.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Cüzdan kendi adresine yapılan her aktarımı imzalayacak. Hiçbir alıcıya ödeme yapılmayacak.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>İmzala ve gönder</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Tüm aktarımların onaylanmasını bekleyin ve “Notları birleştir” seçeneğini yeniden açın. Sonraki aşamayı imzalamadan önce yeni ücretleri gözden geçirin.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Bekleyen gizli işlemlerin onaylanmasını bekleyin ve planı yeniden gözden geçirin.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Geçerli ücret oranıyla birleştirme yapılamıyor. Ücretleri ve kullanılabilir notları kontrol edin.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Birleştirme durduruldu. Gönderilmiş aktarımlar iptal edilemez.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Cüzdan kilitli. İmzalamadan önce kilidi açın ve planı yeniden gözden geçirin.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Yeniden denemeden önce işlem geçmişini kontrol edin.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Toplam gizli bakiye: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Gizli notlar: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Devam et</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Birleştirmeyi onayla</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Bu ödemeyi yapmak için notları birleştirin veya tutarı azaltın.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Hemen gönderilebilecek en yüksek tutar belirlenemiyor</translation>
         </message>
     </context>
     <context>
@@ -3747,6 +3879,10 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network özel işlemleri bu ağda aktif değil.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>İşlem oluşturulamadı.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -4366,31 +4502,31 @@ Cüzdan yedeği geri yüklenemiyor.</translation>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
-            <translation>No spendable private notes are available.</translation>
+            <translation>Harcanabilecek gizli not yok.</translation>
         </message>
         <message>
             <source>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</source>
-            <translation>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</translation>
+            <translation>Gizli bakiyeniz onay bekliyor. Gizli notları harcamadan önce bir sonraki bloku bekleyin.</translation>
         </message>
         <message>
             <source>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</source>
-            <translation>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</translation>
+            <translation>Seçilen gizli notlar onay bekliyor. Harcamadan önce bir sonraki bloku bekleyin.</translation>
         </message>
         <message>
             <source>The selected private notes do not cover the transaction target.</source>
-            <translation>The selected private notes do not cover the transaction target.</translation>
+            <translation>Seçilen gizli notlar işlem için gereken tutarı karşılamıyor.</translation>
         </message>
         <message>
             <source>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</source>
-            <translation>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</translation>
+            <translation>Gizli bakiyenizin bir kısmı hâlâ onay bekliyor. Bir sonraki bloku bekleyin veya onaylanmış bakiyeden daha az harcayın.</translation>
         </message>
         <message>
             <source>Insufficient confirmed private funds. Available private balance: %s; required: %s.</source>
-            <translation>Insufficient confirmed private funds. Available private balance: %s; required: %s.</translation>
+            <translation>Onaylanmış gizli bakiye yetersiz. Kullanılabilir gizli bakiye %s, gereken tutar %s.</translation>
         </message>
         <message>
             <source>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</source>
-            <translation>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</translation>
+            <translation>Seçilen gizli notlardan biri başka bir işlemde harcanmış. Cüzdanın eşitlenmesini veya bir sonraki bloku bekleyin ve yeni bir gizli işlem oluşturun.</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
@@ -4419,6 +4555,18 @@ Cüzdan yedeği geri yüklenemiyor.</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Bu şifreli cüzdan için özel alım adresi meta verileri henüz mevcut değil. Özel alım adreslerini hazırlamak için cüzdanın kilidini bir kez açın veya kurtarma ifadesinden geri yükleyin.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Bu gizli işlem, Orchard eylem sayısı sınırını aşar.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Gizli bakiyeye yapılan bu aktarım, Orchard eylem sayısı sınırını aşar.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>-orchardthreads değeri geçersiz. Otomatik seçim için 0, sabit bir sınır için 1 ile 16 arasında bir değer kullanın.</translation>
         </message>
     </context>
     <context>

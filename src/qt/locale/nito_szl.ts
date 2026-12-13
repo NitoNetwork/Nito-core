@@ -184,6 +184,10 @@
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Pozōr: Caps Lock je zapuszczōny!</translation>
         </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Pokŏż hasło</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -1074,6 +1078,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1469,8 +1485,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Dostympne:</translation>
         </message>
         <message>
             <source>Copy quantity</source>
@@ -1540,11 +1556,135 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Użyj prywatnego salda</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Pociep</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Prywatne banknoty</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Nojwiynkszŏ suma w jednyj transakcyji po ôdciōngniyńciu ôpłat: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Użyj nojwiynkszyj sumy</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Połōncz banknoty</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transakcyje do swojigo portfela: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Wszyjske ôpłaty za połōnczynie: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Ôdbiyrŏcz niy dostanie piniyndzy. Poczekej na potwierdzynie i zaś sprŏwdź swoja płatność.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Łōnczynie prywatnych banknotōw (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Czas, co minōł: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Posłane transakcyje łōnczynia: %1 z %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Ôpłata abo wybrane banknoty sie zmiyniyły. Sprŏwdź, wiela ôstało w portfelu, nim zaś sprōbujesz.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Połōncz potwierdzōne banknoty w grupy po nojwyżyj %1. Jak ôstanie jedyn banknot, ôstŏw go bez zmiany.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Portfel podpisze kożdy przelew do samego siebie. Żŏdyn ôdbiyrŏcz niy dostanie piniyndzy.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Podpisz i poślij</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Poczekej na potwierdzynie wszyjskich przelewōw, a potym zaś ôdewrzij „Połōncz banknoty”. Sprŏwdź nowe ôpłaty przed podpisaniym nastympnego etapu.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Poczekej na potwierdzynie prywatnych transakcyji, co jeszcze czekajōm, a potym zaś sprŏwdź plan.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Przi teroźnyj stŏwce ôpłat niy idzie połōnczyć banknotōw. Sprŏwdź ôpłaty i dostympne banknoty.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Łōnczynie zatrzimane. Przelewōw, co już sōm posłane, niy idzie cofnōńć.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Portfel je zablokowany. Ôdblokuj go i zaś sprŏwdź plan przed podpisaniym.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Sprŏwdź historyjŏ transakcyji, nim zaś sprōbujesz.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Cołke prywatne saldo: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Prywatne banknoty: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Dalij</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Potwiyrdź połōnczynie</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Połōncz banknoty abo zmniyjsz kwota, coby dokōnać tyj płatności.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Nojwiynkszo kwota do wysłanio teroz je niydostympno</translation>
         </message>
     </context>
     <context>
@@ -1808,6 +1948,10 @@
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2234,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

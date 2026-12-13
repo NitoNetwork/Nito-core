@@ -170,6 +170,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>IMPORTANT: Any previous backups you have made of your wallet file should be replaced with the newly generated, encrypted wallet file. For security reasons, previous backups of the unencrypted wallet file will become useless as soon as you start using the new, encrypted wallet.</source>
             <translation>گرنگ: هەر پاڵپشتێکی پێشووت دروست کردووە لە فایلی جزدانەکەت دەبێت جێگۆڕکێی پێ بکرێت لەگەڵ فایلی جزدانی نهێنی تازە دروستکراو. لەبەر هۆکاری پاراستن، پاڵپشتەکانی پێشووی فایلی جزدانێکی نهێنی نەکراو بێ سوود دەبن هەر کە دەستت کرد بە بەکارهێنانی جزدانی نوێی کۆدکراو.</translation>
         </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>کردنەوەی قوفڵی جزدان سەرکەوتوو نەبوو</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>ئەو دەستەواژە نهێنییەی بۆ کردنەوەی کۆدی جزدانەکە نووسیت هەڵە بوو.</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -467,6 +475,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -756,7 +776,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>بەکارهێنانی باڵانسی تایبەت</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -767,8 +787,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>بەردەست:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -781,6 +801,134 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>هەڵوەشاندنەوە</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>بانکنۆتە تایبەتەکان</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>زۆرترین بڕ لە یەک مامەڵەدا دوای لێبڕینی کرێ: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>بەکارهێنانی زۆرترین بڕ</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>یەکخستنی بانکنۆتەکان</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>مامەڵەکان بۆ جزدانی خۆت: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>کۆی کرێی یەکخستن: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>پارە بە وەرگر نادرێت. چاوەڕێی پشتڕاستکردنەوە بکە، پاشان دووبارە پارەدانەکەت بپشکنە.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>بانکنۆتە تایبەتەکان یەک دەخرێن (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>کاتی تێپەڕیو: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>مامەڵە نێردراوەکانی یەکخستن: %1 لە %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>کرێ یان بانکنۆتە هەڵبژێردراوەکان گۆڕاون. پێش هەوڵدانەوە باڵانسی ماوە بپشکنە.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>بانکنۆتە پشتڕاستکراوەکان بە کۆمەڵ یەک بخە، لە هەر کۆمەڵێکدا زۆرترین %1 بانکنۆت. ئەگەر یەک بانکنۆت بە تەنها مایەوە، بە هەمان شێوە بیهێڵەرەوە.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>جزدانەکە هەر گواستنەوەیەک بۆ خۆی واژۆ دەکات. پارە بە هیچ وەرگرێک نادرێت.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>واژۆ بکە و بینێرە</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>چاوەڕێی پشتڕاستکردنەوەی هەموو گواستنەوەکان بکە، پاشان دووبارە «یەکخستنی بانکنۆتەکان» بکەرەوە. پێش واژۆکردنی قۆناغی داهاتوو کرێی نوێ بپشکنە.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>چاوەڕێی پشتڕاستکردنەوەی مامەڵە تایبەتە چاوەڕوانەکان بکە، پاشان دووبارە پلانەکە بپشکنە.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>بە ڕێژەی ئێستای کرێ ناتوانرێت بانکنۆتەکان یەک بخرێن. کرێ و بانکنۆتە بەردەستەکان بپشکنە.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>یەکخستن وەستا. ئەو گواستنەوانەی پێشتر نێردراون هەڵناوەشێنرێنەوە.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>جزدانەکە قوفڵە. پێش واژۆکردن قوفڵەکەی بکەرەوە و دووبارە پلانەکە بپشکنە.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>پێش هەوڵدانەوە مێژووی مامەڵەکان بپشکنە.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>دروستکردنی مامەڵەکە سەرکەوتوو نەبوو!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>کۆی باڵانسی تایبەت: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>بانکنۆتە تایبەتەکان: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>بەردەوام بە</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>یەکخستنەکە پشتڕاست بکەرەوە</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>بۆ ئەم پارەدانە بانکنۆتەکان یەک بخە یان بڕی پارەکە کەم بکەرەوە.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>زۆرترین بڕی پارە بۆ ناردنی دەستبەجێ بەردەست نییە</translation>
         </message>
     </context>
     <context>
@@ -1217,6 +1365,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -1227,6 +1387,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>

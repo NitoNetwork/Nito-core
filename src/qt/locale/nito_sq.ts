@@ -604,6 +604,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -760,8 +772,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Në dispozicion:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -792,7 +804,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Përdor gjendjen private</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -805,6 +817,134 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulo</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Kartëmonedha private</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Maksimumi për një transaksion pas tarifave: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Përdor maksimumin</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Bashko kartëmonedhat</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaksione drejt portofolit tënd: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Tarifat totale të bashkimit: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Marrësi nuk do të paguhet. Prit konfirmimin dhe kontrollo sërish pagesën.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Po bashkohen kartëmonedhat private (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Koha e kaluar: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transaksione bashkimi të dërguara: %1 nga %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Tarifa ose kartëmonedhat e përzgjedhura kanë ndryshuar. Kontrollo gjendjen e mbetur para se të provosh sërish.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Bashko kartëmonedhat e konfirmuara në grupe me deri në %1 secili. Nëse mbetet vetëm një, lëre të pandryshuar.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Portofoli do të nënshkruajë çdo transfertë drejt vetes. Asnjë marrës nuk do të paguhet.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Nënshkruaj dhe dërgo</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Prit konfirmimin e të gjitha transfertave, pastaj hap sërish “Bashko kartëmonedhat”. Kontrollo tarifat e reja para se të nënshkruash fazën tjetër.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Prit konfirmimin e transaksioneve private në pritje, pastaj shqyrto sërish planin.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Bashkimi nuk është i mundur me tarifën aktuale. Kontrollo tarifat dhe kartëmonedhat e disponueshme.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Bashkimi u ndal. Transfertat e dërguara nuk mund të anulohen.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Portofoli është i bllokuar. Zhbllokoje dhe shqyrto sërish planin para se të nënshkruash.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Kontrollo historikun e transaksioneve para se të provosh sërish.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Krijimi i transaksionit dështoi!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Gjendja private gjithsej: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Kartëmonedha private: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Vazhdo</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Konfirmo bashkimin</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Bashko kartëmonedhat ose zvogëlo shumën për të kryer këtë pagesë.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Shuma maksimale për dërgim të menjëhershëm nuk disponohet</translation>
         </message>
     </context>
     <context>
@@ -1023,6 +1163,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -1240,6 +1384,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

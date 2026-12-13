@@ -196,6 +196,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>RPCConsole</name>
@@ -229,7 +241,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Lo owó àṣírí tó kù</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -240,8 +252,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Tó wà:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -254,6 +266,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Fagilé</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Àwọn nóòtì owó àṣírí</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Iye tó pọ̀ jù lọ fún ìdúnàádúrà kan lẹ́yìn yíyọ owó iṣẹ́: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Lo iye tó pọ̀ jù lọ</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Pa àwọn nóòtì pọ̀</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Àwọn ìdúnàádúrà sí àpò owó tirẹ: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Àpapọ̀ owó ìṣọ̀kan: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>A kò ní sanwó fún olùgbà. Dúró de ìmúdájú kí o sì tún ìsanwó rẹ ṣàyẹ̀wò.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>À ń pa àwọn nóòtì àṣírí pọ̀ (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Àkókò tó ti kọjá: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Àwọn ìdúnàádúrà ìpapọ̀ tí a fi ránṣẹ́: %1 nínú %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Owó iṣẹ́ tàbí àwọn nóòtì tí o yàn ti yí padà. Ṣàyẹ̀wò owó tó kù kí o tó tún gbìyànjú.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Pa àwọn nóòtì tí a ti fìdí wọn múlẹ̀ pọ̀ sí àwùjọ tí kò ju %1 lọ ní ọ̀kọ̀ọ̀kan. Fi èyí tó bá dá wà sílẹ̀.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Àpò owó yóò fọwọ́ sí gbogbo ìgbésẹ̀ fífi owó ránṣẹ́ padà sí ara rẹ̀. Kò sí olùgbà tí a ó sanwó fún.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Fọwọ́ sí i kí o sì fi ránṣẹ́</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Dúró de ìmúdájú gbogbo owó tí a fi ránṣẹ́, lẹ́yìn náà tún “Pa àwọn nóòtì pọ̀” ṣí. Ṣàyẹ̀wò owó iṣẹ́ tuntun kí o tó fọwọ́ sí ìpele tó kàn.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Dúró de ìmúdájú àwọn ìdúnàádúrà àṣírí tó ń dúró, kí o sì tún ètò náà ṣàyẹ̀wò.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>A kò lè pa nóòtì pọ̀ ní iye owó iṣẹ́ tó wà báyìí. Ṣàyẹ̀wò owó iṣẹ́ àti àwọn nóòtì tó wà.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>A ti dá ìpapọ̀ dúró. A kò lè fagilé àwọn ìgbésẹ̀ fífi owó ránṣẹ́ tí a ti fi sílẹ̀.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Àpò owó ti wà ní títì. Ṣí i kí o sì tún ètò náà ṣàyẹ̀wò kí o tó fọwọ́ sí i.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Ṣàyẹ̀wò ìtàn ìdúnàádúrà kí o tó tún gbìyànjú.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Ṣíṣe ìdúnàádúrà kùnà!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Àpapọ̀ owó àṣírí tó kù: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Àwọn nóòtì owó àṣírí: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Tẹ̀ síwájú</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Jẹ́rìí àkópọ̀ àwọn nóòtì</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Pa àwọn nóòtì pọ̀ tàbí dín iye owó kù láti san owó yìí.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>A kò rí iye owó tó pọ̀ jù tí o lè fi ránṣẹ́ báyìí</translation>
         </message>
     </context>
     <context>
@@ -547,6 +687,18 @@
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -604,6 +756,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -704,5 +860,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>O nílò gbólóhùn aṣínà àpò owó rẹ láti ṣí i fún iṣẹ́ yìí.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Tẹ gbólóhùn aṣínà sí i</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Fi gbólóhùn aṣínà hàn</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Ṣí àpò owó</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>Kò ṣeé ṣí àpò owó</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Gbólóhùn aṣínà tí o tẹ̀ láti ṣí àpò owó kò tọ́.</translation>
+        </message>
     </context>
 </TS>

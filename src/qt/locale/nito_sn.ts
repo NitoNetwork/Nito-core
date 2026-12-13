@@ -346,7 +346,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Shandisa mari yakavanzika yasara</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -357,8 +357,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Iripo:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -371,6 +371,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanzura</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Manotsi emari yakavanzika</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Mari yakawanda inogona kutumirwa kamwe chete pakubvisa muripo: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Shandisa mari yakawanda inobvira</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Batanidza manotsi</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Kutumirwa kwemari kuchikwama chako: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Mari yose yekubatanidza: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Anofanira kugamuchira mari haabhadharwi. Mirira kusimbiswa, wozotarisa kubhadhara kwako zvakare.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Kubatanidza manotsi emari yakavanzika (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Nguva yapfuura: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Kutumirwa kwekubatanidza kwaitwa: %1 pa%2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Muripo kana manotsi akasarudzwa zvachinja. Tarisa mari yasara usati waedzazve.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Batanidza manotsi akasimbiswa mumapoka asingapfuuri %1 paboka. Siya notsi rinosara roga rakadaro.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Chikwama chinosaina kutumirwa kwemari kwega kwega kunodzokera kwachiri. Hapana mumwe achabhadharwa.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Saina uye tumira</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Mirira kuti kutumirwa kwose kusimbiswe, wozovhurazve “Batanidza manotsi”. Tarisa miripo mitsva usati wasaina danho rinotevera.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Mirira kuti kutumirwa kwemari yakavanzika kwakamirira kusimbiswe, woongororazve hurongwa.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Hazviiti kubatanidza nemuripo uripo. Tarisa miripo nemanotsi aripo.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Kubatanidza kwamiswa. Kutumirwa kwemari kwatoitwa hakugoni kukanzurwa.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Chikwama chakakiyiwa. Chivhure uye ongororazve hurongwa usati wasaina.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Tarisa nhoroondo yekutengeserana usati waedzazve.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Kugadzira kutengeserana kwakundikana!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Mari yose yakavanzika yasara: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Manotsi emari yakavanzika: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Enderera</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Simbisa kubatanidzwa kwemanotsi</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Batanidza manotsi kana kuderedza mari kuti ukwanise kubhadhara.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Huwandu hwemari hwakanyanya hunogona kutumirwa izvozvi hahuwanikwi</translation>
         </message>
     </context>
     <context>
@@ -673,6 +801,18 @@
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -731,6 +871,10 @@ Continue?</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>OptionsDialog</name>
@@ -749,6 +893,18 @@ Continue?</translation>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
     </context>
     <context>
@@ -802,5 +958,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Izvi zvinoda mashoko epachivande echikwama chako kuti chivhurwe.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Nyora mashoko epachivande</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Ratidza mashoko epachivande</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Vhura chikwama</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>Chikwama chatadza kuvhurwa</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Mashoko epachivande awakanyora kuti uvhure chikwama anga asiri iwo.</translation>
+        </message>
     </context>
 </TS>

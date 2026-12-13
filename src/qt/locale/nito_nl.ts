@@ -1983,6 +1983,18 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads voor Orchard-bewijzen</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatisch</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Beperkt het aantal CPU-threads voor het maken van bewijzen voor privétransacties. De automatische modus gebruikt maximaal %1 beschikbare threads.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -3036,7 +3048,7 @@ Voor meer informatie over het gebruik van deze console, type %6.
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Privésaldo gebruiken</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3131,8 +3143,8 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Beschikbaar:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3367,7 +3379,7 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Bewijs voor de privétransactie wordt aangemaakt…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3376,6 +3388,130 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>Klik op "Details weergeven..." om de lijst met ontvangers te controleren</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Invoer…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Privénotities</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Maximum per transactie na aftrek van kosten: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Maximum gebruiken</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Notities samenvoegen</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transacties naar uw eigen portemonnee: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Totale kosten voor het samenvoegen: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>De ontvanger krijgt geen betaling. Wacht op bevestiging en controleer uw betaling opnieuw.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Selecteer maximaal %1 bevestigde privénotities.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Verminder het aantal privéontvangers.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Privétransactie wordt voorbereid…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Privénotities worden samengevoegd (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Verstreken tijd: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Ingediende transacties voor het samenvoegen: %1 van %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>De kosten of de geselecteerde notities zijn gewijzigd. Controleer het resterende saldo voordat u het opnieuw probeert.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Voeg bevestigde notities samen in groepen van maximaal %1. Een losse notitie blijft ongewijzigd.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>De portemonnee ondertekent elke overboeking naar zichzelf. Er wordt geen ontvanger betaald.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Ondertekenen en verzenden</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Wacht tot alle overboekingen zijn bevestigd en open ‘Notities samenvoegen’ opnieuw. Controleer de nieuwe kosten voordat u de volgende stap ondertekent.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Wacht tot de openstaande privétransacties zijn bevestigd en controleer het plan opnieuw.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Samenvoegen is niet mogelijk tegen het huidige tarief. Controleer de kosten en beschikbare notities.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Samenvoegen gestopt. Reeds verzonden overboekingen kunnen niet worden geannuleerd.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>De portemonnee is vergrendeld. Ontgrendel deze en controleer het plan opnieuw voordat u ondertekent.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Controleer de transactiegeschiedenis voordat u het opnieuw probeert.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Totaal privésaldo: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Privénotities: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Doorgaan</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Samenvoegen bevestigen</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Voeg notities samen of verlaag het bedrag om deze betaling te doen.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Maximaal direct te versturen bedrag niet beschikbaar</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4335,10 @@ Ga naar Bestand &gt; Wallet openen om een wallet te laden.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Privétransacties van Nito.network zijn niet actief op dit netwerk.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>De transactie kon niet worden aangemaakt.</translation>
         </message>
     </context>
     <context>
@@ -5289,31 +5429,31 @@ Kan mislukte migratie niet opschonen</translation>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
-            <translation>No spendable private notes are available.</translation>
+            <translation>Er zijn geen besteedbare privénotities beschikbaar.</translation>
         </message>
         <message>
             <source>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</source>
-            <translation>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</translation>
+            <translation>Het privésaldo wacht op bevestiging. Wacht op het volgende blok voordat u privénotities uitgeeft.</translation>
         </message>
         <message>
             <source>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</source>
-            <translation>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</translation>
+            <translation>De geselecteerde privénotities wachten op bevestiging. Wacht op het volgende blok voordat u ze uitgeeft.</translation>
         </message>
         <message>
             <source>The selected private notes do not cover the transaction target.</source>
-            <translation>The selected private notes do not cover the transaction target.</translation>
+            <translation>De geselecteerde privénotities zijn onvoldoende voor deze transactie.</translation>
         </message>
         <message>
             <source>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</source>
-            <translation>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</translation>
+            <translation>Een deel van het privésaldo wacht nog op bevestiging. Wacht op het volgende blok of besteed een kleiner bevestigd bedrag.</translation>
         </message>
         <message>
             <source>Insufficient confirmed private funds. Available private balance: %s; required: %s.</source>
-            <translation>Insufficient confirmed private funds. Available private balance: %s; required: %s.</translation>
+            <translation>Onvoldoende bevestigd privésaldo. Er is %s beschikbaar en er is %s nodig.</translation>
         </message>
         <message>
             <source>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</source>
-            <translation>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</translation>
+            <translation>Een geselecteerde privénotitie is al in een andere transactie uitgegeven. Wacht tot de portemonnee is gesynchroniseerd of tot het volgende blok en maak daarna een nieuwe privétransactie aan.</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
@@ -5342,6 +5482,18 @@ Kan mislukte migratie niet opschonen</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Metadata voor privé-ontvangstadressen is nog niet beschikbaar voor deze versleutelde wallet. Ontgrendel de wallet één keer of herstel deze vanuit de herstelzin om privé-ontvangstadressen voor te bereiden.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Deze privétransactie zou het maximale aantal Orchard-acties overschrijden.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Deze overboeking naar het privésaldo zou het maximale aantal Orchard-acties overschrijden.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Ongeldige waarde voor -orchardthreads. Gebruik 0 voor automatische selectie of een waarde van 1 tot en met 16 voor een vaste limiet.</translation>
         </message>
     </context>
     <context>

@@ -71,6 +71,30 @@ D'Signatur ass nëmmen mat Adressen vum Typ 'legacy' méiglech.</translation>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
             <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
         </message>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Fir dëse Schrëtt muss du de Portmonni mat dengem Passwuert entspären.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Passwuert aginn</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Passwuert weisen</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Portmonni entspären</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>De Portmonni konnt net entspaart ginn</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>D'Passwuert fir de Portmonni ze entschlëssele war falsch.</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -202,7 +226,7 @@ D'Signatur ass nëmmen mat Adressen vum Typ 'legacy' méiglech.</translation>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Privat Guthabe benotzen</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -213,8 +237,8 @@ D'Signatur ass nëmmen mat Adressen vum Typ 'legacy' méiglech.</translation>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Verfügbar:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -227,6 +251,134 @@ D'Signatur ass nëmmen mat Adressen vum Typ 'legacy' méiglech.</translation>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ofbriechen</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Privat Geldschäiner</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Héchstbetrag pro Transaktioun nom Ofzuch vun de Fraisen: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Héchstbetrag benotzen</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Geldschäiner zesummeleeën</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaktiounen un däin eegene Portmonni: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Gesamtkäschte fir d’Zesummeleeën: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Den Empfänger gëtt net bezuelt. Waart op d'Bestätegung a kontrolléier dann deng Bezuelung nach eng Kéier.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Privat Geldschäiner ginn zesummegeluecht (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Vergaangen Zäit: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transaktioune fir d'Zesummeleeën ofgeschéckt: %1 vu %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>D'Fraisen oder déi ausgewielte Geldschäiner hu geännert. Kontrolléier däi Reschtguthaben, éier s du et nach eng Kéier probéiers.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Lee bestätegt Geldschäiner a Gruppe vu bis zu %1 Schäiner zesummen. Bleift een eenzele Schäin iwwreg, da looss en onverännert.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>De Portmonni ënnerschreift all Iwwerweisung un sech selwer. Et gëtt keen Empfänger bezuelt.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Ënnerschreiwen a schécken</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Waart, bis all Iwwerweisunge bestätegt sinn, a maach da „Geldschäiner zesummeleeën“ erëm op. Kontrolléier déi nei Fraisen, éier s du déi nächst Etapp ënnerschreifs.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Waart, bis déi ausstoend privat Transaktioune bestätegt sinn, a kontrolléier dann de Plang nach eng Kéier.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Mam aktuelle Fraisentarif kanns du keng Geldschäiner zesummeleeën. Kontrolléier d'Fraisen an déi verfügbar Geldschäiner.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>D'Zesummeleeë gouf gestoppt. Schonn ofgeschéckt Iwwerweisunge kënnen net réckgängeg gemaach ginn.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>De Portmonni ass gespaart. Entspär en a kontrolléier de Plang nach eng Kéier, éier s du ënnerschreifs.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Kontrolléier den Transaktiounsverlaf, éier s du et nach eng Kéier probéiers.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>D'Transaktioun konnt net erstallt ginn!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Gesamt privat Guthaben: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Privat Geldschäiner: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Weider</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Zesummeleeë bestätegen</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Leet Geldschäiner zesummen oder reduzéiert de Betrag fir dës Bezuelung ze maachen.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>De maximale Betrag fir direkt ze schécken ass net disponibel</translation>
         </message>
     </context>
     <context>
@@ -518,6 +670,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -528,6 +692,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -574,6 +742,18 @@ Continue?</translation>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
     </context>
     <context>

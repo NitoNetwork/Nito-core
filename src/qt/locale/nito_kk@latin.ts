@@ -742,6 +742,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -877,7 +889,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Jeke balansty paidalanu</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -888,8 +900,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Qoljetımdı:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -902,6 +914,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Bas tartu</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Jeke banknottar</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Komissialardy şegergende bır tranzaksiamen jıberuge bolatyn eñ köp soma: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Eñ köp somany paidalanu</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Banknottardy bırıktıru</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Öz ämianyñyzğa jasalatyn tranzaksialar: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Bırıktıru üşın jalpy komissia: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Aluşyğa tölem jasalmaidy. Rastalğanşa kütıp, tölemıñızdı qaita qarap şyğyñyz.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Jeke banknottar bırıktırılude (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Ötken uaqyt: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Bırıktıru üşın jıberılgen tranzaksialar: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Komissia nemese tañdalğan banknottar özgerdı. Qaitalap körmes būryn qalğan balansty tekserıñız.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Rastalğan banknottardy är topta eñ köbı %1 banknot bolatyndai bırıktıru. Bır banknot artyq qalsa, ony özgertpeu.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Ämian özıne jasalatyn är audarymğa qol qoiady. Eşbır aluşyğa tölem jasalmaidy.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Qol qoiyp, jıberu</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Barlyq audarymdar rastalğanşa kütıñız de, «Banknottardy bırıktıru» bölımın qaita aşyñyz. Kelesı kezeñge qol qoimas būryn jaña komissialardy tekserıñız.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Kütudegı jeke tranzaksialar rastalğanşa kütıp, jospardy qaita qarap şyğyñyz.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Qazırgı komissia mölşerlemesımen bırıktıru mümkın emes. Komissialar men qoljetımdı banknottardy tekserıñız.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Bırıktıru toqtatyldy. Jıberılgen audarymdardan bas tartu mümkın emes.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Ämian qūlyptauly. Qol qoimas būryn qūlpyn aşyp, jospardy qaita qarap şyğyñyz.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Qaitalap körmes būryn tranzaksialar tarihyn tekserıñız.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Tranzaksia jasau mümkın bolmady!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Jeke balanstyñ jalpy somasy: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Jeke banknottar: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Jalğastyru</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Bırıktırudı rastau</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Osy tölemdı jasau üşın banknottardy bırıktırıñız nemese somany azaitıñyz.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Bırden jıberuge bolatyn eñ joğary soma belgısız</translation>
         </message>
     </context>
     <context>
@@ -1271,6 +1411,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1296,6 +1448,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>

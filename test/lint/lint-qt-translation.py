@@ -4,7 +4,7 @@
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or https://opensource.org/license/mit/.
 #
-# Check for leading whitespaces in the translatable strings.
+# Check Qt source strings and translation catalogs.
 
 from pathlib import Path
 import html
@@ -107,6 +107,65 @@ TOP_TRANSLATION_FILES = {
     "nito_zh.ts",
     "nito_zh-Hans.ts",
     "nito_zh_CN.ts",
+}
+
+# Qt looks up the source in its exact context. For example, a translation
+# of "Cancel" in another dialog will not be used by SendCoinsDialog.
+PRIVATE_SEND_MESSAGES = {
+    "OptionsDialog": {
+        "Threads for Orchard proofs",
+        "Automatic",
+        "Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.",
+    },
+    "SendCoinsDialog": {
+        "Available:",
+        "Cancel",
+        "Inputs…",
+        "Use private balance",
+        "Private notes",
+        "Maximum in one transaction after fees: %1",
+        "Use maximum",
+        "Consolidate notes",
+        "Combine confirmed notes in groups of up to %1. Keep any single note.",
+        "The wallet will sign each transfer to itself. No recipient will be paid.",
+        "Sign and send",
+        "Total private balance: %1",
+        "Private notes: %1",
+        "Continue",
+        "Confirm consolidation",
+        "Consolidate notes or reduce the amount to send this payment.",
+        "Immediate maximum unavailable",
+        "Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.",
+        "Wait for pending private transactions to confirm, then review the plan again.",
+        "Cannot consolidate at the current fee rate. Check the fees and available notes.",
+        "Consolidation stopped. Transfers already submitted cannot be cancelled.",
+        "The wallet is locked. Unlock it and review the plan again before signing.",
+        "Check the transaction history before trying again.",
+        "Transaction creation failed!",
+        "Transactions to your own wallet: %1",
+        "Total consolidation fees: %1",
+        "The recipient will not be paid. Wait for confirmation, then review your payment again.",
+        "Select at most %1 confirmed private notes.",
+        "Reduce the number of private recipients.",
+        "Preparing private transaction…",
+        "Consolidating private notes (%1/%2)…",
+        "Elapsed time: %1",
+        "Consolidation transactions submitted: %1 of %2.",
+        "The fee or selected notes changed. Review the remaining balance before trying again.",
+    },
+    "WalletModel": {"Transaction creation failed!"},
+    "nito-core": {
+        "Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.",
+        "Private transaction would exceed the maximum Orchard action count.",
+        "Private shielding transaction would exceed the maximum Orchard action count.",
+        "No spendable private notes are available.",
+        "Private funds are waiting for confirmation. Wait for the next block before spending private notes.",
+        "The selected private notes are waiting for confirmation. Wait for the next block before spending them.",
+        "The selected private notes do not cover the transaction target.",
+        "Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.",
+        "Insufficient confirmed private funds. Available private balance: %s; required: %s.",
+        "A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.",
+    },
 }
 
 VISIBLE_SYNC_TRANSLATION_GUARDS = [
@@ -292,10 +351,57 @@ def check_unfinished_translations_have_no_text():
         sys.exit(1)
 
 
-def check_duplicate_translation_messages():
+def private_send_errors(path, root):
+    """Check the same context and source pairs used by tr() and the core translator."""
+    messages = {
+        (context.findtext("name"), message.findtext("source")): message.find("translation")
+        for context in root.findall("context")
+        if context.findtext("name") in PRIVATE_SEND_MESSAGES or context.findtext("name") == "AskPassphraseDialog"
+        for message in context.findall("message")
+        if not message.findtext("comment")
+    }
+    must_translate = path.name in TOP_TRANSLATION_FILES and locale_base(path) != "en"
+    # Require the entire signing and unlock sequence even in otherwise partial
+    # catalogs. Greenlandic still uses the source text pending native review.
+    localized_signing = locale_base(path) not in {"en", "kl"}
+    checks = PRIVATE_SEND_MESSAGES.copy()
+    if localized_signing:
+        checks["AskPassphraseDialog"] = {
+            "Enter passphrase",
+            "Show passphrase",
+            "Unlock wallet",
+            "Wallet unlock failed",
+            "This operation needs your wallet passphrase to unlock the wallet.",
+            "The passphrase entered for the wallet decryption was incorrect.",
+        }
+    for context, sources in checks.items():
+        for source in sorted(sources):
+            entry = messages.get((context, source))
+            label = f"{path}: {context}: {source}"
+            if entry is None or entry.get("type") or not (entry.text or "").strip():
+                yield f"{label}: missing or inactive translation"
+                continue
+            translated = entry.text.strip()
+            signing_prompt = localized_signing and (
+                context == "AskPassphraseDialog" or (
+                    context == "SendCoinsDialog" and source not in {
+                        "Inputs…",
+                        "Select at most %1 confirmed private notes.",
+                        "Reduce the number of private recipients.", "Preparing private transaction…",
+                    }
+                )
+            )
+            if (must_translate or signing_prompt) and (translated == source or has_placeholder_corruption(translated)):
+                yield f"{label}: untranslated or corrupted text"
+            if sorted(re.findall(r"%(?:[1-9]\d*|s)", source)) != sorted(re.findall(r"%(?:[1-9]\d*|s)", translated)):
+                yield f"{label}: changed Qt placeholders"
+
+
+def check_translation_messages():
     offenders = []
     for path in sorted(Path("src/qt/locale").glob("*.ts")):
         tree = ET.parse(path)
+        offenders.extend(private_send_errors(path, tree.getroot()))
         for context in tree.getroot().findall("context"):
             context_name = context.findtext("name", default="")
             seen = {}
@@ -310,7 +416,7 @@ def check_duplicate_translation_messages():
                         f"{path}: duplicate source in context {context_name}: {source}"
                     )
     if offenders:
-        print("Qt translation files contain duplicate messages that make lrelease warn:")
+        print("Qt translation files contain duplicate or invalid messages:")
         print("\n".join(offenders))
         sys.exit(1)
 
@@ -319,7 +425,7 @@ def main():
     check_translation_encoding()
     check_v4_translation_guards()
     check_unfinished_translations_have_no_text()
-    check_duplicate_translation_messages()
+    check_translation_messages()
 
     tr_strings = subprocess.run(['git', 'grep', '-e', 'tr("[[:space:]]', '--', 'src/qt'], stdout=subprocess.PIPE, text=True).stdout
 

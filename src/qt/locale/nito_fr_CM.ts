@@ -1995,6 +1995,18 @@ Le processus de migration créera une sauvegarde du porte-monnaie avant la migra
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads de calcul des preuves Orchard</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatique</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limite le nombre de threads du processeur pour calculer les preuves des transactions privées. Le mode automatique utilise jusqu’à %1 threads disponibles.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -3176,8 +3188,8 @@ Note : Les frais étant calculés par octet, un taux de frais de « 100 satoshi
             <translation>Privé :</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation>Solde total :</translation>
+            <source>Available:</source>
+            <translation>Disponible :</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3405,7 +3417,131 @@ Note : Les frais étant calculés par octet, un taux de frais de « 100 satoshi
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Création de la preuve de transaction privée...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Entrées…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Notes privées</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Montant maximal en une transaction, frais déduits : %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Utiliser le maximum</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Regrouper les notes</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transactions vers votre propre porte-monnaie : %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Total des frais de regroupement : %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Le destinataire ne recevra aucun paiement. Attendez la confirmation, puis vérifiez à nouveau votre paiement.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Sélectionnez au maximum %1 notes privées confirmées.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Réduisez le nombre de destinataires privés.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Préparation de la transaction privée…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Regroupement des notes privées (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Temps écoulé : %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transactions de regroupement soumises : %1 sur %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Les frais ou les notes sélectionnées ont changé. Vérifiez le solde restant avant de réessayer.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Regrouper les notes confirmées par lots de %1 au maximum. Une note isolée reste intacte.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Le porte-monnaie signera chaque transfert vers lui-même. Aucun destinataire ne sera payé.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Signer et envoyer</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Attendez la confirmation de tous les transferts, puis rouvrez « Regrouper les notes ». Vérifiez les nouveaux frais avant de signer l’étape suivante.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Attendez la confirmation des transactions privées en attente, puis vérifiez à nouveau le plan.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Regroupement impossible au tarif actuel. Vérifiez les frais et les notes disponibles.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Regroupement interrompu. Les transferts déjà envoyés ne peuvent pas être annulés.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Le porte-monnaie est verrouillé. Déverrouillez-le et vérifiez à nouveau le plan avant de signer.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Vérifiez l’historique des transactions avant de réessayer.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Solde privé total : %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Notes privées : %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuer</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Confirmer le regroupement</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Regroupez les notes ou réduisez le montant pour effectuer ce paiement.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Montant maximal immédiat indisponible</translation>
         </message>
     </context>
     <context>
@@ -4195,6 +4331,10 @@ Accédez à Fichier &gt; Ouvrir un porte-monnaie pour en charger un.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Les transactions privées Nito.network ne sont pas actives sur ce réseau.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Impossible de créer la transaction.</translation>
         </message>
     </context>
     <context>
@@ -5342,6 +5482,18 @@ Impossible de restaurer la sauvegarde du portefeuille.</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Cette transaction privée dépasserait la limite d’actions Orchard.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Ce transfert vers le solde privé dépasserait la limite d’actions Orchard.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Valeur incorrecte pour -orchardthreads. Utilisez 0 pour le mode automatique ou une valeur de 1 à 16 pour fixer la limite.</translation>
         </message>
     </context>
 </TS>

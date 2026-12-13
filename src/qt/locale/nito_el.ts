@@ -1958,6 +1958,18 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2932,7 +2944,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Χρήση ιδιωτικού υπολοίπου</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3036,8 +3048,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Διαθέσιμο:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3237,6 +3249,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ακύρωση</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Ιδιωτικά γραμμάτια</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Μέγιστο ποσό σε μία συναλλαγή μετά τις χρεώσεις: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Χρήση μέγιστου ποσού</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Συγχώνευση γραμματίων</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Συναλλαγές προς το δικό σας πορτοφόλι: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Συνολικά τέλη ενοποίησης: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Ο παραλήπτης δεν θα πληρωθεί. Περιμένετε την επιβεβαίωση και ελέγξτε ξανά την πληρωμή σας.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Συγχώνευση ιδιωτικών γραμματίων (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Χρόνος που πέρασε: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Συναλλαγές συγχώνευσης που υποβλήθηκαν: %1 από %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Η χρέωση ή τα επιλεγμένα γραμμάτια άλλαξαν. Ελέγξτε το υπόλοιπο πριν προσπαθήσετε ξανά.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Συγχώνευση επιβεβαιωμένων γραμματίων σε ομάδες έως %1. Αν περισσέψει ένα γραμμάτιο, μένει ως έχει.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Το πορτοφόλι θα υπογράψει κάθε μεταφορά προς τη δική του διεύθυνση. Δεν θα πληρωθεί κανένας παραλήπτης.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Υπογραφή και αποστολή</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Περιμένετε να επιβεβαιωθούν όλες οι μεταφορές και ανοίξτε ξανά τη «Συγχώνευση γραμματίων». Ελέγξτε τις νέες χρεώσεις πριν υπογράψετε το επόμενο στάδιο.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Περιμένετε να επιβεβαιωθούν οι εκκρεμείς ιδιωτικές συναλλαγές και ελέγξτε ξανά το σχέδιο.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Δεν είναι δυνατή η συγχώνευση με την τρέχουσα χρέωση. Ελέγξτε τις χρεώσεις και τα διαθέσιμα γραμμάτια.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Η συγχώνευση σταμάτησε. Οι μεταφορές που έχουν ήδη υποβληθεί δεν μπορούν να ακυρωθούν.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Το πορτοφόλι είναι κλειδωμένο. Ξεκλειδώστε το και ελέγξτε ξανά το σχέδιο πριν υπογράψετε.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Ελέγξτε το ιστορικό συναλλαγών πριν προσπαθήσετε ξανά.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Συνολικό ιδιωτικό υπόλοιπο: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Ιδιωτικά γραμμάτια: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Συνέχεια</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Επιβεβαίωση συγχώνευσης</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Συγχωνεύστε γραμμάτια ή μειώστε το ποσό για να πραγματοποιήσετε αυτή την πληρωμή.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Το μέγιστο ποσό για άμεση αποστολή δεν είναι διαθέσιμο</translation>
         </message>
     </context>
     <context>
@@ -4029,6 +4161,10 @@ Go to File &gt; Open Wallet to load a wallet.
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -4735,6 +4871,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

@@ -1661,6 +1661,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2161,7 +2173,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Maxfiy balansdan foydalanish</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2204,8 +2216,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Мавжуд:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2289,6 +2301,134 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Bekor qilish</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Maxfiy kupyuralar</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Komissiyadan keyin bir tranzaksiyadagi eng katta summa: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Eng katta summani ishlatish</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Kupyuralarni birlashtirish</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>O‘z hamyoningizga tranzaksiyalar: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Birlashtirish uchun jami komissiya: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Oluvchiga pul to‘lanmaydi. Tasdiqni kuting, keyin to‘lovni yana tekshiring.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Maxfiy kupyuralar birlashtirilmoqda (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>O‘tgan vaqt: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Yuborilgan birlashtirish tranzaksiyalari: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Komissiya yoki tanlangan kupyuralar o‘zgardi. Qayta urinishdan oldin qolgan balansni tekshiring.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Tasdiqlangan kupyuralarni ko‘pi bilan %1 tadan guruhlab birlashtirish. Bitta kupyura ortib qolsa, uni o‘zgarishsiz qoldirish.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Hamyon o‘ziga qaytariladigan har bir o‘tkazmani imzolaydi. Hech bir oluvchiga pul to‘lanmaydi.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Imzolash va yuborish</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Barcha o‘tkazmalar tasdiqlangach, «Kupyuralarni birlashtirish»ni yana oching. Keyingi bosqichni imzolashdan oldin yangi komissiyalarni tekshiring.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Kutilayotgan maxfiy tranzaksiyalar tasdiqlangach, rejani yana ko‘rib chiqing.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Joriy komissiya stavkasida birlashtirib bo‘lmaydi. Komissiyalar va mavjud kupyuralarni tekshiring.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Birlashtirish to‘xtatildi. Yuborilgan o‘tkazmalarni bekor qilib bo‘lmaydi.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Hamyon qulflangan. Imzolashdan oldin qulfni oching va rejani yana tekshiring.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Qayta urinishdan oldin tranzaksiyalar tarixini tekshiring.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Tranzaksiya yaratilmadi!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Umumiy maxfiy balans: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Maxfiy kupyuralar: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Davom etish</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Birlashtirishni tasdiqlash</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Bu to‘lovni amalga oshirish uchun kupyuralarni birlashtiring yoki summani kamaytiring.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Hozir yuborish mumkin bo‘lgan eng katta summa mavjud emas</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2840,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -2941,6 +3085,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

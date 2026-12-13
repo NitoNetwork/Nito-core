@@ -201,6 +201,10 @@ Podpisywanie jest możliwe tylko z adresami typu 'legacy'.</translation>
             <source>This operation needs your wallet passphrase to unlock the wallet.</source>
             <translation>Ta operacja wymaga hasła portfela, aby go odblokować.</translation>
         </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Odblokuj portfel</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -1976,6 +1980,18 @@ Wprowadź je dokładnie: inna wartość otwiera inny portfel.</translation>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Wątki do tworzenia dowodów Orchard</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatycznie</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Ogranicza liczbę wątków procesora używanych do tworzenia dowodów transakcji prywatnych. Tryb automatyczny wykorzystuje do %1 dostępnych wątków.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -3059,7 +3075,7 @@ Jeśli pojawia się ten błąd, poproś sprzedawcę o podanie URI zgodnego z BIP
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Użyj salda prywatnego</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3163,8 +3179,8 @@ Uwaga: Ponieważ opłata jest naliczana za każdy bajt, opłata "100 satoshi za 
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Dostępne:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3400,7 +3416,7 @@ Uwaga: Ponieważ opłata jest naliczana za każdy bajt, opłata "100 satoshi za 
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Tworzenie dowodu transakcji prywatnej…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3409,6 +3425,126 @@ Uwaga: Ponieważ opłata jest naliczana za każdy bajt, opłata "100 satoshi za 
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>Aby sprawdzić listę odbiorców, kliknij "Pokaż szczegóły..."</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Noty prywatne</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Maksymalna kwota w jednej transakcji po odliczeniu opłat: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Użyj maksymalnej kwoty</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Połącz noty</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transakcje do własnego portfela: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Łączna opłata za połączenie not: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Odbiorca nie otrzyma płatności. Poczekaj na potwierdzenie, a następnie ponownie sprawdź płatność.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Wybierz maksymalnie %1 potwierdzonych not prywatnych.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Zmniejsz liczbę prywatnych odbiorców.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Przygotowywanie transakcji prywatnej…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Łączenie not prywatnych (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Upłynęło: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Przesłane transakcje łączenia not: %1 z %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Opłata lub wybrane noty uległy zmianie. Przed ponowną próbą sprawdź pozostałe saldo.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Połącz potwierdzone noty w grupy po maksymalnie %1. Jeśli pozostanie jedna nota, zachowaj ją bez zmian.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Portfel podpisze każdy przelew na własny adres. Żaden odbiorca nie otrzyma płatności.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Podpisz i wyślij</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Poczekaj na potwierdzenie wszystkich przelewów i ponownie otwórz „Połącz noty”. Sprawdź nowe opłaty przed podpisaniem przelewów następnego etapu.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Poczekaj na potwierdzenie oczekujących transakcji prywatnych i ponownie sprawdź plan.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Nie można połączyć not przy obecnej stawce opłaty. Sprawdź opłaty i dostępne noty.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Łączenie zatrzymano. Nie można anulować już wysłanych przelewów.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Portfel jest zablokowany. Odblokuj go i ponownie sprawdź plan przed podpisaniem.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Przed ponowną próbą sprawdź historię transakcji.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Łączne saldo prywatne: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Noty prywatne: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Kontynuuj</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Potwierdź połączenie not</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Połącz noty lub zmniejsz kwotę, aby wykonać tę płatność.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Maksymalna kwota do wysłania teraz jest niedostępna</translation>
         </message>
     </context>
     <context>
@@ -4262,6 +4398,10 @@ Przejdź do Plik &gt; Otwórz Portfel aby wgrać portfel.
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Prywatne transakcje Nito.network nie są aktywne w tej sieci.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Nie udało się utworzyć transakcji.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -5080,31 +5220,31 @@ Kontynuować?</translation>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
-            <translation>No spendable private notes are available.</translation>
+            <translation>Brak dostępnych not prywatnych do wydania.</translation>
         </message>
         <message>
             <source>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</source>
-            <translation>Private funds are waiting for confirmation. Wait for the next block before spending private notes.</translation>
+            <translation>Środki prywatne oczekują na potwierdzenie. Przed wydaniem not prywatnych poczekaj na następny blok.</translation>
         </message>
         <message>
             <source>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</source>
-            <translation>The selected private notes are waiting for confirmation. Wait for the next block before spending them.</translation>
+            <translation>Wybrane noty prywatne oczekują na potwierdzenie. Przed ich wydaniem poczekaj na następny blok.</translation>
         </message>
         <message>
             <source>The selected private notes do not cover the transaction target.</source>
-            <translation>The selected private notes do not cover the transaction target.</translation>
+            <translation>Wartość wybranych not prywatnych nie pokrywa kwoty transakcji.</translation>
         </message>
         <message>
             <source>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</source>
-            <translation>Some private funds are still waiting for confirmation. Wait for the next block or spend a smaller confirmed amount.</translation>
+            <translation>Część środków prywatnych nadal oczekuje na potwierdzenie. Poczekaj na następny blok lub wydaj mniejszą, potwierdzoną kwotę.</translation>
         </message>
         <message>
             <source>Insufficient confirmed private funds. Available private balance: %s; required: %s.</source>
-            <translation>Insufficient confirmed private funds. Available private balance: %s; required: %s.</translation>
+            <translation>Za mało potwierdzonych środków prywatnych. Dostępne saldo prywatne wynosi %s, a wymagana kwota to %s.</translation>
         </message>
         <message>
             <source>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</source>
-            <translation>A selected private note has already been spent by another transaction. Wait for the wallet to synchronize or for the next block, then create a new private transaction.</translation>
+            <translation>Jedna z wybranych not prywatnych została już wydana w innej transakcji. Poczekaj na synchronizację portfela lub na następny blok, a następnie utwórz nową transakcję prywatną.</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
@@ -5133,6 +5273,18 @@ Kontynuować?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Metadane prywatnych adresów odbioru nie są jeszcze dostępne dla tego zaszyfrowanego portfela. Odblokuj portfel raz albo przywróć go z frazy odzyskiwania, aby przygotować prywatne adresy odbioru.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Ta transakcja prywatna przekroczyłaby limit operacji Orchard.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Ten przelew na saldo prywatne przekroczyłby limit operacji Orchard.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Nieprawidłowa wartość -orchardthreads. Użyj 0, aby włączyć tryb automatyczny, lub wartości od 1 do 16, aby ustawić stały limit.</translation>
         </message>
     </context>
     <context>

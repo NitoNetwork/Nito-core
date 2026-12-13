@@ -1471,6 +1471,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -2153,7 +2165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>தனிப்பட்ட இருப்பைப் பயன்படுத்து</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -2232,8 +2244,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>கிடைக்ககூடிய:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -2366,6 +2378,130 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்து</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>தனிப்பட்ட பணத்தாள்கள்</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>கட்டணம் போக ஒரு பரிவர்த்தனையில் அனுப்பக்கூடிய அதிகபட்சத் தொகை: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>அதிகபட்சத் தொகையைப் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>பணத்தாள்களை ஒன்றிணை</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>உங்கள் சொந்தப் பணப்பைக்கான பரிவர்த்தனைகள்: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>ஒருங்கிணைப்புக்கான மொத்தக் கட்டணம்: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>பெறுநருக்குப் பணம் செலுத்தப்படாது. உறுதிப்படுத்தல் கிடைத்த பின் உங்கள் பணப் பரிமாற்றத்தை மீண்டும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>தனிப்பட்ட பணத்தாள்கள் ஒன்றிணைக்கப்படுகின்றன (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>கழிந்த நேரம்: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>அனுப்பிய ஒன்றிணைப்புப் பரிவர்த்தனைகள்: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>கட்டணம் அல்லது தேர்ந்தெடுத்த பணத்தாள்கள் மாறிவிட்டன. மீண்டும் முயலும் முன் மீதித் தொகையைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>உறுதிசெய்த பணத்தாள்களை ஒரு குழுவுக்கு அதிகபட்சம் %1 என்ற அளவில் ஒன்றிணைக்கவும். ஒற்றைப் பணத்தாள் மிஞ்சினால் அப்படியே விடவும்.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>பணப்பை தனக்கே அனுப்பும் ஒவ்வொரு பரிமாற்றத்திலும் கையொப்பமிடும். பெறுநர் எவருக்கும் பணம் செலுத்தப்படாது.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>கையொப்பமிட்டு அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>அனைத்துப் பரிமாற்றங்களும் உறுதியாகும் வரை காத்திருந்து “பணத்தாள்களை ஒன்றிணை” என்பதை மீண்டும் திறக்கவும். அடுத்த கட்டத்தில் கையொப்பமிடும் முன் புதிய கட்டணங்களைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>நிலுவையில் உள்ள தனிப்பட்ட பரிவர்த்தனைகள் உறுதியான பின் திட்டத்தை மீண்டும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>தற்போதைய கட்டண விகிதத்தில் ஒன்றிணைக்க முடியாது. கட்டணங்களையும் கிடைக்கும் பணத்தாள்களையும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>ஒன்றிணைப்பு நிறுத்தப்பட்டது. ஏற்கெனவே அனுப்பிய பரிமாற்றங்களை ரத்து செய்ய முடியாது.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>பணப்பை பூட்டப்பட்டுள்ளது. கையொப்பமிடும் முன் அதைத் திறந்து திட்டத்தை மீண்டும் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>மீண்டும் முயலும் முன் பரிவர்த்தனை வரலாற்றைச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>மொத்தத் தனிப்பட்ட இருப்பு: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>தனிப்பட்ட பணத்தாள்கள்: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>தொடரவும்</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>ஒன்றிணைப்பை உறுதிப்படுத்தவும்</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>இந்தப் பணத்தை அனுப்பப் பணத்தாள்களை ஒன்றிணைக்கவும் அல்லது தொகையைக் குறைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>இப்போது அனுப்பக்கூடிய அதிகபட்சத் தொகை கிடைக்கவில்லை</translation>
         </message>
     </context>
     <context>
@@ -3046,6 +3182,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -3547,6 +3687,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

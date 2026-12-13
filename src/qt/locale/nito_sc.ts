@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Imprea su saldu privadu</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -178,8 +178,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Disponìbile:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -192,6 +192,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Billetos privados</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Màssimu in una transatzione a pustis de sas cumissiones: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Imprea su màssimu</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Auni sos billetos</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transatziones a su portafògiu tuo: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Cumissiones totales de consolidamentu: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Su destinatàriu no at a retzire su pagamentu. Iseta sa cunfirma e torra a controllare su pagamentu tuo.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Aunende sos billetos privados (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Tempus coladu: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transatziones de unione imbiadas: %1 de %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Sa cumissione o sos billetos seletzionados sunt cambiados. Controlla su saldu chi abarrat in antis de torrare a proare.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Auni sos billetos cunfirmados in grupos de non prus de %1. Si nde abarrat unu ebbia, lassa·lu comente est.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Su portafògiu at a firmare cada trasferimentu a issu etotu. Su pagamentu no at a andare a perunu destinatàriu.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Firma e imbia</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Iseta sa cunfirma de totu sos trasferimentos e torra a abèrrere «Auni sos billetos». Controlla sas cumissiones noas in antis de firmare sa fase chi benit.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Iseta sa cunfirma de sas transatziones privadas in ispera e torra a controllare su pianu.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Non si podent aunire sos billetos a sa tarifa atuale. Controlla sas cumissiones e sos billetos a disponimentu.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>S’unione s’est firmada. Non si podent annullare sos trasferimentos giai imbiados.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Su portafògiu est blocadu. Isbloca·lu e torra a controllare su pianu in antis de firmare.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Controlla sa cronologia de sas transatziones in antis de torrare a proare.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>No at fatu a creare sa transatzione!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Saldu privadu totale: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Billetos privados: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Sighi</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Cunfirma s’unione</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Auni sos billetos o minimiza s’importu pro fàghere custu pagamentu.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Importu màssimu pro s’imbiu immediatu non disponìbile</translation>
         </message>
     </context>
     <context>
@@ -482,6 +610,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -492,6 +632,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -538,6 +682,18 @@ Continue?</translation>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
     </context>
     <context>
@@ -638,5 +794,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Pro custa operatzione serbit sa frase segreta pro isblocare su portafògiu.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Inserta sa frase segreta</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Ammustra sa frase segreta</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Isbloca su portafògiu</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>No at fatu a isblocare su portafògiu</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Sa frase segreta insertada pro detzifrare su portafògiu est isballiada.</translation>
+        </message>
     </context>
 </TS>

@@ -1319,6 +1319,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -1492,7 +1504,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Gamitin ang pribadong balanse</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -1503,12 +1515,140 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Magagamit:</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Mga pribadong tala ng halaga</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Pinakamataas na halaga sa isang transaksyon matapos ibawas ang bayarin: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Gamitin ang pinakamataas na halaga</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Pagsamahin ang mga tala</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Mga transaksyon papunta sa sarili mong wallet: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Kabuuang bayad sa pagsasama-sama: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Hindi babayaran ang tatanggap. Hintayin ang kumpirmasyon, saka suriin muli ang iyong bayad.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Pinagsasama ang mga pribadong tala (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Lumipas na oras: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Mga naisumiteng transaksyon sa pagsasama: %1 sa %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Nagbago ang singil o mga napiling tala. Suriin ang natitirang balanse bago subukang muli.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Pagsamahin ang mga kumpirmadong tala sa mga pangkat na may hanggang %1 bawat isa. Iwan ang anumang nag-iisang tala.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Pipirmahan ng wallet ang bawat paglilipat pabalik sa sarili nito. Walang babayaran na ibang tatanggap.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Pirmahan at ipadala</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Hintaying makumpirma ang lahat ng paglilipat, saka muling buksan ang “Pagsamahin ang mga tala”. Suriin ang mga bagong bayarin bago pirmahan ang susunod na hakbang.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Hintaying makumpirma ang mga nakabinbing pribadong transaksyon, saka suriin muli ang plano.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Hindi maaaring pagsamahin ang mga tala sa kasalukuyang singil. Suriin ang mga bayarin at magagamit na tala.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Itinigil ang pagsasama. Hindi na makakansela ang mga naisumiteng paglilipat.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Naka-lock ang wallet. I-unlock ito at suriin muli ang plano bago pumirma.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Suriin ang kasaysayan ng mga transaksyon bago subukang muli.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Hindi nagawa ang transaksyon!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Kabuuang pribadong balanse: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Mga pribadong tala ng halaga: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Magpatuloy</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Kumpirmahin ang pagsasama</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Pagsamahin ang mga tala o bawasan ang halaga para maipadala ang bayad na ito.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Hindi matukoy ang pinakamataas na halagang maipapadala ngayon</translation>
         </message>
     </context>
     <context>
@@ -1660,6 +1800,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -1882,6 +2026,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

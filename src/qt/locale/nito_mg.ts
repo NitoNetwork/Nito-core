@@ -71,6 +71,22 @@
             <source>Change passphrase</source>
             <translation>Ovay ny tenimiafina</translation>
         </message>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Mila ny andian-teny miafin'ny kitapom-bola ianao hamohana azy amin'ity asa ity.</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Vohay ny kitapom-bola</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>Tsy voavaha ny hidin’ny kitapom-bola</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Diso ny andian-teny miafina nampidirina hamahana ny fanafenana ny kitapom-bola.</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -423,6 +439,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -508,7 +536,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Ampiasao ny vola manokana tavela</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -519,8 +547,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Azo ampiasaina:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -533,6 +561,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Aoka ihany</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Taratasy vola manokana</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Vola be indrindra azo alefa indray mandeha rehefa nesorina ny sarany: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Ampiasao ny vola be indrindra</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Atambaro ny taratasy vola</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Fifanakalozana mankany amin'ny kitapom-bolanao manokana: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Fitambaran’ny saram-panambarana: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Tsy hahazo vola ny mpandray. Andraso ny fanamarinana, dia avereno jerena ny fandoavam-bolanao.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Atambatra ny taratasy vola manokana (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Fotoana lasa: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Fifanakalozana efa nalefa hanambatra taratasy vola: %1 amin'ny %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Niova ny sarany na ny taratasy vola voafidy. Jereo ny vola tavela alohan'ny hanandramanao indray.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Atambaro isam-bondrona ny taratasy vola efa voamarina, ka %1 raha be indrindra isaky ny vondrona. Raha misy iray ambiny, avelao amin'izao.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Hanisy sonia ny famindram-bola tsirairay miverina aminy ny kitapom-bola. Tsy hisy mpandray handray vola.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Soniavo ary alefaso</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Andraso ho voamarina ny famindram-bola rehetra, dia sokafy indray ny «Atambaro ny taratasy vola». Jereo ny sarany vaovao alohan'ny hanasoniavanao ny dingana manaraka.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Andraso ho voamarina ny fifanakalozana manokana mbola miandry, dia avereno jerena ny drafitra.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Tsy azo atambatra ny taratasy vola amin'ny tahan'ny sarany ankehitriny. Jereo ny sarany sy ny taratasy vola azo ampiasaina.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Najanona ny fampitambarana taratasy vola. Tsy azo foanana ny famindram-bola efa nalefa.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Mihidy ny kitapom-bola. Vohay ary avereno jerena ny drafitra alohan'ny hanasoniavanao.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Jereo ny tantaran'ny fifanakalozana alohan'ny hanandramanao indray.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Tsy nahomby ny famoronana ny fifanakalozana!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Fitambaran’ny vola manokana tavela: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Taratasy vola manokana: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Tohizo</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Hamafiso ny fanakambanana</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Atambaro ny taratasy vola na ahena ny vola handoavana ity fandoavam-bola ity.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Tsy fantatra ny vola ambony indrindra azo alefa avy hatrany</translation>
         </message>
     </context>
     <context>
@@ -858,6 +1014,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -868,6 +1036,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>

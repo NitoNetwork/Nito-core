@@ -288,6 +288,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -333,7 +345,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Cleachd an cothromachadh prìobhaideach</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -344,8 +356,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Ri fhaighinn:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -358,6 +370,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Sguir dheth</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Nòtaichean prìobhaideach</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>An t-suim as motha ann an aon tar-ghnìomh às dèidh chìsean: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Cleachd an t-suim as motha</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Cuir nòtaichean ri chèile</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Tar-ghnìomhan dhan sporan agad fhèin: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Cosgaisean co-aonaidh uile gu lèir: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Cha tèid an neach a gheibheadh an t-airgead a phàigheadh. Fuirich ri dearbhadh agus thoir sùil air a’ phàigheadh agad a-rithist.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>A’ cur nòtaichean prìobhaideach ri chèile (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>An ùine a chaidh seachad: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Tar-ghnìomhan co-aonaidh a chaidh a chur air falbh: %1 à %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Dh’atharraich a’ chìs no na nòtaichean a thagh thu. Thoir sùil air a’ chothromachadh a tha air fhàgail mus feuch thu ris a-rithist.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Cuir nòtaichean dearbhte ri chèile ann am buidhnean de suas ri %1. Fàg nòta singilte sam bith mar a tha e.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Cuiridh an sporan ainm ri gach tar-chur thuige fhèin. Cha tèid duine sam bith eile a phàigheadh.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Cuir d’ ainm ris agus cuir air falbh</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Fuirich gus an tèid gach tar-chur a dhearbhadh agus fosgail “Cuir nòtaichean ri chèile” a-rithist. Thoir sùil air na cìsean ùra mus cuir thu d’ ainm ris an ath cheum.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Fuirich gus an tèid na tar-ghnìomhan prìobhaideach a tha ri thighinn a dhearbhadh agus thoir sùil air a’ phlana a-rithist.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Cha ghabh nòtaichean a chur ri chèile aig ìre làithreach nan cìsean. Thoir sùil air na cìsean agus air na nòtaichean a tha ri làimh.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Chaidh stad a chur air a’ cho-aonadh. Cha ghabh tar-chuir a chaidh a chur air falbh mu thràth a chur dheth.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Tha an sporan glaiste. Fosgail e agus thoir sùil air a’ phlana a-rithist mus cuir thu d’ ainm ris.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Thoir sùil air eachdraidh nan tar-ghnìomhan mus feuch thu ris a-rithist.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Cha deach an tar-ghnìomh a chruthachadh!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Cothromachadh prìobhaideach iomlan: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Nòtaichean prìobhaideach: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Lean air adhart</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Dearbh an co-aonadh</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Cuir nòtaichean ri chèile no lùghdaich an t-suim gus am pàigheadh seo a dhèanamh.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Chan eil an t-suim as motha a ghabhas cur sa bhad ri làimh</translation>
         </message>
     </context>
     <context>
@@ -603,6 +743,18 @@
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -661,6 +813,10 @@ Continue?</translation>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
         </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
+        </message>
     </context>
     <context>
         <name>TransactionTableModel</name>
@@ -718,5 +874,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Feumaidh tu abairt-fhaire an sporain agad gus fhosgladh airson na h-obrach seo.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Cuir a-steach an abairt-fhaire</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Seall an abairt-fhaire</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Fosgail an sporan</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>Cha deach an sporan fhosgladh</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Bha an abairt-fhaire a chuir thu a-steach gus an sporan a dhì-chrioptachadh ceàrr.</translation>
+        </message>
     </context>
 </TS>

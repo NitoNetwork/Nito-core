@@ -1903,6 +1903,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2976,7 +2988,7 @@ Pokud vidíte tuto chybu, měli byste požádat, aby obchodník poskytl adresu k
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Použít soukromý zůstatek</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3079,8 +3091,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>K dispozici:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3313,6 +3325,126 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Soukromé bankovky</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Maximum v jedné transakci po odečtení poplatků: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Použít maximum</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Sloučit bankovky</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transakce do vlastní peněženky: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Celkové poplatky za sloučení: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Příjemci nebude odeslána platba. Počkejte na potvrzení a poté znovu zkontrolujte platbu.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Slučování soukromých bankovek (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Uplynulý čas: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Odeslané slučovací transakce: %1 z %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Poplatek nebo vybrané bankovky se změnily. Před dalším pokusem zkontrolujte zbývající zůstatek.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Sloučit potvrzené bankovky ve skupinách po nejvýše %1. Zbývající samostatnou bankovku ponechat beze změny.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Peněženka podepíše každý převod na vlastní adresu. Žádnému příjemci nebude odeslána platba.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Podepsat a odeslat</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Počkejte na potvrzení všech převodů a znovu otevřete „Sloučit bankovky“. Před podpisem dalšího kroku zkontrolujte nové poplatky.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Počkejte na potvrzení čekajících soukromých transakcí a znovu zkontrolujte plán.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Při současné sazbě poplatků nelze bankovky sloučit. Zkontrolujte poplatky a dostupné bankovky.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Slučování bylo zastaveno. Již odeslané převody nelze zrušit.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Peněženka je zamčená. Odemkněte ji a před podpisem znovu zkontrolujte plán.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Před dalším pokusem zkontrolujte historii transakcí.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Celkový soukromý zůstatek: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Soukromé bankovky: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Pokračovat</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Potvrdit sloučení</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Pro odeslání této platby slučte bankovky nebo snižte částku.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Maximální částka k okamžitému odeslání není dostupná</translation>
         </message>
     </context>
     <context>
@@ -4117,6 +4249,10 @@ Přejděte do Soubor &gt; Otevřít peněženku pro načtení peněženky.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -5179,6 +5315,18 @@ Nelze obnovit zálohu peněženky.</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
 </TS>

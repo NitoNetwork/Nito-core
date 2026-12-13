@@ -998,6 +998,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1200,7 +1212,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>පෞද්ගලික ශේෂය භාවිත කරන්න</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -1211,8 +1223,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>ලබා ගත හැකි මුදල:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -1225,6 +1237,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>අවලංගු</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>පෞද්ගලික මුදල් නෝට්ටු</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>ගාස්තු අඩු කළ පසු එක් ගනුදෙනුවක උපරිම මුදල: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>උපරිම මුදල භාවිත කරන්න</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>නෝට්ටු ඒකාබද්ධ කරන්න</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>ඔබේම පසුම්බියට ගනුදෙනු: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>ඒකාබද්ධ කිරීමේ මුළු ගාස්තු: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>ලබන්නාට ගෙවීමක් සිදු නොවේ. තහවුරු වූ පසු ඔබේ ගෙවීම නැවත පරීක්ෂා කරන්න.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>පෞද්ගලික නෝට්ටු ඒකාබද්ධ කරමින් (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>ගත වූ කාලය: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>යැවූ ඒකාබද්ධ කිරීමේ ගනුදෙනු: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>ගාස්තුව හෝ තෝරාගත් නෝට්ටු වෙනස් වී ඇත. නැවත උත්සාහ කිරීමට පෙර ඉතිරි ශේෂය පරීක්ෂා කරන්න.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>තහවුරු කළ නෝට්ටු %1 බැගින් නොඉක්මවන කාණ්ඩ ලෙස ඒකාබද්ධ කරන්න. තනි නෝට්ටුවක් ඉතිරි වුවහොත් එය එලෙසම තබන්න.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>පසුම්බිය තමා වෙතම කරන සෑම මුදල් මාරුවකටම අත්සන් කරයි. කිසිදු ලබන්නෙකුට ගෙවීමක් සිදු නොවේ.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>අත්සන් කර යවන්න</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>සියලු මාරු තහවුරු වන තුරු රැඳී සිට “නෝට්ටු ඒකාබද්ධ කරන්න” නැවත විවෘත කරන්න. ඊළඟ අදියරට අත්සන් කිරීමට පෙර නව ගාස්තු පරීක්ෂා කරන්න.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>පොරොත්තුවේ ඇති පෞද්ගලික ගනුදෙනු තහවුරු වූ පසු සැලැස්ම නැවත පරීක්ෂා කරන්න.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>දැනට පවතින ගාස්තු අනුපාතයට ඒකාබද්ධ කළ නොහැක. ගාස්තු සහ තිබෙන නෝට්ටු පරීක්ෂා කරන්න.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>ඒකාබද්ධ කිරීම නැවැත්වීය. දැනටමත් යවා ඇති මුදල් මාරු අවලංගු කළ නොහැක.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>පසුම්බිය අගුළු දමා ඇත. අත්සන් කිරීමට පෙර අගුළු හැර සැලැස්ම නැවත පරීක්ෂා කරන්න.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>නැවත උත්සාහ කිරීමට පෙර ගනුදෙනු ඉතිහාසය පරීක්ෂා කරන්න.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>ගනුදෙනුව සෑදීමට නොහැකි විය!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>මුළු පෞද්ගලික ශේෂය: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>පෞද්ගලික මුදල් නෝට්ටු: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>ඉදිරියට යන්න</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>ඒකාබද්ධ කිරීම තහවුරු කරන්න</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>මෙම ගෙවීම කිරීමට නෝට්ටු ඒකාබද්ධ කරන්න හෝ මුදල අඩු කරන්න.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>දැන් යැවිය හැකි උපරිම මුදල ලබා ගත නොහැක</translation>
         </message>
     </context>
     <context>
@@ -1470,6 +1610,10 @@
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -1745,6 +1889,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

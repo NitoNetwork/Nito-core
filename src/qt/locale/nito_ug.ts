@@ -183,6 +183,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Your wallet is about to be encrypted. </source>
             <translation>ھەميانىڭىز شىفىرلىنىدۇ.</translation>
         </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>ھەميان قۇلۇپىنى ئاچالمىدى</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>ھەمياننىڭ شىفىرىنى يېشىش ئۈچۈن كىرگۈزۈلگەن ئىم جۈملىسى خاتا.</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -343,6 +351,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -382,7 +402,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>شەخسىي قالدۇقنى ئىشلىتىش</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -393,8 +413,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>ئىشلەتكىلى بولىدىغان سومما:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -407,6 +427,134 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>بىكار قىلىش</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>شەخسىي پۇل ۋاراقلىرى</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>ھەق تۇتۇلغاندىن كېيىن بىر قېتىمدا يۆتكىگىلى بولىدىغان ئەڭ كۆپ سومما: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>ئەڭ كۆپ سوممىنى ئىشلىتىش</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>پۇل ۋاراقلىرىنى بىرلەشتۈرۈش</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>ئۆز ھەميانىڭىزغا يۆتكەلگەن سودا سانى: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>بىرلەشتۈرۈشنىڭ ئومۇمىي ھەققى: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>تاپشۇرۇۋالغۇچىغا پۇل تۆلەنمەيدۇ. جەزملەنگەندىن كېيىن چىقىمىڭىزنى قايتا تەكشۈرۈڭ.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>شەخسىي پۇل ۋاراقلىرىنى بىرلەشتۈرۈۋاتىدۇ (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>ئۆتكەن ۋاقىت: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>يوللانغان بىرلەشتۈرۈش سودىلىرى: %1 / %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>ھەق ياكى تاللانغان پۇل ۋاراقلىرى ئۆزگەردى. قايتا سىناشتىن بۇرۇن قالدۇق سوممىنى تەكشۈرۈڭ.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>جەزملەنگەن پۇل ۋاراقلىرىنى ھەر گۇرۇپپىدا ئەڭ كۆپ بولغاندا %1 دىن بىرلەشتۈرۈش. يالغۇز قالغان بىر ۋاراقنى ئۆز پېتى قالدۇرۇش.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>ھەميان ئۆزىگە قايتۇرۇلىدىغان ھەر بىر پۇل يۆتكەشكە ئىمزا قويىدۇ. ھېچقانداق تاپشۇرۇۋالغۇچىغا پۇل تۆلەنمەيدۇ.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>ئىمزا قويۇپ يوللاش</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>بارلىق پۇل يۆتكەشلەر جەزملەنگەندىن كېيىن «پۇل ۋاراقلىرىنى بىرلەشتۈرۈش» نى قايتا ئېچىڭ. كېيىنكى باسقۇچقا ئىمزا قويۇشتىن بۇرۇن يېڭى ھەقنى تەكشۈرۈڭ.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>كۈتۈۋاتقان شەخسىي سودىلار جەزملەنگەندىن كېيىن پىلاننى قايتا تەكشۈرۈڭ.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>ھازىرقى ھەق نىسبىتىدە بىرلەشتۈرگىلى بولمايدۇ. ھەق ۋە ئىشلەتكىلى بولىدىغان پۇل ۋاراقلىرىنى تەكشۈرۈڭ.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>بىرلەشتۈرۈش توختىتىلدى. يوللىنىپ بولغان پۇل يۆتكەشلەرنى بىكار قىلغىلى بولمايدۇ.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>ھەميان قۇلۇپلانغان. ئىمزا قويۇشتىن بۇرۇن قۇلۇپىنى ئېچىپ، پىلاننى قايتا تەكشۈرۈڭ.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>قايتا سىناشتىن بۇرۇن سودا تارىخىنى تەكشۈرۈڭ.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>سودا قۇرالمىدى!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>ئومۇمىي شەخسىي قالدۇق: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>شەخسىي پۇل ۋاراقلىرى: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>داۋاملاشتۇرۇش</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>بىرلەشتۈرۈشنى جەزملەش</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>بۇ پۇلنى تۆلەش ئۈچۈن پۇل ۋاراقلىرىنى بىرلەشتۈرۈڭ ياكى سوممىنى ئازايتىڭ.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>ھازىر ئەۋەتكىلى بولىدىغان ئەڭ يۇقىرى سوممىغا ئېرىشكىلى بولمىدى</translation>
         </message>
     </context>
     <context>
@@ -772,6 +920,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -782,6 +942,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>

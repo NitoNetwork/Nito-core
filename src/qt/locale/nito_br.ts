@@ -170,6 +170,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsDialog</name>
@@ -186,7 +198,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Implijout ar sammad prevez</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -197,8 +209,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Hegerz:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -211,6 +223,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Nullañ</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Bilhedoù prevez</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Sammad brasañ en un treuzkas goude lemel ar mizoù: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Implijout ar muiañ</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Strollañ ar bilhedoù</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Treuzkasoù d’ho yalc’h-c’hwi: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Mizoù strollañ en holl: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Ne vo ket paeet an degemerour. Gortozit ar gadarnadenn ha gwiriit ho paeamant en-dro.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>O strollañ ar bilhedoù prevez (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Amzer tremenet: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Treuzkasoù strollañ kaset: %1 diwar %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Cheñchet eo ar mizoù pe ar bilhedoù dibabet. Gwiriit ar sammad a chom a-raok klask en-dro.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Strollañ ar bilhedoù kadarnaet e strolladoù a %1 d’ar muiañ. Ma chom ur bilhed e-unan, e lezel evel m’emañ.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Ar yalc’h a sino pep treuzkas dezhi hec’h-unan. Ne vo paeet degemerour ebet.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Sinañ ha kas</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Gortozit ma vo kadarnaet an holl dreuzkasoù ha digorit «Strollañ ar bilhedoù» en-dro. Gwiriit ar mizoù nevez a-raok sinañ ar bazenn da-heul.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Gortozit ma vo kadarnaet an treuzkasoù prevez o c’hortoz ha gwiriit ar steuñv en-dro.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Ne c’haller ket strollañ ar bilhedoù gant ar priz a-vremañ. Gwiriit ar mizoù hag ar bilhedoù hegerz.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Paouezet eo ar strollañ. Ne c’haller ket nullañ an treuzkasoù kaset c’hoazh.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Prennet eo ar yalc’h. Dibrennit anezhi ha gwiriit ar steuñv en-dro a-raok sinañ.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Gwiriit istor an treuzkasoù a-raok klask en-dro.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>N’haller ket krouiñ an treuzkas!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Sammad prevez hollek: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Bilhedoù prevez: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Kenderc’hel</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Kadarnaat ar strollañ</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Strollit bilhedoù pe zigreskit ar sammad evit ober ar paeamant-mañ.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>N’eo ket hegerz ar sammad brasañ da gas diouzhtu</translation>
         </message>
     </context>
     <context>
@@ -423,6 +563,18 @@
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -530,6 +682,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -650,5 +806,32 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>AskPassphraseDialog</name>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Evit an ober-mañ e rankit dibrennañ ho yalc’h gant ho frazenn-tremen.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Enankañ ar frazenn-tremen</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Diskouez ar frazenn-tremen</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Dibrennañ ar yalc’h</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>C’hwitet eo dibrennañ ar yalc’h</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>N’eo ket reizh ar frazenn-tremen enanket evit ezrinegañ ar yalc’h.</translation>
+        </message>
     </context>
 </TS>

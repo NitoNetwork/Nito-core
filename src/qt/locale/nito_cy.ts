@@ -184,6 +184,10 @@
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Rhybudd: Mae allwedd Caps Lock ymlaen!</translation>
         </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Dangos y cyfrinymadrodd</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -818,6 +822,18 @@
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -991,8 +1007,8 @@
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Ar gael:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -1026,7 +1042,7 @@
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Defnyddio’r balans preifat</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -1039,6 +1055,134 @@
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Canslo</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Nodiadau preifat</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Yr uchafswm mewn un trafodiad ar ôl ffioedd: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Defnyddio’r uchafswm</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Cyfuno nodiadau</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Trafodiadau i’ch waled eich hun: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Cyfanswm ffioedd cyfuno: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Ni thelir y derbynnydd. Arhoswch am gadarnhad, yna gwiriwch eich taliad eto.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Wrthi’n cyfuno nodiadau preifat (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Amser a aeth heibio: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Trafodiadau cyfuno a gyflwynwyd: %1 o %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Mae’r ffi neu’r nodiadau a ddewiswyd wedi newid. Gwiriwch y balans sy’n weddill cyn rhoi cynnig arall arni.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Cyfuno nodiadau wedi’u cadarnhau mewn grwpiau o hyd at %1. Cadw unrhyw nodyn sy’n weddill ar ei ben ei hun.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Bydd y waled yn llofnodi pob trosglwyddiad iddi hi ei hun. Ni thelir unrhyw dderbynnydd.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Llofnodi ac anfon</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Arhoswch i bob trosglwyddiad gael ei gadarnhau, yna agorwch “Cyfuno nodiadau” eto. Gwiriwch y ffioedd newydd cyn llofnodi’r cam nesaf.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Arhoswch i’r trafodiadau preifat sydd ar y gweill gael eu cadarnhau, yna gwiriwch y cynllun eto.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Nid oes modd cyfuno ar y gyfradd ffioedd bresennol. Gwiriwch y ffioedd a’r nodiadau sydd ar gael.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Mae’r cyfuno wedi dod i ben. Ni ellir canslo trosglwyddiadau sydd eisoes wedi’u cyflwyno.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Mae’r waled wedi’i chloi. Datglowch hi a gwiriwch y cynllun eto cyn llofnodi.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Gwiriwch hanes y trafodiadau cyn rhoi cynnig arall arni.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Methwyd â chreu’r trafodiad!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Cyfanswm y balans preifat: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Nodiadau preifat: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Parhau</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Cadarnhau’r cyfuno</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Cyfunwch nodiadau neu lleihewch y swm i anfon y taliad hwn.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Nid yw’r uchafswm i’w anfon ar unwaith ar gael</translation>
         </message>
     </context>
     <context>
@@ -1226,6 +1370,10 @@
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -1440,6 +1588,18 @@ Continue?</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
     </context>
     <context>

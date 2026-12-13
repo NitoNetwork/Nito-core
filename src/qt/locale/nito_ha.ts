@@ -179,6 +179,14 @@ zaka iya shiga ne kawai da adiresoshin 'na musamman' kawai.</translation>
             <source>Wallet encryption failed</source>
             <translation>ba ayi nasarar sakaye walet ba</translation>
         </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>An kasa buɗe makullin jakar kuɗi</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Kalmomin sirrin da aka shigar don warware ɓoyayyun bayanan jakar kuɗi ba su dace ba.</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -344,7 +352,7 @@ zaka iya shiga ne kawai da adiresoshin 'na musamman' kawai.</translation>
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Yi amfani da ma’aunin kuɗi na sirri</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -355,8 +363,8 @@ zaka iya shiga ne kawai da adiresoshin 'na musamman' kawai.</translation>
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Mai samuwa:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -369,6 +377,134 @@ zaka iya shiga ne kawai da adiresoshin 'na musamman' kawai.</translation>
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Soke</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Takardun kuɗi na sirri</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Mafi yawan kuɗin da za a tura sau ɗaya bayan an cire caji: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Yi amfani da iyaka mafi girma</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Haɗa takardun kuɗi</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Ma’amaloli zuwa jakar kuɗinka: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Jimillar kuɗin haɗawa: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Ba za a biya mai karɓa ba. A jira tabbatarwa sannan a sake duba biyan kuɗin.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Ana haɗa takardun kuɗi na sirri (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Lokacin da ya wuce: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Ma’amalolin haɗawa da aka aika: %1 daga cikin %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Caji ko takardun kuɗin da aka zaɓa sun canza. A duba kuɗin da ya rage kafin a sake gwadawa.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Haɗa takardun da aka tabbatar a rukuni-rukuni na takardu %1 ko ƙasa da haka. Idan guda ɗaya ta rage, a bar ta yadda take.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Jakar kuɗi za ta sa hannu a kan kowace turawa zuwa kanta. Ba za a biya kowane mai karɓa ba.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Sa hannu ka aika</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>A jira a tabbatar da duk tura kuɗin, sannan a sake buɗe «Haɗa takardun kuɗi». A duba sabon caji kafin a sa hannu a mataki na gaba.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>A jira a tabbatar da ma’amalolin sirri da ke jiran tabbatarwa sannan a sake duba shirin.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Ba za a iya haɗawa da ƙimar caji ta yanzu ba. A duba caji da takardun kuɗin da ake da su.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>An dakatar da haɗawa. Ba za a iya soke tura kuɗin da aka riga aka aika ba.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Jakar kuɗi a kulle take. A buɗe ta sannan a sake duba shirin kafin a sa hannu.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>A duba tarihin ma’amaloli kafin a sake gwadawa.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>An kasa ƙirƙirar ma’amala!</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Jimillar ma’aunin kuɗi na sirri: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Takardun kuɗi na sirri: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Ci gaba</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Tabbatar da haɗawa</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>A haɗa takardun kuɗi ko a rage adadin kuɗin don yin wannan biyan.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Ba a san iyakar kuɗin da za a iya turawa nan take ba</translation>
         </message>
     </context>
     <context>
@@ -719,6 +855,18 @@ Continue?</translation>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -729,6 +877,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
@@ -748,6 +900,18 @@ Continue?</translation>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
     </context>
     <context>

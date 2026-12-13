@@ -1934,6 +1934,18 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads para provas Orchard</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automático</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limita as threads da CPU usadas para gerar provas de transações privadas. O modo automático usa até %1 threads disponíveis.</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2944,7 +2956,7 @@ Para mais informações sobre a utilização desse console. digite %6.
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Usar saldo privado</translation>
         </message>
         <message>
             <source>Transaction Fee:</source>
@@ -3047,8 +3059,8 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Disponível:</translation>
         </message>
         <message>
             <source>Confirm the send action</source>
@@ -3250,7 +3262,7 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
         </message>
         <message>
             <source>Creating private transaction proof...</source>
-            <translation>Creating private transaction proof...</translation>
+            <translation>Criando a prova da transação privada…</translation>
         </message>
         <message>
             <source>Funding source</source>
@@ -3259,6 +3271,126 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
         <message>
             <source>To review recipient list click "Show Details..."</source>
             <translation>Para revisar a lista de destinatários, clique em "Mostrar detalhes..."</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Notas privadas</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Máximo por transação após o desconto das taxas: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Usar o máximo</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Agrupar notas</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transações para sua própria carteira: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Total das taxas de agrupamento: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>O destinatário não receberá o pagamento. Aguarde a confirmação e confira novamente o pagamento.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Selecione no máximo %1 notas privadas confirmadas.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduza o número de destinatários privados.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparando a transação privada…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Agrupando notas privadas (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Tempo decorrido: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transações de agrupamento enviadas: %1 de %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>A taxa ou as notas selecionadas mudaram. Confira o saldo restante antes de tentar novamente.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Agrupar as notas confirmadas em lotes de até %1. Se sobrar uma nota, ela será mantida.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>A carteira assinará cada transferência para si mesma. Nenhum destinatário receberá um pagamento.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Assinar e enviar</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Aguarde a confirmação de todas as transferências e abra “Agrupar notas” novamente. Confira as novas taxas antes de assinar a próxima etapa.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Aguarde a confirmação das transações privadas pendentes e confira o plano novamente.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Não é possível agrupar notas com a taxa atual. Confira as taxas e as notas disponíveis.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Agrupamento interrompido. As transferências já enviadas não podem ser canceladas.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>A carteira está bloqueada. Desbloqueie-a e confira o plano novamente antes de assinar.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Confira o histórico de transações antes de tentar novamente.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Saldo privado total: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Notas privadas: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuar</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Confirmar agrupamento</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Agrupe as notas ou reduza o valor para fazer este pagamento.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Valor máximo para envio imediato indisponível</translation>
         </message>
     </context>
     <context>
@@ -4073,6 +4205,10 @@ Go to File &gt; Open Wallet to load a wallet.
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Não foi possível criar a transação.</translation>
         </message>
     </context>
     <context>
@@ -5137,6 +5273,18 @@ Impossível restaurar backup da carteira.</translation>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Os metadados dos endereços privados de recebimento ainda não estão disponíveis para esta carteira criptografada. Desbloqueie a carteira uma vez ou restaure-a a partir da frase de recuperação para preparar endereços privados de recebimento.</translation>
+        </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Esta transação privada excederia o limite de ações Orchard.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Esta transferência para o saldo privado excederia o limite de ações Orchard.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Valor inválido para -orchardthreads. Use 0 para a seleção automática ou um valor de 1 a 16 para definir um limite fixo.</translation>
         </message>
     </context>
     <context>

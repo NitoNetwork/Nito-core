@@ -38,6 +38,30 @@ Hierdie is die adresse waar u Nitos sal ontvang. Ons beveel aan dat u 'n nuwe ad
             <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
             <translation>Die ou wagwoordfrase wat vir die beursie-dekripsie ingevoer is, is verkeerd. Dit bevat 'n nulkarakter (dws - 'n nulgreep). As die wagwoordfrase gestel is met 'n weergawe van hierdie sagteware voor 25.0, probeer asseblief weer met slegs die karakters tot - maar nie ingesluit nie - die eerste nulkarakter.</translation>
         </message>
+        <message>
+            <source>This operation needs your wallet passphrase to unlock the wallet.</source>
+            <translation>Vir hierdie bewerking moet jy die beursie met jou wagfrase ontsluit.</translation>
+        </message>
+        <message>
+            <source>Enter passphrase</source>
+            <translation>Voer wagfrase in</translation>
+        </message>
+        <message>
+            <source>Show passphrase</source>
+            <translation>Wys wagfrase</translation>
+        </message>
+        <message>
+            <source>Unlock wallet</source>
+            <translation>Ontsluit beursie</translation>
+        </message>
+        <message>
+            <source>Wallet unlock failed</source>
+            <translation>Kon nie die beursie ontsluit nie</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption was incorrect.</source>
+            <translation>Die wagfrase wat ingetik is om die beursie te dekripteer, is verkeerd.</translation>
+        </message>
     </context>
     <context>
         <name>NitoApplication</name>
@@ -407,6 +431,18 @@ Die migrasieproses sal 'n rugsteun van die beursie skep voordat dit migreer. Hie
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Threads for Orchard proofs</source>
+            <translation>Threads for Orchard proofs</translation>
+        </message>
+        <message>
+            <source>Automatic</source>
+            <translation>Automatic</translation>
+        </message>
+        <message>
+            <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
+            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsDialog</name>
@@ -423,7 +459,7 @@ Die migrasieproses sal 'n rugsteun van die beursie skep voordat dit migreer. Hie
         </message>
         <message>
             <source>Use private balance</source>
-            <translation>Use private balance</translation>
+            <translation>Gebruik privaat saldo</translation>
         </message>
         <message>
             <source>Transparent:</source>
@@ -434,8 +470,8 @@ Die migrasieproses sal 'n rugsteun van die beursie skep voordat dit migreer. Hie
             <translation>Private:</translation>
         </message>
         <message>
-            <source>Total balance:</source>
-            <translation type="unfinished" />
+            <source>Available:</source>
+            <translation>Beskikbaar:</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -448,6 +484,134 @@ Die migrasieproses sal 'n rugsteun van die beursie skep voordat dit migreer. Hie
         <message>
             <source>Creating private transaction proof...</source>
             <translation>Creating private transaction proof...</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselleer</translation>
+        </message>
+        <message>
+            <source>Inputs…</source>
+            <translation>Inputs…</translation>
+        </message>
+        <message>
+            <source>Private notes</source>
+            <translation>Privaat notas</translation>
+        </message>
+        <message>
+            <source>Maximum in one transaction after fees: %1</source>
+            <translation>Maksimum in een transaksie ná fooie: %1</translation>
+        </message>
+        <message>
+            <source>Use maximum</source>
+            <translation>Gebruik maksimum</translation>
+        </message>
+        <message>
+            <source>Consolidate notes</source>
+            <translation>Voeg notas saam</translation>
+        </message>
+        <message>
+            <source>Transactions to your own wallet: %1</source>
+            <translation>Transaksies na jou eie beursie: %1</translation>
+        </message>
+        <message>
+            <source>Total consolidation fees: %1</source>
+            <translation>Totale konsolidasiefooie: %1</translation>
+        </message>
+        <message>
+            <source>The recipient will not be paid. Wait for confirmation, then review your payment again.</source>
+            <translation>Die ontvanger sal nie betaal word nie. Wag vir bevestiging en gaan dan jou betaling weer na.</translation>
+        </message>
+        <message>
+            <source>Select at most %1 confirmed private notes.</source>
+            <translation>Select at most %1 confirmed private notes.</translation>
+        </message>
+        <message>
+            <source>Reduce the number of private recipients.</source>
+            <translation>Reduce the number of private recipients.</translation>
+        </message>
+        <message>
+            <source>Preparing private transaction…</source>
+            <translation>Preparing private transaction…</translation>
+        </message>
+        <message>
+            <source>Consolidating private notes (%1/%2)…</source>
+            <translation>Privaat notas word saamgevoeg (%1/%2)…</translation>
+        </message>
+        <message>
+            <source>Elapsed time: %1</source>
+            <translation>Verstreke tyd: %1</translation>
+        </message>
+        <message>
+            <source>Consolidation transactions submitted: %1 of %2.</source>
+            <translation>Transaksies vir samevoeging ingedien: %1 van %2.</translation>
+        </message>
+        <message>
+            <source>The fee or selected notes changed. Review the remaining balance before trying again.</source>
+            <translation>Die fooi of die gekose notas het verander. Gaan die oorblywende saldo na voordat jy weer probeer.</translation>
+        </message>
+        <message>
+            <source>Combine confirmed notes in groups of up to %1. Keep any single note.</source>
+            <translation>Voeg bevestigde notas saam in groepe van hoogstens %1. Los ’n enkele oorblywende nota soos dit is.</translation>
+        </message>
+        <message>
+            <source>The wallet will sign each transfer to itself. No recipient will be paid.</source>
+            <translation>Die beursie sal elke oorplasing na homself onderteken. Geen ontvanger sal betaal word nie.</translation>
+        </message>
+        <message>
+            <source>Sign and send</source>
+            <translation>Onderteken en stuur</translation>
+        </message>
+        <message>
+            <source>Wait for all transfers to confirm, then open “Consolidate notes” again. Review the new fees before signing the next stage.</source>
+            <translation>Wag totdat alle oorplasings bevestig is en maak dan “Voeg notas saam” weer oop. Gaan die nuwe fooie na voordat jy die volgende fase onderteken.</translation>
+        </message>
+        <message>
+            <source>Wait for pending private transactions to confirm, then review the plan again.</source>
+            <translation>Wag vir bevestiging van die hangende privaat transaksies en gaan dan die plan weer na.</translation>
+        </message>
+        <message>
+            <source>Cannot consolidate at the current fee rate. Check the fees and available notes.</source>
+            <translation>Notas kan nie teen die huidige tarief saamgevoeg word nie. Gaan die fooie en beskikbare notas na.</translation>
+        </message>
+        <message>
+            <source>Consolidation stopped. Transfers already submitted cannot be cancelled.</source>
+            <translation>Samevoeging gestaak. Oorplasings wat reeds ingedien is, kan nie gekanselleer word nie.</translation>
+        </message>
+        <message>
+            <source>The wallet is locked. Unlock it and review the plan again before signing.</source>
+            <translation>Die beursie is gesluit. Ontsluit dit en gaan die plan weer na voordat jy onderteken.</translation>
+        </message>
+        <message>
+            <source>Check the transaction history before trying again.</source>
+            <translation>Gaan die transaksiegeskiedenis na voordat jy weer probeer.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Die transaksie kon nie geskep word nie.</translation>
+        </message>
+        <message>
+            <source>Total private balance: %1</source>
+            <translation>Totale privaat saldo: %1</translation>
+        </message>
+        <message>
+            <source>Private notes: %1</source>
+            <translation>Privaat notas: %1</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Gaan voort</translation>
+        </message>
+        <message>
+            <source>Confirm consolidation</source>
+            <translation>Bevestig samevoeging</translation>
+        </message>
+        <message>
+            <source>Consolidate notes or reduce the amount to send this payment.</source>
+            <translation>Voeg notas saam of verlaag die bedrag om hierdie betaling te maak.</translation>
+        </message>
+        <message>
+            <source>Immediate maximum unavailable</source>
+            <translation>Onmiddellike maksimum is nie beskikbaar nie</translation>
         </message>
     </context>
     <context>
@@ -688,6 +852,18 @@ Die migrasieproses sal 'n rugsteun van die beursie skep voordat dit migreer. Hie
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
             <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
         </message>
+        <message>
+            <source>Private transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Private shielding transaction would exceed the maximum Orchard action count.</source>
+            <translation>Private shielding transaction would exceed the maximum Orchard action count.</translation>
+        </message>
+        <message>
+            <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
+            <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
@@ -745,6 +921,10 @@ Continue?</translation>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
             <translation>Nito.network private transactions are not active on this network.</translation>
+        </message>
+        <message>
+            <source>Transaction creation failed!</source>
+            <translation>Transaction creation failed!</translation>
         </message>
     </context>
     <context>
