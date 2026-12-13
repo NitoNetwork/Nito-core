@@ -23,7 +23,6 @@ EXPECTED_DIRECT_DEPENDENCIES = {
     "incrementalmerkletree": "0.8.2",
     "nonempty": "0.11.0",
     "orchard": "0.15.0",
-    "rand_core": "0.6.4",
     "rayon": "1.12.0",
     "rand_core_10": "0.10.1",
     "zakura_orchard": "2.1.0",
@@ -128,6 +127,8 @@ for name, version in {**EXPECTED_DIRECT_DEPENDENCIES, **EXPECTED_PROOF_DEPENDENC
     require(lock_pattern, lockfile, f"locked {name} {version} package")
 
 makefile = (ROOT / "src/Makefile.am").read_text(encoding="utf-8")
+require(r'private/orchard_ffi/src/threads\.rs', makefile, "prover thread module in source distribution")
+require(r'private/orchard_ffi/src/prover\.rs', makefile, "prover module in source distribution")
 require(
     r'^NITO_ORCHARD_FFI_CARGO_ENV=env -u CARGO_MAKEFLAGS -u MAKEFLAGS -u MFLAGS$',
     makefile,
@@ -151,6 +152,8 @@ require(
 )
 
 msvc = (ROOT / "build_msvc/common.init.vcxproj.in").read_text(encoding="utf-8")
+require(r'Inputs="[^"]*\\src\\threads\.rs', msvc, "MSVC dependency on the proving pool")
+require(r'Inputs="[^"]*\\src\\prover\.rs', msvc, "MSVC dependency on the proof generator")
 require(r'cargo fetch --locked', msvc, "locked MSVC Cargo fetch")
 require(
     r'cargo build --release --locked --offline',

@@ -664,7 +664,6 @@ dependencies = [
  "nonempty",
  "orchard",
  "rand_core 0.10.1",
- "rand_core 0.6.4",
  "rayon",
  "zakura-orchard",
  "zcash_note_encryption",

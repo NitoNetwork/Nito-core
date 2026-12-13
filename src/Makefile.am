@@ -60,6 +60,8 @@ NITO_ORCHARD_FFI_DIST = \
   private/orchard_ffi/Cargo.toml \
   private/orchard_ffi/Cargo.lock \
   private/orchard_ffi/src/lib.rs \
+  private/orchard_ffi/src/threads.rs \
+  private/orchard_ffi/src/prover.rs \
   private/orchard_ffi/src/fixed_circuit_vectors.rs \
   private/orchard_ffi/test_vectors/LICENSE-MIT \
   private/orchard_ffi/test_vectors/README.md \

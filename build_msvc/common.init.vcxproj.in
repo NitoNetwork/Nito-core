@@ -120,7 +120,7 @@
       <LinkIncremental>false</LinkIncremental>
     </Link>
   </ItemDefinitionGroup>
-  <Target Name="BuildNitoOrchardFfi" BeforeTargets="ClCompile" Inputs="$(NitoOrchardFfiDir)\src\lib.rs;$(NitoOrchardFfiDir)\Cargo.toml;$(NitoOrchardFfiDir)\Cargo.lock;$(NitoOrchardFfiDir)\..\..\..\rust-toolchain.toml" Outputs="$(NitoOrchardFfiTargetDir)\nito_orchard_ffi.lib">
+  <Target Name="BuildNitoOrchardFfi" BeforeTargets="ClCompile" Inputs="$(NitoOrchardFfiDir)\src\lib.rs;$(NitoOrchardFfiDir)\src\prover.rs;$(NitoOrchardFfiDir)\src\threads.rs;$(NitoOrchardFfiDir)\Cargo.toml;$(NitoOrchardFfiDir)\Cargo.lock;$(NitoOrchardFfiDir)\..\..\..\rust-toolchain.toml" Outputs="$(NitoOrchardFfiTargetDir)\nito_orchard_ffi.lib">
     <Exec Command="cargo fetch --locked" WorkingDirectory="$(NitoOrchardFfiDir)" />
     <Exec Command="cargo build --release --locked --offline" WorkingDirectory="$(NitoOrchardFfiDir)" />
   </Target>

@@ -11,25 +11,25 @@ use incrementalmerkletree::{
     Hashable, Level, Position,
 };
 use nonempty::NonEmpty;
-use orchard::builder::{Builder, BundleType};
 use orchard::bundle::{Authorized, BundleVersion, EffectsOnly, Flags};
-use orchard::circuit::{OrchardCircuitVersion, ProvingKey, VerifyingKey};
-use orchard::keys::{FullViewingKey, Scope, SpendAuthorizingKey, SpendingKey};
+use orchard::circuit::{OrchardCircuitVersion, VerifyingKey};
+use orchard::keys::{FullViewingKey, Scope, SpendingKey};
 use orchard::note::{
     ExtractedNoteCommitment, Note, Nullifier, RandomSeed, Rho, TransmittedNoteCiphertext,
 };
 use orchard::note_encryption::{CompactAction, OrchardDomain};
 use orchard::primitives::redpallas::{self, Binding, SpendAuth};
-use orchard::tree::{MerkleHashOrchard, MerklePath};
+use orchard::tree::MerkleHashOrchard;
 use orchard::value::{NoteValue, ValueCommitment};
 use orchard::{Action, Address, Anchor, Bundle, Proof};
-use rand_core::OsRng;
 use zcash_note_encryption::{
     try_compact_note_decryption, BatchDomain, Domain, EphemeralKeyBytes, ShieldedOutput,
 };
 
 #[cfg(test)]
 mod fixed_circuit_vectors;
+mod prover;
+mod threads;
 
 const NITO_PRIVATE_OK: i32 = 0;
 const NITO_PRIVATE_ERR_NULL_PTR: i32 = 1;
@@ -55,7 +55,6 @@ const ORCHARD_FRONTIER_VERSION: u8 = 1;
 const ORCHARD_FRONTIER_MAX_SIZE: usize = 1 + 8 + 32 + 1 + (32 * ORCHARD_MERKLE_DEPTH_USIZE);
 
 static VERIFYING_KEY: OnceLock<VerifyingKey> = OnceLock::new();
-static PROVING_KEY: OnceLock<ProvingKey> = OnceLock::new();
 
 // Nito v4 intentionally uses the fixed Orchard V2 protocol and circuit. A
 // future Orchard protocol version must be introduced as an explicit Nito
@@ -67,24 +66,6 @@ fn nito_orchard_flags_byte(flags: Flags) -> u8 {
     flags
         .to_byte(NITO_ORCHARD_BUNDLE_VERSION)
         .expect("Orchard V2 flags must be representable")
-}
-
-fn nito_orchard_builder(anchor: Anchor) -> Result<Builder, (i32, String)> {
-    Builder::new(
-        BundleType::DEFAULT,
-        NITO_ORCHARD_BUNDLE_VERSION,
-        // Nito v4 consensus permits real spends and outputs in the same
-        // Orchard bundle. Keep this explicit instead of inheriting a future
-        // dependency default.
-        Flags::ENABLED,
-        anchor,
-    )
-    .map_err(|e| {
-        (
-            NITO_PRIVATE_ERR_BUILD,
-            format!("orchard builder initialization failed: {e:?}"),
-        )
-    })
 }
 
 #[repr(C)]
@@ -750,193 +731,18 @@ unsafe fn build_output_bundle_with_callback(
     sighash_callback: NitoOrchardSighashCallback,
     sighash_ctx: *mut c_void,
 ) -> Result<(), (i32, String)> {
-    let recipient_bytes = read_array::<ORCHARD_RAW_ADDRESS_SIZE>(raw_recipient, "recipient")
-        .map_err(|e| (NITO_PRIVATE_ERR_NULL_PTR, e))?;
-    let recipient = Option::<Address>::from(Address::from_raw_address_bytes(&recipient_bytes))
-        .ok_or_else(|| {
-            (
-                NITO_PRIVATE_ERR_BAD_ENCODING,
-                "recipient: invalid Orchard raw address".to_string(),
-            )
-        })?;
-    let anchor = parse_anchor(
-        read_array::<32>(raw_anchor, "anchor").map_err(|e| (NITO_PRIVATE_ERR_NULL_PTR, e))?,
-    )
-    .map_err(|e| (NITO_PRIVATE_ERR_BAD_ENCODING, e))?;
-
-    let mut builder = nito_orchard_builder(anchor)?;
-    builder
-        .add_output(None, recipient, NoteValue::from_raw(value), [0u8; 512])
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard add_output failed: {e:?}"),
-            )
-        })?;
-
-    let pk = PROVING_KEY.get_or_init(|| ProvingKey::build(NITO_ORCHARD_CIRCUIT_VERSION));
-    let mut rng = OsRng;
-    let (bundle, _metadata) = builder
-        .build::<i64>(&mut rng)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard build failed: {e:?}"),
-            )
-        })?
-        .ok_or_else(|| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                "orchard build produced no bundle".to_string(),
-            )
-        })?;
-
-    let actions_len = bundle.actions().len();
-    write_value(raw_out.actions_len_out, actions_len, "actions_len_out")?;
-    if actions_len > raw_out.actions_cap {
-        return Err((
-            NITO_PRIVATE_ERR_BUFFER_TOO_SMALL,
-            format!(
-                "actions buffers too small: need {actions_len}, have {}",
-                raw_out.actions_cap
-            ),
-        ));
-    }
-    validate_effect_output_buffers(raw_out, actions_len)?;
-
-    let flags = nito_orchard_flags_byte(*bundle.flags());
-    let value_balance = *bundle.value_balance();
-    write_value(raw_out.flags_out, flags, "flags_out")?;
-    write_value(
-        raw_out.value_balance_out,
-        value_balance,
-        "value_balance_out",
-    )?;
-
-    for (idx, action) in bundle.actions().iter().enumerate() {
-        let off32 = idx * 32;
-        let off_enc = idx * ORCHARD_ENC_CIPHERTEXT_SIZE;
-        let off_out = idx * ORCHARD_OUT_CIPHERTEXT_SIZE;
-
-        write_bytes(
-            raw_out.cv_net_out.add(off32),
-            &action.cv_net().to_bytes(),
-            "cv_net_out",
-        )?;
-        write_bytes(
-            raw_out.nullifier_out.add(off32),
-            &action.nullifier().to_bytes(),
-            "nullifier_out",
-        )?;
-        let rk_bytes: [u8; 32] = action.rk().into();
-        write_bytes(raw_out.rk_out.add(off32), &rk_bytes, "rk_out")?;
-        write_bytes(
-            raw_out.cmx_out.add(off32),
-            &action.cmx().to_bytes(),
-            "cmx_out",
-        )?;
-        write_bytes(
-            raw_out.ephemeral_key_out.add(off32),
-            &action.encrypted_note().epk_bytes,
-            "ephemeral_key_out",
-        )?;
-        write_bytes(
-            raw_out.enc_ciphertext_out.add(off_enc),
-            &action.encrypted_note().enc_ciphertext,
-            "enc_ciphertext_out",
-        )?;
-        write_bytes(
-            raw_out.out_ciphertext_out.add(off_out),
-            &action.encrypted_note().out_ciphertext,
-            "out_ciphertext_out",
-        )?;
-    }
-
-    let callback = sighash_callback.ok_or_else(|| {
-        (
-            NITO_PRIVATE_ERR_NULL_PTR,
-            "sighash callback: null pointer".to_string(),
-        )
-    })?;
-    let mut sighash = [0u8; NITO_SIGNATURE_HASH_SIZE];
-    let effects = NitoOrchardEffectsView {
-        flags,
-        value_balance,
-        anchor: raw_anchor,
-        actions_len,
-        cv_net: raw_out.cv_net_out,
-        nullifier: raw_out.nullifier_out,
-        rk: raw_out.rk_out,
-        cmx: raw_out.cmx_out,
-        ephemeral_key: raw_out.ephemeral_key_out,
-        enc_ciphertext: raw_out.enc_ciphertext_out,
-        out_ciphertext: raw_out.out_ciphertext_out,
+    let output = NitoOrchardOutputRequest {
+        recipient_raw: raw_recipient,
+        value,
+        ovk_internal: false,
     };
-    let mut callback_error = [0 as c_char; 256];
-    let callback_code = callback(
-        sighash_ctx,
-        &effects,
-        sighash.as_mut_ptr(),
-        callback_error.as_mut_ptr(),
-        callback_error.len(),
-    );
-    if callback_code != NITO_PRIVATE_OK {
-        let message = c_error_message(&callback_error);
-        return Err((
-            callback_code,
-            if message.is_empty() {
-                "sighash callback failed".to_string()
-            } else {
-                message
-            },
-        ));
-    }
-
-    let bundle: Bundle<Authorized, i64> = bundle
-        .create_proof(pk, &mut rng)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard proof creation failed: {e:?}"),
-            )
-        })?
-        .apply_signatures(&mut rng, sighash, &[])
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard signing failed: {e:?}"),
-            )
-        })?;
-
-    let proof = bundle.authorization().proof().as_ref();
-    write_value(raw_out.proof_len_out, proof.len(), "proof_len_out")?;
-    if proof.len() > raw_out.proof_cap {
-        return Err((
-            NITO_PRIVATE_ERR_BUFFER_TOO_SMALL,
-            format!(
-                "proof buffer too small: need {}, have {}",
-                proof.len(),
-                raw_out.proof_cap
-            ),
-        ));
-    }
-    validate_authorization_output_buffers(raw_out, actions_len, proof.len())?;
-
-    for (idx, action) in bundle.actions().iter().enumerate() {
-        let off_sig = idx * REDPALLAS_SIG_SIZE;
-        let sig_bytes: [u8; REDPALLAS_SIG_SIZE] = action.authorization().into();
-        write_bytes(
-            raw_out.spend_auth_sig_out.add(off_sig),
-            &sig_bytes,
-            "spend_auth_sig_out",
-        )?;
-    }
-
-    write_bytes(raw_out.proof_out, proof, "proof_out")?;
-    let binding_sig: [u8; REDPALLAS_SIG_SIZE] = bundle.authorization().binding_signature().into();
-    write_bytes(raw_out.binding_sig_out, &binding_sig, "binding_sig_out")?;
-
-    Ok(())
+    build_effects_and_authorize(
+        &[],
+        &[output],
+        raw_anchor,
+        raw_out,
+        BuildMode::Sign(sighash_callback, sighash_ctx),
+    )
 }
 
 unsafe fn raw_address_from_spending_key(
@@ -1025,31 +831,6 @@ unsafe fn parse_raw_address(raw_address: *const u8, label: &str) -> Result<Addre
     })
 }
 
-unsafe fn parse_merkle_path(
-    raw_path: *const u8,
-    position: u32,
-) -> Result<MerklePath, (i32, String)> {
-    if raw_path.is_null() {
-        return Err((
-            NITO_PRIVATE_ERR_NULL_PTR,
-            "merkle_path: null pointer".to_string(),
-        ));
-    }
-
-    let mut auth_path = [MerkleHashOrchard::empty_leaf(); ORCHARD_MERKLE_DEPTH_USIZE];
-    for idx in 0..ORCHARD_MERKLE_DEPTH_USIZE {
-        let element = read_array::<32>(raw_path.add(idx * 32), "merkle_path")
-            .map_err(|e| (NITO_PRIVATE_ERR_NULL_PTR, e))?;
-        auth_path[idx] = parse_merkle_hash(element).map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BAD_ENCODING,
-                format!("{e} at path index {idx}"),
-            )
-        })?;
-    }
-    Ok(MerklePath::from_parts(position, auth_path))
-}
-
 unsafe fn parse_spend_note_parts(
     note_recipient_raw: *const u8,
     note_value: u64,
@@ -1089,24 +870,6 @@ unsafe fn parse_spend_note_parts(
             "note: commitment could not be derived".to_string(),
         )
     })
-}
-
-unsafe fn parse_spend_note(request: &NitoOrchardSpendRequest) -> Result<Note, (i32, String)> {
-    parse_spend_note_parts(
-        request.note_recipient_raw,
-        request.note_value,
-        request.note_rho,
-        request.note_rseed,
-    )
-}
-
-unsafe fn parse_input_spend_note(request: &NitoOrchardSpendInput) -> Result<Note, (i32, String)> {
-    parse_spend_note_parts(
-        request.note_recipient_raw,
-        request.note_value,
-        request.note_rho,
-        request.note_rseed,
-    )
 }
 
 unsafe fn build_auth_path(
@@ -1182,68 +945,108 @@ unsafe fn build_spend_bundle_with_callback(
     sighash_callback: NitoOrchardSighashCallback,
     sighash_ctx: *mut c_void,
 ) -> Result<(), (i32, String)> {
-    let spending_key = parse_spending_key(request.spending_key)?;
-    let fvk = FullViewingKey::from(&spending_key);
-    let note = parse_spend_note(request)?;
-    let merkle_path = parse_merkle_path(request.merkle_path, request.note_position)?;
-    let output_recipient = parse_raw_address(request.output_recipient_raw, "output_recipient")?;
-    let anchor = parse_anchor(
-        read_array::<32>(raw_anchor, "anchor").map_err(|e| (NITO_PRIVATE_ERR_NULL_PTR, e))?,
+    let input = NitoOrchardSpendInput {
+        spending_key: request.spending_key,
+        note_recipient_raw: request.note_recipient_raw,
+        note_value: request.note_value,
+        note_rho: request.note_rho,
+        note_rseed: request.note_rseed,
+        note_position: request.note_position,
+        merkle_path: request.merkle_path,
+    };
+    let output = NitoOrchardOutputRequest {
+        recipient_raw: request.output_recipient_raw,
+        value: request.output_value,
+        ovk_internal: request.output_ovk_internal,
+    };
+    build_effects_and_authorize(
+        &[input],
+        &[output],
+        raw_anchor,
+        raw_out,
+        BuildMode::Sign(sighash_callback, sighash_ctx),
     )
-    .map_err(|e| (NITO_PRIVATE_ERR_BAD_ENCODING, e))?;
+}
 
-    if merkle_path.root(ExtractedNoteCommitment::from(note.commitment())) != anchor {
+enum BuildMode {
+    EffectsOnly,
+    Sign(NitoOrchardSighashCallback, *mut c_void),
+}
+
+unsafe fn build_bundle_inner(
+    spends: *const NitoOrchardSpendInput,
+    spends_len: usize,
+    outputs: *const NitoOrchardOutputRequest,
+    outputs_len: usize,
+    raw_anchor: *const u8,
+    raw_out: &NitoOrchardBuildOutput,
+    mode: BuildMode,
+) -> Result<(), (i32, String)> {
+    if spends_len == 0 && outputs_len == 0 {
         return Err((
             NITO_PRIVATE_ERR_BAD_ENCODING,
-            "merkle_path: root does not match anchor".to_string(),
+            "bundle: empty spends and outputs".to_string(),
+        ));
+    }
+    if spends_len != 0 && spends.is_null() {
+        return Err((
+            NITO_PRIVATE_ERR_NULL_PTR,
+            "spends: null pointer".to_string(),
+        ));
+    }
+    if outputs_len != 0 && outputs.is_null() {
+        return Err((
+            NITO_PRIVATE_ERR_NULL_PTR,
+            "outputs: null pointer".to_string(),
         ));
     }
 
-    let mut builder = nito_orchard_builder(anchor)?;
-    builder
-        .add_spend(fvk.clone(), note, merkle_path)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard add_spend failed: {e:?}"),
-            )
-        })?;
-    let output_scope = if request.output_ovk_internal {
-        Scope::Internal
+    checked_ffi_buffer_len(
+        spends_len,
+        std::mem::size_of::<NitoOrchardSpendInput>(),
+        "spends",
+    )?;
+    checked_ffi_buffer_len(
+        outputs_len,
+        std::mem::size_of::<NitoOrchardOutputRequest>(),
+        "outputs",
+    )?;
+    let spend_slice = if spends_len == 0 {
+        &[][..]
     } else {
-        Scope::External
+        slice::from_raw_parts(spends, spends_len)
     };
-    builder
-        .add_output(
-            Some(fvk.to_ovk(output_scope)),
-            output_recipient,
-            NoteValue::from_raw(request.output_value),
-            [0u8; 512],
-        )
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard add_output failed: {e:?}"),
-            )
-        })?;
+    let output_slice = if outputs_len == 0 {
+        &[][..]
+    } else {
+        slice::from_raw_parts(outputs, outputs_len)
+    };
 
-    let pk = PROVING_KEY.get_or_init(|| ProvingKey::build(NITO_ORCHARD_CIRCUIT_VERSION));
-    let mut rng = OsRng;
-    let (bundle, _metadata) = builder
-        .build::<i64>(&mut rng)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard build failed: {e:?}"),
-            )
-        })?
-        .ok_or_else(|| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                "orchard build produced no bundle".to_string(),
-            )
-        })?;
+    if output_slice.iter().any(|output| output.value == 0) {
+        return Err((
+            NITO_PRIVATE_ERR_BAD_ENCODING,
+            "output_value: zero output is not allowed".to_string(),
+        ));
+    }
+    build_effects_and_authorize(spend_slice, output_slice, raw_anchor, raw_out, mode)
+}
 
+// Both modes expose the shuffled actions used by the builder. A draft stops
+// before invoking any callback, creating a proof or writing signatures.
+unsafe fn build_effects_and_authorize(
+    spends: &[NitoOrchardSpendInput],
+    outputs: &[NitoOrchardOutputRequest],
+    raw_anchor: *const u8,
+    raw_out: &NitoOrchardBuildOutput,
+    mode: BuildMode,
+) -> Result<(), (i32, String)> {
+    let prepared = prover::prepare(
+        spends,
+        outputs,
+        raw_anchor,
+        matches!(mode, BuildMode::Sign(..)),
+    )?;
+    let bundle = &prepared.effects;
     let actions_len = bundle.actions().len();
     write_value(raw_out.actions_len_out, actions_len, "actions_len_out")?;
     if actions_len > raw_out.actions_cap {
@@ -1257,7 +1060,7 @@ unsafe fn build_spend_bundle_with_callback(
     }
     validate_effect_output_buffers(raw_out, actions_len)?;
 
-    let flags = nito_orchard_flags_byte(*bundle.flags());
+    let flags = nito_orchard_flags_byte(Flags::ENABLED);
     let value_balance = *bundle.value_balance();
     write_value(raw_out.flags_out, flags, "flags_out")?;
     write_value(
@@ -1305,6 +1108,9 @@ unsafe fn build_spend_bundle_with_callback(
         )?;
     }
 
+    let BuildMode::Sign(sighash_callback, sighash_ctx) = mode else {
+        return write_value(raw_out.proof_len_out, 0usize, "proof_len_out");
+    };
     let callback = sighash_callback.ok_or_else(|| {
         (
             NITO_PRIVATE_ERR_NULL_PTR,
@@ -1345,503 +1151,39 @@ unsafe fn build_spend_bundle_with_callback(
         ));
     }
 
-    let spend_auth_key = SpendAuthorizingKey::from(&spending_key);
-    let bundle: Bundle<Authorized, i64> = bundle
-        .create_proof(pk, &mut rng)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard proof creation failed: {e:?}"),
-            )
-        })?
-        .apply_signatures(&mut rng, sighash, &[spend_auth_key])
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard signing failed: {e:?}"),
-            )
-        })?;
-
-    let proof = bundle.authorization().proof().as_ref();
-    write_value(raw_out.proof_len_out, proof.len(), "proof_len_out")?;
-    if proof.len() > raw_out.proof_cap {
+    // Reject undersized output buffers before doing any proof work.
+    let proof_len = Proof::expected_proof_size(actions_len);
+    write_value(raw_out.proof_len_out, proof_len, "proof_len_out")?;
+    if proof_len > raw_out.proof_cap {
         return Err((
             NITO_PRIVATE_ERR_BUFFER_TOO_SMALL,
             format!(
-                "proof buffer too small: need {}, have {}",
-                proof.len(),
+                "proof buffer too small: need {proof_len}, have {}",
                 raw_out.proof_cap
             ),
         ));
     }
-    validate_authorization_output_buffers(raw_out, actions_len, proof.len())?;
-
-    for (idx, action) in bundle.actions().iter().enumerate() {
-        let off_sig = idx * REDPALLAS_SIG_SIZE;
+    validate_authorization_output_buffers(raw_out, actions_len, proof_len)?;
+    let authorized = prepared.authorize(sighash)?;
+    let proof = authorized.authorization().proof().as_ref();
+    if proof.len() != proof_len || authorized.actions().len() != actions_len {
+        return Err((
+            NITO_PRIVATE_ERR_BUILD,
+            "unexpected Orchard authorization size".to_owned(),
+        ));
+    }
+    let binding_sig: [u8; REDPALLAS_SIG_SIZE] =
+        authorized.authorization().binding_signature().into();
+    for (idx, action) in authorized.actions().iter().enumerate() {
         let sig_bytes: [u8; REDPALLAS_SIG_SIZE] = action.authorization().into();
         write_bytes(
-            raw_out.spend_auth_sig_out.add(off_sig),
+            raw_out.spend_auth_sig_out.add(idx * REDPALLAS_SIG_SIZE),
             &sig_bytes,
             "spend_auth_sig_out",
         )?;
     }
-
     write_bytes(raw_out.proof_out, proof, "proof_out")?;
-    let binding_sig: [u8; REDPALLAS_SIG_SIZE] = bundle.authorization().binding_signature().into();
     write_bytes(raw_out.binding_sig_out, &binding_sig, "binding_sig_out")?;
-
-    Ok(())
-}
-
-unsafe fn build_bundle_with_callback(
-    spends: *const NitoOrchardSpendInput,
-    spends_len: usize,
-    outputs: *const NitoOrchardOutputRequest,
-    outputs_len: usize,
-    raw_anchor: *const u8,
-    raw_out: &NitoOrchardBuildOutput,
-    sighash_callback: NitoOrchardSighashCallback,
-    sighash_ctx: *mut c_void,
-) -> Result<(), (i32, String)> {
-    if spends_len == 0 && outputs_len == 0 {
-        return Err((
-            NITO_PRIVATE_ERR_BAD_ENCODING,
-            "bundle: empty spends and outputs".to_string(),
-        ));
-    }
-    if spends_len != 0 && spends.is_null() {
-        return Err((
-            NITO_PRIVATE_ERR_NULL_PTR,
-            "spends: null pointer".to_string(),
-        ));
-    }
-    if outputs_len != 0 && outputs.is_null() {
-        return Err((
-            NITO_PRIVATE_ERR_NULL_PTR,
-            "outputs: null pointer".to_string(),
-        ));
-    }
-
-    let anchor = parse_anchor(
-        read_array::<32>(raw_anchor, "anchor").map_err(|e| (NITO_PRIVATE_ERR_NULL_PTR, e))?,
-    )
-    .map_err(|e| (NITO_PRIVATE_ERR_BAD_ENCODING, e))?;
-
-    let spend_slice = if spends_len == 0 {
-        &[][..]
-    } else {
-        slice::from_raw_parts(spends, spends_len)
-    };
-    let output_slice = if outputs_len == 0 {
-        &[][..]
-    } else {
-        slice::from_raw_parts(outputs, outputs_len)
-    };
-
-    let mut builder = nito_orchard_builder(anchor)?;
-    let mut spend_auth_keys = Vec::with_capacity(spends_len);
-    let mut sender_fvk = None;
-
-    for spend in spend_slice {
-        let spending_key = parse_spending_key(spend.spending_key)?;
-        let fvk = FullViewingKey::from(&spending_key);
-        let note = parse_input_spend_note(spend)?;
-        let merkle_path = parse_merkle_path(spend.merkle_path, spend.note_position)?;
-        if merkle_path.root(ExtractedNoteCommitment::from(note.commitment())) != anchor {
-            return Err((
-                NITO_PRIVATE_ERR_BAD_ENCODING,
-                "merkle_path: root does not match anchor".to_string(),
-            ));
-        }
-        builder
-            .add_spend(fvk.clone(), note, merkle_path)
-            .map_err(|e| {
-                (
-                    NITO_PRIVATE_ERR_BUILD,
-                    format!("orchard add_spend failed: {e:?}"),
-                )
-            })?;
-        spend_auth_keys.push(SpendAuthorizingKey::from(&spending_key));
-        if sender_fvk.is_none() {
-            sender_fvk = Some(fvk);
-        }
-    }
-
-    for output in output_slice {
-        if output.value == 0 {
-            return Err((
-                NITO_PRIVATE_ERR_BAD_ENCODING,
-                "output_value: zero output is not allowed".to_string(),
-            ));
-        }
-        let recipient = parse_raw_address(output.recipient_raw, "output_recipient")?;
-        let ovk = sender_fvk.as_ref().map(|fvk| {
-            let scope = if output.ovk_internal {
-                Scope::Internal
-            } else {
-                Scope::External
-            };
-            fvk.to_ovk(scope)
-        });
-        builder
-            .add_output(
-                ovk,
-                recipient,
-                NoteValue::from_raw(output.value),
-                [0u8; 512],
-            )
-            .map_err(|e| {
-                (
-                    NITO_PRIVATE_ERR_BUILD,
-                    format!("orchard add_output failed: {e:?}"),
-                )
-            })?;
-    }
-
-    let pk = PROVING_KEY.get_or_init(|| ProvingKey::build(NITO_ORCHARD_CIRCUIT_VERSION));
-    let mut rng = OsRng;
-    let (bundle, _metadata) = builder
-        .build::<i64>(&mut rng)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard build failed: {e:?}"),
-            )
-        })?
-        .ok_or_else(|| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                "orchard build produced no bundle".to_string(),
-            )
-        })?;
-
-    let actions_len = bundle.actions().len();
-    write_value(raw_out.actions_len_out, actions_len, "actions_len_out")?;
-    if actions_len > raw_out.actions_cap {
-        return Err((
-            NITO_PRIVATE_ERR_BUFFER_TOO_SMALL,
-            format!(
-                "actions buffers too small: need {actions_len}, have {}",
-                raw_out.actions_cap
-            ),
-        ));
-    }
-    validate_effect_output_buffers(raw_out, actions_len)?;
-
-    let flags = nito_orchard_flags_byte(*bundle.flags());
-    let value_balance = *bundle.value_balance();
-    write_value(raw_out.flags_out, flags, "flags_out")?;
-    write_value(
-        raw_out.value_balance_out,
-        value_balance,
-        "value_balance_out",
-    )?;
-
-    for (idx, action) in bundle.actions().iter().enumerate() {
-        let off32 = idx * 32;
-        let off_enc = idx * ORCHARD_ENC_CIPHERTEXT_SIZE;
-        let off_out = idx * ORCHARD_OUT_CIPHERTEXT_SIZE;
-
-        write_bytes(
-            raw_out.cv_net_out.add(off32),
-            &action.cv_net().to_bytes(),
-            "cv_net_out",
-        )?;
-        write_bytes(
-            raw_out.nullifier_out.add(off32),
-            &action.nullifier().to_bytes(),
-            "nullifier_out",
-        )?;
-        let rk_bytes: [u8; 32] = action.rk().into();
-        write_bytes(raw_out.rk_out.add(off32), &rk_bytes, "rk_out")?;
-        write_bytes(
-            raw_out.cmx_out.add(off32),
-            &action.cmx().to_bytes(),
-            "cmx_out",
-        )?;
-        write_bytes(
-            raw_out.ephemeral_key_out.add(off32),
-            &action.encrypted_note().epk_bytes,
-            "ephemeral_key_out",
-        )?;
-        write_bytes(
-            raw_out.enc_ciphertext_out.add(off_enc),
-            &action.encrypted_note().enc_ciphertext,
-            "enc_ciphertext_out",
-        )?;
-        write_bytes(
-            raw_out.out_ciphertext_out.add(off_out),
-            &action.encrypted_note().out_ciphertext,
-            "out_ciphertext_out",
-        )?;
-    }
-
-    let callback = sighash_callback.ok_or_else(|| {
-        (
-            NITO_PRIVATE_ERR_NULL_PTR,
-            "sighash callback: null pointer".to_string(),
-        )
-    })?;
-    let mut sighash = [0u8; NITO_SIGNATURE_HASH_SIZE];
-    let effects = NitoOrchardEffectsView {
-        flags,
-        value_balance,
-        anchor: raw_anchor,
-        actions_len,
-        cv_net: raw_out.cv_net_out,
-        nullifier: raw_out.nullifier_out,
-        rk: raw_out.rk_out,
-        cmx: raw_out.cmx_out,
-        ephemeral_key: raw_out.ephemeral_key_out,
-        enc_ciphertext: raw_out.enc_ciphertext_out,
-        out_ciphertext: raw_out.out_ciphertext_out,
-    };
-    let mut callback_error = [0 as c_char; 256];
-    let callback_code = callback(
-        sighash_ctx,
-        &effects,
-        sighash.as_mut_ptr(),
-        callback_error.as_mut_ptr(),
-        callback_error.len(),
-    );
-    if callback_code != NITO_PRIVATE_OK {
-        let message = c_error_message(&callback_error);
-        return Err((
-            callback_code,
-            if message.is_empty() {
-                "sighash callback failed".to_string()
-            } else {
-                message
-            },
-        ));
-    }
-
-    let bundle: Bundle<Authorized, i64> = bundle
-        .create_proof(pk, &mut rng)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard proof creation failed: {e:?}"),
-            )
-        })?
-        .apply_signatures(&mut rng, sighash, &spend_auth_keys)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard signing failed: {e:?}"),
-            )
-        })?;
-
-    let proof = bundle.authorization().proof().as_ref();
-    write_value(raw_out.proof_len_out, proof.len(), "proof_len_out")?;
-    if proof.len() > raw_out.proof_cap {
-        return Err((
-            NITO_PRIVATE_ERR_BUFFER_TOO_SMALL,
-            format!(
-                "proof buffer too small: need {}, have {}",
-                proof.len(),
-                raw_out.proof_cap
-            ),
-        ));
-    }
-    validate_authorization_output_buffers(raw_out, actions_len, proof.len())?;
-
-    for (idx, action) in bundle.actions().iter().enumerate() {
-        let off_sig = idx * REDPALLAS_SIG_SIZE;
-        let sig_bytes: [u8; REDPALLAS_SIG_SIZE] = action.authorization().into();
-        write_bytes(
-            raw_out.spend_auth_sig_out.add(off_sig),
-            &sig_bytes,
-            "spend_auth_sig_out",
-        )?;
-    }
-
-    write_bytes(raw_out.proof_out, proof, "proof_out")?;
-    let binding_sig: [u8; REDPALLAS_SIG_SIZE] = bundle.authorization().binding_signature().into();
-    write_bytes(raw_out.binding_sig_out, &binding_sig, "binding_sig_out")?;
-
-    Ok(())
-}
-
-unsafe fn build_bundle_effects_only_inner(
-    spends: *const NitoOrchardSpendInput,
-    spends_len: usize,
-    outputs: *const NitoOrchardOutputRequest,
-    outputs_len: usize,
-    raw_anchor: *const u8,
-    raw_out: &NitoOrchardBuildOutput,
-) -> Result<(), (i32, String)> {
-    if spends_len == 0 && outputs_len == 0 {
-        return Err((
-            NITO_PRIVATE_ERR_BAD_ENCODING,
-            "bundle: empty spends and outputs".to_string(),
-        ));
-    }
-    if spends_len != 0 && spends.is_null() {
-        return Err((
-            NITO_PRIVATE_ERR_NULL_PTR,
-            "spends: null pointer".to_string(),
-        ));
-    }
-    if outputs_len != 0 && outputs.is_null() {
-        return Err((
-            NITO_PRIVATE_ERR_NULL_PTR,
-            "outputs: null pointer".to_string(),
-        ));
-    }
-
-    let anchor = parse_anchor(
-        read_array::<32>(raw_anchor, "anchor").map_err(|e| (NITO_PRIVATE_ERR_NULL_PTR, e))?,
-    )
-    .map_err(|e| (NITO_PRIVATE_ERR_BAD_ENCODING, e))?;
-
-    let spend_slice = if spends_len == 0 {
-        &[][..]
-    } else {
-        slice::from_raw_parts(spends, spends_len)
-    };
-    let output_slice = if outputs_len == 0 {
-        &[][..]
-    } else {
-        slice::from_raw_parts(outputs, outputs_len)
-    };
-
-    let mut builder = nito_orchard_builder(anchor)?;
-    let mut sender_fvk = None;
-
-    for spend in spend_slice {
-        let spending_key = parse_spending_key(spend.spending_key)?;
-        let fvk = FullViewingKey::from(&spending_key);
-        let note = parse_input_spend_note(spend)?;
-        let merkle_path = parse_merkle_path(spend.merkle_path, spend.note_position)?;
-        if merkle_path.root(ExtractedNoteCommitment::from(note.commitment())) != anchor {
-            return Err((
-                NITO_PRIVATE_ERR_BAD_ENCODING,
-                "merkle_path: root does not match anchor".to_string(),
-            ));
-        }
-        builder
-            .add_spend(fvk.clone(), note, merkle_path)
-            .map_err(|e| {
-                (
-                    NITO_PRIVATE_ERR_BUILD,
-                    format!("orchard add_spend failed: {e:?}"),
-                )
-            })?;
-        if sender_fvk.is_none() {
-            sender_fvk = Some(fvk);
-        }
-    }
-
-    for output in output_slice {
-        if output.value == 0 {
-            return Err((
-                NITO_PRIVATE_ERR_BAD_ENCODING,
-                "output_value: zero output is not allowed".to_string(),
-            ));
-        }
-        let recipient = parse_raw_address(output.recipient_raw, "output_recipient")?;
-        let ovk = sender_fvk.as_ref().map(|fvk| {
-            let scope = if output.ovk_internal {
-                Scope::Internal
-            } else {
-                Scope::External
-            };
-            fvk.to_ovk(scope)
-        });
-        builder
-            .add_output(
-                ovk,
-                recipient,
-                NoteValue::from_raw(output.value),
-                [0u8; 512],
-            )
-            .map_err(|e| {
-                (
-                    NITO_PRIVATE_ERR_BUILD,
-                    format!("orchard add_output failed: {e:?}"),
-                )
-            })?;
-    }
-
-    let mut rng = OsRng;
-    let (bundle, _metadata) = builder
-        .build::<i64>(&mut rng)
-        .map_err(|e| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                format!("orchard build failed: {e:?}"),
-            )
-        })?
-        .ok_or_else(|| {
-            (
-                NITO_PRIVATE_ERR_BUILD,
-                "orchard build produced no bundle".to_string(),
-            )
-        })?;
-
-    let actions_len = bundle.actions().len();
-    write_value(raw_out.actions_len_out, actions_len, "actions_len_out")?;
-    if actions_len > raw_out.actions_cap {
-        return Err((
-            NITO_PRIVATE_ERR_BUFFER_TOO_SMALL,
-            format!(
-                "actions buffers too small: need {actions_len}, have {}",
-                raw_out.actions_cap
-            ),
-        ));
-    }
-    validate_effect_output_buffers(raw_out, actions_len)?;
-
-    let flags = nito_orchard_flags_byte(*bundle.flags());
-    let value_balance = *bundle.value_balance();
-    write_value(raw_out.flags_out, flags, "flags_out")?;
-    write_value(
-        raw_out.value_balance_out,
-        value_balance,
-        "value_balance_out",
-    )?;
-    write_value(raw_out.proof_len_out, 0usize, "proof_len_out")?;
-
-    for (idx, action) in bundle.actions().iter().enumerate() {
-        let off32 = idx * 32;
-        let off_enc = idx * ORCHARD_ENC_CIPHERTEXT_SIZE;
-        let off_out = idx * ORCHARD_OUT_CIPHERTEXT_SIZE;
-
-        write_bytes(
-            raw_out.cv_net_out.add(off32),
-            &action.cv_net().to_bytes(),
-            "cv_net_out",
-        )?;
-        write_bytes(
-            raw_out.nullifier_out.add(off32),
-            &action.nullifier().to_bytes(),
-            "nullifier_out",
-        )?;
-        let rk_bytes: [u8; 32] = action.rk().into();
-        write_bytes(raw_out.rk_out.add(off32), &rk_bytes, "rk_out")?;
-        write_bytes(
-            raw_out.cmx_out.add(off32),
-            &action.cmx().to_bytes(),
-            "cmx_out",
-        )?;
-        write_bytes(
-            raw_out.ephemeral_key_out.add(off32),
-            &action.encrypted_note().epk_bytes,
-            "ephemeral_key_out",
-        )?;
-        write_bytes(
-            raw_out.enc_ciphertext_out.add(off_enc),
-            &action.encrypted_note().enc_ciphertext,
-            "enc_ciphertext_out",
-        )?;
-        write_bytes(
-            raw_out.out_ciphertext_out.add(off_out),
-            &action.encrypted_note().out_ciphertext,
-            "out_ciphertext_out",
-        )?;
-    }
-
     Ok(())
 }
 
@@ -1987,15 +1329,14 @@ pub extern "C" fn nito_orchard_build_bundle_with_sighash_callback(
         if out.is_null() {
             return Err((NITO_PRIVATE_ERR_NULL_PTR, "out: null pointer".to_string()));
         }
-        build_bundle_with_callback(
+        build_bundle_inner(
             spends,
             spends_len,
             outputs,
             outputs_len,
             anchor,
             &*out,
-            sighash_callback,
-            sighash_ctx,
+            BuildMode::Sign(sighash_callback, sighash_ctx),
         )
     }));
 
@@ -2034,7 +1375,15 @@ pub extern "C" fn nito_orchard_build_bundle_effects_only(
         if out.is_null() {
             return Err((NITO_PRIVATE_ERR_NULL_PTR, "out: null pointer".to_string()));
         }
-        build_bundle_effects_only_inner(spends, spends_len, outputs, outputs_len, anchor, &*out)
+        build_bundle_inner(
+            spends,
+            spends_len,
+            outputs,
+            outputs_len,
+            anchor,
+            &*out,
+            BuildMode::EffectsOnly,
+        )
     }));
 
     match result {
@@ -4968,7 +4317,107 @@ mod tests {
             },
         ];
 
-        let actions_cap = 4usize;
+        let mut spend = build_test_spend(&spends, &outputs, root_a);
+        assert_eq!(spend.value_balance, 500);
+        verify_test_bundle(&spend);
+        spend.proof[0] ^= 1;
+        assert_eq!(reject_test_bundle(&spend).0, NITO_PRIVATE_ERR_BAD_PROOF);
+        spend.proof[0] ^= 1;
+        spend.binding_sig[0] ^= 1;
+        assert_eq!(
+            reject_test_bundle(&spend).0,
+            NITO_PRIVATE_ERR_BAD_BINDING_SIG
+        );
+        spend.binding_sig[0] ^= 1;
+        spend.spend_sigs[0] ^= 1;
+        assert_eq!(reject_test_bundle(&spend).0, NITO_PRIVATE_ERR_BAD_SPEND_SIG);
+    }
+
+    #[test]
+    fn signed_zakura_bundle_matches_orchard_effects() {
+        // Two signing accounts, including two notes owned by the same key.
+        // Derive every input, witness and expected output with upstream Orchard.
+        let keys = [[14u8; 32], [15u8; 32], [14u8; 32]];
+        let addresses = keys.map(|raw| {
+            let key = Option::<SpendingKey>::from(SpendingKey::from_bytes(raw)).unwrap();
+            FullViewingKey::from(&key)
+                .address_at(0u32, Scope::External)
+                .to_raw_address_bytes()
+        });
+        let rhos = [[1u8; 32], [2u8; 32], [3u8; 32]];
+        let seeds = [[101u8; 32], [102u8; 32], [103u8; 32]];
+        let mut commitments = Vec::new();
+        for i in 0..keys.len() {
+            let (cmx, code, error) =
+                compute_note_commitment_for_test(&addresses[i], 1000, &rhos[i], &seeds[i]);
+            assert_eq!(code, NITO_PRIVATE_OK, "{error}");
+            commitments.extend_from_slice(&cmx);
+        }
+        let mut paths = [[0u8; ORCHARD_MERKLE_DEPTH_USIZE * 32]; 3];
+        let mut anchor = [0; 32];
+        let mut err = [0i8; 256];
+        let mut spends = Vec::new();
+        for (i, path) in paths.iter_mut().enumerate() {
+            let code = nito_orchard_compute_auth_path(
+                commitments.as_ptr(),
+                keys.len(),
+                i as u32,
+                path.as_mut_ptr(),
+                anchor.as_mut_ptr(),
+                err.as_mut_ptr(),
+                err.len(),
+            );
+            assert_eq!(code, NITO_PRIVATE_OK, "{}", error_message(&err));
+            spends.push(NitoOrchardSpendInput {
+                spending_key: keys[i].as_ptr(),
+                note_recipient_raw: addresses[i].as_ptr(),
+                note_value: 1000,
+                note_rho: rhos[i].as_ptr(),
+                note_rseed: seeds[i].as_ptr(),
+                note_position: i as u32,
+                merkle_path: path.as_ptr(),
+            });
+        }
+        let outputs = [NitoOrchardOutputRequest {
+            recipient_raw: addresses[1].as_ptr(),
+            value: 2900,
+            ovk_internal: false,
+        }];
+        let mut signed = build_test_spend(&spends, &outputs, anchor);
+        verify_test_bundle(&signed);
+        let (amount, recipient, cmx, rho, seed) = decrypt_first_note(keys[1], &signed);
+        assert_eq!(recipient, addresses[1]);
+        assert_eq!(amount, 2900);
+        assert_eq!(signed.value_balance, 100);
+        let (expected, code, error) =
+            compute_note_commitment_for_test(&recipient, amount, &rho, &seed);
+        assert_eq!(code, NITO_PRIVATE_OK, "{error}");
+        assert_eq!(expected, cmx);
+        signed.sighash[0] ^= 1;
+        assert_eq!(
+            reject_test_bundle(&signed).0,
+            NITO_PRIVATE_ERR_BAD_SPEND_SIG
+        );
+
+        let wrong_anchor = Anchor::empty_tree().to_bytes();
+        assert!(matches!(
+            unsafe { prover::prepare(&spends, &outputs, wrong_anchor.as_ptr(), true) },
+            Err((NITO_PRIVATE_ERR_BAD_ENCODING, _))
+        ));
+        spends[1].spending_key = keys[0].as_ptr();
+        assert!(matches!(
+            unsafe { prover::prepare(&spends, &outputs, anchor.as_ptr(), true) },
+            Err((NITO_PRIVATE_ERR_BUILD, _))
+        ));
+    }
+
+    fn build_test_spend(
+        spends: &[NitoOrchardSpendInput],
+        outputs: &[NitoOrchardOutputRequest],
+        anchor: [u8; 32],
+    ) -> TestBundleBuffers {
+        let actions_cap = spends.len().max(outputs.len()).max(2);
+        let mut err = [0i8; 256];
         let (
             mut flags,
             mut value_balance,
@@ -4985,6 +4434,7 @@ mod tests {
             mut proof_len,
             mut binding_sig,
         ) = new_test_build_output(actions_cap);
+        proof.resize(Proof::expected_proof_size(actions_cap), 0);
         let mut out = NitoOrchardBuildOutput {
             flags_out: &mut flags,
             value_balance_out: &mut value_balance,
@@ -5009,7 +4459,7 @@ mod tests {
             spends.len(),
             outputs.as_ptr(),
             outputs.len(),
-            root_a.as_ptr(),
+            anchor.as_ptr(),
             &mut out,
             Some(test_sighash_callback),
             spend_sighash.as_ptr().cast_mut().cast::<c_void>(),
@@ -5018,11 +4468,10 @@ mod tests {
         );
         assert_eq!(spend_code, NITO_PRIVATE_OK, "{}", error_message(&err));
         assert_eq!(flags, nito_orchard_flags_byte(Flags::ENABLED));
-        assert_eq!(value_balance, 500);
-        assert!(actions_len > 0 && actions_len <= actions_cap);
-        assert!(proof_len > 0);
+        assert_eq!(actions_len, actions_cap);
+        assert_eq!(proof_len, Proof::expected_proof_size(actions_len));
 
-        let spend = TestBundleBuffers {
+        TestBundleBuffers {
             flags,
             value_balance,
             actions_len,
@@ -5037,10 +4486,93 @@ mod tests {
             proof,
             proof_len,
             binding_sig,
-            anchor: root_a,
+            anchor,
             sighash: spend_sighash,
-        };
-        verify_test_bundle(&spend);
+        }
+    }
+
+    #[test]
+    #[ignore = "expensive native proof benchmark, run separately in release mode"]
+    fn benchmark_private_consolidation() {
+        use std::time::Instant;
+
+        if let Ok(limit) = std::env::var("NITO_BENCH_ORCHARD_THREADS") {
+            assert!(threads::nito_orchard_set_threads(limit.parse().unwrap()));
+        }
+        let workers = threads::nito_orchard_get_threads();
+        eprintln!(
+            "prover threads: requested {}, effective {}, maximum {}",
+            workers.requested, workers.effective, workers.maximum
+        );
+
+        const COUNT: usize = 50;
+        const VALUE: u64 = 10_000;
+        const FEE: u64 = 1_000;
+        let sk_bytes = [14u8; 32];
+        let sk = Option::<SpendingKey>::from(SpendingKey::from_bytes(sk_bytes)).unwrap();
+        let fvk = FullViewingKey::from(&sk);
+        let recipient = fvk.address_at(0u32, Scope::External).to_raw_address_bytes();
+        let destination = fvk.address_at(1u32, Scope::External).to_raw_address_bytes();
+
+        // Distinct synthetic notes in one tree. Build the fixture outside the timed section.
+        let mut commitments = Vec::with_capacity(COUNT * 32);
+        let mut notes = Vec::with_capacity(COUNT);
+        for i in 1..=COUNT {
+            let rho = [i as u8; 32];
+            let rseed = [100 + i as u8; 32];
+            let (cmx, code, error) =
+                compute_note_commitment_for_test(&recipient, VALUE, &rho, &rseed);
+            assert_eq!(code, NITO_PRIVATE_OK, "{error}");
+            commitments.extend_from_slice(&cmx);
+            notes.push((rho, rseed, [0u8; ORCHARD_MERKLE_DEPTH_USIZE * 32]));
+        }
+        let mut anchor = [0; 32];
+        let mut err = [0i8; 256];
+        for (i, (_, _, path)) in notes.iter_mut().enumerate() {
+            let code = nito_orchard_compute_auth_path(
+                commitments.as_ptr(),
+                COUNT,
+                i as u32,
+                path.as_mut_ptr(),
+                anchor.as_mut_ptr(),
+                err.as_mut_ptr(),
+                err.len(),
+            );
+            assert_eq!(code, NITO_PRIVATE_OK, "{}", error_message(&err));
+        }
+        let spends: Vec<_> = notes
+            .iter()
+            .enumerate()
+            .map(|(i, (rho, rseed, path))| NitoOrchardSpendInput {
+                spending_key: sk_bytes.as_ptr(),
+                note_recipient_raw: recipient.as_ptr(),
+                note_value: VALUE,
+                note_rho: rho.as_ptr(),
+                note_rseed: rseed.as_ptr(),
+                note_position: i as u32,
+                merkle_path: path.as_ptr(),
+            })
+            .collect();
+        let outputs = [NitoOrchardOutputRequest {
+            recipient_raw: destination.as_ptr(),
+            value: VALUE * COUNT as u64 - FEE,
+            ovk_internal: false,
+        }];
+        for run in 1..=2 {
+            let started = Instant::now();
+            let spend = build_test_spend(&spends, &outputs, anchor);
+            let build_time = started.elapsed();
+            assert_eq!(spend.value_balance, FEE as i64);
+            let started = Instant::now();
+            verify_test_bundle(&spend);
+            let verify_time = started.elapsed();
+            let (value, address, ..) = decrypt_first_note(sk_bytes, &spend);
+            assert_eq!(value, outputs[0].value);
+            assert_eq!(address, destination);
+            eprintln!(
+                "run {run}: {COUNT} spends, 1 output, build {build_time:?}, verify {verify_time:?}"
+            );
+        }
     }
 
     #[test]
