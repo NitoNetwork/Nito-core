@@ -119,16 +119,142 @@ Automatic private-note selection prefers larger confirmed notes to reduce the
 number of actions and avoid excluding a usable note behind many small notes.
 Explicit Qt coin control instead spends exactly the selected private notes.
 
-An Orchard transaction is limited to 50 actions by consensus; transaction
-weight and fee limits apply as well. A wallet may hold more than 50 notes.
-To consolidate a fragmented private balance, select at most 50 confirmed notes
-in Qt coin control, send them to one of your own Bech32x addresses, and subtract
-the fee from that amount. Wait for confirmation before using the consolidated
-output in the next batch. Each batch has its own fee and confirmation; the
-wallet never silently splits one payment into multiple transactions. If a
-batch exceeds the weight limit, select fewer notes.
+An Orchard transaction is limited to 50 actions by consensus. A wallet can
+hold more than 50 private notes. Transaction weight and fee limits also apply.
 
-Supported flows after activation:
+### When a payment needs more than 50 notes
+
+On the **Send** tab, enable **Use private balance**. Check the total private
+balance and the maximum you can send after fees in one transaction.
+The total includes incoming notes waiting for confirmation. The
+**Available** row excludes pending private notes. The maximum uses only
+eligible confirmed notes and respects any manual selection.
+With **Subtract fee from amount** enabled, the input shows the gross
+amount and the recipient receives that amount minus the fee.
+
+You can have hundreds of notes and still make a small payment immediately.
+If the amount needs more than 50 notes, Qt disables **Send** and explains
+how to proceed before starting a proof.
+
+Reduce the amount or choose **Consolidate notes**. For a balance spread
+over more than 50 notes, **Use available balance** opens the same preview.
+
+- **Use maximum** fills in the amount for one transaction and enables fee
+  subtraction. The wallet may leave out small notes that would cost more
+  to spend than they add. Check the net amount before sending. Choosing
+  the maximum requires no signature and sends nothing.
+- **Continue** opens the confirmation for transfers back to your own
+  wallet. The recipient receives nothing until you separately approve
+  a payment.
+
+### Consolidating private notes
+
+Enable **Use private balance** on the **Send** tab. **Consolidate notes**
+appears when the wallet has at least 11 eligible confirmed notes. This
+threshold only controls the desktop shortcut. You can preview a consolidation
+without entering a payment address. Clear any manual selection and wait
+for pending private transfers to confirm before starting.
+
+Qt and RPC use the same grouping rule. Each transfer combines up to
+50 confirmed notes into one. A single leftover note stays untouched.
+For example, **412 → 9** uses eight groups of 50 and one group of 12.
+Once those nine transfers confirm, all nine notes can fund a single
+payment. The wallet stops there, avoiding an extra transfer and its fee.
+
+1. Review the projected note count, number of transfers and total fees.
+   Each group must cover its fee.
+2. Select **Continue** to open the confirmation. **Cancel** is the default.
+   You can still go back without unlocking the wallet or paying a fee.
+3. After the three-second countdown, choose **Sign and send** to approve
+   all listed transfers. Unlock the wallet if prompted.
+4. Wait for the transfers to confirm. A plan includes at most 50 transfers
+   covering up to 2,500 notes. If you have more, review a new plan and
+   its fees before approving any further transfers.
+
+The progress window shows the current group and elapsed time. Proof time
+depends on the processor and group size. Cancelling during a proof discards
+its result when the calculation finishes and stops later groups. A relock
+also prevents the next submission. You cannot cancel a transfer already
+submitted. Check the submitted count before trying again.
+
+When you are ready to pay, review the amount and confirm the payment
+separately. To send everything, select **Use available balance** again
+to account for fees already paid.
+
+Assisted consolidation requires automatic selection and a wallet that signs
+locally with PSBT controls disabled. Manual selection is always respected.
+To consolidate manually, select at most 50 confirmed notes in Qt coin
+control, send them to one of your own Bech32x addresses and subtract the fee
+from the amount. Select fewer notes if a batch exceeds the weight limit.
+
+### Proof threads
+
+In Qt wallet options, set **Threads for Orchard proofs** and restart Core.
+For a persistent setting on a node, put `orchardthreads=4` in `nito.conf`
+or start Core with `-orchardthreads=4`. An explicit configuration or command
+line setting overrides the Qt preference. The limit applies to proof
+generation across all wallets in one process. It leaves block verification
+and the script verification setting `-par` unchanged.
+
+Automatic (`0`) uses up to 16 available logical CPUs. A limit of 1 to 16
+is capped at the available CPU count. A single-threaded build always uses
+one thread. Lower the limit if the computer needs to stay responsive during
+large transfers.
+
+```sh
+nito-cli getorchardproverinfo
+nito-cli setorchardthreads 4
+nito-cli getorchardproverinfo
+nito-cli setorchardthreads 0
+```
+
+The status shows `requested`, `effective` and `maximum`. A runtime change
+lasts until restart. If the prover is busy, wait for the calculation to
+finish before changing its limit.
+
+### Consolidation with nito-cli
+
+Use a synchronized wallet with local signing keys, an active private index
+and at least two eligible confirmed notes to consolidate. Unlock an encrypted
+wallet first. Previewing a plan reserves and spends nothing. The example
+uses a wallet named `main` and an explicit rate of 1 nitoshi/vB. Omit
+`fee_rate` from both calls to use the wallet estimate.
+
+```sh
+nito-cli -rpcwallet=main planprivateconsolidation 1
+```
+
+- Compare `total_unspent` (including pending notes) with `max_amount`
+  (the maximum private payment after fees in one transaction). A maximum
+  of zero means no payment is currently available.
+- `spendable_notes` and `remaining_notes` give the confirmed note count
+  before and after the planned transfers. Review `batch_count`, each
+  entry in `batches` and the combined `total_fee`.
+- Only `ready` returns a `plan_id`. For `waiting_confirmation`, wait for
+  pending transfers. For `not_needed`, there are too few notes to combine.
+  For `unavailable`, check the fees and available notes.
+
+Only proceed if you approve every listed transfer and its fee. Set the
+shell variable `reviewed_id` to the reviewed `plan_id`. The next command
+**spends funds** and requires wallet broadcasting. Use the same fee
+settings as in the preview. If the plan changes, review a fresh preview.
+
+```sh
+nito-cli -rpcwallet=main consolidateprivatenotes "$reviewed_id" 1
+```
+
+Check `status`, `submitted`, `txids` and `total_fee`. Submission can stop
+partway through. If `status` is `partial`, check the submitted transfers
+and the reported error. If it is `uncertain`, check `uncertain_txid` in
+wallet history before retrying. Its possible `uncertain_fee` is excluded
+from `total_fee`. Never retry blindly after an interrupted request.
+
+If `needs_another_round` is true, wait for confirmation, unlock again if
+necessary and request a new preview. Check its fees and authorize the new
+identifier separately. A payment to a recipient always requires a separate
+transaction.
+
+### Supported flows after activation
 
 | Source | Destination | Result |
 | --- | --- | --- |

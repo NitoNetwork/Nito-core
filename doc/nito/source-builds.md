@@ -5,21 +5,22 @@ Nito Core instead of installing the official binaries.
 
 ## Supported Build Contract
 
-The stable Nito Core 4.0.0 sources are identified by the
-[`v4.0.0` tag](https://github.com/NitoNetwork/Nito-core/tree/v4.0.0).
 The [`v4.0` branch](https://github.com/NitoNetwork/Nito-core/tree/v4.0)
-contains subsequent V4 maintenance. Build the exact release tag when matching
-the published release contract:
+contains ongoing V4 development. To reproduce a published version, select
+the exact signed tag from the [official releases](https://github.com/NitoNetwork/Nito-core/releases).
+Set `RELEASE_TAG` to that tag, including the leading `v`, before running
+these commands.
 
 ```bash
-git clone --branch v4.0.0 --single-branch https://github.com/NitoNetwork/Nito-core.git
+git clone --branch "${RELEASE_TAG:?Set the exact release tag first}" --single-branch https://github.com/NitoNetwork/Nito-core.git
 cd Nito-core
 git status --short
 git rev-parse HEAD
 ```
 
-For development or maintenance testing, replace the tag with the intended
-branch or exact commit and record that revision with the results.
+Check that the reported commit matches the target of the verified tag.
+For development builds, use the intended branch or commit and record its
+revision with the test results.
 
 Use the repository's `depends/` system for release and exchange builds. It
 compiles the pinned, SHA-256-verified dependency sources used by the official
@@ -205,7 +206,9 @@ See [Windows build notes](../build-windows.md) for WSL filesystem and
 
 The complete Apple Silicon Qt procedure, including the pinned native Qt tools,
 translations and Berkeley DB compiler, is in the
-[macOS build guide](../build-osx.md).
+[macOS build guide](../build-osx.md). The same deployment target applies to
+Qt, headless builds and the native assembly used by the Orchard prover.
+Follow the guide when running Cargo directly.
 
 For a headless wallet, keep the same bootstrap and Berkeley DB settings but
 add `NO_QT=1` to the `depends` command and configure with:

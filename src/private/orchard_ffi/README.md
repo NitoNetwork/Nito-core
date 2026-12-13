@@ -18,6 +18,29 @@ The crate may contain upstream code for later Orchard versions, but no later
 bundle or circuit can become active through a dependency default. It requires
 an explicit Nito consensus change and new fixed vectors.
 
+## Local proof generation
+
+[`prover.rs`](src/prover.rs) uses `zakura-orchard 2.1.0` for the whole
+V2 builder. It constructs the bundle and encrypts the outputs. A draft
+stops before proving and authorization. For a signed transfer, the builder
+obtains the transaction signature hash from Core, generates the proof and
+signs the spends and binding commitment. Spending keys and the C++ callback
+stay on the calling thread. Witnesses and keys remain in the local process.
+
+The independent `orchard 0.15.0` implementation continues to scan notes and
+verify the canonical V2 bundle, including proof and signatures. There is no
+remote proving service, circuit substitution or automatic engine fallback.
+The lock file pins the Zakura Halo2 libraries at 2.2.0 and the shared
+`zcash_note_encryption` library at 0.4.2.
+
+[`threads.rs`](src/threads.rs) shares a dedicated Rayon pool across wallets.
+Both cold proving-key generation and proof creation use the same budget.
+The key is initialized once. A change to the requested limit is refused
+while the pool is in use. The pool is created lazily and reused between
+proofs. The `multicore` feature controls both Orchard stacks. Without it,
+local proof jobs run one at a time. Verification is independent of the
+[proof thread setting](../../../doc/nito/bech32x-private-wallet.md#proof-threads).
+
 ## Responsibilities
 
 The bridge:
@@ -50,9 +73,28 @@ cargo fmt --manifest-path src/private/orchard_ffi/Cargo.toml --check
 cargo test --manifest-path src/private/orchard_ffi/Cargo.toml --locked --release
 ```
 
-The locked release suite contains 32 tests covering bundle construction,
-verification, malformed inputs, viewing-key decryption, distant diversifier
-indices, note commitments, Merkle frontiers and private spends.
+The locked release suite covers cross-library bundle consistency, cold starts,
+thread limits, bundle construction and verification, malformed inputs,
+viewing-key decryption, distant diversifier indices, note commitments,
+Merkle frontiers and private spends.
 Committed [fixed vectors](test_vectors/README.md) check the selected circuit
 against a proof made independently of the Nito FFI builder and reject the
-incompatible circuit version.
+incompatible circuit versions. Multi-spend tests also reject changes to the
+generated proof, binding signature and spend authorization.
+
+### Measuring consolidation
+
+Run the optional benchmark in a fresh process from the repository root.
+
+```bash
+NITO_BENCH_ORCHARD_THREADS=8 cargo test --manifest-path src/private/orchard_ffi/Cargo.toml --locked --release benchmark_private_consolidation -- --ignored --nocapture
+```
+
+The benchmark spends 50 distinct synthetic notes into one private output
+twice, using the same fixture and fresh randomness for each run. It checks
+the proof, authorizations, fee, recipient and recovered amount. The first
+run includes initialization of the proving and verifying keys. The second
+reuses both keys. The build timer includes signing with a test signature
+hash. Neither timer includes fixture construction, wallet indexing, network
+propagation or block confirmation. For comparisons, record the processor,
+thread count and concurrent workload.

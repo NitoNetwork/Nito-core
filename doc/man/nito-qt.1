@@ -504,6 +504,12 @@ allows the use of partial spend avoidance (default: 0.00)
 Fee rates (in NITO/kvB) smaller than this are considered zero fee for
 transaction creation (default: 0.00001)
 .HP
+\fB\-orchardthreads=\fR<n>
+.IP
+Limit local Orchard proof generation across all wallets to this many threads
+(0 = automatic, 1 to 16, capped at available CPUs, default: 0). Does not
+affect verification.
+.HP
 \fB\-paytxfee=\fR<amt>
 .IP
 Fee rate (in NITO/kvB) to add to transactions you send (default: 0.00)

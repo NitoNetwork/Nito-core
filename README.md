@@ -150,6 +150,19 @@ downloads newer blocks from peers.
 
 ## Wallets And Bech32x
 
+Nito Core uses [Zakura](src/private/orchard_ffi/README.md#local-proof-generation)
+to build, encrypt, prove and sign private bundles on your device. Orchard
+independently verifies the results. You can [limit CPU use for proofs](doc/nito/bech32x-private-wallet.md#proof-threads)
+in Qt or with `-orchardthreads`.
+
+If a payment needs more than 50 private notes, Qt disables **Send** and
+explains why. Review the [maximum you can send after fees](doc/nito/bech32x-private-wallet.md#when-a-payment-needs-more-than-50-notes)
+or [consolidate notes](doc/nito/bech32x-private-wallet.md#consolidating-private-notes)
+in your own wallet. With **Use private balance** enabled, the button appears
+once you have at least 11 eligible confirmed notes. Each transfer combines
+up to 50 notes. Review the total fees before signing. Pay the recipient in
+a separate transaction.
+
 Bech32 remains the default receive type. Bech32x is an explicit private receive
 type with `nito1x...` mainnet addresses. Create a native v4 wallet with the
 guided command:

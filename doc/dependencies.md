@@ -101,8 +101,18 @@ An unpatched Qt 6.8.4 installation is not equivalent to the release dependency.
 | --- | --- |
 | orchard | 0.15.0 |
 | halo2_gadgets | 0.5.0 |
-| zcash_note_encryption | 0.4.1 |
+| halo2_proofs | 0.3.2 |
+| rayon | 1.12.0 (multicore) |
+| zakura-orchard | 2.1.0 |
+| zakura-halo2-gadgets | 2.2.0 |
+| zakura-halo2-proofs | 2.2.0 |
+| zcash_note_encryption | 0.4.2 |
 | incrementalmerkletree | 0.8.2 |
 
 Cargo builds with `--locked`. Nito selects Orchard V2 and the fixed post-NU6.2
-circuit explicitly; dependency defaults cannot change the consensus version.
+circuit explicitly. Zakura constructs local wallet bundles, encrypts notes,
+generates proofs and signs spends and binding commitments. Orchard handles
+scanning and independently verifies proofs and signatures. The multicore
+wallet shares a dedicated Rayon pool for proof generation across wallets.
+Both use the same locked `zcash_note_encryption` dependency.
+See [local proof generation](../src/private/orchard_ffi/README.md#local-proof-generation).

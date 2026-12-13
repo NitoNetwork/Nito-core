@@ -71,7 +71,12 @@ validation-only daemon.
 
 ## Configure And Compile
 
+The build passes the macOS minimum from the compiler flags to Cargo so
+Zakura's ARM64 assembly and Qt target the same system version. For direct
+Cargo commands, set the same minimum in your shell.
+
 ```bash
+export MACOSX_DEPLOYMENT_TARGET="$(sed -n 's/^OSX_MIN_VERSION=//p' depends/hosts/darwin.mk)"
 ./autogen.sh
 
 DEPENDS_PREFIX="$PWD/depends/arm64-apple-darwin"
@@ -115,6 +120,7 @@ The command-line binaries are created in `src/`, and the GUI binary is
 After building dependencies with `NO_QT=1`, run:
 
 ```bash
+export MACOSX_DEPLOYMENT_TARGET="$(sed -n 's/^OSX_MIN_VERSION=//p' depends/hosts/darwin.mk)"
 ./autogen.sh
 CONFIG_SITE="$PWD/depends/arm64-apple-darwin/share/config.site" \
   ./configure --disable-shared --with-gui=no --with-sqlite=yes \

@@ -22,8 +22,16 @@ Nito Core v4 uses upstream Orchard cryptographic crates through
 | --- | --- | --- |
 | `orchard` | `0.15.0` | MIT OR Apache-2.0 |
 | `halo2_gadgets` | `0.5.0` | MIT OR Apache-2.0 |
-| `zcash_note_encryption` | `0.4.1` | MIT OR Apache-2.0 |
+| `halo2_proofs` | `0.3.2` | MIT OR Apache-2.0 |
+| `zakura-orchard` | `2.1.0` | MIT OR Apache-2.0 |
+| `zakura-halo2-gadgets` and `zakura-halo2-proofs` | `2.2.0` | MIT OR Apache-2.0 |
+| `zcash_note_encryption` | `0.4.2` | MIT OR Apache-2.0 |
 | `incrementalmerkletree` | `0.8.2` | MIT OR Apache-2.0 |
+
+The [Zakura Common](https://github.com/zakura-core/common) libraries build,
+encrypt, prove and sign Orchard V2 bundles locally. The release tooling collects license texts from the
+locked packages and checks [supplementary notices](../../contrib/release/extra-notices.json)
+for packages that omit them.
 
 The complete locked dependency set is recorded in
 `src/private/orchard_ffi/Cargo.lock`. Nito explicitly selects its Orchard

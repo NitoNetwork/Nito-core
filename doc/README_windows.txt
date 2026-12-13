@@ -34,4 +34,4 @@ release download.
 
 Documentation and source:
 https://github.com/NitoNetwork/Nito-core
-https://github.com/NitoNetwork/Nito-core/blob/main/doc/nito/bech32x-private-wallet.md
+https://github.com/NitoNetwork/Nito-core/blob/v4.0/doc/nito/bech32x-private-wallet.md

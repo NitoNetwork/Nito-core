@@ -61,6 +61,47 @@ cargo fmt --manifest-path src/private/orchard_ffi/Cargo.toml --check
 cargo test --manifest-path src/private/orchard_ffi/Cargo.toml --locked --release
 ```
 
+The [Qt sanitizer workflow](../../.github/workflows/qt-sanitizers.yml) runs
+native Rust checks on the same revision as the Qt suites. It checks the
+locked dependency features, tests the fixed circuit and private spends with
+and without multicore support, and exercises the
+[50-note benchmark](../../src/private/orchard_ffi/README.md#measuring-consolidation)
+on revisions that use Zakura. With the full builder, the tests compare signed
+Zakura bundles with Orchard, exercise concurrent first use in a fresh process
+and check the proof thread budget in both build profiles. The C++ sanitizers
+cover the Qt and wallet code at the FFI boundary.
+
+Run `test/functional/wallet_private_selection.py` on regtest for the headless
+wallet. It checks thread settings across restarts, confirmed note selection,
+a locked wallet, fee limits and stale plan IDs. Verify that unexpected
+arguments are rejected, that **51 → 2** leaves a single note untouched
+and that **100 → 2** stops after the two approved transfers. A later
+**2 → 1** requires its own RPC preview and approval. Check the total and
+net maximum with pending notes and when a group cannot cover its fee.
+The Qt `OptionTests` suite checks persistence and command-line precedence.
+
+For the desktop wallet, exercise a fragmented balance on regtest.
+
+1. Verify that **Consolidate notes** stays hidden with **Use private
+   balance** unchecked. Enable private spending and check that the button
+   appears at 11 confirmed notes and remains hidden at 10.
+2. Enter an amount requiring more than 50 notes. Check that **Send** is
+   disabled and the form explains how to proceed. Lower the amount and
+   verify that **Send** becomes available again.
+3. Open **Use available balance** and **Consolidate notes** for the same
+   fragmented payment. Check that both previews show the same plan,
+   private total and net maximum. **Use maximum** should only update
+   the form.
+4. With 52 confirmed notes, verify **52 → 2** and the total fee. Select
+   **Continue**. Check the three-second countdown and that **Cancel** is
+   the default. Cancelling must leave the wallet locked without a prompt
+   or a transfer. Check that cancelling during a proof prevents submission.
+5. Approve a plan. Compare the balance change with the actual fees and
+   verify that the wallet relocks. The original recipient must remain
+   unpaid. With 412 confirmed notes, verify **412 → 9**. Confirm the nine
+   transfers over multiple blocks. Check that the button disappears below
+   11 confirmed notes and no further prompt or transfer occurs.
+
 A desktop build must also run its Qt tests. A headless wallet build must contain
 the daemon, command tools and wallet RPCs but no Qt executable. A
 `--disable-wallet` build intentionally omits wallet functionality and is not a

@@ -1,26 +1,15 @@
 # Quick Start
 
-This guide starts Nito Core 4.0.0 with transparent and Bech32x wallet support.
-Official binaries are available from the
-[Nito Core 4.0.0 release](https://github.com/NitoNetwork/Nito-core/releases/tag/v4.0.0).
-Operators who compile Nito Core should follow the
-[source-build guide](source-builds.md).
+This guide covers Nito Core V4 with transparent and Bech32x wallet support.
+For compilation instructions, see the [source-build guide](source-builds.md).
 
 ## Install And Verify
 
-Download the artifact for your platform and `SHA256SUMS` from the
-[official release page](https://github.com/NitoNetwork/Nito-core/releases/tag/v4.0.0),
-then verify the download before installation:
-
-```bash
-sha256sum -c SHA256SUMS
-```
-
-For releases published under the current policy, the Minisign checksum
-signature is mandatory. Some earlier V4 releases predate that policy and do
-not include `SHA256SUMS.minisig`. Follow the complete
-[download verification procedure](../../README.md#download-and-verify) for the
-checks that apply to the selected release.
+Download your platform package, `SHA256SUMS` and `SHA256SUMS.minisig` from
+the [latest official release](https://github.com/NitoNetwork/Nito-core/releases/latest).
+Follow the [download verification procedure](../../README.md#download-and-verify)
+to verify the tag, checksum signature, package hash and build provenance
+before installation.
 
 Windows users can run the installer or extract the zip archive. Linux
 and macOS users can extract the matching archive and run the binaries from
