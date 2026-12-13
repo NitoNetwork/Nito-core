@@ -162,9 +162,12 @@ public:
     virtual bool getPrivateCommitmentIndex(const uint256& commitment, uint64_t& commitment_index) = 0;
 
     //! Return the current v4 private Merkle auth path for a commitment index.
+    //! Like getPrivateAuthPaths, never wait for validation callbacks.
     virtual bool getPrivateAuthPath(uint64_t commitment_index, std::vector<uint256>& auth_path, uint256& root) = 0;
 
     //! Return current v4 private Merkle auth paths for a non-empty set of commitment indexes.
+    //! May be called with the wallet locked. Fail with empty outputs if the
+    //! index is behind instead of waiting for the validation queue.
     virtual bool getPrivateAuthPaths(const std::vector<uint64_t>& commitment_indices, std::vector<std::vector<uint256>>& auth_paths, uint256& root) = 0;
 
     //! Check that the block is available on disk (i.e. has not been
@@ -232,6 +235,7 @@ public:
     virtual std::optional<int> getOrchardIndexHeight() = 0;
 
     //! Block until the Orchard index has processed the current chain tip.
+    //! Never call while holding a lock required by validation callbacks.
     //! Returns false if the index is unavailable, disabled, or still catching up
     //! from far behind.
     virtual bool waitForOrchardIndexSynced() = 0;

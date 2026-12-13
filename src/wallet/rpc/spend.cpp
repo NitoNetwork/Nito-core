@@ -709,41 +709,48 @@ static ConsolidationSubmission SubmitConsolidationBatch(CWallet& wallet, CCoinCo
 {
     // Release the wallet between independent batches. An explicit lock,
     // a timeout or a change to the selected notes must stop the round.
-    wallet.BlockUntilSyncedToCurrentChain();
-    LOCK(wallet.cs_wallet);
-    CheckConsolidationAccess(wallet);
-    if (!wallet.GetBroadcastTransactions()) {
-        throw JSONRPCError(RPC_WALLET_ERROR, "Private consolidation requires transaction broadcasting.");
-    }
-    std::array<unsigned char, NITO_ORCHARD_RAW_ADDRESS_SIZE> raw{};
-    std::string error;
-    if (!DecodeNitoPrivateAddress(batch.address, Params(), raw, error)) {
-        throw JSONRPCError(RPC_WALLET_ERROR, "Invalid wallet consolidation address.");
-    }
     control.m_allow_other_inputs = false;
     for (const auto& cmx : batch.notes) control.SelectPrivateNote(cmx);
-    const std::vector<CRecipient> recipients{{CNoDestination{}, batch.amount, /*fSubtractFeeFromAmount=*/true, raw}};
-    const auto built = CreateTransaction(wallet, recipients, std::nullopt, control);
-    if (!built) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(built).original);
-    const auto& tx = built->tx;
-    if (!tx->HasPrivateBundle() || !tx->vin.empty() || !tx->vout.empty() ||
-        built->private_spend_note_ids != batch.notes || built->fee != batch.fee || tx->m_private_bundle->GetValueBalance() != batch.fee) {
-        throw JSONRPCError(RPC_WALLET_ERROR, "Private transaction differs from the reviewed consolidation plan.");
+    for (bool retry{false};; retry = true) {
+        if (retry) wallet.chain().waitForOrchardIndexSynced();
+        wallet.BlockUntilSyncedToCurrentChain();
+        LOCK(wallet.cs_wallet);
+        CheckConsolidationAccess(wallet);
+        if (!wallet.GetBroadcastTransactions()) {
+            throw JSONRPCError(RPC_WALLET_ERROR, "Private consolidation requires transaction broadcasting.");
+        }
+        std::array<unsigned char, NITO_ORCHARD_RAW_ADDRESS_SIZE> raw{};
+        std::string error;
+        if (!DecodeNitoPrivateAddress(batch.address, Params(), raw, error)) {
+            throw JSONRPCError(RPC_WALLET_ERROR, "Invalid wallet consolidation address.");
+        }
+        const std::vector<CRecipient> recipients{{CNoDestination{}, batch.amount, /*fSubtractFeeFromAmount=*/true, raw}};
+        bool paths_unavailable{false};
+        const auto built = CreateTransaction(wallet, recipients, std::nullopt, control, /*sign=*/true, &paths_unavailable);
+        // Retry only before proving or signing. Dropping the lock lets a racing
+        // block update the wallet. The next attempt rechecks access, notes and fee.
+        if (!built && paths_unavailable && !retry) continue;
+        if (!built) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(built).original);
+        const auto& tx = built->tx;
+        if (!tx->HasPrivateBundle() || !tx->vin.empty() || !tx->vout.empty() ||
+            built->private_spend_note_ids != batch.notes || built->fee != batch.fee || tx->m_private_bundle->GetValueBalance() != batch.fee) {
+            throw JSONRPCError(RPC_WALLET_ERROR, "Private transaction differs from the reviewed consolidation plan.");
+        }
+        mapValue_t metadata;
+        auto bump = feebumper::AddPrivateBumpMetadata(wallet, tx->GetHash(), metadata, control, recipients, built->private_spend_note_ids);
+        if (!bump) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(bump).original);
+        CheckConsolidationAccess(wallet);
+        // CommitTransaction can throw during wallet updates after mempool
+        // acceptance. Keep the attempted ID separate from known submissions.
+        ConsolidationSubmission submission{tx->GetHash().GetHex()};
+        try {
+            auto committed = wallet.CommitTransaction(tx, std::move(metadata), /*orderForm=*/{});
+            if (!committed) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(committed).original);
+        } catch (const std::exception&) {
+            submission.uncertain = true;
+        }
+        return submission;
     }
-    mapValue_t metadata;
-    auto bump = feebumper::AddPrivateBumpMetadata(wallet, tx->GetHash(), metadata, control, recipients, built->private_spend_note_ids);
-    if (!bump) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(bump).original);
-    CheckConsolidationAccess(wallet);
-    // CommitTransaction can throw during wallet updates after mempool
-    // acceptance. Keep the attempted ID separate from known submissions.
-    ConsolidationSubmission submission{tx->GetHash().GetHex()};
-    try {
-        auto committed = wallet.CommitTransaction(tx, std::move(metadata), /*orderForm=*/{});
-        if (!committed) throw JSONRPCError(RPC_WALLET_ERROR, util::ErrorString(committed).original);
-    } catch (const std::exception&) {
-        submission.uncertain = true;
-    }
-    return submission;
 }
 
 RPCHelpMan consolidateprivatenotes()

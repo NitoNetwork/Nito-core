@@ -1681,7 +1681,8 @@ bool PreparePrivateSpends(
     interfaces::Chain& chain,
     const uint256& expected_anchor,
     std::vector<PreparedPrivateSpend>& prepared,
-    std::string& error)
+    std::string& error,
+    bool* private_paths_unavailable)
 {
     error.clear();
     for (auto& spend : prepared) {
@@ -1706,10 +1707,12 @@ bool PreparePrivateSpends(
     std::vector<std::vector<uint256>> auth_paths;
     uint256 auth_root;
     if (!chain.getPrivateAuthPaths(commitment_indices, auth_paths, auth_root)) {
+        if (private_paths_unavailable) *private_paths_unavailable = true;
         error = "unable to read synced private wallet index authorization paths; start with -orchardindex=1 and wait for getindexinfo orchardindex to report synced=true";
         return false;
     }
     if (auth_root != expected_anchor) {
+        if (private_paths_unavailable) *private_paths_unavailable = true;
         error = "private note auth path root does not match current private anchor";
         return false;
     }
@@ -1755,7 +1758,8 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
         const std::vector<CRecipient>& vecSend,
         std::optional<unsigned int> change_pos,
         const CCoinControl& coin_control,
-        bool sign) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+        bool sign,
+        bool* private_paths_unavailable) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
 {
     AssertLockHeld(wallet.cs_wallet);
 
@@ -2043,7 +2047,7 @@ util::Result<CreatedTransactionResult> CreatePrivateTransactionInternal(
             // Only the final funding set needs witnesses and spending keys.
             // All preceding fee iterations use the public action count alone.
             const auto prepare_start{SteadyClock::now()};
-            if (!PreparePrivateSpends(selected, derived_seed, wallet.chain(), private_root, prepared, private_error)) {
+            if (!PreparePrivateSpends(selected, derived_seed, wallet.chain(), private_root, prepared, private_error, private_paths_unavailable)) {
                 CleansePreparedPrivateSpends(prepared);
                 return util::Error{Untranslated(private_error.empty() ? "failed to prepare private spends" : private_error)};
             }
@@ -2557,7 +2561,8 @@ static util::Result<CreatedTransactionResult> CreateTransactionInternal(
         const std::vector<CRecipient>& vecSend,
         std::optional<unsigned int> change_pos,
         const CCoinControl& coin_control,
-        bool sign) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
+        bool sign,
+        bool* private_paths_unavailable = nullptr) EXCLUSIVE_LOCKS_REQUIRED(wallet.cs_wallet)
 {
     AssertLockHeld(wallet.cs_wallet);
 
@@ -2569,7 +2574,7 @@ static util::Result<CreatedTransactionResult> CreateTransactionInternal(
             return util::Error{_("The private wallet index is not available. Restart Nito Core with private wallet indexing enabled (-orchardindex=1) before using Bech32x wallet features.")};
         }
         wallet.RefreshPrivateCommitmentIndexes();
-        return CreatePrivateTransactionInternal(wallet, vecSend, change_pos, coin_control, sign);
+        return CreatePrivateTransactionInternal(wallet, vecSend, change_pos, coin_control, sign, private_paths_unavailable);
     }
 
     FastRandomContext rng_fast;
@@ -2902,8 +2907,10 @@ util::Result<CreatedTransactionResult> CreateTransaction(
         const std::vector<CRecipient>& vecSend,
         std::optional<unsigned int> change_pos,
         const CCoinControl& coin_control,
-        bool sign)
+        bool sign,
+        bool* private_paths_unavailable)
 {
+    if (private_paths_unavailable) *private_paths_unavailable = false;
     if (vecSend.empty()) {
         return util::Error{_("Transaction must have at least one recipient")};
     }
@@ -2917,7 +2924,7 @@ util::Result<CreatedTransactionResult> CreateTransaction(
         return util::Error{WalletSyncPendingMessage()};
     }
 
-    auto res = CreateTransactionInternal(wallet, vecSend, change_pos, coin_control, sign);
+    auto res = CreateTransactionInternal(wallet, vecSend, change_pos, coin_control, sign, private_paths_unavailable);
     TRACE4(coin_selection, normal_create_tx_internal,
            wallet.GetName().c_str(),
            bool(res),

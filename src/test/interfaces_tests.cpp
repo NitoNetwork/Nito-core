@@ -8,14 +8,23 @@
 #include <index/orchardindex.h>
 #include <index/transparenthistoryindex.h>
 #include <interfaces/chain.h>
+#include <private/orchard_verifier.h>
+#include <private/private_state.h>
+#include <script/interpreter.h>
+#include <script/solver.h>
 #include <test/util/index.h>
 #include <test/util/setup_common.h>
-#include <script/solver.h>
 #include <validation.h>
 #include <validationinterface.h>
 
 #include <boost/test/unit_test.hpp>
+
+#include <array>
+#include <chrono>
+#include <future>
 #include <memory>
+#include <string>
+#include <vector>
 
 using interfaces::FoundBlock;
 
@@ -166,6 +175,73 @@ BOOST_AUTO_TEST_CASE(hasBlocks)
     BOOST_CHECK(chain->hasBlocks(active.Tip()->GetBlockHash(), 6, 49));
     BOOST_CHECK(!chain->hasBlocks(active.Tip()->GetBlockHash(), 5, 49));
     BOOST_CHECK(!chain->hasBlocks(active.Tip()->GetBlockHash(), 6, 50));
+}
+
+BOOST_AUTO_TEST_CASE(orchard_auth_paths_do_not_wait_for_wallet_notifications)
+{
+    BOOST_REQUIRE(InitOrchardIndex([&] { return interfaces::MakeChain(m_node); }, 1 << 20, true));
+    const auto stop = [](OrchardIndex* index) {
+        index->Interrupt();
+        index->Stop();
+        DestroyOrchardIndex();
+    };
+    std::unique_ptr<OrchardIndex, decltype(stop)> orchard{GetOrchardIndex(), stop};
+    BOOST_REQUIRE(orchard->Init());
+    BOOST_REQUIRE(orchard->StartBackgroundSync());
+    IndexWaitSynced(*orchard, *Assert(m_node.shutdown));
+    SyncWithValidationInterfaceQueue();
+    auto& chain = *m_node.chain;
+    BOOST_REQUIRE_EQUAL(chain.getSyncedOrchardIndexHeight().value_or(-1), 100);
+
+    // Shield a mature coinbase so the block changes both the root and the leaf count.
+    const auto& funding = *m_coinbase_txns.front();
+    CMutableTransaction tx;
+    tx.vin.emplace_back(funding.GetHash(), 0);
+    std::array<unsigned char, 32> key{1};
+    std::array<unsigned char, NITO_ORCHARD_RAW_ADDRESS_SIZE> recipient{};
+    std::string error;
+    uint256 anchor;
+    BOOST_REQUIRE(GetPrivateEmptyRoot(anchor, error));
+    BOOST_REQUIRE(DerivePrivateOrchardRawAddress(key, 0, recipient, error) == PrivateOrchardBuildResult::OK);
+    const auto sighash = [&tx](const CPrivateBundle& effects, uint256& hash, std::string&) {
+        CMutableTransaction copy{tx};
+        copy.m_private_bundle = effects;
+        hash = PrivateBundleSighash(copy);
+        return true;
+    };
+    BOOST_REQUIRE(BuildPrivateOrchardOutputBundleWithSighashCallback(
+        recipient, funding.vout[0].nValue - 10000, anchor, sighash, tx.m_private_bundle.emplace(), error) ==
+        PrivateOrchardBuildResult::OK);
+    std::vector<unsigned char> sig;
+    BOOST_REQUIRE(coinbaseKey.Sign(SignatureHash(funding.vout[0].scriptPubKey, tx, 0, SIGHASH_ALL, 0, SigVersion::BASE), sig));
+    sig.push_back(SIGHASH_ALL);
+    tx.vin[0].scriptSig << sig;
+
+    // A wallet callback can be waiting for cs_wallet held by the witness reader.
+    // Always release the queue, even when testing the former blocking implementation.
+    std::promise<void> release;
+    CallFunctionInValidationInterfaceQueue([gate = release.get_future().share()] {
+        (void)gate.wait_for(std::chrono::seconds{30});
+    });
+    CreateAndProcessBlock({tx}, GetScriptForRawPubKey(coinbaseKey.GetPubKey()));
+    BOOST_REQUIRE_EQUAL(chain.getHeight().value_or(-1), 101);
+    BOOST_REQUIRE_EQUAL(chain.getOrchardIndexHeight().value_or(-1), 100);
+    std::vector<std::vector<uint256>> paths{{anchor}};
+    uint256 root{anchor};
+    auto lookup = std::async(std::launch::async, [&] { return chain.getPrivateAuthPaths({0}, paths, root); });
+    const auto status = lookup.wait_for(std::chrono::seconds{5});
+    release.set_value();
+    BOOST_CHECK(status == std::future_status::ready);
+    BOOST_CHECK(!lookup.get());
+    BOOST_CHECK(paths.empty());
+    BOOST_CHECK(root.IsNull());
+
+    SyncWithValidationInterfaceQueue();
+    BOOST_REQUIRE_EQUAL(chain.getSyncedOrchardIndexHeight().value_or(-1), 101);
+    BOOST_REQUIRE(chain.getPrivateAuthPaths({0}, paths, root));
+    BOOST_REQUIRE_EQUAL(paths.size(), 1U);
+    BOOST_CHECK(!paths.front().empty());
+    BOOST_CHECK(!root.IsNull() && root != anchor);
 }
 
 BOOST_AUTO_TEST_CASE(history_indexes_reject_stale_branch)

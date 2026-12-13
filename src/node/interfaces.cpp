@@ -601,14 +601,20 @@ public:
         if (commitment_indices.empty()) return false;
 
         if (const OrchardIndex* orchard_index{GetOrchardIndex()}) {
-            if (orchard_index->BlockUntilSyncedToCurrentChain()) {
+            // The caller can hold cs_wallet. Draining the validation queue here would
+            // wait for wallet notifications that need that same lock. Only use a
+            // synced snapshot and check it against the active tip after the read.
+            const auto summary = orchard_index->GetSummary();
+            if (summary.synced) {
                 uint64_t indexed_count{0};
                 if (orchard_index->LookupMerkleAuthPaths(commitment_indices, auth_paths, root, indexed_count)) {
                     LOCK(::cs_main);
                     const CCoinsViewCache& coins = chainman().ActiveChainstate().CoinsTip();
                     uint256 chain_root;
                     uint64_t chain_count{0};
-                    if (coins.GetPrivateRoot(chain_root) &&
+                    const CBlockIndex* tip = chainman().ActiveChain().Tip();
+                    if (tip && tip->GetBlockHash() == summary.best_block_hash &&
+                        coins.GetPrivateRoot(chain_root) &&
                         coins.GetPrivateCommitmentCount(chain_count) &&
                         chain_root == root &&
                         chain_count == indexed_count) {

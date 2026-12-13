@@ -489,12 +489,20 @@ public:
         CAmount& fee,
         std::vector<PSBTProprietary>* private_psbt_records) override
     {
-        LOCK(m_wallet->cs_wallet);
-        if (m_wallet->IsAvailableBalanceSyncPending()) {
-            return util::Error{WalletSyncPendingMessage()};
+        // CreateTransaction takes cs_wallet and rechecks the wallet state. Let
+        // queued block notifications finish before taking that lock, including
+        // between two transfers in a consolidation.
+        const bool private_spend = coin_control.m_private_tx_source == CCoinControl::PrivateTxSource::PRIVATE_NOTES && m_wallet->HaveChain();
+        if (private_spend) m_wallet->BlockUntilSyncedToCurrentChain();
+        const auto change = change_pos == -1 ? std::nullopt : std::make_optional(change_pos);
+        bool paths_unavailable{false};
+        auto res = CreateTransaction(*m_wallet, recipients, change, coin_control, sign, &paths_unavailable);
+        if (!res && private_spend && paths_unavailable && m_wallet->chain().waitForOrchardIndexSynced()) {
+            // A block can race the first sync. No note pointers or signatures
+            // survive the failed attempt. Retry once with the same coin control.
+            m_wallet->BlockUntilSyncedToCurrentChain();
+            res = CreateTransaction(*m_wallet, recipients, change, coin_control, sign);
         }
-        auto res = CreateTransaction(*m_wallet, recipients, change_pos == -1 ? std::nullopt : std::make_optional(change_pos),
-                                     coin_control, sign);
         if (!res) return util::Error{util::ErrorString(res)};
         const auto& txr = *res;
         fee = txr.fee;
