@@ -111,6 +111,8 @@ define $(package)_build_cmds
   cmake --build . --parallel $(if $(JOBS),$(JOBS),1)
 endef
 
+# macOS deploys precompiled catalogs in the app bundle. Linux and Windows
+# build them alongside Nito's catalogs with the configured host lrelease.
 define $(package)_stage_cmds
   DESTDIR=$($(package)_staging_dir) cmake --install . && \
   if test "$(host_os)" = "darwin"; then \
@@ -137,6 +139,10 @@ define $(package)_stage_cmds
       echo "no QtBase translations were staged"; \
       exit 1; \
     fi; \
+  elif test "$(host_os)" = "linux" || test "$(host_os)" = "mingw32"; then \
+    translation_dst_dir="$($(package)_staging_prefix_dir)/translations"; \
+    mkdir -p "$$$$translation_dst_dir" && \
+    cp qttranslations/translations/qtbase_*.ts "$$$$translation_dst_dir/"; \
   fi
 endef
 

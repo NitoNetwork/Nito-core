@@ -60,7 +60,7 @@ class ReleaseBundleTest(unittest.TestCase):
         self.assertIn('Embedded source notice', text)
         self.assertNotIn('Build tool only', text)
         self.assertNotIn('Source tool, not a notice', text)
-        self.assertNotIn('Translation notice', text)
+        self.assertIn('Translation notice', text)
         self.assertNotIn('WebEngine notice', text)
         self.assertNotIn('Project license is packaged separately', text)
         self.assertNotIn('license = "MIT"', text)
@@ -71,10 +71,12 @@ class ReleaseBundleTest(unittest.TestCase):
             self.licenses, {'boost', 'qt'}, 'linux', repeated)
         self.assertEqual(linux.read_bytes(), repeated.read_bytes())
 
-        macos = self.root / 'macos.txt'
-        SOURCE_BUNDLE.write_binary_notices(
-            self.licenses, {'boost', 'qt'}, 'macos', macos)
-        self.assertIn('Translation notice', macos.read_text(encoding='utf-8'))
+        for platform in ('windows', 'macos'):
+            with self.subTest(platform=platform):
+                output = self.root / (platform + '.txt')
+                SOURCE_BUNDLE.write_binary_notices(
+                    self.licenses, {'boost', 'qt'}, platform, output)
+                self.assertIn('Translation notice', output.read_text(encoding='utf-8'))
 
     def test_missing_component_is_rejected(self):
         with self.assertRaisesRegex(ValueError, 'Missing'):

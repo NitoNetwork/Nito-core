@@ -94,7 +94,7 @@ def render_attribution(data):
     return '\n\n'.join(rendered) + '\n'
 
 
-def binary_notice_paths(licenses, components, platform):
+def binary_notice_paths(licenses, components):
     """Return the applicable collected notices for one binary target."""
     selected = []
     available = {path.name for path in (licenses / 'depends').iterdir() if path.is_dir()}
@@ -109,14 +109,12 @@ def binary_notice_paths(licenses, components, platform):
                 continue
             if component == 'qt':
                 relative = path.relative_to(root)
-                # The release recipe builds qtbase only. macOS additionally
-                # ships QtBase translation catalogs sourced from qttranslations.
+                # All platforms ship QtBase catalogs from qttranslations, either
+                # embedded in the executable or included in the macOS app.
                 if len(relative.parts) < 2:
                     continue
                 module = relative.parts[1]
-                allowed = {'LICENSES', 'qtbase'}
-                if platform == 'macos':
-                    allowed.add('qttranslations')
+                allowed = {'LICENSES', 'qtbase', 'qttranslations'}
                 if module not in allowed:
                     continue
             selected.append(path)
@@ -132,7 +130,7 @@ def binary_notice_paths(licenses, components, platform):
 def write_binary_notices(licenses, components, platform, destination):
     """Consolidate applicable notices into one deterministic text file."""
     sections = {}
-    for path in binary_notice_paths(licenses, components, platform):
+    for path in binary_notice_paths(licenses, components):
         if path.name in ('Cargo.toml', 'index.json', 'provenance.json'):
             continue
         relative = path.relative_to(licenses).as_posix()

@@ -358,6 +358,13 @@ nito_gui_LIBTOOLFLAGS = $(nito_qt_libtoolflags)
 #locale/foo.ts -> locale/foo.qm
 QT_QM=$(QT_TS:.ts=.qm)
 
+# Static Linux and Windows releases ship a standalone executable. Compile the
+# QtBase sources staged by depends, if present. Keep them out of the list of
+# application languages under :/translations/.
+QTBASE_TS = $(if $(QT_TRANSLATION_DIR),$(wildcard $(QT_TRANSLATION_DIR)/qtbase_*.ts))
+QTBASE_QM = $(addprefix qt/locale/,$(notdir $(QTBASE_TS:.ts=.qm)))
+QTBASE_QRC = $(if $(QTBASE_QM),qt/temp_qtbase.qrc)
+
 SECONDARY: $(QT_QM)
 
 $(srcdir)/qt/nitostrings.cpp: FORCE
@@ -377,17 +384,27 @@ translate: $(srcdir)/qt/nitostrings.cpp $(QT_FORMS_UI) $(QT_FORMS_UI) $(BITCOIN_
 	@$(SED) -i.old -e 's|source-language="en" target-language="en"|source-language="en"|' -e '/<target xml:space="preserve"><\/target>/d' $(srcdir)/qt/locale/nito_en.xlf
 	@rm -f $(srcdir)/qt/locale/nito_en.xlf.old
 
-$(QT_QRC_LOCALE_CPP): $(QT_QRC_LOCALE) $(QT_QM)
+qt/temp_qtbase.qrc: $(QTBASE_QM) Makefile
+	$(AM_V_GEN) { \
+	  echo '<RCC><qresource prefix="/qttranslations">'; \
+	  for qm in $(notdir $(QTBASE_QM)); do \
+	    printf '<file alias="%s">locale/%s</file>\n' "$$qm" "$$qm"; \
+	  done; \
+	  echo '</qresource></RCC>'; \
+	} > $@
+
+$(QT_QRC_LOCALE_CPP): $(QT_QRC_LOCALE) $(QT_QM) $(QTBASE_QRC) Makefile
 	@test -f $(RCC) || (echo "rcc $(RCC) not found, but is required for generating qrc cpp files"; exit 1)
 	@cp -f $< $(@D)/temp_$(<F)
-	$(AM_V_GEN) QT_SELECT=$(QT_SELECT) $(RCC) -name nito_locale --format-version 1 $(@D)/temp_$(<F) > $@
+	$(AM_V_GEN) QT_SELECT=$(QT_SELECT) $(RCC) -name nito_locale --format-version 1 $(@D)/temp_$(<F) $(QTBASE_QRC) > $@
 	@rm $(@D)/temp_$(<F)
 
 $(QT_QRC_CPP): $(QT_QRC) $(QT_FORMS_H) $(QT_RES_FONTS) $(QT_RES_ICONS) $(QT_RES_ANIMATION)
 	@test -f $(RCC) || (echo "rcc $(RCC) not found, but is required for generating qrc cpp files"; exit 1)
 	$(AM_V_GEN) QT_SELECT=$(QT_SELECT) $(RCC) -name nito --format-version 1 $< > $@
 
-CLEAN_QT = $(nodist_qt_libnitoqt_a_SOURCES) $(QT_QM) $(QT_FORMS_H) qt/*.gcda qt/*.gcno qt/temp_nito_locale.qrc
+CLEAN_QT = $(nodist_qt_libnitoqt_a_SOURCES) $(QT_QM) $(QT_FORMS_H) qt/*.gcda qt/*.gcno qt/temp_nito_locale.qrc \
+  $(QTBASE_QM) qt/temp_qtbase.qrc
 
 CLEANFILES += $(CLEAN_QT)
 
@@ -421,14 +438,20 @@ ui_%.h: %.ui
 moc_%.cpp: %.h
 	$(AM_V_GEN) QT_SELECT=$(QT_SELECT) $(MOC) $(DEFAULT_INCLUDES) $(QT_INCLUDES_UNSUPPRESSED) $(MOC_DEFS) $< > $@
 
-%.qm: %.ts
-	@test -f $(LRELEASE) || (echo "lrelease $(LRELEASE) not found, but is required for generating translations"; exit 1)
-	@$(MKDIR_P) $(@D)
-	$(AM_V_GEN) lrelease_log="$@.lrelease.log"; \
-	  QT_SELECT=$(QT_SELECT) $(LRELEASE) -silent $< -qm $@ > "$$lrelease_log" 2>&1; \
+QT_COMPILE_CATALOG = lrelease_log="$@.lrelease.log"; \
+	  QT_SELECT=$(QT_SELECT) $(LRELEASE) -silent $(1) $< -qm $@ > "$$lrelease_log" 2>&1; \
 	  lrelease_status=$$?; \
 	  $(SED) -e '/^Removed plural forms as the target language has less forms\.$$/d' \
 	    -e '/^If this sounds wrong, possibly the target language is not set or recognized\.$$/d' \
 	    "$$lrelease_log"; \
 	  rm -f "$$lrelease_log"; \
 	  exit $$lrelease_status
+
+qt/locale/qtbase_%.qm: $(QT_TRANSLATION_DIR)/qtbase_%.ts
+	@$(MKDIR_P) $(@D)
+	$(AM_V_GEN) $(call QT_COMPILE_CATALOG,-nounfinished)
+
+%.qm: %.ts
+	@test -f $(LRELEASE) || (echo "lrelease $(LRELEASE) not found, but is required for generating translations"; exit 1)
+	@$(MKDIR_P) $(@D)
+	$(AM_V_GEN) $(call QT_COMPILE_CATALOG)
