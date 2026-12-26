@@ -529,6 +529,26 @@
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Mae diweddariad ar gael i Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Mae Nito Core %1 ar gael. Rydych yn defnyddio fersiwn %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Gweld y fersiwn</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Atgoffa fi yn nes ymlaen</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Hepgor y fersiwn hon</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -845,6 +865,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Iawn</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Chwilio am ddiweddariadau ar GitHub wrth gychwyn</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>Bydd GitHub yn gweld eich cyfeiriad IP. Gwneir y gwiriad unwaith y dydd ar y mwyaf.</translation>
         </message>
     </context>
     <context>

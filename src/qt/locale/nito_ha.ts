@@ -270,6 +270,26 @@ zaka iya shiga ne kawai da adiresoshin 'na musamman' kawai.</translation>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Akwai sabuntawar Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>An fitar da Nito Core %1. Kana amfani da sigar %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Duba sabuwar siga</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Tunatar da ni daga baya</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Tsallake wannan siga</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -932,6 +952,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;To</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Duba ko akwai sabuntawa a GitHub lokacin farawa</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub zai ga adireshin IP ɗinka. Ba za a duba fiye da sau ɗaya a rana ba.</translation>
         </message>
     </context>
     <context>

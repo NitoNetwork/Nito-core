@@ -393,6 +393,26 @@ Alihkan fail data ke dalam tab semasa</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Kemas kini Nito Core tersedia</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 tersedia. Anda sedang menggunakan versi %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Lihat keluaran</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ingatkan saya kemudian</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Langkau versi ini</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -560,6 +580,14 @@ Alihkan fail data ke dalam tab semasa</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Semak kemas kini di GitHub semasa aplikasi dimulakan</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub akan melihat alamat IP anda. Semakan dibuat paling banyak sekali sehari.</translation>
         </message>
     </context>
     <context>

@@ -920,6 +920,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Migrate a wallet</source>
             <translation>ترحيل محفظة</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>يتوفر تحديث لبرنامج Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>يتوفر الإصدار Nito Core %1. أنت تستخدم الإصدار %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>عرض الإصدار</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>ذكّرني لاحقًا</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>تخطّي هذا الإصدار</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1973,6 +1993,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>حدّد عدد مسارات المعالج لإنشاء إثباتات المعاملات الخاصة. يستخدم الوضع التلقائي ما يصل إلى %1 من المسارات المتاحة.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>البحث عن تحديثات على GitHub عند بدء التشغيل</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>سيطّلع GitHub على عنوان IP الخاص بك. يُجرى البحث مرة واحدة يوميًا على الأكثر.</translation>
         </message>
     </context>
     <context>

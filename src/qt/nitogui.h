@@ -23,6 +23,7 @@
 #include <QMenu>
 #include <QPoint>
 #include <QSystemTrayIcon>
+#include <QTimer>
 
 #ifdef Q_OS_MACOS
 #include <qt/macos_appnap.h>
@@ -56,7 +57,6 @@ class QComboBox;
 class QDateTime;
 class QProgressBar;
 class QProgressDialog;
-class QTimer;
 QT_END_NAMESPACE
 
 namespace GUIUtil {
@@ -107,6 +107,8 @@ public:
     void unsubscribeFromCoreSignals();
 
     bool isPrivacyModeActivated() const;
+    /** Called only by the desktop entry point after initialization. */
+    void startReleaseChecks();
 
 protected:
     void changeEvent(QEvent *e) override;
@@ -212,6 +214,17 @@ private:
 
     /** Update UI with latest network info from model. */
     void updateNetworkState();
+
+    /** Optional release notice, separate from the node and wallet. */
+    void cancelReleaseCheck();
+    void scheduleReleaseCheck();
+    void checkForRelease();
+    bool releaseNetworkAllowed() const;
+    QTimer m_release_timer;
+    std::unique_ptr<QObject> m_release_request;
+    QString m_available_release;
+    bool m_release_checks_started{false};
+    bool m_release_attempted{false};
 
     void updateHeadersSyncProgressLabel();
     void updateHeadersPresyncProgressLabel(int64_t height, const QDateTime& blockDate);

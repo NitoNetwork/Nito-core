@@ -580,6 +580,26 @@
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core යාවත්කාලීනයක් තිබේ</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ලබා ගත හැක. ඔබ භාවිත කරන්නේ %2 යි.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>නිකුතුව බලන්න</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>පසුව මතක් කරන්න</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>මෙම අනුවාදය මඟ හරින්න</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1017,6 +1037,14 @@
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>ආරම්භයේදී GitHub හි යාවත්කාලීන තිබේදැයි බලන්න</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub වෙත ඔබගේ IP ලිපිනය දිස්වනු ඇත. පරීක්ෂාව සිදු වන්නේ දිනකට උපරිම වශයෙන් එක් වරක් පමණි.</translation>
         </message>
     </context>
     <context>

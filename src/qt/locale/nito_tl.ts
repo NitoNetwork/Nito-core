@@ -747,6 +747,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>May update para sa Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Available na ang Nito Core %1. Bersyon %2 ang ginagamit mo.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Tingnan ang release</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ipaalala sa akin mamaya</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Laktawan ang bersyong ito</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1346,6 +1366,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Tingnan kung may mga update sa GitHub sa pagbukas ng app</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>Makikita ng GitHub ang iyong IP address. Hanggang isang beses lang sa isang araw susuriin kung may update.</translation>
         </message>
     </context>
     <context>

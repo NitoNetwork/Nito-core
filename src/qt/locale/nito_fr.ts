@@ -925,6 +925,26 @@ Il n’est possible de signer qu’avec les adresses de type « legacy ».</tr
             <source>Original message:</source>
             <translation>Message original :</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Mise à jour de Nito Core disponible</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 est disponible. Vous utilisez la version %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Voir la version</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Me le rappeler plus tard</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Ignorer cette version</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -2072,6 +2092,14 @@ Saisissez-la exactement : une valeur différente ouvre un wallet différent.</tr
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limite le nombre de threads du processeur pour calculer les preuves des transactions privées. Le mode automatique utilise jusqu’à %1 threads disponibles.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Rechercher les mises à jour sur GitHub au démarrage</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub verra votre adresse IP. La vérification a lieu au maximum une fois par jour.</translation>
         </message>
     </context>
     <context>

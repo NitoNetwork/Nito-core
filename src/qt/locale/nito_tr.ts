@@ -848,6 +848,26 @@ Cüzdan kilidini aç.</translation>
             <source>Migrate a wallet</source>
             <translation>Bir cüzdanı taşı</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core güncellemesi mevcut</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 kullanıma sunuldu. %2 sürümünü kullanıyorsunuz.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Sürümü görüntüle</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Daha sonra hatırlat</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Bu sürümü atla</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1839,6 +1859,14 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Gizli işlemlerin kanıtlarını oluşturmak için kullanılan işlemci iş parçacığı sayısını sınırlar. Otomatik mod en fazla %1 kullanılabilir iş parçacığı kullanır.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Başlangıçta GitHub üzerinden güncellemeleri denetle</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub IP adresinizi görecek. Güncellemeler günde en fazla bir kez denetlenir.</translation>
         </message>
     </context>
     <context>

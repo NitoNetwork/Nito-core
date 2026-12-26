@@ -671,6 +671,26 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Tá nuashonrú ar fáil do Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Tá Nito Core %1 ar fáil. Tá leagan %2 in úsáid agat.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Féach ar an eisiúint</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Cuir i gcuimhne dom ar ball</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Ná bac leis an leagan seo</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1486,6 +1506,14 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Seiceáil an bhfuil nuashonruithe ar GitHub ag am tosaithe</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>Feicfidh GitHub do sheoladh IP. Déantar an tseiceáil uair amháin sa lá ar a mhéad.</translation>
         </message>
     </context>
     <context>

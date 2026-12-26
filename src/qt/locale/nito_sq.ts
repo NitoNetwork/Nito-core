@@ -383,6 +383,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Ka një përditësim për Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 është i disponueshëm. Ju po përdorni versionin %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Shih versionin</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ma kujto më vonë</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Kaloje këtë version</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -627,6 +647,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Në rregull</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Kontrollo për përditësime në GitHub gjatë nisjes</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub do të shohë adresën tuaj IP. Kontrolli kryhet më së shumti një herë në ditë.</translation>
         </message>
     </context>
     <context>

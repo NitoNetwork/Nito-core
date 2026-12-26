@@ -415,6 +415,26 @@
             <source>&amp;Overview</source>
             <translation>&amp;Overview</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core шинэчлэлт гарсан</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 гарсан байна. Та %2 хувилбарыг ашиглаж байна.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Хувилбарыг харах</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Дараа сануулах</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Энэ хувилбарыг алгасах</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -692,6 +712,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;За</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Эхлэх үед GitHub дээр шинэчлэлт байгаа эсэхийг шалгах</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub таны IP хаягийг харна. Өдөрт хамгийн ихдээ нэг удаа шалгана.</translation>
         </message>
     </context>
     <context>

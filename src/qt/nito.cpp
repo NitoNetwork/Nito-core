@@ -487,6 +487,7 @@ bool NitoApplication::event(QEvent* e)
 
 static void SetupUIArgs(ArgsManager& argsman)
 {
+    argsman.AddArg("-checkupdates", "Check GitHub for a newer stable release at startup at most once a day (default: 1, use -checkupdates=0 to disable before first launch)", ArgsManager::ALLOW_ANY, OptionsCategory::GUI);
     argsman.AddArg("-choosedatadir", strprintf("Choose data directory on startup (default: %u)", DEFAULT_CHOOSE_DATADIR), ArgsManager::ALLOW_ANY, OptionsCategory::GUI);
     argsman.AddArg("-lang=<lang>", "Set language, for example \"de_DE\" (default: system locale)", ArgsManager::ALLOW_ANY, OptionsCategory::GUI);
     argsman.AddArg("-min", "Start minimized", ArgsManager::ALLOW_ANY, OptionsCategory::GUI);
@@ -698,6 +699,14 @@ int GuiMain(int argc, char* argv[])
     try
     {
         app.createWindow(networkStyle.data());
+        // Only a regular desktop start may initiate a release check. Creating
+        // a window in a test harness must never start an external request.
+        if (Params().GetChainType() != ChainType::REGTEST && QApplication::platformName() != "minimal" &&
+            QApplication::platformName() != "offscreen") {
+            QObject::connect(&app, &NitoApplication::windowShown, &app, [](NitoGUI* window) {
+                window->startReleaseChecks();
+            });
+        }
         // Perform base initialization before spinning up initialization/shutdown thread
         // This is acceptable because this function only contains steps that are quick to execute,
         // so the GUI thread won't be held up.

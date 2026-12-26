@@ -172,6 +172,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core nutarterneqarsinnaavoq</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 pissarsiarineqarsinnaavoq. Maanna %2 atorpat.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Saqqummersitaq takuuk</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Kingusinnerusukkut eqqaasinnga</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Una saqqummersitaq qaangiinnaruk</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -323,6 +343,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Ajunngilaq</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Aallartinnermi GitHub-imi nutarterutissaqarnersoq misissuk</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub-ip IP-adressit takusinnaavaa. Ullormut amerlanerpaamik ataasiarluni misissuisoqartarpoq.</translation>
         </message>
     </context>
     <context>

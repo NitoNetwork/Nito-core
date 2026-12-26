@@ -111,6 +111,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Un hizivadenn zo hegerz evit Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Hegerz eo Nito Core %1. Emañ ar stumm %2 ganeoc'h.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Gwelet ar stumm</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Degas da soñj din diwezhatoc'h</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Tremen e-biou d'ar stumm-mañ</translation>
+        </message>
     </context>
     <context>
         <name>Intro</name>
@@ -193,6 +213,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Mat eo</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Klask hizivadennoù war GitHub pa vez loc'het ar meziant</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub a welo ho chomlec'h IP. Ur wech bemdez d'ar muiañ e vo klasket hizivadennoù.</translation>
         </message>
     </context>
     <context>

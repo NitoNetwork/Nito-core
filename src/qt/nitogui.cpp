@@ -21,6 +21,8 @@
 #include <qt/optionsdialog.h>
 #include <qt/optionsmodel.h>
 #include <qt/platformstyle.h>
+#include <qt/releasecheck.h>
+#include <qt/releasetransport.h>
 #include <qt/rpcconsole.h>
 #include <qt/utilitydialog.h>
 
@@ -37,16 +39,19 @@
 
 #include <chain.h>
 #include <chainparams.h>
+#include <clientversion.h>
 #include <common/args.h>
 #include <common/system.h>
 #include <interfaces/handler.h>
 #include <interfaces/node.h>
+#include <netbase.h>
 #include <node/interface_ui.h>
 #include <util/translation.h>
 #include <validation.h>
 
 #include <algorithm>
 #include <functional>
+#include <utility>
 
 #include <QAction>
 #include <QActionGroup>
@@ -54,6 +59,7 @@
 #include <QComboBox>
 #include <QCursor>
 #include <QDateTime>
+#include <QDesktopServices>
 #include <QDragEnterEvent>
 #include <QInputDialog>
 #include <QKeySequence>
@@ -73,6 +79,7 @@
 #include <QSystemTrayIcon>
 #include <QTimer>
 #include <QToolBar>
+#include <QUrl>
 #include <QUrlQuery>
 #include <QVBoxLayout>
 #include <QWindow>
@@ -102,6 +109,9 @@ NitoGUI::NitoGUI(interfaces::Node& node, const PlatformStyle *_platformStyle, co
     }
 
     setContextMenuPolicy(Qt::PreventContextMenu);
+    m_release_timer.setSingleShot(true);
+    m_release_timer.setInterval(1500);
+    connect(&m_release_timer, &QTimer::timeout, this, &NitoGUI::checkForRelease);
 
 #ifdef ENABLE_WALLET
     enableWallet = WalletModel::isWalletEnabled();
@@ -710,6 +720,7 @@ void NitoGUI::setClientModel(ClientModel *_clientModel, interfaces::BlockAndHead
         m_mask_values_action->setChecked(_clientModel->getOptionsModel()->getOption(OptionsModel::OptionID::MaskValues).toBool());
     } else {
         // Shutdown requested, disable menus
+        cancelReleaseCheck();
         if (trayIconMenu)
         {
             // Disable context menu on tray icon
@@ -1098,6 +1109,8 @@ void NitoGUI::setNumConnections(int count)
 
 void NitoGUI::setNetworkActive(bool network_active)
 {
+    if (network_active) scheduleReleaseCheck();
+    else cancelReleaseCheck();
     updateNetworkState();
     m_network_context_menu->clear();
     m_network_context_menu->addAction(
@@ -1132,6 +1145,91 @@ void NitoGUI::updateHeadersPresyncProgressLabel(int64_t height, const QDateTime&
         progressBarLabel->setText(tr("Pre-syncing Headers (%1%)…").arg(QString::number(100.0 / (height+estHeadersLeft)*height, 'f', 1)));
 }
 
+bool NitoGUI::releaseNetworkAllowed() const
+{
+    if (!clientModel || !clientModel->getOptionsModel() || m_node.shutdownRequested()) return false;
+    // Both the active node and pending GUI settings matter. Never bypass a
+    // proxy, even if it is only configured for one address family or Tor.
+    const OptionsModel* options{clientModel->getOptionsModel()};
+    Proxy proxy;
+    const bool proxied{options->getOption(OptionsModel::ProxyUse).toBool() ||
+                       options->getOption(OptionsModel::ProxyUseTor).toBool() ||
+                       HaveNameProxy() || m_node.getProxy(NET_IPV4, proxy) ||
+                       m_node.getProxy(NET_IPV6, proxy) || m_node.getProxy(NET_ONION, proxy) ||
+                       m_node.getProxy(NET_I2P, proxy) || m_node.getProxy(NET_CJDNS, proxy)};
+    const bool restricted{gArgs.IsArgSet("-onlynet") || gArgs.IsArgSet("-connect") ||
+                          !gArgs.GetBoolArg("-dns", true) || gArgs.IsArgSet("-torcontrol") ||
+                          gArgs.IsArgSet("-torpassword") || gArgs.GetBoolArg("-listenonion", false) ||
+                          gArgs.IsArgSet("-i2psam")};
+    return ReleaseCheck::NetworkAllowed(m_node.getNetworkActive(), proxied, restricted);
+}
+
+void NitoGUI::startReleaseChecks()
+{
+    m_release_checks_started = true;
+    scheduleReleaseCheck();
+}
+
+void NitoGUI::cancelReleaseCheck()
+{
+    m_release_timer.stop();
+    m_release_request.reset();
+    m_available_release.clear();
+}
+
+void NitoGUI::scheduleReleaseCheck()
+{
+    if (!m_release_checks_started) return;
+    if (!gArgs.GetBoolArg("-checkupdates", ReleaseCheck::Enabled(QSettings{})) || !releaseNetworkAllowed()) {
+        cancelReleaseCheck();
+        return;
+    }
+    if (!m_release_attempted || !m_available_release.isEmpty()) m_release_timer.start();
+}
+
+void NitoGUI::checkForRelease()
+{
+    QSettings settings;
+    if (!m_release_checks_started || !gArgs.GetBoolArg("-checkupdates", ReleaseCheck::Enabled(settings)) || !releaseNetworkAllowed()) return;
+    // An activation or show event will resume a check deferred by a hidden
+    // window or another dialog. Never cover a wallet confirmation.
+    if (!isVisible() || isMinimized() || !isActiveWindow()) return;
+    if (QApplication::activeModalWidget() || QApplication::activePopupWidget()) {
+        m_release_timer.start();
+        return;
+    }
+
+    if (m_available_release.isEmpty()) {
+        if (m_release_attempted) return;
+        m_release_attempted = true;
+        const qint64 now{QDateTime::currentSecsSinceEpoch()};
+        if (!ReleaseCheck::IsDue(settings.value(ReleaseCheck::LAST_ATTEMPT, 0).toLongLong(), now)) return;
+        // Rate-limit failures too. If the timestamp cannot be persisted, do
+        // not issue an unthrottled request on each startup.
+        settings.setValue(ReleaseCheck::LAST_ATTEMPT, now);
+        settings.sync();
+        if (settings.status() != QSettings::NoError) return;
+
+        m_release_request = std::make_unique<QObject>();
+        FetchLatestNitoRelease(m_release_request.get(), [this](QByteArray response) {
+            m_release_request.release()->deleteLater();
+            const QString tag{ReleaseCheck::ParseRelease(response)};
+            if (!ReleaseCheck::IsNewerRelease(tag, CLIENT_VERSION_MAJOR, CLIENT_VERSION_MINOR, CLIENT_VERSION_BUILD)) return;
+            m_available_release = tag;
+            scheduleReleaseCheck();
+        });
+        return;
+    }
+
+    const QString tag{std::exchange(m_available_release, QString{})};
+    if (settings.value(ReleaseCheck::SKIPPED_TAG).toString() == tag) return;
+    const QString current{QStringLiteral("v%1.%2.%3").arg(CLIENT_VERSION_MAJOR).arg(CLIENT_VERSION_MINOR).arg(CLIENT_VERSION_BUILD)};
+    GUIUtil::ShowModalDialogAsynchronously(ReleaseCheck::CreateNotice(
+        this, tag, current,
+        [] { QDesktopServices::openUrl(QUrl{QStringLiteral("https://github.com/NitoNetwork/Nito-core/releases/latest")}); },
+        [tag] { QSettings{}.setValue(ReleaseCheck::SKIPPED_TAG, tag); }));
+}
+
 void NitoGUI::openOptionsDialogWithTab(OptionsDialog::Tab tab)
 {
     if (!clientModel || !clientModel->getOptionsModel())
@@ -1139,6 +1237,7 @@ void NitoGUI::openOptionsDialogWithTab(OptionsDialog::Tab tab)
 
     auto dlg = new OptionsDialog(this, enableWallet);
     connect(dlg, &OptionsDialog::quitOnReset, this, &NitoGUI::quitRequested);
+    connect(dlg, &QDialog::accepted, this, &NitoGUI::scheduleReleaseCheck);
     dlg->setCurrentTab(tab);
     dlg->setClientModel(clientModel);
     dlg->setModel(clientModel->getOptionsModel());
@@ -1346,6 +1445,7 @@ void NitoGUI::changeEvent(QEvent *e)
     }
 
     QMainWindow::changeEvent(e);
+    if (e->type() == QEvent::ActivationChange && isActiveWindow()) scheduleReleaseCheck();
 
 #ifndef Q_OS_MACOS // Ignored on Mac
     if(e->type() == QEvent::WindowStateChange)
@@ -1393,6 +1493,7 @@ void NitoGUI::closeEvent(QCloseEvent *event)
 
 void NitoGUI::showEvent(QShowEvent *event)
 {
+    scheduleReleaseCheck();
     // enable the debug window when the main window shows up
     openRPCConsoleAction->setEnabled(true);
     aboutAction->setEnabled(true);

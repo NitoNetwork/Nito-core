@@ -852,6 +852,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core అప్‌డేట్ అందుబాటులో ఉంది</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 అందుబాటులో ఉంది. మీరు %2 వాడుతున్నారు.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>విడుదలను చూడండి</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>తర్వాత గుర్తు చేయండి</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ఈ వెర్షన్‌ను దాటవేయండి</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1809,6 +1829,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>ప్రారంభించినప్పుడు GitHubలో అప్‌డేట్‌ల కోసం తనిఖీ చేయండి</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHubకు మీ IP చిరునామా కనిపిస్తుంది. రోజుకు గరిష్ఠంగా ఒక్కసారి తనిఖీ జరుగుతుంది.</translation>
         </message>
     </context>
     <context>

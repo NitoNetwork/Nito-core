@@ -875,6 +875,26 @@ Ondertekenen is alleen mogelijk met adressen van het type 'legacy'.</translation
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Update voor Nito Core beschikbaar</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 is beschikbaar. U gebruikt versie %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Versie bekijken</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Later herinneren</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Deze versie overslaan</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -2002,6 +2022,14 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Beperkt het aantal CPU-threads voor het maken van bewijzen voor privétransacties. De automatische modus gebruikt maximaal %1 beschikbare threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Bij het opstarten op GitHub naar updates zoeken</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub krijgt uw IP-adres te zien. Er wordt maximaal één keer per dag op updates gecontroleerd.</translation>
         </message>
     </context>
     <context>

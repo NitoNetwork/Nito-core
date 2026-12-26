@@ -854,6 +854,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Dostupno je ažuriranje za Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Dostupan je Nito Core %1. Koristite verziju %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Prikaži izdanje</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Podsjeti me kasnije</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Preskoči ovu verziju</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1816,6 +1836,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Provjeri da li ima ažuriranja na GitHub-u pri pokretanju</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub će vidjeti vašu IP adresu. Provjera se obavlja najviše jednom dnevno.</translation>
         </message>
     </context>
     <context>

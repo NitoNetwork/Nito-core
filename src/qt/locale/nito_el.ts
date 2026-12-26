@@ -878,6 +878,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Διαθέσιμη ενημέρωση του Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Το Nito Core %1 είναι διαθέσιμο. Χρησιμοποιείτε την έκδοση %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Προβολή έκδοσης</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Υπενθύμιση αργότερα</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Παράλειψη αυτής της έκδοσης</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1977,6 +1997,14 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Έλεγχος για ενημερώσεις στο GitHub κατά την εκκίνηση</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>Το GitHub θα βλέπει τη διεύθυνση IP σας. Ο έλεγχος γίνεται το πολύ μία φορά την ημέρα.</translation>
         </message>
     </context>
     <context>

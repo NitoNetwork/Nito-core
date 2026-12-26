@@ -511,6 +511,26 @@
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core को अद्यावधिक उपलब्ध छ</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 उपलब्ध छ। तपाईं %2 प्रयोग गर्दै हुनुहुन्छ।</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>रिलिज हेर्नुहोस्</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>मलाई पछि सम्झाउनुहोस्</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>यो संस्करण छोड्नुहोस्</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -756,6 +776,14 @@
         <message>
             <source>&amp;Cancel</source>
             <translation>&amp;रद्द गर्नुहोस्</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>सुरु गर्दा GitHub मा अद्यावधिकहरू जाँच्नुहोस्</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub ले तपाईंको IP ठेगाना देख्नेछ। दिनमा बढीमा एक पटक जाँच गरिन्छ।</translation>
         </message>
     </context>
     <context>

@@ -329,6 +329,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Cusboonaysiin ayaa loo heli karaa Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 waa la heli karaa. Waxaad isticmaalaysaa nooca %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Eeg nooca la sii daayay</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Mar dambe i xusuusi</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Ka bood noocan</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -987,6 +1007,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Hagaag</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Ka hubi GitHub wixii cusboonaysiin ah marka la bilaabayo</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub wuxuu arki doonaa cinwaankaaga IP. Hubinta waxaa la sameeyaa ugu badnaan hal mar maalintii.</translation>
         </message>
     </context>
     <context>

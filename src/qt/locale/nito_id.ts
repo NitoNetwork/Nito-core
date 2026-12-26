@@ -514,6 +514,26 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
             <source>Close wallet</source>
             <translation>Tutup dompet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Pembaruan Nito Core tersedia</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 tersedia. Anda menggunakan versi %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Lihat rilis</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ingatkan nanti</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Lewati versi ini</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1316,6 +1336,14 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>&amp;OK</source>
             <translation>O&amp;K</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Periksa pembaruan di GitHub saat aplikasi dimulai</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub akan melihat alamat IP Anda. Pemeriksaan dilakukan paling banyak sekali sehari.</translation>
         </message>
     </context>
     <context>

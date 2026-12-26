@@ -747,6 +747,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core کی اپ ڈیٹ دستیاب ہے</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 دستیاب ہے۔ آپ %2 استعمال کر رہے ہیں۔</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>ریلیز دیکھیں</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>مجھے بعد میں یاد دلائیں</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>اس ورژن کو چھوڑ دیں</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1471,6 +1491,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ٹھیک ہے</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>آغاز پر GitHub پر اپ ڈیٹس کی جانچ کریں</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub کو آپ کا IP پتا نظر آئے گا۔ دن میں زیادہ سے زیادہ ایک بار جانچ کی جائے گی۔</translation>
         </message>
     </context>
     <context>

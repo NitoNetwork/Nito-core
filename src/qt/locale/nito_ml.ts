@@ -673,6 +673,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core അപ്‌ഡേറ്റ് ലഭ്യമാണ്</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ലഭ്യമാണ്. നിങ്ങൾ ഉപയോഗിക്കുന്നത് %2 ആണ്.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>റിലീസ് കാണുക</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>പിന്നീട് ഓർമ്മിപ്പിക്കുക</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ഈ പതിപ്പ് ഒഴിവാക്കുക</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1155,6 +1175,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ശരി</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>ആരംഭിക്കുമ്പോൾ GitHub-ൽ അപ്‌ഡേറ്റുകൾ പരിശോധിക്കുക</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub നിങ്ങളുടെ IP വിലാസം കാണും. ദിവസത്തിൽ പരമാവധി ഒരു തവണ മാത്രമേ പരിശോധിക്കൂ.</translation>
         </message>
     </context>
     <context>

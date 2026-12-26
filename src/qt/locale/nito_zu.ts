@@ -150,6 +150,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Kukhona isibuyekezo se-Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>I-Nito Core %1 isiyatholakala. Usebenzisa inguqulo %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Buka inguqulo ekhishiwe</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ngikhumbuze kamuva</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Yeqa le nguqulo</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -852,6 +872,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Kulungile</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Bheka izibuyekezo ku-GitHub lapho uhlelo luqala</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>I-GitHub izobona ikheli lakho le-IP. Ukuhlola ngeke kwenziwe izikhathi ezingaphezu kwesisodwa ngosuku.</translation>
         </message>
     </context>
     <context>

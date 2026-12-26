@@ -871,6 +871,26 @@ Só é possível assinar com endereços do tipo 'legado'.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Atualização do Nito Core disponível</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>O Nito Core %1 está disponível. Você está usando a versão %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Ver versão</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Lembrar mais tarde</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Ignorar esta versão</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1961,6 +1981,14 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Verificar se há atualizações no GitHub ao iniciar</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>O GitHub verá seu endereço IP. A verificação ocorre no máximo uma vez por dia.</translation>
         </message>
     </context>
     <context>

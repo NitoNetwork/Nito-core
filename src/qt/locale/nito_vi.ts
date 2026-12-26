@@ -627,6 +627,26 @@
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Có bản cập nhật Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Đã có Nito Core %1. Bạn đang dùng phiên bản %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Xem bản phát hành</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Nhắc tôi sau</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Bỏ qua phiên bản này</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1111,6 +1131,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Đồng ý</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Kiểm tra bản cập nhật trên GitHub khi khởi động</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub sẽ thấy địa chỉ IP của bạn. Việc kiểm tra diễn ra tối đa một lần mỗi ngày.</translation>
         </message>
     </context>
     <context>

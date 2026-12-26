@@ -179,6 +179,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core အပ်ဒိတ် ရရှိနိုင်ပါပြီ</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ရရှိနိုင်ပါပြီ။ သင်သည် %2 ကို အသုံးပြုနေပါသည်။</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>ထုတ်ဝေမှုကို ကြည့်ရန်</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>နောက်မှ သတိပေးရန်</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ဤဗားရှင်းကို ကျော်ရန်</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -264,6 +284,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ကောင်းပြီ</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>စတင်ချိန်တွင် GitHub ၌ အပ်ဒိတ် ရှိမရှိ စစ်ဆေးရန်</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub သည် သင့် IP လိပ်စာကို မြင်ရပါမည်။ တစ်နေ့လျှင် အများဆုံး တစ်ကြိမ်သာ စစ်ဆေးပါသည်။</translation>
         </message>
     </context>
     <context>

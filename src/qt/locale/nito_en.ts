@@ -961,6 +961,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core update available</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 is available. You are using %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>View release</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Remind me later</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Skip this version</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -2303,6 +2323,14 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Check GitHub for updates at startup</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub will see your IP address. Checks run at most once a day.</translation>
         </message>
     </context>
     <context>

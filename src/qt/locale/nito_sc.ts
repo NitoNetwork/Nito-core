@@ -124,6 +124,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>B’at un’agiornamentu pro Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 est a disponimentu. Ses impreende sa versione %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Ammustra sa versione</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ammenta·mi·ddu prus a tardu</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Brinca custa versione</translation>
+        </message>
     </context>
     <context>
         <name>Intro</name>
@@ -714,6 +734,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Chirca agiornamentos in GitHub a s’aviu</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub at a bìdere s’indiritzu IP tuo. Su controllu si faghet a su màssimu una borta a sa die.</translation>
         </message>
     </context>
     <context>

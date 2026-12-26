@@ -316,6 +316,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core साठी अद्यतन उपलब्ध आहे</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 उपलब्ध आहे. तुम्ही %2 वापरत आहात.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>प्रकाशित आवृत्ती पहा</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>मला नंतर आठवण करून द्या</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ही आवृत्ती वगळा</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -982,6 +1002,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ठीक आहे</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>सुरू करताना GitHub वर अद्यतने तपासा</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub ला तुमचा IP पत्ता दिसेल. दिवसातून जास्तीत जास्त एकदाच तपासणी केली जाईल.</translation>
         </message>
     </context>
     <context>

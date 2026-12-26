@@ -543,6 +543,26 @@
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core jañartuy qoljetimdi</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 qoljetimdi. Siz %2 nūsqasyn paidalanyp otyrsyz.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Şyğarylymdy köru</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Keiin eske salu</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Osy nūsqany ötkizip jiberu</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -765,6 +785,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Jaraidy</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>İske qosylğanda GitHub saitynan jañartulardy tekseru</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub sizdiñ IP mekenjaiyñyzdy köredi. Tekseru künine eñ köbi bir ret oryndalady.</translation>
         </message>
     </context>
     <context>

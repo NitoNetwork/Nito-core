@@ -745,6 +745,26 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
             <source>Close wallet</source>
             <translation>Wallet schliessen</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Update für Nito Core verfügbar</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ist verfügbar. Sie verwenden Version %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Version ansehen</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Später erinnern</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Diese Version überspringen</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1838,6 +1858,14 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Beim Start auf GitHub nach Updates suchen</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub sieht Ihre IP-Adresse. Die Suche erfolgt höchstens einmal täglich.</translation>
         </message>
     </context>
     <context>

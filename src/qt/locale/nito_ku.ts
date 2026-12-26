@@ -297,6 +297,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Overview</source>
             <translation>&amp;Overview</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nûvekirina Nito Core heye</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 berdest e. Tu guhertoya %2 bi kar tînî.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Weşanê bibîne</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Paşê bi bîra min bixe</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Ji vê guhertoyê derbas bibe</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -498,6 +518,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Temam</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Dema destpêkirinê li GitHub li nûvekirinan bigere</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub dê navnîşana IP ya te bibîne. Her roj herî zêde carekê li nûvekirinan tê gerîn.</translation>
         </message>
     </context>
     <context>

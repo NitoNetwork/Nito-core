@@ -809,6 +809,26 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Hemm aġġornament għal Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 huwa disponibbli. Qed tuża l-verżjoni %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Ara r-rilaxx</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Fakkarni aktar tard</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Aqbeż din il-verżjoni</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1027,6 +1047,14 @@ L-iffirmar huwa possibbli biss b'indirizzi tat-tip 'legacy'.</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Fittex aġġornamenti fuq GitHub meta jibda l-programm</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub se jara l-indirizz IP tiegħek. Il-verifika ssir l-aktar darba kuljum.</translation>
         </message>
     </context>
     <context>

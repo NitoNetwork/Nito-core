@@ -353,6 +353,26 @@ Ko te whakakī i ēnei whakaaronga e taea ana anake ki ngā whakararuraru o te m
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>He whakahōutanga mō Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Kei te wātea a Nito Core %1. Kei te whakamahi koe i te putanga %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Tirohia te putanga</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Whakamaumaharatia ahau ā muri ake</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Tīpokahia tēnei putanga</translation>
+        </message>
     </context>
     <context>
         <name>Intro</name>
@@ -1279,6 +1299,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Ka pai</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Tirohia a GitHub mō ngā whakahōutanga i te tīmatanga</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>Ka kite a GitHub i tō wāhitau IP. E kore e neke atu i te kotahi tirohanga ia rā.</translation>
         </message>
     </context>
     <context>

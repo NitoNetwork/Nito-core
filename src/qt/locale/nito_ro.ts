@@ -791,6 +791,26 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Este disponibilă o actualizare pentru Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 este disponibil. Folosiți versiunea %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Vedeți versiunea</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Amintește-mi mai târziu</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Omite această versiune</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1670,6 +1690,14 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Caută actualizări pe GitHub la pornire</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub va vedea adresa dvs. IP. Verificarea se face cel mult o dată pe zi.</translation>
         </message>
     </context>
     <context>

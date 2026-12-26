@@ -456,6 +456,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>የNito Core ዝማኔ አለ</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ይገኛል። አሁን የሚጠቀሙት %2 ነው።</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>ስሪቱን አሳይ</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>በኋላ አስታውሰኝ</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ይህን ስሪት ዝለል</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -700,6 +720,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;እሺ</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>ሲጀመር በGitHub ላይ ዝማኔዎችን ፈልግ</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub የእርስዎን የIP አድራሻ ያያል። ዝማኔዎች በቀን ቢበዛ አንድ ጊዜ ይፈተሻሉ።</translation>
         </message>
     </context>
     <context>

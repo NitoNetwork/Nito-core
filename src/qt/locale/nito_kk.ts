@@ -543,6 +543,26 @@
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core жаңартуы қолжетімді</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 қолжетімді. Сіз %2 нұсқасын пайдаланып отырсыз.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Шығарылымды көру</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Кейін еске салу</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Осы нұсқаны өткізіп жіберу</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -765,6 +785,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Жарайды</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Іске қосылғанда GitHub сайтынан жаңартуларды тексеру</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub сіздің IP мекенжайыңызды көреді. Тексеру күніне ең көбі бір рет орындалады.</translation>
         </message>
     </context>
     <context>

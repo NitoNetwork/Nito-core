@@ -923,6 +923,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core 有更新</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 已經推出。你而家用緊 %2 版本。</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>睇發佈頁面</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>遲啲提醒我</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>跳過呢個版本</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1942,6 +1962,14 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>啟動嗰陣喺 GitHub 檢查更新</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub 會睇到你嘅 IP 地址。每日最多檢查一次。</translation>
         </message>
     </context>
     <context>

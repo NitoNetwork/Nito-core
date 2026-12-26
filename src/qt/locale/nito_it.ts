@@ -884,6 +884,26 @@ E' possibile firmare solo con indirizzi di tipo "legacy".</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Aggiornamento di Nito Core disponibile</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 è disponibile. Stai usando la versione %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Vedi versione</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ricordamelo più tardi</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Salta questa versione</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -2036,6 +2056,14 @@ Inseriscila esattamente: un valore diverso apre un portafoglio diverso.</transla
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Cerca aggiornamenti su GitHub all’avvio</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub vedrà il tuo indirizzo IP. La verifica viene eseguita al massimo una volta al giorno.</translation>
         </message>
     </context>
     <context>

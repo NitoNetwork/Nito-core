@@ -863,6 +863,26 @@ Podpisywanie jest możliwe tylko z adresami typu 'legacy'.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Dostępna aktualizacja Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Dostępna jest wersja Nito Core %1. Używasz wersji %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Zobacz wydanie</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Przypomnij później</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Pomiń tę wersję</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -2011,6 +2031,14 @@ Wprowadź je dokładnie: inna wartość otwiera inny portfel.</translation>
         <message>
             <source>&amp;OK</source>
             <translation>O&amp;K</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Sprawdzaj aktualizacje w serwisie GitHub przy uruchamianiu</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub pozna Twój adres IP. Aktualizacje są sprawdzane najwyżej raz dziennie.</translation>
         </message>
     </context>
     <context>

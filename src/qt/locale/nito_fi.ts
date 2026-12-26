@@ -837,6 +837,26 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core -päivitys saatavilla</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 on saatavilla. Käytössäsi on versio %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Näytä julkaisu</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Muistuta myöhemmin</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Ohita tämä versio</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1817,6 +1837,14 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Tarkista päivitykset GitHubista käynnistyksen yhteydessä</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub näkee IP-osoitteesi. Päivitykset tarkistetaan enintään kerran päivässä.</translation>
         </message>
     </context>
     <context>

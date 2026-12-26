@@ -15,8 +15,10 @@
 #include <qt/guiconstants.h>
 #include <qt/guiutil.h>
 #include <qt/optionsmodel.h>
+#include <qt/releasecheck.h>
 
 #include <chainparams.h>
+#include <common/args.h>
 #include <common/system.h>
 #include <consensus/params.h>
 #include <interfaces/node.h>
@@ -35,6 +37,7 @@
 #include <QIntValidator>
 #include <QLocale>
 #include <QMessageBox>
+#include <QSettings>
 #include <QSystemTrayIcon>
 #include <QTimer>
 
@@ -99,6 +102,9 @@ OptionsDialog::OptionsDialog(QWidget* parent, bool enableWallet)
     ui->setupUi(this);
 
     /* Main elements init */
+    ui->checkForUpdates->setChecked(gArgs.GetBoolArg("-checkupdates", ReleaseCheck::Enabled(QSettings{})));
+    ui->checkForUpdates->setEnabled(!gArgs.IsArgSet("-checkupdates"));
+    ui->checkForUpdates->setAccessibleDescription(ui->updatePrivacyNotice->text());
     ui->databaseCache->setMinimum(nMinDbCache);
     ui->databaseCache->setMaximum(nMaxDbCache);
     ui->threadsScriptVerif->setMinimum(-GetNumCores());
@@ -409,6 +415,9 @@ void OptionsDialog::on_okButton_clicked()
     model->setData(model->index(OptionsModel::FontForMoney, 0), ui->moneyFont->itemData(ui->moneyFont->currentIndex()));
 
     mapper->submit();
+    if (!gArgs.IsArgSet("-checkupdates")) {
+        QSettings{}.setValue(ReleaseCheck::ENABLED, ui->checkForUpdates->isChecked());
+    }
     accept();
     updateDefaultProxyNets();
 }

@@ -115,6 +115,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core جي اپڊيٽ موجود آهي</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 موجود آهي. توهان %2 استعمال ڪري رهيا آهيو.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>رليز ڏسو</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>مون کي پوءِ ياد ڏياريو</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>هي نسخو ڇڏي ڏيو</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -289,6 +309,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ٺيڪ</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>شروع ٿيڻ وقت GitHub تي اپڊيٽون چيڪ ڪريو</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub کي توهان جو IP پتو نظر ايندو. ڏينهن ۾ وڌ ۾ وڌ هڪ ڀيرو چڪاس ٿيندي.</translation>
         </message>
     </context>
     <context>

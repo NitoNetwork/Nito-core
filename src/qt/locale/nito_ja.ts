@@ -909,6 +909,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core の更新があります</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 が利用可能です。現在のバージョンは %2 です。</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>リリースを表示</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>後で通知する</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>このバージョンをスキップ</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -2049,6 +2069,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>&amp;OK</source>
             <translation>OK(&amp;O)</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>起動時に GitHub で更新を確認する</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub にお使いの IP アドレスが伝わります。更新の確認は 1 日に最大 1 回行われます。</translation>
         </message>
     </context>
     <context>

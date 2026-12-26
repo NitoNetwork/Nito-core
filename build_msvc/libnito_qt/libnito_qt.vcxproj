@@ -45,6 +45,8 @@
     <ClCompile Include="..\..\src\qt\receivecoinsdialog.cpp" />
     <ClCompile Include="..\..\src\qt\receiverequestdialog.cpp" />
     <ClCompile Include="..\..\src\qt\recentrequeststablemodel.cpp" />
+    <ClCompile Include="..\..\src\qt\releasecheck.cpp" />
+    <ClCompile Include="..\..\src\qt\releasetransport.cpp" />
     <ClCompile Include="..\..\src\qt\rpcconsole.cpp" />
     <ClCompile Include="..\..\src\qt\sendcoinsdialog.cpp" />
     <ClCompile Include="..\..\src\qt\sendcoinsentry.cpp" />

@@ -869,6 +869,26 @@ Försök igen.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>En uppdatering för Nito Core är tillgänglig</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 är tillgänglig. Du använder version %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Visa utgåvan</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Påminn mig senare</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Hoppa över den här versionen</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1883,6 +1903,14 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Ok</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Sök efter uppdateringar på GitHub vid start</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub kommer att se din IP-adress. Sökningen görs högst en gång per dag.</translation>
         </message>
     </context>
     <context>

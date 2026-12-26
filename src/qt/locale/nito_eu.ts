@@ -715,6 +715,26 @@ Sinatzea 'legacy' motako helbideekin soilik da posible</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core eguneratzeko aukera dago</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 erabilgarri dago. %2 bertsioa erabiltzen ari zara.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Ikusi argitalpena</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Gogorarazi gero</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Saltatu bertsio hau</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1350,6 +1370,14 @@ Sinatzea 'legacy' motako helbideekin soilik da posible</translation>
         <message>
             <source>Cancel</source>
             <translation>Utzi</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Bilatu eguneraketak GitHub-en abiaraztean</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub-ek zure IP helbidea ikusiko du. Gehienez egunean behin bilatuko dira eguneraketak.</translation>
         </message>
     </context>
     <context>

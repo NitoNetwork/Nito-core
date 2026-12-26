@@ -356,6 +356,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core ਲਈ ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ਉਪਲਬਧ ਹੈ। ਤੁਸੀਂ %2 ਵਰਤ ਰਹੇ ਹੋ।</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>ਰੀਲੀਜ਼ ਵੇਖੋ</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>ਮੈਨੂੰ ਬਾਅਦ ਵਿੱਚ ਯਾਦ ਕਰਵਾਓ</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ਇਹ ਵਰਜਨ ਛੱਡੋ</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1040,6 +1060,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ਠੀਕ ਹੈ</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ GitHub ਉੱਤੇ ਅੱਪਡੇਟਾਂ ਦੀ ਜਾਂਚ ਕਰੋ</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub ਨੂੰ ਤੁਹਾਡਾ IP ਪਤਾ ਦਿਸੇਗਾ। ਦਿਨ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਇੱਕ ਵਾਰ ਜਾਂਚ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।</translation>
         </message>
     </context>
     <context>

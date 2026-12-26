@@ -285,6 +285,26 @@
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Dagføring til Nito Core er tøk</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 er tøk. Tú brúkar útgávu %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Vís útgávu</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Minn meg á seinni</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Lop hesa útgávuna um</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -656,6 +676,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Í lagi</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Leita eftir dagføringum á GitHub við uppstart</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub sær tína IP-adressu. Leitað verður í mesta lagi eina ferð um dagin.</translation>
         </message>
     </context>
     <context>

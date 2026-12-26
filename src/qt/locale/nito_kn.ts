@@ -148,6 +148,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core ನವೀಕರಣ ಲಭ್ಯವಿದೆ</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ಲಭ್ಯವಿದೆ. ನೀವು %2 ಬಳಸುತ್ತಿದ್ದೀರಿ.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>ಬಿಡುಗಡೆ ನೋಡಿ</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>ನಂತರ ನೆನಪಿಸಿ</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ಈ ಆವೃತ್ತಿಯನ್ನು ಬಿಟ್ಟುಬಿಡಿ</translation>
+        </message>
     </context>
     <context>
         <name>Intro</name>
@@ -800,6 +820,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ಸರಿ</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>ಪ್ರಾರಂಭಿಸುವಾಗ GitHub ನಲ್ಲಿ ನವೀಕರಣಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub ನಿಮ್ಮ IP ವಿಳಾಸವನ್ನು ನೋಡಬಹುದು. ದಿನಕ್ಕೆ ಹೆಚ್ಚೆಂದರೆ ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ.</translation>
         </message>
     </context>
     <context>

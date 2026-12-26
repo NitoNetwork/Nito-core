@@ -748,6 +748,26 @@ Solicitar pagos (genera códigos QR y nito: URI)
             <source>&amp;Overview</source>
             <translation>&amp;Vista general</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Actualización de Nito Core disponible</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 está disponible. Está usando la versión %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Ver versión</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Recordármelo más tarde</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Omitir esta versión</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1634,6 +1654,14 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Buscar actualizaciones en GitHub al iniciar</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub verá su dirección IP. Se comprobará si hay actualizaciones como máximo una vez al día.</translation>
         </message>
     </context>
     <context>

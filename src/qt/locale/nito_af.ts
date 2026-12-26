@@ -192,6 +192,26 @@ Hierdie is die adresse waar u Nitos sal ontvang. Ons beveel aan dat u 'n nuwe ad
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core-opdatering beskikbaar</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 is beskikbaar. Jy gebruik weergawe %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Bekyk vrystelling</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Herinner my later</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Slaan hierdie weergawe oor</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -462,6 +482,14 @@ Die migrasieproses sal 'n rugsteun van die beursie skep voordat dit migreer. Hie
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Kyk op GitHub vir opdaterings wanneer die toepassing begin</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub sal jou IP-adres sien. Daar word hoogstens een keer per dag vir opdaterings gekyk.</translation>
         </message>
     </context>
     <context>

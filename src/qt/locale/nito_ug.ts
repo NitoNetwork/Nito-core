@@ -278,6 +278,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core يېڭىلانمىسى بار</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 نى ئىشلەتكىلى بولىدۇ. سىز %2 نى ئىشلىتىۋاتىسىز.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>نەشرىنى كۆرسەت</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>كېيىن ئەسكەرت</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>بۇ نەشرىدىن ئاتلا</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -374,6 +394,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;جەزملەش</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>قوزغالغاندا GitHub دىن يېڭىلانمىنى تەكشۈر</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub سىزنىڭ IP ئادرېسىڭىزنى كۆرىدۇ. كۈنىگە كۆپ بولغاندا بىر قېتىم تەكشۈرۈلىدۇ.</translation>
         </message>
     </context>
     <context>

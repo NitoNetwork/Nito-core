@@ -23,6 +23,8 @@ public:
 
 private Q_SLOTS:
     void translatedDialogButtons();
+    void releaseCheckPolicy();
+    void releaseNotice();
     void paletteTests();
     void appTests();
     void guiTests(NitoGUI* window);

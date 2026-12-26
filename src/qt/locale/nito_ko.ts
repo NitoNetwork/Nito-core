@@ -913,6 +913,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Migrate a wallet</source>
             <translation>지갑을 마이그레이션합니다</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core 업데이트 사용 가능</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 버전을 사용할 수 있습니다. 현재 사용 중인 버전은 %2입니다.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>릴리스 보기</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>나중에 알림</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>이 버전 건너뛰기</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1998,6 +2018,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Current settings will be backed up at "%1".</source>
             <translation>현재 설정은 "%1"에 백업됩니다.</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>시작할 때 GitHub에서 업데이트 확인</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub에서 사용자의 IP 주소를 볼 수 있습니다. 업데이트는 하루에 최대 한 번 확인합니다.</translation>
         </message>
     </context>
     <context>

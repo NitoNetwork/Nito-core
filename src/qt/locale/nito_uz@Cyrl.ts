@@ -810,6 +810,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core учун янгиланиш мавжуд</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 мавжуд. Сиз %2 версиясидан фойдаланяпсиз.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Релизни кўриш</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Кейинроқ эслатиш</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Бу версияни ўтказиб юбориш</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1689,6 +1709,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Хўп</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Ишга тушганда GitHub орқали янгиланишларни текшириш</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub IP манзилингизни кўради. Текширув кунига кўпи билан бир марта амалга оширилади.</translation>
         </message>
     </context>
     <context>

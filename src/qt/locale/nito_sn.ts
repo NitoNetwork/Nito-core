@@ -198,6 +198,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Pane chigadziriso cheNito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 yava kuwanikwa. Uri kushandisa vhezheni %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Ona vhezheni yaburitswa</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ndiyeuchidze gare gare</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Svetuka iyi vhezheni</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -937,6 +957,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Zvakanaka</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Tarisa paGitHub kana paine zvigadziriso paunotanga purogiramu</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub ichaona kero yako yeIP. Kuongorora hakupfuuri kamwe chete pazuva.</translation>
         </message>
     </context>
     <context>

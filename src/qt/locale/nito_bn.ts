@@ -370,6 +370,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core-এর আপডেট পাওয়া যাচ্ছে</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 পাওয়া যাচ্ছে। আপনি %2 ব্যবহার করছেন।</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>রিলিজ দেখুন</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>পরে মনে করিয়ে দিন</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>এই সংস্করণটি বাদ দিন</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1314,6 +1334,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;ঠিক আছে</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>চালু করার সময় GitHub-এ আপডেট আছে কি না দেখুন</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub আপনার IP ঠিকানা দেখতে পাবে। দিনে সর্বোচ্চ একবার আপডেট পরীক্ষা করা হয়।</translation>
         </message>
     </context>
     <context>

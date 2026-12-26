@@ -534,6 +534,26 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Sasisho la Nito Core linapatikana</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 inapatikana. Unatumia toleo la %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Tazama toleo</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Nikumbushe baadaye</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Ruka toleo hili</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1484,6 +1504,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Sawa</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Tafuta masasisho kwenye GitHub programu inapoanza</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub itaona anwani yako ya IP. Ukaguzi hautafanywa zaidi ya mara moja kwa siku.</translation>
         </message>
     </context>
     <context>

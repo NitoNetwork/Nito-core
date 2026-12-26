@@ -872,6 +872,26 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core üçin täzelenme bar</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 elýeterli. Siz %2 wersiýasyny ulanýarsyňyz.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Neşiri görkez</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Soň ýatlat</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Bu wersiýadan geç</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1919,6 +1939,14 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         <message>
             <source>&amp;OK</source>
             <translation>Bo&amp;lýar</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Işe girizilende GitHub-da täzelenmeleri barla</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub IP salgyňyzy görer. Günde iň köp bir gezek barlag geçirilýär.</translation>
         </message>
     </context>
     <context>

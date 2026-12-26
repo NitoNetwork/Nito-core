@@ -900,6 +900,26 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Frissítés érhető el a Nito Core-hoz</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Elérhető a Nito Core %1. Jelenleg a(z) %2 verziót használja.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Kiadás megtekintése</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Emlékeztessen később</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Verzió kihagyása</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1994,6 +2014,14 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Frissítések keresése a GitHubon indításkor</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>A GitHub látni fogja az IP-címét. A keresés naponta legfeljebb egyszer történik.</translation>
         </message>
     </context>
     <context>

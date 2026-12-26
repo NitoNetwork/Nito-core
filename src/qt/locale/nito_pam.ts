@@ -346,6 +346,26 @@
             <source>&amp;Overview</source>
             <translation>&amp;Overview</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Atin yang update ing Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Atin nang Nito Core %1. Ing gagamitan mu bersyon %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Lawen ing release</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Ipaalala mu kaku kaybat</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Laktawan ing bersyon a ini</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -580,6 +600,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Lawen king GitHub nung atin yang update pamanumpisa</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>Akit ning GitHub ing IP address mu. Ali lalampas king makapamisan king metung a aldo ing pamag-check.</translation>
         </message>
     </context>
     <context>

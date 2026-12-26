@@ -941,6 +941,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Доступно обновление Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Доступна версия Nito Core %1. Вы используете версию %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Посмотреть выпуск</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Напомнить позже</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Пропустить эту версию</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -2103,6 +2123,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Current settings will be backed up at "%1".</source>
             <translation>Резервная копия текущих настроек будет сохранена в «%1».</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Проверять наличие обновлений на GitHub при запуске</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub увидит ваш IP-адрес. Проверка выполняется не чаще одного раза в день.</translation>
         </message>
     </context>
     <context>

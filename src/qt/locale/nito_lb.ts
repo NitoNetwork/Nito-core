@@ -178,6 +178,26 @@ D'Signatur ass nëmmen mat Adressen vum Typ 'legacy' méiglech.</translation>
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Eng Aktualiséierung fir Nito Core ass disponibel</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ass disponibel. Dir benotzt d’Versioun %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Versioun weisen</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Mech méi spéit erënneren</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Dës Versioun iwwersprangen</translation>
+        </message>
     </context>
     <context>
         <name>Intro</name>
@@ -774,6 +794,14 @@ Continue?</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Beim Start op GitHub no Aktualiséierunge sichen</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub gesäit Är IP-Adress. Et gëtt héchstens eemol den Dag no Aktualiséierunge gesicht.</translation>
         </message>
     </context>
     <context>

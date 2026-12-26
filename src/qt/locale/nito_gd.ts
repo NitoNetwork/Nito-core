@@ -144,6 +144,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Tha ùrachadh ri fhaighinn airson Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Tha Nito Core %1 ri fhaighinn. Tha thu a’ cleachdadh tionndadh %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Seall an sgaoileadh</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Cuir nam chuimhne nas anmoiche</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Leum thairis air an tionndadh seo</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletDialog</name>
@@ -311,6 +331,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Ceart ma-thà</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Thoir sùil air GitHub airson ùrachaidhean aig àm tòiseachaidh</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>Chì GitHub an seòladh IP agad. Cha dèanar an sgrùdadh ach aon turas san latha air a’ char as motha.</translation>
         </message>
     </context>
     <context>

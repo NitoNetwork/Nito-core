@@ -12,6 +12,7 @@
 #include <qt/nitogui.h>
 #include <qt/networkstyle.h>
 #include <qt/nitotheme.h>
+#include <qt/releasecheck.h>
 #include <qt/rpcconsole.h>
 #include <test/util/setup_common.h>
 #include <util/chaintype.h>
@@ -21,6 +22,7 @@
 #include <QByteArray>
 #include <QColor>
 #include <QDialogButtonBox>
+#include <QDir>
 #include <QImage>
 #include <QLineEdit>
 #include <QMessageBox>
@@ -28,11 +30,14 @@
 #include <QPushButton>
 #include <QRegularExpression>
 #include <QScopedPointer>
+#include <QSettings>
 #include <QSignalSpy>
 #include <QStyleOptionButton>
 #include <QString>
+#include <QTemporaryDir>
 #include <QTest>
 #include <QTextEdit>
+#include <QTranslator>
 #include <QtGlobal>
 #include <QtTest/QtTestWidgets>
 #include <QtTest/QtTestGui>
@@ -143,6 +148,90 @@ void AppTests::translatedDialogButtons()
         settings.setStandardButtons(QMessageBox::Reset | QMessageBox::Abort);
         QCOMPARE(settings.button(QMessageBox::Reset)->text(), QString::fromUtf8(test.reset));
         QCOMPARE(settings.button(QMessageBox::Abort)->text(), QString::fromUtf8(test.abort));
+    }
+}
+
+void AppTests::releaseCheckPolicy()
+{
+    using namespace ReleaseCheck;
+    QTemporaryDir directory;
+    QVERIFY(directory.isValid());
+    const QString file{directory.filePath("preferences.ini")};
+    {
+        QSettings settings(file, QSettings::IniFormat);
+        QVERIFY(Enabled(settings));
+        settings.setValue(ENABLED, false);
+    }
+    QVERIFY(!Enabled(QSettings{file, QSettings::IniFormat}));
+
+    constexpr qint64 now{1'800'000'000};
+    QVERIFY(IsDue(0, now));
+    QVERIFY(!IsDue(now + 1, now));
+    QVERIFY(!IsDue(now - 86'399, now));
+    QVERIFY(IsDue(now - 86'400, now));
+    QVERIFY(NetworkAllowed(true, false, false));
+    QVERIFY(!NetworkAllowed(false, false, false));
+    QVERIFY(!NetworkAllowed(true, true, false));
+    QVERIFY(!NetworkAllowed(true, false, true));
+
+    const QByteArray stable{R"({"draft":false,"prerelease":false,"tag_name":"v4.10.0","html_url":"https://invalid.example/"})"};
+    QCOMPARE(ParseRelease(stable), QStringLiteral("v4.10.0"));
+    QVERIFY(IsNewerRelease("v4.10.0", 4, 9, 99));
+    QVERIFY(IsNewerRelease("v5.0.0", 4, 10, 0));
+    QVERIFY(IsNewerRelease("v4.2.1", 4, 2, 0));
+    QVERIFY(!IsNewerRelease("v4.2.0", 4, 2, 0));
+    QVERIFY(!IsNewerRelease("v4.9.9", 4, 10, 0));
+    for (const auto* tag : {"4.10.0", "v4.10", "v4.010.0", "v5.0.0-rc1", "v5.0.0+build",
+                            "v5.0.0\n", "v5.0.0.0", "v99999999999.0.0", "<b>v5.0.0</b>"}) {
+        QVERIFY2(!IsNewerRelease(tag, 4, 2, 0), tag);
+        QVERIFY2(ParseRelease(QByteArray{stable}.replace("v4.10.0", tag)).isEmpty(), tag);
+    }
+    QVERIFY(ParseRelease(QByteArray{stable}.replace("\"draft\":false", "\"draft\":true")).isEmpty());
+    QVERIFY(ParseRelease(QByteArray{stable}.replace("\"prerelease\":false", "\"prerelease\":true")).isEmpty());
+    QVERIFY(ParseRelease(QByteArray{stable}.replace("false", "\"false\"")).isEmpty());
+    QVERIFY(ParseRelease(R"({"tag_name":"v5.0.0"})").isEmpty());
+    QVERIFY(ParseRelease(stable + QByteArray(512 * 1024, ' ')).isEmpty());
+    QVERIFY(ParseRelease({}).isEmpty());
+}
+
+void AppTests::releaseNotice()
+{
+    // Test the shipped resources too. A missing context or a dropped TS file
+    // otherwise silently falls back to the English source at runtime.
+    const auto locales = QDir(":/translations").entryList(QDir::Files);
+    QVERIFY(locales.contains("en"));
+    for (const auto& locale : locales) {
+        QTranslator catalog;
+        QVERIFY2(catalog.load(":/translations/" + locale), qPrintable(locale));
+        for (const auto* label : {"Nito Core update available", "View release", "Remind me later", "Skip this version"}) {
+            QVERIFY2(!catalog.translate("NitoGUI", label).isEmpty(), qPrintable(locale));
+        }
+        const auto text = catalog.translate("NitoGUI", "Nito Core %1 is available. You are using %2.");
+        QVERIFY2(text.count("%1") == 1 && text.count("%2") == 1, qPrintable(locale));
+        QVERIFY2(!catalog.translate("OptionsDialog", "Check GitHub for updates at startup").isEmpty(), qPrintable(locale));
+        QVERIFY2(!catalog.translate("OptionsDialog", "GitHub will see your IP address. Checks run at most once a day.").isEmpty(), qPrintable(locale));
+    }
+
+    // Exercise the real dialog with local callbacks only, including dismissals.
+    for (const auto role : {QMessageBox::RejectRole, QMessageBox::ActionRole, QMessageBox::AcceptRole}) {
+        int views{0};
+        int skips{0};
+        QScopedPointer<QMessageBox> box{ReleaseCheck::CreateNotice(
+            nullptr, "v4.10.0", "v4.2.0", [&] { ++views; }, [&] { ++skips; })};
+        QCOMPARE(box->textFormat(), Qt::PlainText);
+        QVERIFY(box->text().contains("v4.10.0"));
+        QVERIFY(box->text().contains("v4.2.0"));
+        QCOMPARE(box->buttons().size(), 3);
+        QCOMPARE(box->buttonRole(box->defaultButton()), QMessageBox::RejectRole);
+        QCOMPARE(box->escapeButton(), box->defaultButton());
+        QAbstractButton* chosen{nullptr};
+        for (auto* button : box->buttons()) {
+            if (box->buttonRole(button) == role) chosen = button;
+        }
+        QVERIFY(chosen);
+        chosen->click();
+        QCOMPARE(views, role == QMessageBox::AcceptRole ? 1 : 0);
+        QCOMPARE(skips, role == QMessageBox::ActionRole ? 1 : 0);
     }
 }
 

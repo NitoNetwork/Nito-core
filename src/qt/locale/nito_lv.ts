@@ -443,6 +443,26 @@
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Pieejams Nito Core atjauninājums</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Ir pieejams Nito Core %1. Jūs izmantojat versiju %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Skatīt laidienu</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Atgādināt vēlāk</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Izlaist šo versiju</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -864,6 +884,14 @@
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Startējot pārbaudīt atjauninājumus vietnē GitHub</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub redzēs jūsu IP adresi. Pārbaude notiek ne biežāk kā reizi dienā.</translation>
         </message>
     </context>
     <context>

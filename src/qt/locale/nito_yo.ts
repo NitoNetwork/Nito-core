@@ -112,6 +112,26 @@
             <source>&amp;Settings</source>
             <translation>&amp;Settings</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Ẹ̀yà tuntun Nito Core wà</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 ti jáde. O ń lo ẹ̀yà %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Wo ẹ̀yà tuntun</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Rán mi létí nígbà míì</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Fò kọjá ẹ̀yà yìí</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -215,6 +235,14 @@
         <message>
             <source>&amp;Cancel</source>
             <translation>&amp;Fagilé</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Ṣàyẹ̀wò àwọn àfikún tuntun lórí GitHub nígbà tí ètò bá bẹ̀rẹ̀</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub yóò rí àdírẹ́sì IP rẹ. Àyẹ̀wò náà kò ní ju ẹ̀ẹ̀kan lọ lójúmọ́.</translation>
         </message>
     </context>
     <context>

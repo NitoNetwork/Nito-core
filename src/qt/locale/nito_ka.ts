@@ -775,6 +775,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>ხელმისაწვდომია Nito Core-ის განახლება</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>ხელმისაწვდომია Nito Core %1. თქვენ იყენებთ ვერსიას %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>გამოშვების ნახვა</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>მოგვიანებით შემახსენე</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>ამ ვერსიის გამოტოვება</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1472,6 +1492,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;კარგი</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>გაშვებისას განახლებების შემოწმება GitHub-ზე</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub დაინახავს თქვენს IP მისამართს. შემოწმება სრულდება დღეში არაუმეტეს ერთხელ.</translation>
         </message>
     </context>
     <context>

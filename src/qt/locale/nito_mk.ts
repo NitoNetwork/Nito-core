@@ -836,6 +836,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Достапно е ажурирање за Nito Core</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Достапна е верзијата Nito Core %1. Ја користите верзијата %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Прикажи го изданието</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Потсети ме подоцна</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Прескокни ја оваа верзија</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1127,6 +1147,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Cancel</source>
             <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Провери за ажурирања на GitHub при стартување</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub ќе ја види вашата IP-адреса. Проверката се врши најмногу еднаш дневно.</translation>
         </message>
     </context>
     <context>

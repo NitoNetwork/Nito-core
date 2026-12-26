@@ -393,6 +393,26 @@
             <source>Open Wallet</source>
             <translation>Open Wallet</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nova versio Nito Core praesto est</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 praesto est. Versione %2 uteris.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Versionem ostende</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Postea me commone</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Hanc versionem praeteri</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -719,6 +739,14 @@
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Bene</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>In initio in GitHub novas versiones quaerere</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub inscriptionem tuam IP videbit. Novae versiones semel in die ad summum quaeruntur.</translation>
         </message>
     </context>
     <context>

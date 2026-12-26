@@ -613,6 +613,26 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Hai unha actualización de Nito Core dispoñíbel</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 está dispoñíbel. Está a usar a versión %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Ver a versión</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Lembrarmo máis tarde</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Omitir esta versión</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -1210,6 +1230,14 @@ Firmar é posible unicamente con enderezos de tipo 'legacy'.</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Aceptar</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Buscar actualizacións en GitHub ao iniciar</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub verá o seu enderezo IP. A comprobación faise como máximo unha vez ao día.</translation>
         </message>
     </context>
     <context>

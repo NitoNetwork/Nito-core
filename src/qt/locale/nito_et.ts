@@ -563,6 +563,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core’i uuendus on saadaval</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 on saadaval. Kasutad versiooni %2.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Vaata väljalaset</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Tuleta hiljem meelde</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Jäta see versioon vahele</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -991,6 +1011,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Otsi käivitamisel GitHubist uuendusi</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub näeb sinu IP-aadressi. Uuendusi otsitakse kõige rohkem üks kord päevas.</translation>
         </message>
     </context>
     <context>

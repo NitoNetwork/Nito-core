@@ -789,6 +789,26 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Nito Core update available</source>
+            <translation>Nito Core yeniləməsi mövcuddur</translation>
+        </message>
+        <message>
+            <source>Nito Core %1 is available. You are using %2.</source>
+            <translation>Nito Core %1 mövcuddur. Siz %2 versiyasından istifadə edirsiniz.</translation>
+        </message>
+        <message>
+            <source>View release</source>
+            <translation>Buraxılışa bax</translation>
+        </message>
+        <message>
+            <source>Remind me later</source>
+            <translation>Sonra xatırlat</translation>
+        </message>
+        <message>
+            <source>Skip this version</source>
+            <translation>Bu versiyanı ötür</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1394,6 +1414,14 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Oldu</translation>
+        </message>
+        <message>
+            <source>Check GitHub for updates at startup</source>
+            <translation>Başlanğıcda GitHub-da yeniləmələri yoxla</translation>
+        </message>
+        <message>
+            <source>GitHub will see your IP address. Checks run at most once a day.</source>
+            <translation>GitHub IP ünvanınızı görəcək. Yeniləmələr gündə ən çox bir dəfə yoxlanılır.</translation>
         </message>
     </context>
     <context>
