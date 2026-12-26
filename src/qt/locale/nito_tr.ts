@@ -64,8 +64,8 @@
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Bunlar ödeme almak için kullanacağınız nito adreslerinizdir. Yeni adres oluşturmak için ödeme alma sekmesindeki 'Yeni alıcı adresi oluşturun' kısmına tıklayın.
-İmzalama sadece 'legacy' tipindeki adreslerle mümkündür.</translation>
+            <translation>Bunlar ödemeleri almak için Nito adresleriniz. Yeni adresler oluşturmak için Alın tabunda 'Yeni alıcı adresi oluştur' düğmesini kullanın.
+İmzalama sadece 'lease' türü adreslerle mümkündür.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -149,8 +149,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>This operation needs your wallet passphrase to unlock the wallet.</source>
-            <translation>Bu işlemi yapabilmek için cüzdan parolanızı girmeniz gerekmektedir
-Cüzdan kilidini aç.</translation>
+            <translation>Bu işlemi yapabilmek için cüzdan parolanızı girmeniz gerekmektedir Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Unlock wallet</source>
@@ -236,6 +235,14 @@ Cüzdan kilidini aç.</translation>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Uyarı: Caps lock açık</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Cüzdan şifreleme için girilen eski şifre cümle yanlıştır. Bir null karakter içerir (yani - bir sıfır bayt). Eğer şifre bu yazılımın 25.0'dan önceki bir sürümü ile ayarlanmışsa, lütfen sadece ilk boş karaktere kadar olan karakterlerle tekrar deneyin — fakat bu karakterleri de dahil etmeyin.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -261,6 +268,14 @@ Cüzdan kilidini aç.</translation>
         <message>
             <source>Internal error</source>
             <translation>İç hata</translation>
+        </message>
+        <message>
+            <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
+            <translation>Önemli bir hata oluştu. %1 artık güvenli bir şekilde devam edemeyecek ve çıkacak.</translation>
+        </message>
+        <message>
+            <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
+            <translation>Bir iç hata oluştu. %1 güvenli bir şekilde devam etmeye çalışacak. Bu, aşağıda açıklandığı gibi rapor edilebilecek beklenmedik bir hatadır.</translation>
         </message>
     </context>
     <context>
@@ -293,7 +308,7 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>Bir nito adresi giriniz (örneğin %1)</translation>
+            <translation>Bir Nito adresi giriniz (mesela %1)</translation>
         </message>
         <message>
             <source>Onion</source>
@@ -379,6 +394,90 @@ Cüzdan kilidini aç.</translation>
             <translation>
                 <numerusform>%n yıl</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Yönlendirilemez</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Tamamlı Relay</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Blok Reli</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Hata</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Adresi Al</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Yerleştir "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Varsayılan sistem fontu "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Özel…</translation>
         </message>
     </context>
     <context>
@@ -810,11 +909,11 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>HD key generation is &lt;b&gt;enabled&lt;/b&gt;</source>
-            <translation>HD anahtar üreticiler kullanilabilir</translation>
+            <translation>HD anahtar üreticiler &lt;b&gt;kullanilabilir&lt;/b&gt;</translation>
         </message>
         <message>
             <source>HD key generation is &lt;b&gt;disabled&lt;/b&gt;</source>
-            <translation>HD anahtar üreticiler kullanılamaz</translation>
+            <translation>HD anahtar üreticiler &lt;b&gt;kullanılamaz&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Private key &lt;b&gt;disabled&lt;/b&gt;</source>
@@ -822,11 +921,11 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;unlocked&lt;/b&gt;</source>
-            <translation>Cüzdan &lt;b&gt;şifrelenmiş&lt;/b&gt; ve şu anda &lt;b&gt;kilitli değil</translation>
+            <translation>Cüzdan &lt;b&gt;şifrelenmiş&lt;/b&gt; ve şu anda &lt;b&gt;kilitli değil&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;locked&lt;/b&gt;</source>
-            <translation>Cüzdan &lt;b&gt;şifrelenmiş&lt;/b&gt; ve şu anda &lt;b&gt;kilitlidir</translation>
+            <translation>Cüzdan &lt;b&gt;şifrelenmiş&lt;/b&gt; ve şu anda &lt;b&gt;kilitlidir&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Original message:</source>
@@ -834,11 +933,11 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma İfadesini Göster…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Cüzdanın BIP39 geri alma ifadesini göster</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
@@ -847,6 +946,38 @@ Cüzdan kilidini aç.</translation>
         <message>
             <source>Migrate a wallet</source>
             <translation>Bir cüzdanı taşı</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Show the %1 help message to get a list with possible Nito command-line options</source>
+            <translation>Olası Nito komut satırı seçeneklerinin listesini almak için %1 yardım mesajını gösterin</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Indexing blocks on disk…</source>
+            <translation>Bloklar diske indeksleniyor…</translation>
+        </message>
+        <message>
+            <source>Processing blocks on disk…</source>
+            <translation>Bloklar diske işleniyor…</translation>
+        </message>
+        <message>
+            <source>%1 behind</source>
+            <translation>%1 geride</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Cüzdan oluşturulurken hata meydana geldi</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Yeni cüzdan oluşturulamıyor, yazılım SQLite desteği olmadan derlenmiş (descriptor cüzdanlar için gereklidir).</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -984,7 +1115,7 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Her girdi için +/- %1 satoshi değişebilir.</translation>
+            <translation>Her girdi için +/- %1 nitoshi değişebilir.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -997,6 +1128,22 @@ Cüzdan kilidini aç.</translation>
         <message>
             <source>(change)</source>
             <translation>(değiştir)</translation>
+        </message>
+        <message>
+            <source>Coin Selection</source>
+            <translation>Koin Seçimi</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>&amp;Harcanmamışı kilitle</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>&amp;Harcanmamışın kilidini aç</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1204,11 +1351,11 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma ifadesi</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Restore etmek</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1216,27 +1363,27 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>kelime1 kelime2 ... kelime12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Cüzdanı Yarat veya Geri Yükle</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Yeni bir cüzdan oluştur veya mevcut bir cüzdanı geri yükle.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Bir cüzdan adı verin, sonra nasıl devam edeceğinizi seçin.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Bu cüzdanı mevcut bir wallet.dat yedek dosyasından geri getir. Bu, cüzdan geçmişini bu dosyada depolamaya devam eder.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>wallet.dat dosyasından geri al</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -1288,6 +1435,19 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>BIP39 parola ifadesini eksiksiz olarak ve ayrı kaydettiğinizi onaylayın.</translation>
         </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Bu cüzdanı BIP39 geri alma ifadesinden yarat. Tam zincirden kaynaklanan işlem geçmişi ve geçerli harcama fonları cüzdan açılmadan önce otomatik olarak geri kazanılır.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>12 veya 24 BIP39 İngilizce kelimesini boşluklarla ayırarak girin. Tam zincirden kaynaklanan işlem geçmişi ve geçerli harcama fonları cüzdan açılmadan önce otomatik olarak geri kazanılır. Mevcut zincirler cüzdan geçmişi endeksleri ve çarpıtılmamış blok verileri gerektirir.</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Dış imza desteği olmadan derlenmiştir (dış imza için gerekli)</translation>
+        </message>
     </context>
     <context>
         <name>EditAddressDialog</name>
@@ -1335,6 +1495,14 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>New key generation failed.</source>
             <translation>Yeni anahtar oluşturma başarısız oldu.</translation>
         </message>
+        <message>
+            <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
+            <translation>"%1" adresi, "%2" etiketli bir alıcı adresi olarak zaten mevcut ve bu nedenle gönderen adresi olarak eklenemez.</translation>
+        </message>
+        <message>
+            <source>The entered address "%1" is already in the address book with label "%2".</source>
+            <translation>Girilen "%1" adresi zaten adres defterinde "%2" etiketli olarak bulunuyor.</translation>
+        </message>
     </context>
     <context>
         <name>FreespaceChecker</name>
@@ -1353,6 +1521,10 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Cannot create data directory here.</source>
             <translation>Burada veri klasörü oluşturulamaz.</translation>
+        </message>
+        <message>
+            <source>Directory already exists. Add %1 if you intend to create a new directory here.</source>
+            <translation>Klasör zaten var. Burada yeni bir klasör oluşturmak istiyorsanız %1 ekleyin.</translation>
         </message>
     </context>
     <context>
@@ -1428,7 +1600,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Tamam'ı tıklattığınızda, %1, %4 ilk başlatıldığında %3'teki en eski işlemlerden başlayarak tam %4 blok zincirini (%2 GB) indirmeye ve işlemeye başlayacak.</translation>
+            <translation>Tamam' a basınca,%1 tam blok zincirini (%2 GB) indirip işlemeye başlayacaktır.</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1441,6 +1613,22 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Use a custom data directory:</source>
             <translation>Özel bir veri klasörü kullan:</translation>
+        </message>
+        <message>
+            <source>This initial synchronisation is very demanding, and may expose hardware problems with your computer that had previously gone unnoticed. Each time you run %1, it will continue downloading where it left off.</source>
+            <translation>Bu başlangıç senkronizasyonu çok zorlayıcıdır ve bilgisayarınızdaki daha önce fark edilmemiş olan donanım sorunlarını ortaya çıkarabilir. %1'i her çalıştırdığınızda, kaldığı yerden devam edecektir.</translation>
+        </message>
+        <message>
+            <source>Limit block chain storage to</source>
+            <translation>Blok zinciri depolamasını sınırla</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1517,11 +1705,27 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Bilinmeyen</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>Son işlemler henüz görünmeyebilir; bu nedenle cüzdan bakiyeniz yanlış olabilir. Cüzdanınız Nito ağıyla senkronizasyonu tamamladığında bu bilgiler aşağıdaki gibi doğru olacaktır.</translation>
+        </message>
+        <message>
+            <source>Form</source>
+            <translation>Şekil</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 şu anda senkronize ediliyor. Eşlerden başlıkları ve blokları indirecek ve blok zincirinin ucuna ulaşıncaya kadar bunları doğrulayacaktır.</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>Bilinmeyen Başlıklar eşleniyor (%1,%2%)...</translation>
         </message>
     </context>
     <context>
@@ -1534,6 +1738,14 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Panodan adres yapıştır</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito URI’sini aç</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1838,7 +2050,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy/P2SH adresleri almayı etkinleştirin</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -1846,7 +2058,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Alıcı adres tür seçicisinde Legacy (P2PKH) ve P2SH-SegWit göster.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -1859,6 +2071,71 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Gizli işlemlerin kanıtlarını oluşturmak için kullanılan işlemci iş parçacığı sayısını sınırlar. Otomatik mod en fazla %1 kullanılabilir iş parçacığı kullanır.</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>Kesme etkinleştirmek, işlemleri depolamak için gereken disk alanını önemli ölçüde azaltır. Tüm bloklar hala tam olarak onaylanmıştır. Bu ayarın tersine dönmek, tüm blockchain'i yeniden indirmek gerektirir.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>Dış İmzalayıcı (örneğin donanım cüzdanı)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>&amp;Dış imzacı script yolunu</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>%1 uyumlu bir script' e tam yol (örn. C:\Downloads\hwi.exe veya /Kullanıcılar/Sen/Downloades/hwi.py) Dikkat: kötü amaçlı yazılım sikkelerinizi çalabilir!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Router'da Nito client port'u otomatik olarak açın. Bu sadece yönlendiricinizin NAT-PMP'yi desteklediği ve etkinleştirildiği zaman çalışır. Dış port rastgele olabilir.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>NA&amp;T-PMP kullanarak port haritalama</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>Vekil &amp;IP:</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Port için:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Sistem tepsisinde simgeyi göster.</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Genel Bakış sekmesindeki yazı tipi: </translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Dış imza desteği olmadan derlenmiştir (dış imza için gerekli)</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1928,11 +2205,11 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Şeffaf:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Özel:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1965,6 +2242,22 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>Cüzdan taraması sürüyor. Şeffaf ve özel bakiyeler hâlâ yükleniyor olabilir.</translation>
+        </message>
+        <message>
+            <source>Form</source>
+            <translation>Şekil</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Şeffaf UTXO’larda harcanabilir bakiye</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Gizli notlarda harcanabilir bakiye</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>Genel sekmesi için gizlilik modu etkinleştirildi. Değerleri çıkarmak için, Seçenekler-&gt;Mask değerleri'ni işaretle.</translation>
         </message>
     </context>
     <context>
@@ -2043,7 +2336,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Pays transaction fee: </source>
-            <translation>İşlem ücreti:&lt;br&gt;</translation>
+            <translation>İşlem ücreti ödenir: </translation>
         </message>
         <message>
             <source>or</source>
@@ -2073,6 +2366,51 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Transaction status is unknown.</source>
             <translation>İşlem durumu bilinmiyor.</translation>
         </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>%1 girişler imzalanmış, ancak daha fazla imza gerekmektedir.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>Transaksiyon yayın başarısız: %1</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Binaar (Binary) kısmen imzalanan işlemler</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Uyarı! Bu gizli PSBT hassas işlem bilgileri içerir. Yalnızca güvendiğiniz bir konuma kopyalayın veya kaydedin.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Gönderiler %1 ile %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>%2 adresine gizli olarak %1 gönderir</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>gizli para üstü</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Gizli işlemi imzalama niyetinin biçimi geçersiz.</translation>
+        </message>
+        <message>
+            <source>Total Amount</source>
+            <translation>Toplam Tutar</translation>
+        </message>
+        <message>
+            <source>Transaction has %1 unsigned inputs.</source>
+            <translation>İşlemde%1 imzasız girdi var.</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(Ama bu cüzdan doğru anahtarları yok.)</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2099,6 +2437,14 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Payment request file handling</source>
             <translation>Ödeme talebi dosyası yönetimi</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>BIP70 desteklenmediği için ödeme isteği işlenemez.
+BIP70'te yaygın güvenlik kusurları nedeniyle, cüzdanları değiştirmek için herhangi bir tüccarın talimatlarının göz ardı edilmesi güçlü bir şekilde tavsiye edilir.
+Eğer bu hatayı alıyorsanız, satıcıdan BIP21 uyumlu bir URI sağlamasını istemelisiniz.</translation>
         </message>
     </context>
     <context>
@@ -2157,6 +2503,11 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>yurt dışı</translation>
+        </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Eş</translation>
         </message>
     </context>
     <context>
@@ -2525,6 +2876,186 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Unknown</source>
             <translation>Bilinmeyen</translation>
         </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>Veri dizininin varsayılan olmayan bir yerini belirtmek için '%1' seçeneğini kullanın.</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Bloklar</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>Bloklar dizininin varsayılan olmayan bir yerini belirtmek için '%1' seçeneğini kullanın.</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Peer bağlantının yönü ve türü: %1</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Taşıma katmanı versiyonu: %1</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 oturum kimlik dizisi, eğer varsa, hex olarak.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Oturum ID</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>İşlemleri bu eşe aktarıp aktarmadığımızı gösterir.</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Yüksek bant genişliği BIP152 kompakt blok relay: %1</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Bu eşcinsel tarafından ilk geçerlilik kontrollerini geçiren yeni bir blok aldıktan sonra zaman geçti.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Son blok</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Bu eşten alınan yeni bir işlemin işlem havuzumuza kabul edilmesinden bu yana geçen süre.</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>Peer Selection çeşitlendirilmesi için kullanılan MAPED AUTONOMIC SYSTEM.</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>Eşlenen otonom sistem</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Giriş: eş tarafından başlatıldı</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Outbound Full Relay: Varsayılan</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: İşlemleri veya adresleri iletmez</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Outbound Manual: %1 veya %2/%3 RPC yapılandırma seçenekleri kullanılarak eklendi</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: Test adresleri için kısa ömürlü</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Outbound Address Fetch: Kısa ömürlü, adresleri aramak için</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>keşfediliyor: eş v1 veya v2 olabilir</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: şifrelenmemiş, açık metin taşıma protokolü</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 şifrelenmiş taşıma protokolü</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>Biz yüksek bant genişliği için peer seçtik</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>Peer bizi yüksek bant genişliği için seçti</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>yüksek bant genişliği relay seçilmedi</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>%1 RPC konsoluna hoş geldiniz.
+Tarihi gezmek için yukarı ve aşağı oklarını, ekranı temizlemek için%2' yi kullanın.
+%3 ve %4 kullanarak font boyutunu artırın veya azaltın.
+Kullanabilir komutların bir genel görünümü için%5 yazın.
+Bu konsolu kullanma hakkında daha fazla bilgi için,%6 yazın.
+
+%7 Uyarı: Dolandırıcılar aktif olmuştur, kullanıcıların buraya komut yazmalarını söylüyor, cüzdanlarının içeriğini çalmak. Bu konsolun komutun daldırılma etkilerini tam olarak anlamadan kullanmayın.%8</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Yürütülüyor...</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(eş:%1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Bağlanan pencere - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2630,27 +3161,51 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>3 ile başlayan bir P2SH-sarılmış SegWit adresi oluşturur.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>1 ile başlayan bir geleneksel adres oluşturur.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Native Segwit adresini oluşturur.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network özel işlemleri %1 numaralı blokta etkinleşir. Geçerli blok: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>Yeni alıcı adresine ilişkilendirilecek bir seçenek etiketi (faturayı tanımlamak için kullanılır). Ayrıca ödeme talebine de bağlanır.</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>Ödeme talebine bağlanan ve gönderene gösterilebilecek bir seçenek mesajı.</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) Bech32'ye yükseltilmiştir, cüzdan desteği hala sınırlıdır.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>Yeni%1 adresi oluşturulamadı</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +3253,14 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Request payment to %1</source>
             <translation>%1 'e ödeme talep et</translation>
+        </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Ödeme talebi...</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Bu adresi, örneğin donanım cüzdanı ekranında doğrula</translation>
         </message>
     </context>
     <context>
@@ -2851,11 +3414,11 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Şeffaf:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Özel:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2903,7 +3466,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
-            <translation>%1(%2 blok)</translation>
+            <translation>%1 (%2 blok)</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3145,6 +3708,117 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Immediate maximum unavailable</source>
             <translation>Hemen gönderilebilecek en yüksek tutar belirlenemiyor</translation>
         </message>
+        <message>
+            <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
+            <translation>Fallbackfee kullanmak, doğrulamak için birkaç saat veya gün (veya hiç) sürecek bir işlem göndermekle sonuçlanabilir. Ücretinizi manuel olarak seçmeyi veya tam zincir doğrulamasına kadar beklemeyi düşünün.</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>İşlemin sanal boyutunun kB'sine (1,000 byte) göre özel bir ücret belirt
+
+Not: Ücret bayt başına hesaplandığından, 500 sanal bayt (1 kvB'nin yarısı) işlem boyutları için "kvB başına 100 nitoshi" ücret oranı sonunda sadece 50 nitoshi'lik bir ücret elde edecektir.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Bloklardaki boşluktan daha az işlem hacmi olduğunda, madencilerin yanı sıra aktarım düğümleri asgari bir ücreti uygulamak zorunda kalabilir. Sadece bu minimum ücreti ödemek iyidir, ancak bunun bir kez Nito işlemleri için ağın işleme alabileceğinden daha fazla talep olduğunda asla doğrulamayan bir işlemle sonuçlanabileceğinin farkında olun.</translation>
+        </message>
+        <message>
+            <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
+            <translation>Çok düşük bir ücret, hiçbir zaman onaylanmayan bir işlemin sonuçlanabilir (yardımcı yazıyı okuyun)</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Akıllı ücret henüz başlatılmadı. Bu genellikle birkaç blok sürer…)</translation>
+        </message>
+        <message>
+            <source>Enable Replace-By-Fee</source>
+            <translation>Replacement-By-Fee'yi etkinleştir</translation>
+        </message>
+        <message>
+            <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
+            <translation>Replace-By-Fee (BIP-125) ile gönderildikten sonra bir işlemin ücretini artırabilirsiniz. Bu olmadan, artan işlem gecikme riskini telafi etmek için daha yüksek bir ücret önerilebilir.</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Cihazda imzala</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Önce donanım cüzdanını bağla.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Dış imzacı script yolunu Seçenekler -&gt; Cüzdan' da ayarla</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>İmzasız Oluştur (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Örneğin, çevrimdışı%1 cüzdanı veya PSBT uyumlu donanım cüzdanı ile kullanılmak üzere kısmen imzalanmış Nito işlemi (PSBT) yaratır.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 Cüzdandan '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 '%2' ye</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>Lütfen, işlem teklifini gözden geçirin. Bu, kaydedip kopyalayıp sonra da örneğin çevrimdışı%1 cüzdanı veya PSBT uyumlu donanım cüzdanı ile imzalayabileceğiniz Kısmen İmzalanmış Nito İşlem (PSBT) üretecektir.</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>You can increase the fee later (signals Replace-By-Fee, BIP-125).</source>
+            <translation>Daha sonra ücreti artırabilirsiniz (Signal Replace-By-Fee, BIP-125).</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>Ücretle değiştirme sinyali vermedi, BIP-125.</translation>
+        </message>
+        <message>
+            <source>Total Amount</source>
+            <translation>Toplam Tutar</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Dış imzacı bulunamadı</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Harici imzalayıcı hatası</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Dış denge:</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>Sadece gözetleme denge:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Cüzdanın birçok küçük UTXO'su vardır. Bu miktar, bir standart işlemde yer alan en büyük değer olarak azaltıldı. Birleştirmeye devam etmek için doğrulamadan sonra tekrar gönder.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3199,6 +3873,22 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Referans için nito: URI'siyle iliştirilmiş işlemle birlikte depolanacak bir ileti. Not: Bu mesaj Nito ağı üzerinden gönderilmeyecektir.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>Seçilen birimde gönderilecek miktarı</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Nito: URI'ye eklenmiş bir mesaj, referansınız için işlemle birlikte depolanır. Not: Bu mesaj Nito ağı üzerinden gönderilmeyecektir.</translation>
         </message>
     </context>
     <context>
@@ -3362,6 +4052,18 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>Message verified.</source>
             <translation>Mesaj doğrulandı.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>Mesaj imzalandığında verilen imza</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -3502,7 +4204,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Output index (vout)</source>
-            <translation>??k?? indeksi (vout)</translation>
+            <translation>Çıkış indeksi (vout)</translation>
         </message>
         <message>
             <source>Merchant</source>
@@ -3579,6 +4281,10 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Some input addresses are unavailable.</source>
             <translation>Bazı girdi adresleri kullanılamıyor.</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Sertifika doğrulanmadı)</translation>
         </message>
     </context>
     <context>
@@ -3847,6 +4553,38 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
             <source>to</source>
             <translation>Alıcı</translation>
         </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>İşlem numarasını kopyala (&amp;I)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>&amp;Ham işlemi kopyala</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>&amp;Tüm işlem ayrıntılarını kopyala</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>İşlem ayrıntılarını gö&amp;ster</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>İşlem ücretini artır (&amp;F)</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>İşlemden vazgeç (&amp;B)</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>Adr&amp;es etiketini düzenley</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3864,7 +4602,31 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Bir cüzdan oluştur veya ithal et</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Cüzdan yüklenmedi.
+Bir cüzdan yüklemek için Dosya &gt; Cüzdan Aç' a gidin.
+veya -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>PSBT'yi klipboard'dan deşifre edilemedi (gerçek olmayan base64)</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>Parça parça imzalı işlem (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>PSBT dosyası 100 MiB'den küçük olmalıdır</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>PSBT'yi çözemiyor</translation>
         </message>
     </context>
     <context>
@@ -3921,7 +4683,7 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network ?zel i?lemleri %1 blo?unda aktif olur. Ge?erli blok: %2.</translation>
+            <translation>Nito.network özel işlemleri %1 numaralı blokta etkinleşir. Geçerli blok: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
@@ -3930,6 +4692,22 @@ Tam olarak girin: farklı bir değer farklı bir cüzdan açar.</translation>
         <message>
             <source>Transaction creation failed!</source>
             <translation>İşlem oluşturulamadı.</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Uyarı: Bu, gerektiğinde değişim çıkışlarını azaltarak veya girdileri ekleyerek ek ücreti ödeyebilir. Eğer bir tane daha mevcut değilse yeni bir değişiklik çıkışı ekleyebilir. Bu değişiklikler potansiyel olarak gizlilik sızdırma olabilir.</translation>
+        </message>
+        <message>
+            <source>Confirm fee bump</source>
+            <translation>Ücret artışını onayla</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>İşlem taslağı oluşturulamıyor.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Adres gösterilemiyor</translation>
         </message>
     </context>
     <context>
@@ -4616,6 +5394,10 @@ Cüzdan yedeği geri yüklenemiyor.</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>-orchardthreads değeri geçersiz. Otomatik seçim için 0, sabit bir sınır için 1 ile 16 arasında bir değer kullanın.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Cüzdan kilitli.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4708,6 +5490,26 @@ Taşıma işlemi başlamadan önce cüzdanın bir yedeği oluşturulacaktır. &l
         <message>
             <source>Migration Successful</source>
             <translation>Taşıma başarılı</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

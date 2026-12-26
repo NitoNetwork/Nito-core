@@ -92,6 +92,19 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Exporting Failed</source>
             <translation>Theip ar Easpórtáil</translation>
         </message>
+        <message>
+            <source>There was an error trying to save the address list to %1. Please try again.</source>
+            <extracomment>An error message. %1 is a stand-in argument for the name of the file we attempted to save to.</extracomment>
+            <translation>Tharla earráid ag iarraidh an liosta seoltaí a shábháil go %1. Bain triail eile, le d'thoil.</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Seoltaí á seoladh - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Seoltaí á bhfáil - %1</translation>
+        </message>
     </context>
     <context>
         <name>AddressTableModel</name>
@@ -152,7 +165,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Rabhadh! Má chriptíonn tú do sparán agus má chailleann tú d’fhrása faire, &lt;b&gt;caillfidh tú do chuid NITO ar fad&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -164,7 +177,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>Iontráil an pasfhrása nua don sparán. &lt;br/&gt;Le do thoil úsáid pasfhocail de &lt;b&gt;dheich gcarachtar randamacha nó níos mó&lt;/b&gt;, nó &lt;/b&gt;ocht bhfocal nó níos mó&lt;/b&gt;.</translation>
+            <translation>Iontráil frása faire nua don sparán.&lt;br/&gt;Úsáid frása faire de &lt;b&gt;deich gcarachtar randamach nó níos mó&lt;/b&gt;, nó &lt;b&gt;ocht bhfocal nó níos mó&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
@@ -172,7 +185,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Cuimhnigh nach féidir le do sparán a chriptiú do NITO a chosaint go hiomlán ó malware a ionfhabhtú do ríomhaire.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -218,6 +231,18 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Rabhadh: Tá an eochair Glas Ceannlitreacha ar!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Tá an frása faire a iontráladh chun an sparán a dhíchriptiú mícheart. Tá carachtar nialasach ann (beart nialasach). Má socraíodh an frása faire le leagan den bhogearra seo roimh 25.0, bain triail eile as na carachtair roimh an gcéad charachtar nialasach amháin, gan an carachtar sin a chur san áireamh. Má éiríonn leis sin, socraigh frása faire nua chun an fhadhb seo a sheachaint amach anseo.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>Theip ar athrú pasfhocail</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Tá an seanphasfhrása a cuireadh isteach le haghaidh díchriptithe an sparán mícheart. Tá carachtar nialasach ann (ie - beart nialasach). Má socraíodh an pasfhrása le leagan den bhogearra seo roimh 25.0, bain triail eile as gan ach na carachtair suas go dtí — ach gan a bheith san áireamh — an chéad charachtar null.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -235,6 +260,22 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
             <translation>Tharla earráid mharfach. Ní féidir le %1 leanúint ar aghaidh go sábháilte agus scoirfidh sé.</translation>
+        </message>
+        <message>
+            <source>Settings file %1 might be corrupt or invalid.</source>
+            <translation>Seans go bhfuil comhad socruithe %1 truaillithe nó neamhbhailí.</translation>
+        </message>
+        <message>
+            <source>Runaway exception</source>
+            <translation>Eisceacht runaway</translation>
+        </message>
+        <message>
+            <source>Internal error</source>
+            <translation>Earráid inmheánach</translation>
+        </message>
+        <message>
+            <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
+            <translation>Tharla earráid inmheánach. Déanfaidh %1 iarracht leanúint ar aghaidh go sábháilte. Is fabht gan choinne é seo ar féidir a thuairisciú mar a thuairiscítear thíos.</translation>
         </message>
     </context>
     <context>
@@ -287,42 +328,42 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n soicind(í)</numerusform>
+                <numerusform>%n soicind(í)</numerusform>
+                <numerusform>%n soicind(í)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n nóiméad(a)</numerusform>
+                <numerusform>%n nóiméad(a)</numerusform>
+                <numerusform>%n nóiméad(a)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n uair(eanta)</numerusform>
+                <numerusform>%n uair(eanta)</numerusform>
+                <numerusform>%n uair(eanta)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n lá(/a)</numerusform>
+                <numerusform>%n lá(/a)</numerusform>
+                <numerusform>%n lá(/a)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n seachtain(/a)</numerusform>
+                <numerusform>%n seachtain(/a)</numerusform>
+                <numerusform>%n seachtain(/a)</numerusform>
             </translation>
         </message>
         <message>
@@ -331,18 +372,131 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n bliain(/a)</numerusform>
+                <numerusform>%n bliain(/a)</numerusform>
+                <numerusform>%n bliain(/a)</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Dothreoraithe</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Sealaíocht Iomlán</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Sealaíocht Bloc</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Lámhleabhar</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Fearacht</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Seoladh Fetch</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Do you want to reset settings to default values, or to abort without making changes?</source>
+            <extracomment>Explanatory text shown on startup when the settings file cannot be read. Prompts user to make a choice between resetting or aborting.</extracomment>
+            <translation>Ar mhaith leat socruithe a athshocrú go luachanna réamhshocraithe, nó deireadh a chur leis gan athruithe a dhéanamh?</translation>
+        </message>
+        <message>
+            <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
+            <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
+            <translation>Tharla earráid mharfach. Cinntigh go bhfuil an comhad socruithe inscríofa, nó bain triail as rith le -nosettings.</translation>
+        </message>
+        <message>
+            <source>%1 didn't yet exit safely…</source>
+            <translation>Níor scoir %1 go sábháilte fós…</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Leabaithe "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Cló réamhshocraithe an chórais "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Saincheaptha…</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Forléargas</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -431,7 +585,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Socruithe</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -460,9 +614,9 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
-                <numerusform />
+                <numerusform>Próiseáladh %n bloc de stair na n-idirbheart.</numerusform>
+                <numerusform>Próiseáladh %n bloc de stair na n-idirbheart.</numerusform>
+                <numerusform>Próiseáladh %n bloc de stair na n-idirbheart.</numerusform>
             </translation>
         </message>
         <message>
@@ -581,10 +735,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message numerus="yes">
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n nasc(í) gníomhacha le líonra Nito.</numerusform>
+                <numerusform>%n nasc(í) gníomhacha le líonra Nito.</numerusform>
+                <numerusform>%n nasc(í) gníomhacha le líonra Nito.</numerusform>
             </translation>
         </message>
         <message>
@@ -665,11 +819,181 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Taispeáin Frása Aisghabhála...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Taispeáin frása aisghabhála BIP39 an sparáin</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Show information about %1</source>
+            <translation>Taispeáin faisnéis faoi %1</translation>
+        </message>
+        <message>
+            <source>&amp;Options…</source>
+            <translation>&amp;Roghanna…</translation>
+        </message>
+        <message>
+            <source>Modify configuration options for %1</source>
+            <translation>Mionathraigh roghanna cumraíochta do %1</translation>
+        </message>
+        <message>
+            <source>&amp;Encrypt Wallet…</source>
+            <translation>&amp;Criptigh Sparán…</translation>
+        </message>
+        <message>
+            <source>&amp;Backup Wallet…</source>
+            <translation>&amp;Sparán Cúltaca…</translation>
+        </message>
+        <message>
+            <source>&amp;Change Passphrase…</source>
+            <translation>&amp;Athraigh Pasfhocal…</translation>
+        </message>
+        <message>
+            <source>Sign &amp;message…</source>
+            <translation>Sínigh &amp;teachtaireacht…</translation>
+        </message>
+        <message>
+            <source>&amp;Verify message…</source>
+            <translation>&amp;Fíoraigh teachtaireacht…</translation>
+        </message>
+        <message>
+            <source>&amp;Load PSBT from file…</source>
+            <translation>&amp;Lódáil PSBT ón gcomhad…</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Luchtaigh PSBT ón &amp;gearrthaisce…</translation>
+        </message>
+        <message>
+            <source>Open &amp;URI…</source>
+            <translation>Oscail &amp;URI…</translation>
+        </message>
+        <message>
+            <source>Close Wallet…</source>
+            <translation>Dún Sparán…</translation>
+        </message>
+        <message>
+            <source>Create Wallet…</source>
+            <translation>Cruthaigh Sparán…</translation>
+        </message>
+        <message>
+            <source>Restore Wallet…</source>
+            <extracomment>Name of the menu item that restores wallet from a backup file.</extracomment>
+            <translation>Athchóirigh Sparán…</translation>
+        </message>
+        <message>
+            <source>Restore a wallet from a backup file</source>
+            <extracomment>Status tip for Restore Wallet menu item</extracomment>
+            <translation>Athchóirigh sparán ó chomhad cúltaca</translation>
+        </message>
+        <message>
+            <source>Close All Wallets…</source>
+            <translation>Dún Gach Sparán…</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Imirce Sparán</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Imirce sparán</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Sonraí Sparán</translation>
+        </message>
+        <message>
+            <source>Load Wallet Backup</source>
+            <extracomment>The title for Restore Wallet File Windows</extracomment>
+            <translation>Luchtaigh Cúltaca Sparán</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
+            <translation>Athchóirigh Sparán</translation>
+        </message>
+        <message>
+            <source>&amp;Minimize</source>
+            <translation>&amp;Íoslaghdaigh</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Tá an sparán seo ag rith ar%1. Níl aon luach ag a chuid boinn.</translation>
+        </message>
+        <message>
+            <source>&amp;Hide</source>
+            <translation>&amp;Folaigh</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>S&amp;conas</translation>
+        </message>
+        <message>
+            <source>Click for more actions.</source>
+            <extracomment>A substring of the tooltip. "More actions" are available via the context menu.</extracomment>
+            <translation>Cliceáil le haghaidh tuilleadh gníomhartha.</translation>
+        </message>
+        <message>
+            <source>Show Peers tab</source>
+            <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
+            <translation>Taispeáin cluaisín Piaraí</translation>
+        </message>
+        <message>
+            <source>Disable network activity</source>
+            <extracomment>A context menu item.</extracomment>
+            <translation>Díchumasaigh gníomhaíocht líonra</translation>
+        </message>
+        <message>
+            <source>Enable network activity</source>
+            <extracomment>A context menu item. The network activity was disabled previously.</extracomment>
+            <translation>Cumasaigh gníomhaíocht líonra</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>Ceanntásca á Sioncronú (%1 %)…</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Ceanntásca a réamhshioncronú (%1 %)…</translation>
+        </message>
+        <message>
+            <source>Synchronizing with network…</source>
+            <translation>Ag sioncronú le líonra…</translation>
+        </message>
+        <message>
+            <source>Indexing blocks on disk…</source>
+            <translation>Bloic á n-innéacsú ar an diosca…</translation>
+        </message>
+        <message>
+            <source>Processing blocks on disk…</source>
+            <translation>Bloic ar diosca á bpróiseáil…</translation>
+        </message>
+        <message>
+            <source>Connecting to peers…</source>
+            <translation>Ag nascadh le piaraí…</translation>
+        </message>
+        <message>
+            <source>Catching up…</source>
+            <translation>Ag teacht suas…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Earráid agus sparán á chruthú</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Ní féidir sparán nua a chruthú, tiomsaíodh na bogearraí gan tacaíocht sqlite (riachtanach le haghaidh sparán tuairisceora)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -795,7 +1119,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Athraitheach +/- %1 satosh(í) in aghaidh an ionchuir.</translation>
+            <translation>Athraitheach +/- %1 nitosh(í) in aghaidh an ionchuir.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -808,6 +1132,34 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>(change)</source>
             <translation>(sóinseáil)</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Cóipeáil seoladh</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>Cóipeáil &amp;lipéad</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>Cóipeáil &amp; méid</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Cóipeáil idirbheart &amp; ID agus innéacs aschuir</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>L&amp;ocáil neamhchaite</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>L&amp;ocáil neamhchaite</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -832,7 +1184,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Athchóirigh Sparán</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -840,23 +1192,31 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Athchóiriú cistí atá ar fáil le haghaidh Sparán &lt;b&gt;%1&lt;/b&gt; ó fhrása aisghabhála...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Sparán á Athchóiriú &lt;b&gt;%1&lt;/b&gt; ó chomhad cúltaca...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Theip ar athchóiriú an sparán</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Athchóirigh rabhadh sparán</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Aimsíodh níos mó ná gléas sínithe seachtrach amháin. Ná ceangail ach gléas amháin ag an am.</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>Ní féidir sínitheoirí a liostú</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>Fuarthas an iomarca sínitheoirí seachtracha</translation>
         </message>
     </context>
     <context>
@@ -877,6 +1237,11 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Open Wallet</source>
             <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
             <translation>Oscail Sparán</translation>
+        </message>
+        <message>
+            <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
+            <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
+            <translation>Sparán Oscailte&lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -954,43 +1319,110 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Frása Aisghabhála</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Athchóirigh</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Athchóirigh ó fhrása aisghabhála</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>focal1 focal2 ... focal12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Cruthaigh nó Athchóirigh Sparán</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Cruthaigh sparán nua nó athchóirigh sparán atá ann cheana.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Cuir ainm sparáin ar fáil, ansin roghnaigh conas leanúint ar aghaidh.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Athchóirigh an sparán seo ó chomhad cúltaca wallet.dat atá ann cheana. Coinnítear stair an sparáin atá stóráilte sa chomhad sin.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Athchóirigh ó chomhad wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Cruthaigh an sparán seo ó fhrása aisghabhála BIP39. Déantar stair iomlán idirbheart slabhra-dhíorthaithe agus cistí in-infheistithe reatha a athbhunú go huathoibríoch sula n-osclaíonn an sparán.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Cuir isteach 12 nó 24 BIP39 focal Béarla scartha ag spásanna. Déantar stair iomlán idirbheart slabhra-dhíorthaithe agus cistí in-infheistithe reatha a athbhunú go huathoibríoch sula n-osclaíonn an sparán. Éilíonn slabhraí atá ann cheana féin na hinnéacsanna stair sparán agus sonraí bloc unpruned.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Cuir frása faire BIP39 ar leith leis an frása téarnaimh. Is no wallet.dat password.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Úsáid frása faire roghnach BIP39</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Is rún breise é an frása faire seo a bhaineann le do fhrása téarnaimh.
+Cuir isteach go díreach é: osclaíonn luach difriúil sparán difriúil.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>Frása faire BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Deimhnigh frása faire BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Taispeáin</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Tá sé seo ar leith ón bhfocal faire a chriptíonn wallet.dat. Tá spásanna, caipitil, agus gach carachtar suntasach.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Tá mé shábháil an frása faire BIP39 go díreach agus ar leithligh ón frása a ghnóthú.</translation>
+        </message>
+        <message>
+            <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
+            <translation>Bain úsáid as gléas sínithe seachtrach cosúil le sparán crua-earraí. Cumraigh an script sínitheora sheachtraigh i sainroghanna an sparán ar dtús.</translation>
+        </message>
+        <message>
+            <source>External signer</source>
+            <translation>Sínitheoir seachtrach</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Folaigh</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Tiomsaithe gan tacaíocht sínithe seachtrach (riachtanach le haghaidh síniú seachtrach)</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>Ní ionann an dearbhú frása faire BIP39.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Deimhnigh gur shábháil tú an frása faire BIP39 go díreach agus ar leithligh.</translation>
         </message>
     </context>
     <context>
@@ -1043,6 +1475,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>New key generation failed.</source>
             <translation>Theip ar giniúint eochair nua.</translation>
         </message>
+        <message>
+            <source>The entered address "%1" is not a valid Nito address.</source>
+            <translation>Níl seoladh bailí Nito í an seoladh iontráilte "%1".</translation>
+        </message>
     </context>
     <context>
         <name>FreespaceChecker</name>
@@ -1071,10 +1507,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB de spás ar fáil</numerusform>
+                <numerusform>%n GB de spás ar fáil</numerusform>
+                <numerusform>%n GB de spás ar fáil</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1104,10 +1540,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(leor chun cúltacaí a aischur %n lá(laethanta) d'aois)</numerusform>
+                <numerusform>(leor chun cúltacaí a aischur %n lá(laethanta) d'aois)</numerusform>
+                <numerusform>(leor chun cúltacaí a aischur %n lá(laethanta) d'aois)</numerusform>
             </translation>
         </message>
         <message>
@@ -1158,6 +1594,26 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Use a custom data directory:</source>
             <translation>Úsáid comhadlann sonraí saincheaptha:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Nuair a chliceálann tú OK, tosóidh%1 ag íosluchtú agus ag próiseáil an slabhra bloc iomlán (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Limit block chain storage to</source>
+            <translation>Teorainn a chur le blocshlabhra stórála go</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Roghnaigh eolaire sonraí</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1180,6 +1636,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Do not shut down the computer until this window disappears.</source>
             <translation>Ná múch an ríomhaire go dtí go n-imíonn an fhuinneog seo.</translation>
         </message>
+        <message>
+            <source>%1 is shutting down…</source>
+            <translation>Tá %1 ag múchadh…</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1189,7 +1649,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Ní ghlacfaidh an líonra le hiarrachtaí NITO a chaitheamh a bhfuil tionchar ag idirbhearta nach bhfuil taispeánta fós orthu.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1221,15 +1681,35 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Innéacs Stair Sparán</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Anaithnid...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>B'fhéidir nach mbeidh idirbhearta le déanaí le feiceáil fós, agus dá bhrí sin d'fhéadfadh iarmhéid do sparán a bheith mícheart. Beidh an fhaisnéis seo ceart nuair a bheidh do sparán críochnaithe sioncrónú leis an líonra Nito, mar atá mionsonraithe thíos.</translation>
+        </message>
+        <message>
+            <source>Unknown…</source>
+            <translation>Anaithnid…</translation>
+        </message>
+        <message>
+            <source>calculating…</source>
+            <translation>ag ríomh…</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>Anaithnid. Ceanntásca á Sioncronú (%1, %2 %)…</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Anaithnid. Ceanntásca a Réamhshioncronú (%1, %2 %)…</translation>
         </message>
     </context>
     <context>
@@ -1242,6 +1722,14 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Greamaigh seoladh ón gearrthaisce</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Oscail URI Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1481,31 +1969,157 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Cumasaigh seoltaí príobháideacha Bech32x a fhaigheann</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Cumasaigh seoltaí faighte Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Taispeáin Bech32x seoltaí príobháideacha a fháil, iarmhéideanna príobháideacha agus rialuithe iarmhéid príobháideach tar éis an bloc gníomhachtaithe.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Taispeáin Legacy (P2PKH) agus P2SH- SegWit sa roghnóir cineál seoladh a fháil.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Snáitheanna le haghaidh cruthúnais Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Tá automatic</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Teorainn snáitheanna LAP chun cruthúnais idirbhirt phríobháideacha a chruthú. Úsáideann uathoibríoch suas le%1 snáithe atá ar fáil.</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>Laghdaítear go mór an spás diosca a theastaíonn chun idirbhearta a stóráil má dhéantar bearradh a chumasú. Tá gach bloc fós bailíochtaithe go hiomlán. Chun an socrú seo a thabhairt ar ais ní mór an blockchain iomlán a athíoslódáil.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Uasmhéid taisce bunachar sonraí. Is féidir le taisce níos mó cur le sioncrónú níos tapúla, agus ina dhiaidh sin ní bhíonn an tairbhe chomh soiléir don chuid is mó de chásanna úsáide. Laghdófar úsáid chuimhne má laghdaítear méid an taisce. Roinntear cuimhne mempool neamhúsáidte don taisce seo.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Socraigh líon na snáitheanna fíoraithe scripte. Freagraíonn luachanna diúltacha do líon na gcroíthe is mian leat a fhágáil saor sa chóras.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Ligeann sé seo duit féin nó d’uirlis tríú páirtí cumarsáid a dhéanamh leis an nód trí orduithe ordú-líne agus JSON-RPC.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>Cumasaigh freastalaí R&amp;PC</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Cibé an táille a dhealú ón méid a shocrú mar réamhshocrú nó nach bhfuil.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Dealaigh &amp;táille ón méid de réir réamhshocraithe</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>Cumasaigh &amp; rialuithe PSBT</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Cibé ar cheart rialuithe PSBT a thaispeáint.</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>Sínitheoir Seachtrach (m.sh. sparán crua-earraí)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>&amp;Conair scripte sínithe seachtraí</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Conair iomlán chuig script comhoiriúnach %1 (m.sh. C:\Downloads\hwi.exe nó /Users/you/Downloads/hwi.py). Tabhair aire: is féidir le malware do bhoinn a ghoid!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Oscail calafort cliant Nito go huathoibríoch ar an ródaire. Ní oibríonn sé seo ach amháin nuair a thacaíonn do ródaire le NAT-PMP agus go bhfuil sé cumasaithe. D'fhéadfadh an port seachtrach a bheith randamach.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Port léarscáil le NA&amp;T-PMP</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Port:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Taispeáin an deilbhín i dtráidire an chórais.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;Taispeáin íocón an tráidire</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>URLanna tríú páirtí (m.sh. taiscéalaí bloc) atá le feiceáil sa chluaisín idirbheart mar mhíreanna roghchláir comhthéacs. Cuirtear hais idirbhirt in ionad%s sa URL. Déantar URLanna iolracha a dheighilt le barra ingearach |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>URLanna idirbhear&amp;t tríú páirtí</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Cló sa chluaisín Forbhreathnú: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Tá na roghanna atá socraithe sa dialóg seo sáraithe ag an líne ordaithe:</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Tiomsaithe gan tacaíocht sínithe seachtrach (riachtanach le haghaidh síniú seachtrach)</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Déanfar cúltaca de na socruithe reatha ag "%1".</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Leanúint ar aghaidh</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1564,11 +2178,11 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Trédhearcach:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Príobháideach:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1604,7 +2218,23 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Scanadh sparán ar siúl. D'fhéadfadh iarmhéideanna trédhearcacha agus príobháideacha a bheith á luchtú fós.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Iarmhéid atá ar fáil le caitheamh in UTXOanna trédhearcacha</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Iarmhéid atá ar fáil le caitheamh i nótaí príobháideacha</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Scaoileadh</translation>
         </message>
     </context>
     <context>
@@ -1717,6 +2347,47 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Transaction status is unknown.</source>
             <translation>Ní fios stádas idirbhirt.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Oibríochtaí PSBT</translation>
+        </message>
+        <message>
+            <source>Save…</source>
+            <translation>Sábháil…</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Ní féidir ionchuir a shíniú agus an sparán glasáilte.</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Idirbheart Páirt-Sínithe (Dénártha)</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Rabhadh! Tá sonraí íogaire faoin idirbheart sa PSBT príobháideach seo. Ná cóipeáil ná sábháil é ach in áit a bhfuil muinín agat aisti.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Seoltar %1 go %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Seoltar %1 go príobháideach chuig %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>sóinseáil phríobháideach</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Tá formáid mhícheart ar an rún an t-idirbheart príobháideach a shíniú.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Ach níl aon sparán luchtaithe.)</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -1743,6 +2414,14 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>Payment request file handling</source>
             <translation>Iarratas ar íocaíocht láimhseáil comhad</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Ní féidir iarratas íocaíochta a phróiseáil toisc nach dtacaítear le BIP70.
+De bharr lochtanna slándála forleathan in BIP70, moltar go láidir neamhaird a dhéanamh d’aon treoracha ceannaithe chun sparán a athrú.
+Má tá an earráid seo á fáil agat ba cheart duit iarraidh ar an díoltóir URI atá comhoiriúnach le BIP21 a sholáthar.</translation>
         </message>
     </context>
     <context>
@@ -1792,6 +2471,21 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Amach</translation>
         </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Piaraí</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Aois</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -1814,6 +2508,15 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>Save QR Code</source>
             <translation>Sabháil cód QR.</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>&amp;Sábháil Íomhá…</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>Íomhá PNG</translation>
         </message>
     </context>
     <context>
@@ -2098,6 +2801,238 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Unknown</source>
             <translation>Anaithnid</translation>
         </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Treo agus cineál an naisc phiara: %1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>Treo/Cineál</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Leagan na sraithe iompair: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Iompar</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>Teaghrán aitheantais an tseisiúin BIP324 i heicsidheachúlach, más ann dó.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Aitheantas an tseisiúin</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>An prótacal líonra a bhfuil an piara seo ceangailte trí: IPv4, IPv6, Oinniún, I2P, nó CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Cibé an ndéanaimid idirbhearta a athsheoladh chuig an bpiaraí seo.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Leaschraolacháin Idirbheart</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Bandaleithead ard BIP152 sealaíochta bloc dhlúth: %1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Bandaleithid Ard</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Tá achar ama caite ó fuarthas bloc úrscéil a rinne na seiceálacha bailíochta tosaigh ón gcomhghleacaí seo.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Bloc Deireanach</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Chuaigh an t-am caite ó fuarthas idirbheart úrnua a glacadh isteach inár mempool ón bpiaraí seo.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Idirbheart Deiridh</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Cibé an gcuirfimid seoltaí chuig an bpiaraí seo.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Sealaíocht Seoladh</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Líon iomlán na seoltaí a fuarthas ón bpiaraí seo a próiseáladh (ní áirítear seoltaí a laghdaíodh mar gheall ar theorannú rátaí).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Seoltaí Próiseáilte</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Líon iomlán na seoltaí a fuarthas ón bpiaraí seo a thit (nár próiseáladh) mar gheall ar theorannú rátaí.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Seoltaí Ráta-Teoranta</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Isteach: arna thionscnamh ag piaraí</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Sealaíocht Iomlán Amach: réamhshocraithe</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Leaschraolacháin Bloc Amach: ní athsheoltar idirbhearta ná seoltaí</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Lámhleabhar Amach: curtha leis ag úsáid roghanna cumraíochta RPC %1 nó %2/%3</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Feeler Amach: gearrthéarmach, le haghaidh seoltaí tástála</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Faigh Seoladh Amach: gearrthéarmach, chun seoltaí a lorg</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>bhrath: d’fhéadfadh v1 nó v2 a bheith i gcomhghleacaí</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: prótacal iompair gnáththéacs gan chriptiú</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 prótacal iompair criptithe</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>roghnaigh muid an piaraí le haghaidh sealaíochta bandaleithead ard</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>roghnaigh an piaraí sinn le haghaidh sealaíochta bandaleithead ard</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>níor roghnaíodh aon sealaíochta bandaleithead ard</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <extracomment>Context menu action to copy the address of a peer.</extracomment>
+            <translation>&amp;Cóipeáil seoladh</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 l&amp;á</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Cóipeáil IP/Netmask</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Fáilte go consól RPC %1.
+Úsáid saigheada suas agus síos chun an stair a nascleanúint, agus %2 chun an scáileán a ghlanadh.
+Úsáid %3 agus %4 chun an clómhéid a mhéadú nó a laghdú.
+Clóscríobh %5 le haghaidh forbhreathnú ar na horduithe atá ar fáil.
+Chun tuilleadh eolais a fháil faoin gconsól seo a úsáid, clóscríobh %6.
+
+%7 RABHADH: Bhí scamadóirí gníomhach, ag rá le húsáideoirí orduithe a chlóscríobh anseo, ag goid a n-inneachar sparán. Ná húsáid an consól seo gan iarmhairtí ordaithe a thuiscint go hiomlán.%8</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Ag rith…</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(piara: %1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Fuinneog nód - [%1]</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Riamh</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2191,27 +3126,63 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Gineann seoladh P2SH-fillte SegWit ag tosú le 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Gineann sé seo seoladh oidhreachta ag tosú le 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Gineann seoladh segwit dúchais.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network transactions private activate at block %1. Bloc reatha:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Cóipeáil seoladh</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>Cóipeáil &amp;lipéad</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>Cóipeáil &amp; teachtaireacht</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>Cóipeáil &amp; méid</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Is uasghrádú é Bech32m (BIP-350) go Bech32, tá tacaíocht sparán fós teoranta.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Gineann Bech32x Orchard ag fáil seoladh ag tosú le nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2251,6 +3222,22 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>Request payment to %1</source>
             <translation>Iarr íocaíocht chuig %1</translation>
+        </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Iarr íocaíocht chuig…</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;Fíoraigh</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Fíoraigh an seoladh seo ar e.g. scáileán sparán crua-earraí</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>&amp;Sábháil Íomhá…</translation>
         </message>
     </context>
     <context>
@@ -2336,7 +3323,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Spend Bech32x nótaí príobháideacha Fág gan tic chun UTXOanna trédhearcacha a chaitheamh.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2416,11 +3403,11 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Trédhearcach:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Príobháideach:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2460,11 +3447,11 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Iarmhéid Príobháideach</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Cothromaíocht thrédhearcach</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -2563,10 +3550,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Meastar go dtosóidh an deimhniú laistigh de %n bloc(s).</numerusform>
+                <numerusform>Meastar go dtosóidh an deimhniú laistigh de %n bloc(s).</numerusform>
+                <numerusform>Meastar go dtosóidh an deimhniú laistigh de %n bloc(s).</numerusform>
             </translation>
         </message>
         <message>
@@ -2599,7 +3586,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>Ionchuir…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2631,15 +3618,15 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Roghnaigh%1 nóta príobháideach deimhnithe ar a mhéad.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Laghdú ar líon na bhfaighteoirí príobháideacha.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Ag ullmhú idirbheart príobháideach…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2717,6 +3704,94 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Immediate maximum unavailable</source>
             <translation>Níl an t-uasmhéid is féidir a sheoladh láithreach ar fáil</translation>
         </message>
+        <message>
+            <source>Choose…</source>
+            <translation>Roghnaigh…</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Sonraigh táille saincheaptha in aghaidh an kB (1,000 beart) de mhéid fíorúil an idirbhirt.
+
+Tabhair faoi deara: Ós rud é go bhfuil an táille a ríomh ar bhonn in aghaidh an bheart, bheadh ráta táille de "100 nitoshis in aghaidh an kvB" le haghaidh méid idirbheart de 500 bearta fíorúil (leath de 1 kvB) a thabhairt ar deireadh táille de 50 nitoshis amháin.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Nuair a bhíonn níos lú toirte idirbhirt ann ná spás sna bloic, féadfaidh mianadóirí chomh maith le nóid athsheachadáin táille íosta a fhorfheidhmiú. Íoc ach an táille íosta seo ach fíneáil, ach a bheith ar an eolas gur féidir é seo mar thoradh ar idirbheart riamh a dhearbhú nuair a bhíonn níos mó éilimh ar idirbhearta Nito ná mar is féidir leis an líonra a phróiseáil.</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Níor cuireadh tús leis an táille chliste go fóill. Tógann sé seo cúpla bloc de ghnáth...)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Sínigh ar an ngléas</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Ceangail do sparán crua-earraí ar dtús.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Socraigh cosán script sínitheora seachtrach i Roghanna -&gt; Sparán</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 ó sparán '%2'</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Ar mhaith leat an t-idirbheart seo a chruthú?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Le do thoil, athbhreithnigh d'idirbheart. Is féidir leat an t-idirbheart seo a chruthú agus a sheoladh nó Idirbheart Nito Páirt-Sínithe (PSBT) a chruthú, ar féidir leat a shábháil nó a chóipeáil agus a shíniú ansin le, m.sh., sparán %1 as líne, nó sparán crua-earraí PSBT-comhoiriúnach.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Foinse an mhaoinithe</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Chun liosta na bhfaighteoirí a athbhreithniú cliceáil "Taispeáin Sonraí..."</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>Theip ar an síniú</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Níor aimsíodh sínitheoir seachtrach</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Teip sínitheora sheachtraigh</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Iarmhéid seachtrach:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Tá go leor UTXOanna beaga sa sparán. Laghdaíodh an méid go dtí an luach is mó a oireann in aon idirbheart caighdeánach amháin. Seol arís tar éis an deimhniú chun leanúint ar aghaidh ag comhdhlúthú.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2775,6 +3850,18 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Teachtaireacht a bhí ceangailte leis an nito: URI a stórálfar leis an idirbheart le haghaidh do thagairt. Nóta: Ní sheolfar an teachtaireacht seo thar líonra Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Teachtaireacht a bhí ceangailte leis an Nito: URI a bheidh stóráilte leis an idirbheart le haghaidh do tagartha. Tabhair faoi deara: Ní sheolfar an teachtaireacht seo thar líonra Nito.</translation>
         </message>
     </context>
     <context>
@@ -2942,6 +4029,14 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Message verified.</source>
             <translation>Teachtaireacht fíoraithe.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDesc</name>
@@ -3011,10 +4106,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>aibíonn i %n bloc(anna) eile</numerusform>
+                <numerusform>aibíonn i %n bloc(anna) eile</numerusform>
+                <numerusform>aibíonn i %n bloc(anna) eile</numerusform>
             </translation>
         </message>
         <message>
@@ -3099,23 +4194,65 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Níl an seoladh foinse ar fáil</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 seoladh ionchurtha</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Taispeáin seoltaí ionchurtha</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Folaigh seoltaí ionchurtha</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Níl roinnt seoltaí ionchuir ar fáil.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/neamhdhearbhaithe, i linn cuimhne</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/neamhdhearbhaithe, ní sa linn cuimhne</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Príobháideacht</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x idirbheart príobháideach</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Creidmheas príobháideach</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Innéacs aschurtha (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Dochar príobháideach</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Iarmhéid luacha príobháideach</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Faighteoirí iomadúla</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Níor fíoraíodh an teastas)</translation>
         </message>
     </context>
     <context>
@@ -3225,7 +4362,7 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Nóta príobháideach Bech32x</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3233,23 +4370,27 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x go trédhearcach</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Fuarthas go príobháideach</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Seolta go Príobháideach</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Aistriú inmheánach</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>sparán féin</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Faighteoirí iomadúla</translation>
         </message>
     </context>
     <context>
@@ -3355,6 +4496,63 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>to</source>
             <translation>go</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>Raon…</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Eile</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Cóipeáil seoladh</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>Cóipeáil &amp;lipéad</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>Cóipeáil &amp; méid</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>Cóipeáil idirbheart &amp;ID</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Cóipeáil &amp;amh-idirbheart</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Cóipeáil i&amp;dirbheart agus sonraí iomlána</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>&amp;Taispeáin sonraí idirbhirt</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>Méadaigh idirbheart &amp; táille</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>Idirbheart&amp;tréigean</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Cuir lipéad seolta in eagar</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Taispeáin i %1</translation>
+        </message>
+        <message>
+            <source>The transaction history was successfully saved to %1.</source>
+            <translation>Sábháladh stair an idirbhirt go rathúil chuig %1.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3396,7 +4594,7 @@ Téigh go Comhad &gt; Oscail Sparán chun sparán a lódáil.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Iompórtáil nó cruthaigh sparán</translation>
         </message>
     </context>
     <context>
@@ -3456,15 +4654,23 @@ Téigh go Comhad &gt; Oscail Sparán chun sparán a lódáil.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network transactions private activate at block %1. Bloc reatha:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Níl idirbhearta príobháideacha Nito.network gníomhach ar an líonra seo.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Theip ar chruthú idirbheart!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Rabhadh: D’fhéadfadh sé seo an táille bhreise a íoc trí aschuir athraithe a laghdú nó trí ionchuir a chur leis, nuair is gá. Féadfaidh sé aschur athraithe nua a chur leis mura bhfuil ceann ann cheana. D'fhéadfadh na hathruithe seo príobháideacht a sceitheadh.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Ní féidir an seoladh a thaispeáint</translation>
         </message>
     </context>
     <context>
@@ -3503,11 +4709,11 @@ Téigh go Comhad &gt; Oscail Sparán chun sparán a lódáil.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Frása Aisghabhála</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Taispeáin Frása Aisghabhála</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3544,6 +4750,27 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Sonraí Sparán</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Rialaíonn an frása athshlánaithe na cistí a dhíorthaítear laistigh dá raon feidhme doiciméadaithe. Coinnigh cóipeanna cúltaca de wallet.dat le haghaidh eochracha trédhearcacha V3 nó eochracha trédhearcacha iompórtáilte. Ná taispeáin an frása ach in áit phríobháideach agus coinnigh as líne é.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Teastaíonn frása faire BIP39 uait don sparán seo, a shábháil tú ar leithligh. Ní thaispeántar an frása faire anseo. Osclaíonn athchóiriú leis an frása aisghabhála ina n-aonar sparán difriúil.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Scríobh na focail seo síos in ord. Is féidir le duine ar bith leis an abairt seo na cistí a chlúdaíonn sé a chaitheamh. Éilíonn sparán uasghrádaithe ó V3 fós a chúltaca wallet.dat le haghaidh eochracha trédhearcacha níos sine.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 passphrase required: The passphrasy is not displayed or stored with these words. Ní mór duit an frása faire cruinn a shábháil ar leithligh; osclaíonn an frása téarnaimh ina n-aonar sparán difriúil.</translation>
         </message>
     </context>
     <context>
@@ -4108,6 +5335,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Tá an sparán faoi ghlas.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -4159,6 +5390,120 @@ Continue?</translation>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>D’éirigh le hathchóiriú an sparáin.</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
+            <translation>Athchóirigh Sparán</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Sparán á Athchóiriú&lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Theip ar athchóiriú an sparán</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Athchóirigh rabhadh sparán</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Athchóirigh teachtaireacht sparán</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Imirce sparán</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>An bhfuil tú cinnte gur mian leat an sparán &lt;i&gt;%1 &lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Má dhéantar an sparán a aistriú, déanfar an sparán seo a thiontú go sparán tuairisceora amháin nó níos mó. Beidh gá le cúltaca sparán nua.
+Má tá aon scripteanna faire amháin sa sparán seo, cruthófar sparán nua ina mbeidh na scripteanna faire amháin sin.
+Má tá aon scripteanna intuaslagtha ach nach bhfuil faire orthu sa sparán seo, cruthófar sparán difriúil agus nua ina mbeidh na scripteanna sin.
+
+Cruthóidh an próiseas imirce cúltaca den sparán roimh imirce. Ainmneofar an comhad cúltaca seo &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak agus is féidir é a fháil san eolaire don sparán seo. I gcás imirce mícheart, is féidir an cúltaca a chur ar ais leis an bhfeidhmiúlacht "Athchóirigh Sparán".</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Imirce Sparán</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Sparán á Ascnamh &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>D'éirigh le haistriú an sparán '%1'.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Aistríodh scripteanna faire amháin go sparán nua darb ainm '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Aistríodh scripteanna intuaslagtha ach nach bhfuiltear ag faire orthu go sparán nua darb ainm '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Theip ar an imirce</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>D'éirigh leis an Imirce</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Níorbh fhéidir socrú "%1", %2 a léamh.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(brúigh q chun múchadh agus lean ar aghaidh ar ball)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>brúigh q chun múchadh</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

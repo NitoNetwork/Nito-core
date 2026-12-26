@@ -6,8 +6,9 @@
 #
 # Check Qt source strings and translation catalogs.
 
-from pathlib import Path
+import argparse
 import html
+from pathlib import Path
 import re
 import subprocess
 import sys
@@ -441,10 +442,104 @@ def dialog_translation_errors(path, root):
                 yield f"{label}: untranslated dialog text"
 
 
-def check_translation_messages():
+def check_translation_resources(paths):
+    """Keep the language menu and the set of checked TS catalogs in sync."""
+    manifest = ET.parse("src/qt/nito_locale.qrc")
+    resources = manifest.findall("./qresource[@prefix='/translations']/file")
+    actual = sorted((item.get("alias", ""), item.text) for item in resources)
+    expected = sorted((p.stem[5:], f"locale/{p.stem}.qm") for p in paths)
+    if not expected or actual != expected:
+        sys.exit("Qt translation aliases do not match src/qt/locale/nito_*.ts")
+
+
+def catalog_errors(path, root, active, live=None):
+    """Check the exact lookup key and every plural form, including regional variants."""
+    required = {
+        "OptionsDialog": (
+            "Check GitHub for updates at startup",
+            "GitHub will see your IP address. Checks run at most once a day.",
+        ),
+        "NitoGUI": (
+            "Nito Core update available", "Nito Core %1 is available. You are using %2.",
+            "View release", "Remind me later", "Skip this version",
+        ),
+        "OpenURIDialog": ("Open Nito URI",),
+        "TransactionDesc": ("Output index (vout)",),
+        "OverviewPage": (
+            "Spendable balance held in transparent UTXOs",
+            "Spendable balance held in private notes",
+        ),
+        "PSBTOperationsDialog": (
+            "Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.",
+            "Sends %1 privately to %2", "private change", "Private signing intent is malformed.",
+        ),
+    }
+    mandatory = {(ctx, text, "") for ctx, texts in required.items() for text in texts}
+    # The English catalog also contains daemon/CLI messages collected by
+    # extract_strings_qt.py. Only these two core messages originate in Qt.
+    remaining = mandatory | (live if live is not None else {
+        key for key in active
+        if key[0] != "nito-core" or key[1] in {
+            "The transaction amount is too small to pay the fee", "Wallet is locked.",
+        }
+    })
+    placeholders = re.compile(r"%(?:[1-9]\d*|n)|</?(?:b|i|br|span|a|strong|em|tt|code|p)\b[^>]*>")
+    for context in root.findall("context"):
+        name = context.findtext("name")
+        for message in context.findall("message"):
+            source = message.findtext("source", "")
+            key = (name, source, message.findtext("comment", ""))
+            if key not in active and key not in remaining:
+                continue
+            entry = message.find("translation")
+            if entry is None or entry.get("type"):
+                continue
+            forms = entry.findall("numerusform")
+            texts = [(form.text or "").strip() for form in forms or [entry]]
+            if not all(texts) or bool(forms) != (message.get("numerus") == "yes") or bool(forms) != ("%n" in source):
+                yield f"{path}: {name}: empty or malformed translation for {source}"
+            check_identity = key in mandatory or (live is not None and key in live and len(source) > 25)
+            if locale_base(path) != "en" and check_identity and all(t == source.strip() for t in texts):
+                yield f"{path}: {name}: untranslated required message: {source}"
+            if key in remaining and any(re.search(
+                r"bitcoin|биткоин|비트코인|比特[币幣]|बिटकॉइन|بیتکوین|விக்கிபீடியா|பிட்காயின்|బిట్\u200c?కాయిన్",
+                t, re.IGNORECASE,
+            ) for t in texts):
+                yield f"{path}: {name}: wrong network name for {source}"
+            if key in remaining:
+                for token in ("-nosettings", "BIP39", "BIP21", "BIP70", "wallet.dat", "Bech32x", "SOCKS5"):
+                    if token in source and any(token.lower() not in t.replace("&", "").lower() for t in texts):
+                        yield f"{path}: {name}: missing {token} in {source}"
+                if any("♦" in t or re.search(r"(?<![%\d])([1-9])%\1(?!\d)", t) for t in texts):
+                    yield f"{path}: {name}: stray marker in {source}"
+            if source == "Output index (vout)" and any("vout" not in t or "?" in t for t in texts):
+                yield f"{path}: {name}: corrupted output index"
+            if source == "%1 (%2 blocks)" and any("github.com" in t.lower() for t in texts):
+                yield f"{path}: {name}: unexpected URL in block count"
+            if "?" not in source and any("??" in t or re.search(r"\w\?\w", t) for t in texts):
+                yield f"{path}: {name}: possible character replacement in {source}"
+            expected = sorted(placeholders.findall(source))
+            if any(sorted(placeholders.findall(value)) != expected for value in texts):
+                yield f"{path}: {name}: changed placeholders or markup for {source}"
+            remaining.discard(key)
+    for name, source, _ in sorted(remaining):
+        yield f"{path}: {name}: missing required translation: {source}"
+
+
+def check_translation_messages(live=None):
     offenders = []
-    for path in sorted(Path("src/qt/locale").glob("*.ts")):
+    paths = sorted(Path("src/qt/locale").glob("nito_*.ts"))
+    check_translation_resources(paths)
+    english = ET.parse("src/qt/locale/nito_en.ts")
+    active = {
+        (context.findtext("name"), message.findtext("source"), message.findtext("comment", ""))
+        for context in english.findall("context")
+        for message in context.findall("message")
+        if message.find("translation") is not None and not message.find("translation").get("type")
+    }
+    for path in paths:
         tree = ET.parse(path)
+        offenders.extend(catalog_errors(path, tree.getroot(), active, live))
         offenders.extend(private_send_errors(path, tree.getroot()))
         offenders.extend(dialog_translation_errors(path, tree.getroot()))
         for context in tree.getroot().findall("context"):
@@ -467,10 +562,22 @@ def check_translation_messages():
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--qt-source-ts", type=Path, help="Fresh lupdate output for the GUI, excluding nitostrings.cpp")
+    args = parser.parse_args()
+    live = None
+    if args.qt_source_ts:
+        live = {
+            (context.findtext("name"), message.findtext("source"), message.findtext("comment", ""))
+            for context in ET.parse(args.qt_source_ts).findall("context")
+            for message in context.findall("message")
+        }
+        if not live:
+            parser.error("The Qt source catalog is empty")
     check_translation_encoding()
     check_v4_translation_guards()
     check_unfinished_translations_have_no_text()
-    check_translation_messages()
+    check_translation_messages(live)
 
     tr_strings = subprocess.run(['git', 'grep', '-e', 'tr("[[:space:]]', '--', 'src/qt'], stdout=subprocess.PIPE, text=True).stdout
 

@@ -116,6 +116,10 @@ Ondertekenen is alleen mogelijk met adressen van het type 'legacy'.</translation
             <source>(no label)</source>
             <translation>(geen label)</translation>
         </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
+        </message>
     </context>
     <context>
         <name>AskPassphraseDialog</name>
@@ -406,6 +410,80 @@ Ondertekenen is alleen mogelijk met adressen van het type 'legacy'.</translation
         <message>
             <source>%1 GB</source>
             <translation>%1 Gb</translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Ingebed "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Standaard systeemlettertype "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Aangepast...</translation>
         </message>
     </context>
     <context>
@@ -869,11 +947,45 @@ Ondertekenen is alleen mogelijk met adressen van het type 'legacy'.</translation
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Herstelzin tonen…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Toon de BIP39 herstelzin van de portemonnee</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Zoom</source>
+            <translation>Zoom</translation>
+        </message>
+        <message>
+            <source>%1 client</source>
+            <translation>%1 klant</translation>
+        </message>
+        <message>
+            <source>Wallet: %1
+</source>
+            <translation>Portemonnee: %1
+</translation>
+        </message>
+        <message>
+            <source>Type: %1
+</source>
+            <translation>Soort: %1
+</translation>
+        </message>
+        <message>
+            <source>Label: %1
+</source>
+            <translation>Label: %1
+</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1019,7 +1131,7 @@ Ondertekenen is alleen mogelijk met adressen van het type 'legacy'.</translation
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Kan per input +/- %1 satoshi(s)  variëren.</translation>
+            <translation>Kan per input +/- %1 nitoshi(s)  variëren.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1032,6 +1144,14 @@ Ondertekenen is alleen mogelijk met adressen van het type 'legacy'.</translation
         <message>
             <source>(change)</source>
             <translation>(wijzig)</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1299,11 +1419,11 @@ Het migratieproces maakt voorafgaand aan het migreren een backup van de wallet. 
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Recovery uitdrukking</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Terugplaatsen</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1311,27 +1431,27 @@ Het migratieproces maakt voorafgaand aan het migreren een backup van de wallet. 
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>woord1 woord2 ... woord12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Portefeuille aanmaken of herstellen</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Maak een nieuwe portemonnee aan of herstel een bestaande portemonnee.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Geef een naam op voor de portemonnee en kies vervolgens hoe je verder wilt gaan.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Herstel deze wallet vanuit een bestaand wallet.dat back-upbestand. Hierdoor wordt de portemonnee-geschiedenis in dat bestand opgeslagen.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Herstel vanuit wallet.dat bestand</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -1383,6 +1503,18 @@ Voer hem exact in: een andere waarde opent een andere portemonnee.</translation>
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>Bevestig dat u de BIP39-wachtzin exact en apart hebt opgeslagen.</translation>
         </message>
+        <message>
+            <source>Wallet</source>
+            <translation>Portemonnee</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Maak deze wallet aan vanuit een BIP39 herstelzin. De volledige transactiegeschiedenis en de huidige besteedbare fondsen worden automatisch hersteld voordat de portemonnee wordt geopend.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Voer 12 of 24 BIP39 Engelse woorden gescheiden door ruimtes. De volledige transactiegeschiedenis en de huidige besteedbare fondsen worden automatisch hersteld voordat de portemonnee wordt geopend. Bestaande ketens vereisen de portemonnee geschiedenis indices en ongebroken blokgegevens.</translation>
+        </message>
     </context>
     <context>
         <name>EditAddressDialog</name>
@@ -1433,6 +1565,10 @@ Voer hem exact in: een andere waarde opent een andere portemonnee.</translation>
         <message>
             <source>New key generation failed.</source>
             <translation>Genereren nieuwe sleutel mislukt.</translation>
+        </message>
+        <message>
+            <source>&amp;Label</source>
+            <translation>&amp;Label</translation>
         </message>
     </context>
     <context>
@@ -1547,7 +1683,7 @@ Voer hem exact in: een andere waarde opent een andere portemonnee.</translation>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Als u op OK klikt, dan zal %1 beginnen met downloaden en verwerken van de volledige %4 blokketen (%2GB) startend met de eerste transacties in %3 toen %4 initeel werd gestart.</translation>
+            <translation>Wanneer u op OK klikt, begint %1 met het downloaden en verwerken van de volledige blokketen (%2 GB).</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1560,6 +1696,10 @@ Voer hem exact in: een andere waarde opent een andere portemonnee.</translation>
         <message>
             <source>Use a custom data directory:</source>
             <translation>Gebruik een aangepaste gegevensmap:</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1648,11 +1788,15 @@ Voer hem exact in: een andere waarde opent een andere portemonnee.</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Onbekend...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>Recente transacties zijn mogelijk nog niet zichtbaar; daardoor kan het walletsaldo onjuist zijn. Deze informatie klopt zodra uw wallet is gesynchroniseerd met het Nito-netwerk, zoals hieronder beschreven.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
         </message>
     </context>
     <context>
@@ -1665,6 +1809,14 @@ Voer hem exact in: een andere waarde opent een andere portemonnee.</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Plak adres vanuit klembord</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito-URI openen</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1748,10 +1900,7 @@ Voer hem exact in: een andere waarde opent een andere portemonnee.</translation>
         <message>
             <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
             <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
-            <translation>Maximum databank cache grootte.
-Een grotere cache kan bijdragen tot een snellere sync, waarna het voordeel verminderd voor de meeste use cases.
-De cache grootte verminderen verlaagt het geheugen gebruik.
-Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
+            <translation>Maximum databank cache grootte. Een grotere cache kan bijdragen tot een snellere sync, waarna het voordeel verminderd voor de meeste use cases. De cache grootte verminderen verlaagt het geheugen gebruik. Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         </message>
         <message>
             <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
@@ -1802,7 +1951,7 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         <message>
             <source>Whether to show PSBT controls.</source>
             <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
-            <translation> PSBT besturingselementen weergegeven?</translation>
+            <translation>Bepaalt of de PSBT-bedieningselementen worden weergegeven.</translation>
         </message>
         <message>
             <source>External Signer (e.g. hardware wallet)</source>
@@ -2001,7 +2150,7 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy/P2SH ontvangende adressen inschakelen</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -2009,7 +2158,7 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Toon Legacy (P2PKH) en P2SH-SegWit in de selector voor het ontvangende adrestype.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -2022,6 +2171,42 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Beperkt het aantal CPU-threads voor het maken van bewijzen voor privétransacties. De automatische modus gebruikt maximaal %1 beschikbare threads.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>W&amp;allet</source>
+            <translation>&amp;Portemonnee</translation>
+        </message>
+        <message>
+            <source>Expert</source>
+            <translation>Expert</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>Proxy &amp;IP voor:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Lettertype in het Overzicht tab: </translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2047,7 +2232,7 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         </message>
         <message>
             <source>Releases</source>
-            <translation>Releases</translation>
+            <translation>Versies</translation>
         </message>
         <message>
             <source>Form</source>
@@ -2095,11 +2280,11 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparant:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privé:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2136,6 +2321,14 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>Walletscan bezig. Transparante en privésaldi worden mogelijk nog geladen.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Besteedbaar saldo in transparante UTXO’s</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Besteedbaar saldo in privénotities</translation>
         </message>
     </context>
     <context>
@@ -2273,6 +2466,22 @@ Ongebruikte mempool geheugen is gedeeld voor deze cache.</translation>
             <source>Transaction status is unknown.</source>
             <translation>Transactie status is onbekend</translation>
         </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Waarschuwing! Deze privé-PSBT bevat gevoelige transactiegegevens. Kopieer of bewaar de PSBT alleen op een vertrouwde locatie.</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Verstuurt %1 privé naar %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>privéwisselgeld</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>De ondertekeningsintentie voor de privétransactie heeft een ongeldige indeling.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2350,6 +2559,26 @@ Als je deze fout ziet zou je de aanbieder moeten verzoeken om een BIP21-compatib
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Uitgaand</translation>
+        </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Peer</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <extracomment>Title of Peers Table column which describes the type of peer connection. The "type" describes why the connection exists.</extracomment>
+            <translation>Type</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
+        </message>
+        <message>
+            <source>User Agent</source>
+            <extracomment>Title of Peers Table column which contains the peer's User Agent string.</extracomment>
+            <translation>Agenten gebruikers</translation>
         </message>
     </context>
     <context>
@@ -2814,6 +3043,90 @@ Voor meer informatie over het gebruik van deze console, type %6.
             <source>&amp;Reset</source>
             <translation>&amp;Opnieuw instellen</translation>
         </message>
+        <message>
+            <source>User Agent</source>
+            <translation>Agenten gebruikers</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Blokkeren</translation>
+        </message>
+        <message>
+            <source>&amp;Open</source>
+            <translation>&amp;Open</translation>
+        </message>
+        <message>
+            <source>&amp;Console</source>
+            <translation>&amp;Console</translation>
+        </message>
+        <message>
+            <source>&amp;Peers</source>
+            <translation>&amp;Peers</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Vervoer</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Mijn ping</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>1 &amp;week</source>
+            <translation>1 &amp;week</translation>
+        </message>
+        <message>
+            <source>In:</source>
+            <translation>In:</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(Pijs: %1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>via %1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Nodevenster - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2935,27 +3248,39 @@ Voor meer informatie over het gebruik van deze console, type %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Genereert een P2SH-wrapped SegWit adres beginnend met 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Genereert een legacy adres beginnend met 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Genereert een native segwit adres.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Privétransacties op Nito.network worden geactiveerd bij blok %1. Huidig blok: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>&amp;Label:</source>
+            <translation>Het &amp;label:</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
         </message>
     </context>
     <context>
@@ -3008,6 +3333,10 @@ Voor meer informatie over het gebruik van deze console, type %6.
             <source>Request payment to %1</source>
             <translation>Betalingsverzoek tot %1</translation>
         </message>
+        <message>
+            <source>Label:</source>
+            <translation>Het label:</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -3034,6 +3363,10 @@ Voor meer informatie over het gebruik van deze console, type %6.
         <message>
             <source>Requested</source>
             <translation>Verzoek ingediend</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
         </message>
     </context>
     <context>
@@ -3140,7 +3473,7 @@ Voor meer informatie over het gebruik van deze console, type %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Specificeer handmatig een vergoeding per kB (1.000 bytes) voor de virtuele transactiegrootte.
 
-Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "100 satoshis per kvB" voor een transactie ten grootte van 500 virtuele bytes (de helft van 1 kvB) uiteindelijk een vergoeding van maar 50 satoshis betekenen.</translation>
+Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "100 nitoshis per kvB" voor een transactie ten grootte van 500 virtuele bytes (de helft van 1 kvB) uiteindelijk een vergoeding van maar 50 nitoshis betekenen.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3176,11 +3509,11 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparant:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privé:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3553,6 +3886,32 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
             <source>Immediate maximum unavailable</source>
             <translation>Maximaal direct te versturen bedrag niet beschikbaar</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>per kilobytes</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Wanneer er minder transactievolume is dan ruimte in de blokken, kunnen mijnwerkers en relay nodes een minimumprijs opleggen. Het is prima om alleen deze minimumkosten te betalen, maar wees je ervan bewust dat dit kan resulteren in een transactie die nooit wordt bevestigd als er meer vraag is naar Nito-transacties dan het netwerk kan verwerken.</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>De portemonnee heeft veel kleine UTXO's. Het bedrag werd gereduceerd tot de grootste waarde die in één standaardtransactie past. Verzend opnieuw na bevestiging om verder te gaan met consolideren.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3607,6 +3966,22 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Een bericht dat werd toegevoegd aan de nito: URI welke wordt opgeslagen met de transactie ter referentie. Opmerking: Dit bericht zal niet worden verzonden over het Nito netwerk.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>&amp;Label:</source>
+            <translation>Het &amp;label:</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Een bericht dat is toegevoegd aan de Nito: URI die wordt opgeslagen met de transactie voor uw referentie. Opmerking: Dit bericht wordt niet verzonden via het Nito-netwerk.</translation>
         </message>
     </context>
     <context>
@@ -3773,6 +4148,14 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
         <message>
             <source>Message verified.</source>
             <translation>Bericht geverifiëerd.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -3981,6 +4364,22 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
             <source>Some input addresses are unavailable.</source>
             <translation>Sommige invoeradressen zijn niet beschikbaar.</translation>
         </message>
+        <message>
+            <source>Status</source>
+            <translation>Status</translation>
+        </message>
+        <message>
+            <source>Credit</source>
+            <translation>Krediet</translation>
+        </message>
+        <message>
+            <source>label</source>
+            <translation>label</translation>
+        </message>
+        <message>
+            <source>Inputs</source>
+            <translation>Invoer</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDescDialog</name>
@@ -4110,6 +4509,14 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
         <message>
             <source>Multiple recipients</source>
             <translation>Meerdere ontvangers</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Type</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
         </message>
     </context>
     <context>
@@ -4260,6 +4667,18 @@ Notitie: Omdat de vergoeding per byte wordt gerekend, zal een vergoeding van "10
             <source>to</source>
             <translation>naar</translation>
         </message>
+        <message>
+            <source>Type</source>
+            <translation>Type</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4301,7 +4720,7 @@ Ga naar Bestand &gt; Wallet openen om een wallet te laden.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Een portemonnee importeren of aanmaken</translation>
         </message>
     </context>
     <context>
@@ -4374,7 +4793,7 @@ Ga naar Bestand &gt; Wallet openen om een wallet te laden.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Priv?transacties van Nito.network worden geactiveerd op blok %1. Huidig blok: %2.</translation>
+            <translation>Privétransacties op Nito.network worden geactiveerd bij blok %1. Huidig blok: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
@@ -5539,6 +5958,10 @@ Kan mislukte migratie niet opschonen</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Ongeldige waarde voor -orchardthreads. Gebruik 0 voor automatische selectie of een waarde van 1 tot en met 16 voor een vaste limiet.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>De portemonnee is vergrendeld.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5580,6 +6003,26 @@ Kan mislukte migratie niet opschonen</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Details verbergen...</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

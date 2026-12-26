@@ -59,12 +59,12 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>Ово су твоје Биткоин адресе за слање уплата. Увек добро провери износ и адресу на коју шаљеш пре него што пошаљеш уплату.</translation>
+            <translation>Ово су твоје Нито адресе за слање уплата. Увек добро провери износ и адресу на коју шаљеш пре него што пошаљеш уплату.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Ово су твоје Биткоин адресе за приманје уплата. Користи дугме „Направи нову адресу за примање” у картици за примање за креирање нових адреса.
+            <translation>Ово су твоје Нито адресе за приманје уплата. Користи дугме „Направи нову адресу за примање” у картици за примање за креирање нових адреса.
 Потписивање је могуће само за адресе типа 'legacy'.</translation>
         </message>
         <message>
@@ -165,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Упозорење! Ако шифрујете новчаник и изгубите приступну фразу, &lt;b&gt;изгубићете све своје NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -177,7 +177,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>Унеси нову приступну фразу за новчаник&lt;br/&gt;Молимо користи приступну фразу од десет или више насумичних карактера&lt;b&gt;,или&lt;b&gt;осам или више речи&lt;/b&gt;.</translation>
+            <translation>Унесите нову пасошну фразу за новчаник.&lt;br/&gt;Molimo Vas da koristite pasoš od &lt;b&gt;десет или више случајних знакова&lt;/b&gt;, или &lt;b&gt;осам или више речи&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
@@ -185,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Запамтите да шифровање новчаника не може у потпуности заштитити ваш NITO од крађе од стране малваре који инфицирају ваш рачунар.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -235,6 +235,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Упозорање Caps Lock дугме укључено!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Приступна фраза унета за дешифровање новчаника је нетачна. Садржи нулти карактер (тј. - нулти бајт). Ако је приступна фраза постављена са верзијом овог софтвера старијом од 25.0, покушајте поново само са знаковима до — али не укључујући — првог нултог знака. Ако је ово успешно, поставите нову приступну фразу да бисте избегли овај проблем у будућности.</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Стара приступна фраза унета за дешифровање новчаника је нетачна. Садржи нулти карактер (тј. - нулти бајт). Ако је приступна фраза постављена са верзијом овог софтвера старијом од 25.0, покушајте поново са само знаковима до — али не укључујући — првог нултог знака.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -255,7 +263,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
-            <translation>Дошло је до фаталне грешке. 1%1 даље не може безбедно да настави, те ће се угасити.</translation>
+            <translation>Дошло је до фаталне грешке. %1 даље не може безбедно да настави, те ће се угасити.</translation>
         </message>
         <message>
             <source>Internal error</source>
@@ -264,6 +272,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
             <translation>Догодила се интерна грешка. %1 ће покушати да настави безбедно. Ово је неочекивана грешка која може да се пријави као што је објашњено испод.</translation>
+        </message>
+        <message>
+            <source>Settings file %1 might be corrupt or invalid.</source>
+            <translation>Датотека подешавања %1 је можда оштећена или неважећа.</translation>
         </message>
     </context>
     <context>
@@ -284,7 +296,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>%1 didn't yet exit safely…</source>
-            <translation>1%1 још увек није изашао безбедно…</translation>
+            <translation>%1 још увек није изашао безбедно…</translation>
         </message>
         <message>
             <source>unknown</source>
@@ -296,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>Унеси Биткоин адресу, (нпр %1)</translation>
+            <translation>Унеси Нито адресу, (нпр %1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -347,42 +359,42 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n секунда</numerusform>
+                <numerusform>%n секунди</numerusform>
+                <numerusform>%n секунди</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n минут</numerusform>
+                <numerusform>%n минута</numerusform>
+                <numerusform>%n минута</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n час</numerusform>
+                <numerusform>%n часа</numerusform>
+                <numerusform>%n часова</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n минут</numerusform>
+                <numerusform>%n минута</numerusform>
+                <numerusform>%n минута</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n недеља</numerusform>
+                <numerusform>%n недеље</numerusform>
+                <numerusform>%n недеља</numerusform>
             </translation>
         </message>
         <message>
@@ -391,22 +403,100 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n година</numerusform>
+                <numerusform>%n године</numerusform>
+                <numerusform>%n година</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 kB</source>
             <translation>%1 килобајта</translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Уграђено „%1 “</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Подразумевано системско фонт "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Прилагођено…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Општи преглед</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -471,7 +561,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>Пошаљи новац на Биткоин адресу</translation>
+            <translation>Пошаљи новац на Нито адресу</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -515,7 +605,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>Потписуј поруку са своје Биткоин адресе као доказ да си њихов власник</translation>
+            <translation>Потписуј поруку са своје Нито адресе као доказ да си њихов власник</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -523,7 +613,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>Верификуј поруке и утврди да ли су потписане од стране спецификованих Биткоин адреса</translation>
+            <translation>Верификуј поруке и утврди да ли су потписане од стране спецификованих Нито адреса</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
@@ -551,7 +641,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Подешавања</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -579,7 +669,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Request payments (generates QR codes and nito: URIs)</source>
-            <translation>Затражи плаћање (генерише QR кодове и биткоин: URI-е)</translation>
+            <translation>Затражи плаћања (генерише QR кодове и nito: URI адресе)</translation>
         </message>
         <message>
             <source>Show the list of used sending addresses and labels</source>
@@ -596,9 +686,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
-                <numerusform />
+                <numerusform>Обрађенo %n блокова историјата трансакција.</numerusform>
+                <numerusform>Обрађенo %n блокова историјата трансакција.</numerusform>
+                <numerusform>Обрађенo је %n блокова историјата трансакција.</numerusform>
             </translation>
         </message>
         <message>
@@ -659,7 +749,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Open a nito: URI</source>
-            <translation>Отвори биткоин: URI</translation>
+            <translation>Отвори nito: URI</translation>
         </message>
         <message>
             <source>Open Wallet</source>
@@ -692,7 +782,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>Прикажи  поруку помоћи %1 за листу са могућим опцијама Биткоин командне линије</translation>
+            <translation>Прикажи  поруку помоћи %1 за листу са могућим опцијама Нито командне линије</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -749,9 +839,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>%n активних конекција са Биткоин мрежом</numerusform>
-                <numerusform>%n активних конекција са Биткоин мрежом</numerusform>
-                <numerusform>%n активних конекција са Биткоин мрежом</numerusform>
+                <numerusform>%n активних конекција са Нито мрежом</numerusform>
+                <numerusform>%n активних конекција са Нито мрежом</numerusform>
+                <numerusform>%n активних конекција са Нито мрежом</numerusform>
             </translation>
         </message>
         <message>
@@ -852,11 +942,58 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Show Recovery Фраза ...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Prikaži BIP39 rečenicu za oporavak novčanika</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Учитај ”PSBT” из привремене меморије (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Restore a wallet from a backup file</source>
+            <extracomment>Status tip for Restore Wallet menu item</extracomment>
+            <translation>Povrati novčanik koristeći backup fajl</translation>
+        </message>
+        <message>
+            <source>Load Wallet Backup</source>
+            <extracomment>The title for Restore Wallet File Windows</extracomment>
+            <translation>Учитај резевну копију новчаника</translation>
+        </message>
+        <message>
+            <source>&amp;Window</source>
+            <translation>&amp;Прозор</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Ovaj novčanik radi na %1. Монете немају вредност.</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>Синхронизовање Заглавља (%1%)…</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Пред- синхронизујем заглавља (%1%)…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Грешка у креирању новчаника</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Не могу да креирам нови новац, софтвер је компилиран без подршке за sqlite (потребан за описне новчанике)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1002,7 +1139,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Може варирати  +/- %1 сатоши(ја) по инпуту.</translation>
+            <translation>Може варирати  +/- %1 нитоши(ја) по инпуту.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1015,6 +1152,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(промени)</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Kopiraj transakciju &amp;ID i izlazni index</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1038,7 +1183,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Поврати Новчаник</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1046,23 +1191,32 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Враћање доступних средстава за новчаник &lt;b&gt;%1&lt;/b&gt; из фразe за опоравак...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Рестаурација новчаника &lt;b&gt;%1&lt;/b&gt; из резервне фајл...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Рестаурација новчаника није успела</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Obnovite upozorenje za novčanik</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Откривено је више спољних потписника. Повежите само један уређај истовремено.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>Креирање новчаника &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>Previše spoljnih potpisnika pronađeno</translation>
         </message>
     </context>
     <context>
@@ -1078,6 +1232,50 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Migrate Wallet</source>
             <translation>Пренеси Новчаник</translation>
+        </message>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Prenesi novčanik</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Da li si siuran da želiš da preneseš novčanik &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Преласком на нови формат овај новчаник ће се претворити у један или више новчаника са дескрипторима. Потребно је да направите нову резервну копију новчаника.
+Ако новчаник садржи скрипте само за праћење, за њих ће се направити нови новчаник.
+Ако новчаник садржи скрипте за које је познато како се испуњавају услови трошења, али се не прате, за њих ће се направити засебан нови новчаник.
+
+Пре преласка на нови формат направиће се резервна копија новчаника. Датотека резервне копије зваће се &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak и налазиће се у фасцикли овог новчаника. Ако дође до грешке при преласку, резервну копију можете вратити помоћу опције „Поврати Новчаник“.</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Prenošenje novčanika &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Novčanik '%1' je uspešno prenešen.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Само скрипти су мигрирани на нови новчаник назван '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Скриптови који се могу решити, али нису гледани, мигрирали су у нови новчаник назван '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Prenošenje novčanika je neuspešno</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Prenošenje novčanika je uspešno</translation>
         </message>
     </context>
     <context>
@@ -1102,7 +1300,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Отварање новчаника&lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1115,6 +1313,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Новчаник је успешно враћен.</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Рестаурација новчаника &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Рестаурација новчаника није успела</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Obnovite upozorenje za novčanik</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Враћање поруке новчаник</translation>
         </message>
     </context>
     <context>
@@ -1184,8 +1402,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
-            <translation>Користите спољни уређај за потписивање као што је хардверски новчаник. Прво конфигуришите скрипту спољног потписника у подешавањима новчаника.
-</translation>
+            <translation>Користите спољни уређај за потписивање као што је хардверски новчаник. Прво конфигуришите скрипту спољног потписника у подешавањима новчаника.</translation>
         </message>
         <message>
             <source>External signer</source>
@@ -1206,43 +1423,97 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Фраза за повратак</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Обнови</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Obnoviti iz recovery fraze</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>реч1 реч2 ... реч12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Креирање или рестаурација новчаника</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Kreirajte novu novčaniku ili obnovite postojeću.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Дајте име новчаника, а затим изаберите како да наставите.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Вратите овај новчаник из постојеће wallet.dat резервне датотеке. Ово чува историју новчаника сачувану у том фајлу.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Враћање из wallet.dat фајла</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Направи овај новац из BIP39 фразe за опоравак. Комплетна историја трансакција изведена из ланца и тренутна средства која се могу потрошити се враћају аутоматски пре отварања новчаника.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Унесете 12 или 24 BIP39 енглеске речи одвојене размацима. Комплетна историја трансакција изведена из ланца и тренутна средства која се могу потрошити се враћају аутоматски пре отварања новчаника. Постојећи ланци захтевају историјске индексе новчаника и необрађене блок податке.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Додајте посебну BIP39 пасспхразу у ресетовање фразе. Ово није лозинка за криптирање wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Користите опциону BIP39 пасошну фразу</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Ова кључна фраза је додатна тајна повезана са вашем фразом за повратак.
+Унесите га тачно: другачија вредност отвара другачији новчаник.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 кључна фраза</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Потврдите BIP39 шифру</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Прикажи</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Ово је одвојено од лозинки која криптира wallet.dat. Пространи, капитализација и сви ликови су значајни.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Сачувао сам ову BIP39 пасспхразу тачно и одвојено од ресетовања фразе.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Сакриј</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 шифра за потврду се не подудара.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Potvrdite da ste sačuvali BIP39 pasošfrasu tačno i odvojeno.</translation>
         </message>
     </context>
     <context>
@@ -1281,7 +1552,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>Унета адреса "%1" није важећа Биткоин адреса.</translation>
+            <translation>Унета адреса "%1" није важећа Нито адреса.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1327,14 +1598,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>Биткоин</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB слободног простора</numerusform>
+                <numerusform>%n GB слободног простора</numerusform>
+                <numerusform>%n GB слободног простора</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1372,7 +1643,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1 биће преузеће и складиштити копију Биткоин ланца блокова.</translation>
+            <translation>%1 биће преузеће и складиштити копију Нито ланца блокова.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1426,6 +1697,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>Користите прилагођени директоријум података:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Када кликнете на ОК, %1 ће почети да преузима и обрађује цео блок ланца (%2 ГБ).</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Izaberite direktorijum podataka</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1461,7 +1740,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Покушаји да се потроши NITO под утицајем још не приказаних трансакција неће бити прихваћени од стране мреже.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1509,15 +1788,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Индекс историје новчаника</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Непознато...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Недавне трансакције можда још нису видљиве, па је стога баланс вашег новацника можда погрешан. Ови подаци ће бити тачни кад се ваш новац заврши синхронизовање са „ Nito “ мрежом, као што је описано испод</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Непознато. Пред- синхронизујем заглавља (%1,%2%)…</translation>
         </message>
     </context>
     <context>
@@ -1530,6 +1813,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Налепите адресу из базе за копирање</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Отвори Nito URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1641,7 +1932,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>Аутоматски отвори Биткоин клијент порт на рутеру. Ова опција ради само уколико твој рутер подржава и има омогућен UPnP.</translation>
+            <translation>Аутоматски отвори Нито клијент порт на рутеру. Ова опција ради само уколико твој рутер подржава и има омогућен UPnP.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1649,7 +1940,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>Аутоматски отворите порт за Битцоин клијент на рутеру. Ово функционише само када ваш рутер подржава НАТ-ПМП и када је омогућен. Спољни порт би могао бити насумичан.</translation>
+            <translation>Аутоматски отвори Nito клијентски порт на рутеру Ово ради само када ваш рутер подржава NAT-PMP и када је он укључен. Spoljni port može biti slučajan.</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
@@ -1665,7 +1956,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>Конектуј се на Биткоин мрежу кроз SOCKS5 проксијем.</translation>
+            <translation>Конектуј се на Нито мрежу кроз SOCKS5 проксијем.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1737,7 +2028,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
-            <translation>Повежите се на Битцоин мрежу преко засебног СОЦКС5 проксија за Тор онион услуге.</translation>
+            <translation>Повезује се са мрежом Nito преко одвојеног SOCKS5 проксија за Tor onion сервисе</translation>
         </message>
         <message>
             <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
@@ -1815,31 +2106,111 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Омогући приватне Bech32x адресе за пријем</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Омогућите Legacy/P2SH пријем адресе</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Прикажи Bech32x приватне адресе примања, приватне балансе и приватне баланс контроле након активационог блока.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Покажи Legacy (P2PKH) и P2SH-SegWit у селектору типа адресе примаоца.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Нити за израду доказа за Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Ауто</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Ограничити CPU нити за креирање приватних доказа трансакција. Automatski koristi do %1 dostupnih trama.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Максимална величина кеша базе података. Већи кеш може да допринесе бржем синхронизацију, након чега је корист мање изражена за већину случајева употребе. Smanjenje veličine keša će smanjiti upotrebu memorije. Некориштена меморија mempool је подељена за овај кеш.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Поставити број нити за проверу скрипте. Negativne vrednosti odgovaraju broju jezgre koje želite da ostavite slobodno u sistem.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Ово омогућава вам или алатима треће стране да комуницирају са чвором преко командне линије и JSON-RPC команди.</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Да ли да поставите одбитак накнаде од износа као подразумевани или не.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Подразумевано одузми &amp;накнаду од износа</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>Ово укључује &amp;PSBT контроле</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Да ли да се приказују PSBT контроле.</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Пуна путања до%1 компатибилне скрипте (нпр. C:\Downloads\hwi.exe или /Users/you/Downloads/hwi.py) Пажња: Злонамерни софтвер може да украде ваш новац!</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>&amp;Window</source>
+            <translation>&amp;Прозор</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>URL-ovi treće strane (npr. blok istraživač) koji se pojavljuju na kartici transakcije kao stavke konteksta. %s u URL-u zamenjuje se hashom transakcije. Више URL-ова је одвојено вертикалном траком |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>URL-ovi za &amp;transakcije treće strane</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Font u tab-u Pregled: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Опције постављене у овом дијалогу су прекривене командном линијом:</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Тренутна подешавања ће бити резервисана на "%1".</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1858,7 +2229,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>Приказана информација може бити застарела. Ваш новчаник се аутоматски синхронизује са Биткоин мрежом након успостављања конекције, али овај процес је још увек у току.</translation>
+            <translation>Приказана информација може бити застарела. Ваш новчаник се аутоматски синхронизује са Нито мрежом након успостављања конекције, али овај процес је још увек у току.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -1898,11 +2269,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Прозирност:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Приватно:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1938,7 +2309,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Сканирање новчаника у току. Прозрачни и приватни баланси могу и даље бити учитани.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Расположиви износ у транспарентним UTXO излазима</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Расположиви износ у приватним новчаницама</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Издања</translation>
         </message>
     </context>
     <context>
@@ -2060,6 +2447,38 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Transaction status is unknown.</source>
             <translation>Статус трансакције је непознат.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Радње са PSBT-ом</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Не могу да потпишем улазе док је новац закључан.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Упозорење! Овај приватни PSBT садржи осетљиве податке о трансакцији. Копирајте га или сачувајте само на поузданом одредишту.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Пошаљи %1 до %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Приватно шаље %1 на адресу %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>приватни кусур</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Намера потписивања приватне трансакције није исправно форматирана.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Али новчаник није учитаван.)</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2069,7 +2488,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Cannot start nito: click-to-pay handler</source>
-            <translation>Не могу покренути биткоин: "кликни-да-платиш" механизам</translation>
+            <translation>Није могуће покренути обраду плаћања кликом на nito: везу</translation>
         </message>
         <message>
             <source>URI handling</source>
@@ -2083,13 +2502,13 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Cannot process payment request because BIP70 is not supported.
 Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
 If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
-            <translation>Није могуће обрадити захтев за плаћање јер БИП70 није подржан.
-Због широко распрострањених безбедносних пропуста у БИП70, топло се препоручује да се игноришу сва упутства трговца за промену новчаника.
-Ако добијете ову грешку, требало би да затражите од трговца да достави УРИ компатибилан са БИП21.</translation>
+            <translation>Није могуће обрадити захтев за плаћање јер BIP70 није подржан.
+Због широко распрострањених безбедносних пропуста у BIP70, топло се препоручује да се игноришу сва упутства трговца за промену новчаника.
+Ако добијете ову грешку, требало би да затражите од трговца да достави URI компатибилан са BIP21.</translation>
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>URI се не може рашчланити! Ово може бити проузроковано неважећом Биткоин адресом или погрешно форматираним URI параметрима.</translation>
+            <translation>URI се не може рашчланити! Ово може бити проузроковано неважећом Нито адресом или погрешно форматираним URI параметрима.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
@@ -2152,6 +2571,11 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Одлазеће</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Старост</translation>
         </message>
     </context>
     <context>
@@ -2530,12 +2954,13 @@ For more information on using this console, type %6.
 
 %7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
             <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
-            <translation>Добродошли у %1 "RPC” конзолу.
-Користи тастере за горе и доле да наводиш историју, и %2 да очистиш екран.
-Користи %3 и %4 да увећаш и смањиш величину фонта.
-Унеси %5 за преглед доступних комади.
-За више информација о коришћењу конзоле, притисни %6
-%7 УПОЗОРЕЊЕ: Преваранти су се активирали, говорећи корисницима да уносе команде овде, и тако краду садржај новчаника. Не користи ову конзолу без потпуног схватања комплексности ове команде. %8</translation>
+            <translation>Добро дошли у RPC конзолу за %1.
+Користите стрелице нагоре и надоле за кретање кроз историју, а %2 за брисање садржаја екрана.
+Помоћу %3 и %4 можете повећати или смањити величину слова.
+Унесите %5 за преглед доступних команди.
+За више информација о коришћењу ове конзоле унесите %6.
+
+%7УПОЗОРЕЊЕ! Преваранти наговарају кориснике да овде уносе команде и тако им краду средства из новчаника. Не користите ову конзолу ако не разумете у потпуности последице извршавања команде.%8</translation>
         </message>
         <message>
             <source>Executing…</source>
@@ -2578,6 +3003,127 @@ For more information on using this console, type %6.
             <source>Unknown</source>
             <translation>Непознато</translation>
         </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Директоријум података</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Фасцикла са блоковима</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Верзија транспортног слоја:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Транспорт</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 сесија ИД низа у хекси, ако постоји.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Сесија ID</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Да ли преносимо трансакције овом вршњаку.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Реле трансакција</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Последња трансакција</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Да ли ћемо пренети адресе на овај пар.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Прослеђивање адреса</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Укупан број адреса које су примиле од овог вршњака које су обрађене (искључује адресе које су биле одбачене због ограничења стопе).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Адресе су обрађене</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Укупан број адреса добијених од овог вршњака који су одбачени (не обрађени) због ограничења стопе.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Адресе ограничене брзином</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>детекција: вршњак може бити v1 или v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: некриптирани, протокол за пренос у обичном тексту</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 шифровани транспортни протокол</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Прозор чвора — [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2595,7 +3141,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>Опциона порука коју можеш прикачити уз захтев за плаћање, која ће бити приказана када захтев буде отворен. Напомена: Порука неће бити послата са уплатом на Биткоин мрежи.</translation>
+            <translation>Опциона порука коју можеш прикачити уз захтев за плаћање, која ће бити приказана када захтев буде отворен. Напомена: Порука неће бити послата са уплатом на Нито мрежи.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
@@ -2687,27 +3233,47 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Генерише P2SH-омочену SegWit адресу која почиње са 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Генерише наслеђену адресу која почиње са 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Прави изворну SegWit адресу.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network приватне трансакције се активирају на блоку %1. Текући блок:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) је надоградња на Bech32, подршка за новчаник је и даље ограничена.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Генерише Bech32x Orchard адресу која почиње са nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2848,7 +3414,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Користи приватне Bech32x белешке. Оставите поље непотврђено да бисте трошили транспарентне UTXO-е.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2912,7 +3478,7 @@ For more information on using this console, type %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Одредити прилагођену провизију по kB (1,000 битова) виртуелне величине трансакције.
 
-Напомена: С обзиром да се провизија рачуна на основу броја бајтова, провизија за "100 сатошија по kB" за величину трансакције од 500 бајтова (пола од 1 kB) ће аутоматски износити само 50 сатошија.</translation>
+Напомена: С обзиром да се провизија рачуна на основу броја бајтова, провизија за "100 нитошија по kB" за величину трансакције од 500 бајтова (пола од 1 kB) ће аутоматски износити само 50 нитошија.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -2948,11 +3514,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Прозирност:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Приватно:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2992,11 +3558,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Приватни баланс</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Прозирна баланса</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3022,7 +3588,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>Креира делимично потписану Биткоин трансакцију (PSBT) за коришћење са нпр. офлајн %1 новчаником, или PSBT компатибилним хардверским новчаником. </translation>
+            <translation>Креира делимично потписану Нито трансакцију (PSBT) за коришћење са нпр. офлајн %1 новчаником, или PSBT компатибилним хардверским новчаником.</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -3079,7 +3645,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>Молимо, проверите ваш предлог трансакције. Ово ће произвести делимично потписану Биткоин трансакцију (PSBT) коју можете копирати и онда потписати са нпр. офлајн %1 новчаником, или PSBT компатибилним хардверским новчаником.</translation>
+            <translation>Молимо, проверите ваш предлог трансакције. Ово ће произвести делимично потписану Нито трансакцију (PSBT) коју можете копирати и онда потписати са нпр. офлајн %1 новчаником, или PSBT компатибилним хардверским новчаником.</translation>
         </message>
         <message>
             <source>Do you want to create this transaction?</source>
@@ -3141,10 +3707,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Процењује се да ће започети потврду унутар %n блока.</numerusform>
+                <numerusform>Процењује се да ће започети потврду унутар %n блока.</numerusform>
+                <numerusform>Процењује се да ће започети потврду унутар %n блокова.</numerusform>
             </translation>
         </message>
         <message>
@@ -3205,15 +3771,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Изаберите највише %1 потврђене приватне белешке.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Смањење броја приватних прималаца.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Припрема приватне трансакције ...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3291,6 +3857,41 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>Највећи износ за слање одмах није доступан</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Када постоји мање количине трансакција него простора у блоковима, рудари као и релеји чворова могу да наметну минималну накнаду. Плаћање само ове минималне накнаде је само у реду, али морате бити свесни да ово може да резултује у никада не потврди трансакцију када постоји више потражње за Nito трансакција него што мрежа може да процесира.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 из новчаника '%2'</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Molim vas da pregledate svoju transakciju. Можете да креирате и шаљете ову трансакцију или да креирате делимично потписану Nito трансакцију (PSBT), коју можете сачувати или копирати, а затим потписати, нпр., несавезним новац› › ијећником%1 или хардверским новч› ићником компатибилним са PSBT.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Извор финансирања</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Да би сте размотрили листу примаоца кликните на "Прикажи детаље..."</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Novčanik ima mnogo malih UTXO-a. Iznos je smanjen na najveću vrednost koja se uklapa u jednu standardnu transakciju. Пошаљи поново након потврде да би наставио са консолидацијом.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3312,7 +3913,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>Биткоин адреса на коју се шаље уплата</translation>
+            <translation>Нито адреса на коју се шаље уплата</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3328,7 +3929,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-            <translation>Провизија ће бити одузета од износа који је послат. Примаоц ће добити мање биткоина него што је унесено у поље за износ. Уколико је одабрано више примаоца, провизија се дели равномерно.</translation>
+            <translation>Провизија ће бити одузета од износа који је послат. Примаоц ће добити мање NITO него што је унесено у поље за износ. Уколико је одабрано више примаоца, провизија се дели равномерно.</translation>
         </message>
         <message>
             <source>S&amp;ubtract fee from amount</source>
@@ -3349,6 +3950,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Порука која је приложена биткоину: URI која ће бити сачувана уз трансакцију ради референце. Напомена: Ова порука се шаље преко Биткоин мреже.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Poruka koja je priložena Nito: URI, koja će biti pohranjena sa transakcijom za vašu referenciju. Napomena: Ova poruka neće biti poslata preko Nito mreže.</translation>
         </message>
     </context>
     <context>
@@ -3382,11 +3995,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
-            <translation>Можете потписати поруку/споразум са вашом адресом да би сте доказали да можете примити биткоин послат ка њима. Будите опрезни да не потписујете ништа нејасно или случајно, јер се може десити напад крађе идентитета, да потпишете ваш идентитет нападачу. Потпишите само потпуно детаљне изјаве са којима се слажете.</translation>
+            <translation>Можете потписати поруку/споразум са вашом адресом да би сте доказали да можете примити NITO послат ка њима. Будите опрезни да не потписујете ништа нејасно или случајно, јер се може десити напад крађе идентитета, да потпишете ваш идентитет нападачу. Потпишите само потпуно детаљне изјаве са којима се слажете.</translation>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>Биткоин адреса са којом ћете потписати поруку</translation>
+            <translation>Нито адреса са којом ћете потписати поруку</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -3410,7 +4023,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>Потпишите поруку да докажете да сте власник ове Биткоин адресе</translation>
+            <translation>Потпишите поруку да докажете да сте власник ове Нито адресе</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3434,7 +4047,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>Биткоин адреса са којом је потписана порука</translation>
+            <translation>Нито адреса са којом је потписана порука</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
@@ -3446,7 +4059,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>Потврдите поруку да осигурате да је потписана са одговарајућом Биткоин адресом</translation>
+            <translation>Потврдите поруку да осигурате да је потписана са одговарајућом Нито адресом</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -3512,12 +4125,28 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Message verified.</source>
             <translation>Порука је проверена.</translation>
         </message>
+        <message>
+            <source>&amp;Sign Message</source>
+            <translation>&amp;Потпиши поруку</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
         <message>
             <source>press q to shutdown</source>
             <translation>pritisni q za gašenje</translation>
+        </message>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(притисните q да бисте искључили и наставили касније)</translation>
         </message>
     </context>
     <context>
@@ -3590,10 +4219,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>сазрева за %n блок</numerusform>
+                <numerusform>сазрева за %n блока</numerusform>
+                <numerusform>сазрева за %n блокова</numerusform>
             </translation>
         </message>
         <message>
@@ -3678,23 +4307,70 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Изворна адреса недоступна</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 Уносне адресе</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Prikaži input adrese</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Сакривај улазне адресе</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Неке улазне адресе су недоступне.</translation>
+        </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>постоји неусаглашеност са трансакцијом са %1 потврда</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/непотврдиво, у меморијском базу</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/непотврдиво, није у меморијском базу</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Приватност</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x приватна трансакција</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Приватни кредит</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Индекс излаза (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Приватни дебит</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Приватна вредност баланса</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>више прималаца</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Сертификат није проверен)</translation>
         </message>
     </context>
     <context>
@@ -3800,7 +4476,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x приватна белешка</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3808,23 +4484,31 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x za transparentno</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Приватно примљено</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>приватно послато</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>интерни трансфер</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>sopstveni novčanik</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Многи примаоци</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
@@ -3974,6 +4658,19 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>to</source>
             <translation>до</translation>
         </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>Напусти трансакцију (&amp;B)</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Покажи у %1</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4007,7 +4704,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Uvoz ili kreiranje novčanika</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Ниједан новчаник није учитан.
+Идите на датотеку &gt; Отвори новчаник да бисте учитали новчаник.
+или -</translation>
         </message>
     </context>
     <context>
@@ -4067,15 +4772,23 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network приватне трансакције се активирају на блоку %1. Текући блок:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network приватне трансакције нису активне на овој мрежи.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Израда трансакције није успела!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Upozorenje: To može da plati dodatnu naknadu smanjenjem izlaza promene ili dodavanjem ulazaka, kada je to potrebno. Може да додаје нови излаз промене ако већ не постоји. Ове промене могу потенцијално да пропуштају приватност.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Не могу да прикажем адресу</translation>
         </message>
     </context>
     <context>
@@ -4119,11 +4832,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Фраза за опоравак</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Прикажи фразу за повратак</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4160,6 +4873,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Фраза о опоравку контролише средства која су добијена из њеног документованог обима. Задржати wallet.dat резервне копије за V3 или увезене транспарентне кључеве. Само откријте фразу на приватном месту и складиштите је офлајн.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Овај новчаник захтева BIP39 пасошну фразу коју сте сачували одвојено. Passphrase nije prikazan ovde. Поновно враћање са само ресетовањем фразе отвара другачији новчаник.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Napišite ove reči u redu. Свако са овом фразом може потрошити средства која покрива. Novčanik nadogradjen sa V3 i dalje zahteva svoju wallet.dat rezervnu kopiju za starije transparentne ključeve.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 кључна фраза је потребна: кључна фраза се не приказује или чува са овим речима. Потребна вам је тачна пасоша сачувана одвојено; само фраза опоравка отвара другачији новчаник.</translation>
         </message>
     </context>
     <context>
@@ -4672,6 +5401,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Novčanik je zaključan.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4713,6 +5446,26 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Сакриј детаље...</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Нисам могао да прочитам поставку „%1 “,%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

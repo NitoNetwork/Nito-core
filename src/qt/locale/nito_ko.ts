@@ -59,12 +59,12 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>비트코인을 보내는 계좌 주소입니다. 코인을 보내기 전에 금액과 받는 주소를 항상 확인하십시오.</translation>
+            <translation>Nito을 보내는 계좌 주소입니다. 코인을 보내기 전에 금액과 받는 주소를 항상 확인하십시오.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>비트코인을 받는 계좌 주소입니다. 신규 주소를 만들려면 수신 탭의 '새 수신 주소를 생성하기' 버튼을 사용하십시오.
+            <translation>Nito을 받는 계좌 주소입니다. 신규 주소를 만들려면 수신 탭의 '새 수신 주소를 생성하기' 버튼을 사용하십시오.
 서명은 '레거시' 타입의 주소만 가능합니다.</translation>
         </message>
         <message>
@@ -225,7 +225,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
-            <translation>지갑 암호화 해제를 위해 입력된 비밀문구가 정확하지 않습니다. 비밀문구가 공백 문자 (0 바이트)를 포함하고 있습니다. 만약 비밀문구가 25.0 버전 이전의 비트코인 코어 소프트웨어에 의해 설정되었다면, 비밀문구를 첫 공백 문자 이전까지 입력해보세요. 이렇게 해서 성공적으로 입력되었다면, 차후 이런 문제가 발생하지 않도록 비밀문구를 새로이 설정해 주세요.</translation>
+            <translation>지갑 암호화 해제를 위해 입력된 비밀문구가 정확하지 않습니다. 비밀문구가 공백 문자 (0 바이트)를 포함하고 있습니다. 만약 비밀문구가 25.0 버전 이전의 Nito Core 소프트웨어에 의해 설정되었다면, 비밀문구를 첫 공백 문자 이전까지 입력해보세요. 이렇게 해서 성공적으로 입력되었다면, 차후 이런 문제가 발생하지 않도록 비밀문구를 새로이 설정해 주세요.</translation>
         </message>
         <message>
             <source>Wallet passphrase was successfully changed.</source>
@@ -237,7 +237,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
-            <translation>지갑 암호화 해제를 위해 입력된 예전 비밀문구가 정확하지 않습니다. 비밀문구가 공백 문자 (0 바이트)를 포함하고 있습니다. 만약 비밀문구가 25.0 버전 이전의 비트코인 코어 소프트웨어에 의해 설정되었다면, 비밀문구를 첫 공백 문자 이전까지 입력해보세요.</translation>
+            <translation>지갑 암호화 해제를 위해 입력된 예전 비밀문구가 정확하지 않습니다. 비밀문구가 공백 문자 (0 바이트)를 포함하고 있습니다. 만약 비밀문구가 25.0 버전 이전의 Nito Core 소프트웨어에 의해 설정되었다면, 비밀문구를 첫 공백 문자 이전까지 입력해보세요.</translation>
         </message>
         <message>
             <source>Warning: The Caps Lock key is on!</source>
@@ -288,7 +288,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
             <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
-            <translation>심각한 문제가 발생하였습니다. 세팅 파일이 작성가능한지 확인하거나 세팅없이 실행을 시도해보세요.</translation>
+            <translation>치명적인 오류가 발생했습니다. 설정 파일에 쓰기가 가능한지 확인하거나 -nosettings 옵션으로 실행해 보세요.</translation>
         </message>
         <message>
             <source>Error: %1</source>
@@ -308,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>비트코인 주소를 입력하세요 (예: %1)</translation>
+            <translation>Nito 주소를 입력하세요 (예: %1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -421,6 +421,64 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%1 GB</source>
             <translation>%1 기가바이트</translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>임베디드 "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>기본 시스템 글꼴 "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>사용자정의</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
@@ -496,7 +554,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>코인을 비트코인 주소로 전송합니다.</translation>
+            <translation>코인을 Nito 주소로 전송합니다.</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -540,7 +598,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>지갑 주소가 본인 소유인지 증명하기 위해 메시지를 서명합니다.</translation>
+            <translation>Nito 주소로 메시지에 서명하여 소유자임을 증명하세요.</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -548,7 +606,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>해당 비트코인 주소로 서명되었는지 확인하기 위해 메시지를 검증합니다.</translation>
+            <translation>해당 Nito 주소로 서명되었는지 확인하기 위해 메시지를 검증합니다.</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
@@ -666,7 +724,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>부분적으로 서명된 비트코인 트랜잭션 불러오기</translation>
+            <translation>부분적으로 서명된 Nito 트랜잭션 불러오기</translation>
         </message>
         <message>
             <source>Load PSBT from &amp;clipboard…</source>
@@ -674,7 +732,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>클립보드로부터 부분적으로 서명된 비트코인 트랜잭션 불러오기</translation>
+            <translation>클립보드로부터 부분적으로 서명된 Nito 트랜잭션 불러오기</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -724,7 +782,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>사용할 수 있는 비트코인 명령줄 옵션 목록을 가져오기 위해 %1 도움말 메시지를 표시합니다.</translation>
+            <translation>사용할 수 있는 Nito 명령줄 옵션 목록을 가져오기 위해 %1 도움말 메시지를 표시합니다.</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -790,7 +848,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>비트코인 네트워크에 활성화된 %n연결</numerusform>
+                <numerusform>Nito 네트워크에 활성화된 %n연결</numerusform>
             </translation>
         </message>
         <message>
@@ -899,11 +957,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>복구 문구 표시…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>지갑의 BIP39 복구 문구 보이기</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
@@ -912,6 +970,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Migrate a wallet</source>
             <translation>지갑을 마이그레이션합니다</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>새 지갑을 만들 수 없습니다. 소프트웨어가 sqlite 지원 없이 컴파일되었습니다. (설명자 지갑에 필요)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1061,7 +1127,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>입력마다 +/- %1 사토시(satoshi)가 바뀔 수 있습니다.</translation>
+            <translation>입력마다 +/- %1 사토시(nitoshi)가 바뀔 수 있습니다.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1074,6 +1140,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(잔돈)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1286,11 +1356,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>복구 문구</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>복원</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1298,27 +1368,27 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>단어1 단어2 ... 단어12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>지갑 생성 또는 복원하기</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>새로운 지갑을 만들거나 기존 지갑을 복원합니다.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>지갑 이름을 제공하고, 어떻게 계속할지 선택합니다.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>기존 wallet.dat 백업 파일에서 이 지갑을 복원합니다. 이렇게 하면 지갑 기록이 해당 파일에 저장됩니다.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>wallet.dat 파일에서 복원</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -1370,6 +1440,14 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>BIP39 암호문을 별도로 정확하게 저장했는지 확인하세요.</translation>
         </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>BIP39 복구 문구로 이 지갑을 만듭니다. 지갑을 열기 전에 블록체인에서 가져온 전체 거래 내역과 현재 사용 가능한 잔액이 자동으로 복구됩니다.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>BIP39 영어 단어 12개 또는 24개를 공백으로 구분하여 입력하세요. 지갑을 열기 전에 블록체인에서 가져온 전체 거래 내역과 현재 사용 가능한 잔액이 자동으로 복구됩니다. 기존 체인에는 지갑 내역 인덱스와 가지치기하지 않은 블록 데이터가 필요합니다.</translation>
+        </message>
     </context>
     <context>
         <name>EditAddressDialog</name>
@@ -1407,7 +1485,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>입력한 "%1" 주소는 올바른 비트코인 주소가 아닙니다.</translation>
+            <translation>입력한 "%1" 주소는 올바른 Nito 주소가 아닙니다.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1453,7 +1531,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>비트코인</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
@@ -1494,7 +1572,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1은 비트코인 블록체인의 사본을 다운로드하여 저장합니다.</translation>
+            <translation>%1은 Nito 블록체인의 사본을 다운로드하여 저장합니다.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1538,7 +1616,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>OK를 클릭하면, %1는 %4가 최초 출시된 %3에 있는 가장 오래된 트랜잭션들부터 시작하여 전체 %4 블록체인 (%2GB)을 내려 받고 처리하기 시작합니다.</translation>
+            <translation>OK를 클릭하면 %1이 전체 블록체인(%2GB)을 다운로드하고 처리하기 시작합니다.</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1639,11 +1717,15 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>알 수 없음...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>최근 거래가 아직 표시되지 않을 수 있어 지갑 잔액이 정확하지 않을 수 있습니다. 아래와 같이 지갑이 Nito 네트워크와 동기화를 마치면 이 정보가 정확해집니다.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
         </message>
     </context>
     <context>
@@ -1656,6 +1738,14 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>클립보드로 부터 주소 붙여넣기</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito URI 열기</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1802,12 +1892,11 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>&amp;External signer script path</source>
-            <translation>외부 서명자 스크립트 경로
- </translation>
+            <translation>외부 서명자 스크립트 경로</translation>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>라우터에서 비트코인 클라이언트 포트를 자동적으로 엽니다. 라우터에서 UPnP를 지원하고 활성화 했을 경우에만 동작합니다.</translation>
+            <translation>라우터에서 Nito 클라이언트 포트를 자동적으로 엽니다. 라우터에서 UPnP를 지원하고 활성화 했을 경우에만 동작합니다.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1815,7 +1904,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>라우터에서 비트코인 클라이언트 포트를 자동으로 엽니다. 이는 라우터가 NAT-PMP를 지원하고 활성화 된 경우에만 작동합니다. 외부 포트는 무작위 일 수 있습니다.</translation>
+            <translation>라우터에서 Nito 클라이언트 포트를 자동으로 엽니다. 이는 라우터가 NAT-PMP를 지원하고 활성화 된 경우에만 작동합니다. 외부 포트는 무작위 일 수 있습니다.</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
@@ -1831,7 +1920,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>SOCKS5 프록시를 통해 비트코인 네트워크에 연결합니다.</translation>
+            <translation>SOCKS5 프록시를 통해 Nito 네트워크에 연결합니다.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1993,7 +2082,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy/P2SH 주소를 수신하는 기능</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -2001,7 +2090,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>수신 주소 형식 선택기에서 Legacy (P2PKH) 및 P2SH-SegWit을 표시합니다.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -2018,6 +2107,34 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Current settings will be backed up at "%1".</source>
             <translation>현재 설정은 "%1"에 백업됩니다.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>개요 탭의 글꼴: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>이 대화상자에서 설정한 옵션은 명령줄에 의해 덮어씁니다:</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2084,11 +2201,11 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>투명한 :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>개인:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2125,6 +2242,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>지갑을 스캔 중입니다. 투명 잔액과 비공개 잔액이 아직 로드 중일 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>투명 UTXO로 보유한 사용 가능 잔액</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>비공개 노트로 보유한 사용 가능 잔액</translation>
         </message>
     </context>
     <context>
@@ -2250,6 +2375,34 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Transaction status is unknown.</source>
             <translation>거래 상태를 알 수 없습니다.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT 작업</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>%1 입력에 서명했지만 더 많은 서명이 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>경고! 이 비공개 PSBT에는 민감한 거래 정보가 포함되어 있습니다. 신뢰할 수 있는 위치에만 복사하거나 저장하세요.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>%1을( 를)%2( 으) 로 보내는 중</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>%2 주소로 %1을 비공개로 전송합니다</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>비공개 거스름돈</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>비공개 거래의 서명 의도 형식이 잘못되었습니다.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2259,7 +2412,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Cannot start nito: click-to-pay handler</source>
-            <translation>비트코인을 시작할 수 없습니다: 지급을 위한 클릭 핸들러</translation>
+            <translation>nito: 클릭 결제 처리기를 시작할 수 없습니다</translation>
         </message>
         <message>
             <source>URI handling</source>
@@ -2279,7 +2432,7 @@ BIP70의 광범위한 보안 결함으로 인해 모든 가맹점에서는 지�
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>URI의 파싱에 문제가 발생했습니다. 잘못된 비트코인 주소나 URI 파라미터 구성에 오류가 존재할 수 있습니다.</translation>
+            <translation>URI의 파싱에 문제가 발생했습니다. 잘못된 Nito 주소나 URI 파라미터 구성에 오류가 존재할 수 있습니다.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
@@ -2342,6 +2495,11 @@ BIP70의 광범위한 보안 결함으로 인해 모든 가맹점에서는 지�
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>아웃바운드</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>나이</translation>
         </message>
     </context>
     <context>
@@ -2661,7 +2819,7 @@ BIP70의 광범위한 보안 결함으로 인해 모든 가맹점에서는 지�
         <message>
             <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
             <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
-            <translation>아웃바운드 매뉴얼 : RPC 1%1 이나 2%2/3%3 을 사용해서 환경설정 옵션을 추가</translation>
+            <translation>아웃바운드 매뉴얼 : RPC %1 이나 %2/%3 을 사용해서 환경설정 옵션을 추가</translation>
         </message>
         <message>
             <source>Outbound Feeler: short-lived, for testing addresses</source>
@@ -2671,8 +2829,7 @@ BIP70의 광범위한 보안 결함으로 인해 모든 가맹점에서는 지�
         <message>
             <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
             <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
-            <translation>아웃바운드 주소 가져오기: 단기, 주소 요청용
- </translation>
+            <translation>아웃바운드 주소 가져오기: 단기, 주소 요청용</translation>
         </message>
         <message>
             <source>we selected the peer for high bandwidth relay</source>
@@ -2741,12 +2898,12 @@ For more information on using this console, type %6.
 
 %7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
             <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
-            <translation>1%1 RPC 콘솔에 오신 것을 환영합니다.
-위쪽 및 아래쪽 화살표를 사용하여 기록 탐색을하고 2%2를 사용하여 화면을 지우세요.
-3%3과 4%4을 사용하여 글꼴 크기 증가 또는 감소하세요
-사용 가능한 명령의 개요를 보려면 5%5를 입력하십시오.
-이 콘솔 사용에 대한 자세한 내용을 보려면 6%6을 입력하십시오.
-7%7 경고: 사기꾼들은 사용자들에게 여기에 명령을 입력하라고 말하고 활발히 금품을 훔칩니다. 완전히 이해하지 않고 이 콘솔을 사용하지 마십시오. 8%8
+            <translation>%1 RPC 콘솔에 오신 것을 환영합니다.
+위쪽 및 아래쪽 화살표를 사용하여 기록 탐색을하고 %2를 사용하여 화면을 지우세요.
+%3과 %4을 사용하여 글꼴 크기 증가 또는 감소하세요
+사용 가능한 명령의 개요를 보려면 %5를 입력하십시오.
+이 콘솔 사용에 대한 자세한 내용을 보려면 %6을 입력하십시오.
+%7 경고: 사기꾼들은 사용자들에게 여기에 명령을 입력하라고 말하고 활발히 금품을 훔칩니다. 완전히 이해하지 않고 이 콘솔을 사용하지 마십시오. %8
 </translation>
         </message>
         <message>
@@ -2790,6 +2947,107 @@ For more information on using this console, type %6.
             <source>Unknown</source>
             <translation>알수없음</translation>
         </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>블록 디렉터리</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>방향/유형</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>전송 레이어 버전:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>교통</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 세션 ID 문자열, 만약 존재한다면.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>세션 ID</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>이 피어에 거래를 전달하는지 여부.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>트랜잭션 릴레이</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>이 피어로부터 처리된 주소의 총 수 (율 제한으로 인해 떨어진 주소를 제외).</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>이 동료로부터 받은 주소의 총 수는 요금 제한으로 인해 떨어졌습니다 (처리되지 않았습니다).</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>감지 중: 피어는 v1 또는 v2일 수 있습니다</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: 암호화되지 않은 평문 전송 프로토콜</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324를 사용하는 암호화된 전송 프로토콜</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>노드 창 - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2807,7 +3065,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>지불 요청에 첨부되는 선택가능한 메시지 입니다. 이 메세지는 요청이 열릴 때 표시될 것 입니다. 메모: 이 메시지는 비트코인 네트워크로 전송되지 않습니다.</translation>
+            <translation>지불 요청에 첨부되는 선택가능한 메시지 입니다. 이 메세지는 요청이 열릴 때 표시될 것 입니다. 메모: 이 메시지는 Nito 네트워크로 전송되지 않습니다.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
@@ -2899,19 +3157,19 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>P2SH로 포장된 SegWit 주소를 생성합니다.Generates a P2SH-wrapped SegWit address starting with 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>1로 시작하는 레거시 주소를 생성합니다.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>네이티브 segwit 주소를 생성합니다.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>기존 형식 (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
@@ -2919,7 +3177,19 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m(BIP-350)은 Bech32의 업그레이드며, 지갑 지원은 아직 제한적입니다.</translation>
         </message>
     </context>
     <context>
@@ -3160,11 +3430,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>투명한 :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>개인:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3234,7 +3504,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>오프라인 %1 지갑 또는 PSBT가 호환되는 하드웨어 지갑과의 사용을 위한 '부분적으로 서명 된 비트 코인 트랜잭션(PSBT)'를 생성합니다.</translation>
+            <translation>PSBT(Partly Signed Nito Transaction)를 생성하여 오프라인 %1 지갑 또는 PSBT 호환 하드웨어 지갑과 함께 사용합니다.</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -3291,7 +3561,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>거래 제안을 검토해 주십시오. 이것은 당신이 저장하거나 복사한 뒤 e.g. 오프라인 %1 지갑 또는 PSBT 호환 하드웨어 지갑으로 서명할 수 있는 PSBT (부분적으로 서명된 비트코인 트랜잭션)를 생성할 것입니다.</translation>
+            <translation>거래 제안을 검토해 주십시오. 이것은 당신이 저장하거나 복사한 뒤 e.g. 오프라인 %1 지갑 또는 PSBT 호환 하드웨어 지갑으로 서명할 수 있는 PSBT (부분적으로 서명된 Nito 트랜잭션)를 생성할 것입니다.</translation>
         </message>
         <message>
             <source>Do you want to create this transaction?</source>
@@ -3301,7 +3571,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation>당신의 트랜잭션을 검토하세요. 당신은 트랜잭션을 생성하고 보낼 수 있습니다. 혹은 부분적으로 서명된 비트코인 트랜잭션 (PSBT, Partially Signed Nito Transaction)을 생성하고, 저장하거나 복사하여 오프라인 %1지갑으로 서명할수도 있습니다. PSBT가 적용되는 하드월렛으로 서명할 수도 있습니다. </translation>
+            <translation>당신의 트랜잭션을 검토하세요. 당신은 트랜잭션을 생성하고 보낼 수 있습니다. 혹은 부분적으로 서명된 Nito 트랜잭션 (PSBT, Partially Signed Nito Transaction)을 생성하고, 저장하거나 복사하여 오프라인 %1지갑으로 서명할수도 있습니다. PSBT가 적용되는 하드월렛으로 서명할 수도 있습니다. </translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -3514,6 +3784,28 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>즉시 보낼 수 있는 최대 금액을 확인할 수 없습니다</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>블록의 공간보다 거래량이 적을 때, 채굴자와 중계 노드는 최소 수수료를 부과할 수 있다. 이 최소 수수료만 지불하면 괜찮지만, 네트워크가 처리할 수 있는 Nito 거래에 대한 수요가 증가하면 결코 확인되지 않는 거래가 발생할 수 있다는 점을 알아두십시오.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>지갑 '%2' 에서%1</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>지갑에는 많은 작은 UTXO가 있습니다. 금액은 하나의 표준 거래에 맞는 가장 큰 값으로 감소되었습니다. 확인 후 다시 보내 통합을 계속합니다.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3535,7 +3827,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>이 비트코인 주소로 송금됩니다</translation>
+            <translation>이 Nito 주소로 송금됩니다</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3573,6 +3865,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>nito: URI에 추가된 메시지는 참고를 위해 거래내역과 함께 저장될 것입니다. Note: 이 메시지는 비트코인 네트워크로 전송되지 않습니다.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Nito: URI에 첨부된 메시지로, 참조용으로 트랜잭션에 저장됩니다. 참고: 이 메시지는 Nito 네트워크를 통해 전송되지 않습니다.</translation>
+        </message>
     </context>
     <context>
         <name>SendConfirmationDialog</name>
@@ -3609,11 +3913,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
-            <translation>당신이 해당 주소로 비트코인을 받을 수 있다는 것을 증명하기 위해 메시지/합의문을 그 주소로 서명할 수 있습니다. 피싱 공격이 당신을 속일 수 있으므로 임의의 내용이나 모호한 내용에 서명하지 않도록 주의하세요. 당신이 동의하는 명확한 조항들에만 서명하세요.</translation>
+            <translation>당신이 해당 주소로 NITO을 받을 수 있다는 것을 증명하기 위해 메시지/합의문을 그 주소로 서명할 수 있습니다. 피싱 공격이 당신을 속일 수 있으므로 임의의 내용이나 모호한 내용에 서명하지 않도록 주의하세요. 당신이 동의하는 명확한 조항들에만 서명하세요.</translation>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>메세지를 서명할 비트코인 주소</translation>
+            <translation>메세지를 서명할 Nito 주소</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -3637,7 +3941,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>당신이 이 비트코인 주소를 소유한다는 증명을 위해 메시지를 서명합니다</translation>
+            <translation>당신이 이 Nito 주소를 소유한다는 증명을 위해 메시지를 서명합니다</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3661,7 +3965,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>메세지의 서명에 사용된 비트코인 주소</translation>
+            <translation>메세지의 서명에 사용된 Nito 주소</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
@@ -3673,7 +3977,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>입력된 비트코인 주소로 메시지가 서명되었는지 검증합니다</translation>
+            <translation>입력된 Nito 주소로 메시지가 서명되었는지 검증합니다</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -3738,6 +4042,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Message verified.</source>
             <translation>메시지가 검증되었습니다.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -3869,7 +4181,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Output index (vout)</source>
-            <translation>?? ??? (vout)</translation>
+            <translation>출력 인덱스 (vout)</translation>
         </message>
         <message>
             <source>Merchant</source>
@@ -3877,7 +4189,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
-            <translation>신규 채굴된 코인이 사용되기 위해서는 %1 개의 블록이 경과되어야 합니다. 블록을 생성할 때 블록체인에 추가되도록 네트워크에 전파되는 과정을 거치는데, 블록체인에 포함되지 못하고 실패한다면 해당 블록의 상태는 '미승인'으로 표현되고 비트코인 또한 사용될 수 없습니다. 이 현상은 다른 노드가 비슷한 시간대에 동시에 블록을 생성할 때 종종 발생할 수 있습니다.</translation>
+            <translation>신규 채굴된 코인이 사용되기 위해서는 %1 개의 블록이 경과되어야 합니다. 블록을 생성할 때 블록체인에 추가되도록 네트워크에 전파되는 과정을 거치는데, 블록체인에 포함되지 못하고 실패한다면 해당 블록의 상태는 '미승인'으로 표현되고 NITO 또한 사용될 수 없습니다. 이 현상은 다른 노드가 비슷한 시간대에 동시에 블록을 생성할 때 종종 발생할 수 있습니다.</translation>
         </message>
         <message>
             <source>Debug information</source>
@@ -3946,6 +4258,20 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Some input addresses are unavailable.</source>
             <translation>일부 입력 주소를 사용할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/확인되지 않음, 메모리 풀에</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/확인되지 않음, 메모리 풀에 없음</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (인증서가 검증되지 않았음)</translation>
         </message>
     </context>
     <context>
@@ -4275,7 +4601,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Partially Signed Transaction (*.psbt)</source>
-            <translation>부분적으로 서명된 비트코인 트랜잭션 (* .psbt)</translation>
+            <translation>부분적으로 서명된 Nito 트랜잭션 (* .psbt)</translation>
         </message>
         <message>
             <source>PSBT file must be smaller than 100 MiB</source>
@@ -4287,7 +4613,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>지갑 가져오기 또는 생성하기</translation>
         </message>
     </context>
     <context>
@@ -5163,6 +5489,10 @@ Continue?</source>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>-orchardthreads 값이 잘못되었습니다. 자동 선택은 0을, 고정 한도는 1에서 16 사이의 값을 입력하세요.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>지갑이 잠겨있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5255,6 +5585,33 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Migration Successful</source>
             <translation>지갑 마이그레이션 성공</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>설정 "%1" 을( 를) 읽을 수 없습니다,%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

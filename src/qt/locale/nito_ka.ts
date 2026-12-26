@@ -59,13 +59,13 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>ეს არის თქვენი ბიტკოინ-მისამართები გადარიცხვებისათვის. აუცილებლად შეამოწმეთ მითითებული თანხა და მიმღები მისამართი კოინების გადარიცხვამდე.</translation>
+            <translation>ეს არის თქვენი Nito მისამართები გადახდის გადაცემისათვის. ყოველთვის შეამოწმეთ თანხა და მიმღები მისამართი, სანამ მონეტებს გაგზავნით.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>ეს თქვენი ბიტკოინის მიმღები მიმსამართებია. ისარგებლეთ ღილაკით "შექმენით ახალი მიმღები მისამართები", როემლიც მოცემულია მიმღების ჩანართში ახალი მისამართების შესაქმნელად.
-ხელმოწერა მხოლოდ "მემკვიდრეობის" ტიპის მისამართებთანაა შესაძლებელი.</translation>
+            <translation>ეს არის თქვენი Nito მისამართები გადახდის მიღება. ახალი მისამართების შესაქმნელად გამოიყენეთ 'ახალი მიმღები მისამართის შექმნა' ღილაკი მიმღების ჩანართში.
+ხელმოწერა შესაძლებელია მხოლოდ 'legacy' ტიპის მისამართებთან.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -96,6 +96,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Exporting Failed</source>
             <translation>ექპორტი ვერ განხორციელდა</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>გასაგზავნი მისამართები - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>მიმღები მისამართები - %1</translation>
         </message>
     </context>
     <context>
@@ -157,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>გაფრთხილება: თუ საფულეს დაშიფრავთ და პაროლს დაკარგავთ, &lt;b&gt;ყველა თქვენს NITO-ს დაკარგავთ&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -169,7 +177,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>შეიყვანეთ საფულის ახალი საიდუმლო ფრაზა .1 გამოიყენეთ მე –2 ან მეტი შემთხვევითი სიმბოლოების 2 ან 3 – ზე მეტი რვა ან მეტი სიტყვის პაროლი 3.</translation>
+            <translation>შეიყვანეთ საფულის ახალი პაროლი.&lt;br/&gt;გამოიყენეთ &lt;b&gt;ათი ან მეტი შემთხვევითი სიმბოლო&lt;/b&gt; ან &lt;b&gt;რვა ან მეტი სიტყვა&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
@@ -177,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>არ უნდა დაფიქსირდეს, რომ თქვენი პაკეტი არ შეიძლება სრულიად დაცვა თქვენი NITO საწყისი გაქვთ გაქვთ malware დაფართოების თქვენი კომპიუტერის.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -222,6 +230,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>ყურადღება: ჩართულია Caps Lock რეჟიმი!</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>პორტფელის გასაშიფრად შეყვანილი პაროლი არასწორია. ის შეიცავს ნულს (ანუ ნულოვანი ბაიტი). თუ პაროლი დაყენებულია პროგრამის ვერსიის 25.0-მდე, გთხოვთ, კიდევ სცადეთ მხოლოდ სიმბოლოებით, რომლებიც მთავრდება - მაგრამ არ მოიცავს - პირველ ნულს. თუ ეს წარმატებით მოხდა, გთხოვთ დააყენოთ ახალი პაროლი, რათა მომავალში ამ პრობლემის თავიდან აცილება შეძლოთ.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>კოდური სიტყვა ვერ შეიცვალა</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>საფულეების გასაშიფრად შეყვანილი ძველი პაროლი არასწორია. ის შეიცავს ნულს (ანუ ნულოვანი ბაიტი). თუ პაროლი დაყენებულია პროგრამის ვერსიის 25.0-მდე, გთხოვთ, კიდევ სცადეთ მხოლოდ სიმბოლოებით, რომლებიც მთავრდება - მაგრამ არ მოიცავს - პირველ ნულს.</translation>
         </message>
     </context>
     <context>
@@ -268,7 +288,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
             <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
-            <translation>მოხდა ფატალური შეცდომა. შეამოწმეთ, რომ პარამეტრების ფაილი ჩაწერადია, ან სცადეთ გაშვება პარამეტრების გარეშე.</translation>
+            <translation>მოხდა კრიტიკული შეცდომა. შეამოწმეთ, შესაძლებელია თუ არა პარამეტრების ფაილში ჩაწერა, ან სცადეთ გაშვება პარამეტრით -nosettings.</translation>
         </message>
         <message>
             <source>Error: %1</source>
@@ -338,23 +358,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n საათი</numerusform>
+                <numerusform>%n საათი</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n დღე</numerusform>
+                <numerusform>%n დღე</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n კვირა</numerusform>
+                <numerusform>%n კვირები</numerusform>
             </translation>
         </message>
         <message>
@@ -363,17 +383,114 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n წელი</numerusform>
+                <numerusform>%n წლები</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Enter a Nito address (e.g. %1)</source>
+            <translation>Nito- ს მისამართის შეყვანა (მაგალითად%1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>სრული რელეი</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Relay ბლოკი</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>შეცდომა</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>არა</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>ჩაშენებული "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>სისტემის ნაგულისხმები შრიფტი "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>მორგებული…</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>მიმ&amp;ოხილვა</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -514,7 +631,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;პარამეტრები</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -559,8 +676,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
+                <numerusform>დამუშავებული ბლოკების რაოდენობა ტრანზაქციების ისტორიაში: %n.</numerusform>
+                <numerusform>დამუშავებული ბლოკების რაოდენობა ტრანზაქციების ისტორიაში: %n.</numerusform>
             </translation>
         </message>
         <message>
@@ -593,7 +710,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>ნაწილობრივ ხელმოწერილი ბიტკოინის ტრანზაქციის ჩატვირთვა</translation>
+            <translation>ნაწილობრივ ხელმოწერილი Nito ტრანზაქციის ჩატვირთვა</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -687,9 +804,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Nito-ს ქსელთან აქტიური კავშირების რაოდენობა: %n.</numerusform>
+                <numerusform>Nito-ს ქსელთან აქტიური კავშირების რაოდენობა: %n.</numerusform>
             </translation>
         </message>
         <message>
@@ -769,11 +886,106 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>აღდგენის ფრაზის ჩვენება...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>საფულეების BIP39 აღდგენის ფრაზის ჩვენება</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>&amp;PSBT- ს ჩატვირთვა გაცვლის ბუფერიდან...</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction from clipboard</source>
+            <translation>დატვირთეთ Partly Signed Nito Transaction clipboard-დან</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrate პაკეტი</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>საფულის მიგრაცია</translation>
+        </message>
+        <message>
+            <source>Show the %1 help message to get a list with possible Nito command-line options</source>
+            <translation>აჩვენეთ %1 დახმარების წერილი, რომ მიიღოთ სია Nito– ის ბრძანების შესაძლო ვარიანტებთან ერთად</translation>
+        </message>
+        <message>
+            <source>&amp;Mask values</source>
+            <translation>მნიშვნელობების დამალვა (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Mask the values in the Overview tab</source>
+            <translation>გადახედვის ჩანართში მნიშვნელობების დამალვა</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
+            <translation>საფულის აღდგენა</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>ეს საფულე%1- ზე მუშაობს. მისი კუნძულები არ აქვს ღირებულება.</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>ჩ&amp;ვენება</translation>
+        </message>
+        <message>
+            <source>Show Peers tab</source>
+            <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
+            <translation>კვანძების ჩანართის ჩვენება</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>თავსართების წინასინქრონიზაცია (%1%)...</translation>
+        </message>
+        <message>
+            <source>Connecting to peers…</source>
+            <translation>შეერთება ქსელთან…</translation>
+        </message>
+        <message>
+            <source>Catching up…</source>
+            <translation>ჩართვა…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>საფულეების შექმნის შეცდომა</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>ახალი საფულე ვერ შეიქმნა, პროგრამა შეკომპილებულია sqlite- ს მხარდაჭერის გარეშე (სავალდებულოა დესკტოპის საფულეებისთვის)</translation>
+        </message>
+        <message>
+            <source>Private key &lt;b&gt;disabled&lt;/b&gt;</source>
+            <translation>პირადი გასაღები &lt;b&gt;გამორთული&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>HD key generation is &lt;b&gt;enabled&lt;/b&gt;</source>
+            <translation>HD გასაღებების გენერაცია &lt;b&gt;ჩართულია&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>HD key generation is &lt;b&gt;disabled&lt;/b&gt;</source>
+            <translation>HD გასაღებების გენერაცია &lt;b&gt;გამორთულია&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</source>
+            <translation>მარიონეტული &lt;b&gt;ჩართულია&lt;/b&gt; :%1</translation>
+        </message>
+        <message>
+            <source>Original message:</source>
+            <translation>თავდაპირველი/ორიგინალი გზავნილი:</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -914,6 +1126,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>(change)</source>
             <translation>(ხურდა)</translation>
         </message>
+        <message>
+            <source>Received with label</source>
+            <translation>ლეიბლით მიღება</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>დაუხარჯავის ჩაკეტვა (&amp;O)</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>დაუხარჯავის განბლოკვა (&amp;U)</translation>
+        </message>
+        <message>
+            <source>Can vary +/- %1 satoshi(s) per input.</source>
+            <translation>ცვლადები +/-%1 nitoshis ერთ ჩანაწერზე.</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -932,7 +1164,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>საფულის აღდგენა</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -940,23 +1172,36 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>საფულის &lt;b&gt;%1&lt;/b&gt; ხელმისაწვდომი თანხების აღდგენა აღდგენის ფრაზით…</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>საფულის &lt;b&gt;%1&lt;/b&gt; აღდგენა სარეზერვო ასლიდან…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>პორტფელის აღდგენა ვერ შედგა</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>პორტფელის გაფრთხილების აღდგენა</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>აღმოჩენილია ხელმოწერის რამდენიმე გარე მოწყობილობა. ერთდროულად მხოლოდ ერთი მოწყობილობა დააკავშირეთ.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>Wallet შექმნა &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Create wallet warning</source>
+            <translation>პორტფელის გაფრთხილების შექმნა</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>ხელმომწერთა სიის მიღება ვერ მოხერხდა</translation>
         </message>
     </context>
     <context>
@@ -982,6 +1227,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
             <translation>ღია საფულე</translation>
         </message>
+        <message>
+            <source>Open wallet warning</source>
+            <translation>გახსნილი საფულეების გაფრთხილება</translation>
+        </message>
+        <message>
+            <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
+            <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
+            <translation>საფულე იხსნება &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -996,6 +1250,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Close all wallets</source>
             <translation>ყველა საფულის დახურვა</translation>
+        </message>
+        <message>
+            <source>Closing the wallet for too long can result in having to resync the entire chain if pruning is enabled.</source>
+            <translation>პორტფონის დახურვა ძალიან ხანგრძლივი შეიძლება მოდის, რომ მთელი ქსელის resync, თუ ჭრის გააქტიურება.</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close all wallets?</source>
+            <translation>თქვენ დარწმუნებული ხართ, რომ თქვენ უნდა დახურვა ყველა პორტფონები?</translation>
         </message>
     </context>
     <context>
@@ -1030,43 +1292,130 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Recovery ფრაზი</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>აღდგენა</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Recover from Recovery ფრაზი</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>სიტყვა1 სიტყვა2 ... სიტყვა12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>საფულეების შექმნა ან აღდგენა</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>ახალი საფულე შექმნა ან არსებული საფულეების აღდგენა.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>მიეცით საფულე სახელი და შემდეგ აირჩიეთ როგორ გაგრძელდება.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>ამ საფულედან არსებული wallet.dat სარეზერვო ფაილის აღდგენა ეს დაიცავს საფულე ისტორიას ამ ფაილში.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>ფაილის wallet.dat აღდგენა</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>ამ საფულეების შექმნა BIP39- ის აღდგენის ფრაზის მიხედვით. სავაჭრო ისტორიის სრული სია და მიმდინარე ხარჯვის ფული ავტომატურად აღდგება საფულეების გახსნის წინ.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>შეიყვანეთ 12 ან 24 BIP39 ინგლისური სიტყვა, რომლებიც სივრცეებითაა გაყოფილი. სავაჭრო ისტორიის სრული სია და მიმდინარე ხარჯვის ფული ავტომატურად აღდგება საფულეების გახსნის წინ. არსებულ ქსელს სჭირდება საფულეების ისტორიის ინდექსი და ბლოკების მონაცემები.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>დამატება განსხვავებული BIP39 პაროლი აღდგენის ფრაზა. ეს არ არის wallet.dat კრეპტოფიკაციის password.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>BIP39 Password ფრაზიის გამოყენება</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>ეს პაროლი არის დამატებითი საიდუმლო, რომელიც დაკავშირებულია თქვენი აღდგენის ფრაზასთან.
+მიუთითეთ ზუსტად: სხვა მნიშვნელობა სხვა საფულეებს გახსნის.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 პაროლი</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>BIP39 პაროლის დადასტურება</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>ჩვენება</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>ეს განსხვავებულია პაროლისაგან, რომელიც შიფრავს wallet.dat-ს. სპამი, მთავრული და ყველა სიმბოლო მნიშვნელოვანია</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>მე დავინახე ეს BIP39 პაროლი ზუსტად და განცალკევებით ფრაზიდან აღდგენა.</translation>
+        </message>
+        <message>
+            <source>Encrypt the wallet. The wallet will be encrypted with a passphrase of your choice.</source>
+            <translation>დაშიფრეთ საფულე. საფულე თქვენ მიერ არჩეული საიდუმლო ფრაზით დაიშიფრება.</translation>
+        </message>
+        <message>
+            <source>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</source>
+            <translation>ამ საფულეზე პირადი გასაღების გამორთვა. საფულეები, რომელთაც გამორთული აქვთ პირადი გასაღები, არ ექნებათ პირადი გასაღები და არ შეუძლიათ HD seed ან იმპორტირებული პირადი გასაღების გამოყენება. ეს არის იდეალური მხოლოდ Watch-Only პანელი.</translation>
+        </message>
+        <message>
+            <source>Disable Private Keys</source>
+            <translation>პირადი გასაღების გამორთვა</translation>
+        </message>
+        <message>
+            <source>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</source>
+            <translation>ცარიელი საფულე ცარიელი საფულეები თავდაპირველად არ შეიცავს პირად გასაღებს ან სკრიპტებს პირადი გასაღები და მისამართები შეიძლება იმპორტირებული იყოს, ან HD seed შეიძლება დაყენებული იყოს, მოგვიანებით</translation>
+        </message>
+        <message>
+            <source>Make Blank Wallet</source>
+            <translation>ცარიელი საფულის შექმნა</translation>
+        </message>
+        <message>
+            <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
+            <translation>გარე ხელმოწერის მოწყობილობის გამოყენება, მაგალითად, პორტფელი. ჯერ დააკონფიგურირეთ გარე ხელმოწერის სკრიპტი საფულეების პარამეტრების განყოფილებაში.</translation>
+        </message>
+        <message>
+            <source>External signer</source>
+            <translation>გარე ხელმომწერი</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>დამალვა</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>კომპილირებულია გარე ხელმოწერის მხარდაჭერის გარეშე (გარე ხელმოწერის საჭიროება)</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 პაროლის დადასტურება არ შეესაბამება.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>დადასტურება, რომ თქვენ შენახული გაქვთ BIP39 პაროლი სწორად და განსხვავებით.</translation>
         </message>
     </context>
     <context>
@@ -1115,6 +1464,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>New key generation failed.</source>
             <translation>ახალი გასაღების გენერირება ვერ მოხერხდა</translation>
         </message>
+        <message>
+            <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
+            <translation>"%1" მისამართი უკვე არსებობს როგორც მიღების მისამართი "%2" ჭდესთან და ამიტომ ვერ დაემატება როგორც გაგზავნის მისამართი.</translation>
+        </message>
+        <message>
+            <source>The entered address "%1" is already in the address book with label "%2".</source>
+            <translation>მითითებული მისამართი "%1" უკვე არის მისამართთა წიგნში ჭდე "%2" - ით.</translation>
+        </message>
     </context>
     <context>
         <name>FreespaceChecker</name>
@@ -1143,23 +1500,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB თავისუფალი ადგილი</numerusform>
+                <numerusform>%n GB თავისუფალი ადგილი</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(of %n GB needed)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(%n GB- დან საჭიროა)</numerusform>
+                <numerusform>(%n GB- დან საჭიროა)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(%n GB საჭიროა სრული ჯაჭვისთვის)</numerusform>
+                <numerusform>(%n GB საჭიროა სრული ჯაჭვისთვის)</numerusform>
             </translation>
         </message>
         <message>
@@ -1213,6 +1570,38 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Use a custom data directory:</source>
             <translation>მითითებული კატალოგის გამოყენება:</translation>
+        </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>როდესაც დააწკაპუნებთ OK,%1 დაიწყებს სრული ბლოკის ციხის ჩამოტვირთვას და დამუშავებას (%2 GB).</translation>
+        </message>
+        <message>
+            <source>This initial synchronisation is very demanding, and may expose hardware problems with your computer that had previously gone unnoticed. Each time you run %1, it will continue downloading where it left off.</source>
+            <translation>ეს პირველი სინქრონიზაცია ძალიან მძიმეა და შეიძლება გამოავლინოს თქვენი კომპიუტერის პრობლემები, რომლებიც ადრე უცნობი იყო. ყოველი%1- ის გაშვებისას, ის გააგრძელებს ჩამოტვირთვას იქიდან სადაც დასრულდა.</translation>
+        </message>
+        <message>
+            <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
+            <translation>თუ თქვენ აირჩიეთ ბლოკების ქსელის შენახვის შეზღუდვა (შემცირება), ისტორიული მონაცემები მაინც უნდა ჩამოტვირთოთ და დამუშავდეს, მაგრამ შემდეგ წაიშლება, რომ თქვენი დისკზე გამოყენება დაბალი იყოს.</translation>
+        </message>
+        <message>
+            <source>Limit block chain storage to</source>
+            <translation>ბლოკების ქსელის შენახვის შეზღუდვა</translation>
+        </message>
+        <message>
+            <source>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</source>
+            <translation>ამ პარამეტრის დასაბრუნებლად მთელი ბლოკჩეინის ხელახლა ჩამოტვირთვაა საჭირო. უფრო სწრაფია ჯერ მთლიანი ჯაჭვის ჩამოტვირთვა და შემდეგ შეკვეცა. ზოგიერთი დამატებითი ფუნქცია გაითიშება.</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>აირჩიეთ მონაცემთა დირექტორია</translation>
+        </message>
+        <message>
+            <source>%1 will download and store a copy of the Nito block chain.</source>
+            <translation>%1 ჩამოტვირთავს და შეინახავს Nito ბლოკების ქსელის ასლს.</translation>
         </message>
     </context>
     <context>
@@ -1285,15 +1674,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>საფულეების ისტორიის ინდექსები</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>უცნობი...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>ბოლო ტრანზაქციები შესაძლოა ჯერ არ ჩანს და ამიტომ თქვენი საფულეების ბალანსი შესაძლოა არასწორი იყოს. ეს ინფორმაცია სწორი იქნება, როდესაც თქვენი საფულე Nito ქსელთან სინქრონიზაციას დაასრულებს, როგორც ქვემოთა დეტალებშია აღწერილი.</translation>
+        </message>
+        <message>
+            <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
+            <translation>NITO-ს ხარჯვის მცდელობა, რომელიც ჯერ კიდევ არ არის გამოსახული ტრანზაქციების მიერ, ქსელმა არ მიიღებს.</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 ამჟამად სინქრონიზაციას ახდენს. ის ჩამოტვირთავს თავსართებსა და ბლოკებს თანატოლებიდან და შეამოწმებს მათ ბლოკების ქსელის ბოლომდე მისვლისას.</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>ნვჱნავმჲ. თავსართების სინქრონიზაცია (%1,%2%)...</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>ნვჱნავმჲ. თავსართების წინასინქრონიზაცია (%1,%2%)...</translation>
         </message>
     </context>
     <context>
@@ -1306,6 +1711,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>მისამართის ჩასმა კლიპბორდიდან</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito URI-ის გახსნა</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1463,35 +1876,239 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Bech32x მიმღები მისამართების ჩართვა</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy/P2SH მიმღები მისამართების ჩართვა</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Bech32x- ის პირადი მიმღები მისამართების, პირადი ბალანსების და პირადი ბალანსის კონტროლის ჩვენება ბლოკის აქტივაციის შემდეგ.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH) და P2SH- SegWit- ის ჩვენება მიმღები მისამართის ტიპის არჩევაში.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>ნაკადები Orchard-ის მტკიცებულებებისთვის</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>ავტომატური</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>შეზღუდეთ პროცესორის ნაკადების რაოდენობა პირადი ტრანზაქციების მტკიცებულებების შესაქმნელად. ავტომატური რეჟიმი იყენებს მაქსიმუმ %1 ხელმისაწვდომ ნაკადს.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;კარგი</translation>
+        </message>
+        <message>
+            <source>&amp;Start %1 on system login</source>
+            <translation>დაწყება %1 სისტემის login (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>შეკვეცის ჩართვა მნიშვნელოვნად ამცირებს დისკზე ტრანზაქციების შესანახად საჭირო ადგილს. ყველა ბლოკი კვლავ სრულად მოწმდება. პარამეტრის დასაბრუნებლად საჭირო იქნება მთელი ბლოკჩეინის ხელახლა ჩამოტვირთვა.</translation>
+        </message>
+        <message>
+            <source>Prune &amp;block storage to</source>
+            <translation>ბლოკების საცავის შემცირება (&amp;B)</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>ამ პარამეტრის დაბრუნება მოითხოვს მთლიანი ბლოკის გადატვირთვას</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>მონაცემთა ბაზის ქეშის მაქსიმალური ზომა. უფრო დიდი საცავი შეიძლება დაეხმაროს უფრო სწრაფ სინქრონიზაციას, რომლის შემდეგაც უპირატესობა ნაკლებად გამოხატულია გამოყენების შემთხვევების უმეტესობაში. ქეშის ზომის შემცირება მეხსიერების გამოყენებას შეამცირებს. ამ ქეშისთვის გამოყენებული არ არის mempool მეხსიერება.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>შეიცავს Script Verification სინათლის რაოდენობა. უარყოფითი მნიშვნელობები შეესაბამება იმ რიცხვს, რომელიც გსურთ რომ სისტემაში თავისუფალი დარჩეს.</translation>
+        </message>
+        <message>
+            <source>(0 = auto, &lt;0 = leave that many cores free)</source>
+            <translation>(0 = ავტომატური, &lt; 0 = დატოვეთ ეს რაოდენობა თავისუფალი ბირთვი)</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>ეს საშუალებას გაძლევთ ან მესამე მხარის ინსტრუმენტი კომუნიკაცია კვანძის მიერ ბრძანების ხაზის და JSON-RPC ბრძანებებს.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>R&amp;PC სერვერის ჩართვა</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>უნდა გამოაკლდეს თუ არა საკომისიო თანხას ნაგულისხმევად.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>ნაგულისხმევად საკომისიოს თანხიდან გამოკლება (&amp;F)</translation>
+        </message>
+        <message>
+            <source>Enable coin &amp;control features</source>
+            <translation>მონეტთა მართვის ფუნქციების ჩართვა (&amp;C)</translation>
+        </message>
+        <message>
+            <source>&amp;Spend unconfirmed change</source>
+            <translation>დაუდასტურებელი ხურდის დახარჯვა (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>&amp;PSBT კონტროლის ჩართვა</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>PSBT კონტროლის შესრულება.</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>გარე ხელმომწერი (მაგალითად, აპარატურული საფულე)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>გარე ხელმომწერის სკრიპტის მდებარეობა (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>%1-თან თავსებადი სკრიპტის სრული მისამართი (მაგალითად, C:\Downloads\hwi.exe ან /Users/you/Downloads/hwi.py). ფრთხილად იყავით! მავნე პროგრამას შეუძლია თქვენი მონეტების მოპარვა!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>ავტომატური Nito კლიენტის პორტის გახსნა მარშრუტიზატორზე. ეს მუშაობს მხოლოდ როდესაც თქვენი router მხარს უჭერს NAT-PMP და იგი დააქტიურებულია. გარე პორტი შეიძლება იყოს ნარკოტიკული.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Map პორტი NA&amp;T-PMP გამოყენებით</translation>
+        </message>
+        <message>
+            <source>Accept connections from outside.</source>
+            <translation>კავშირების მიღება გარედან</translation>
+        </message>
+        <message>
+            <source>Allow incomin&amp;g connections</source>
+            <translation>შემომავალი კავშირების დაშვება (&amp;G)</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a SOCKS5 proxy.</source>
+            <translation>Nito ქსელთან SOCKS5 პროქსის საშუალებით დაკავშირება.</translation>
+        </message>
+        <message>
+            <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
+            <translation>SO&amp;CKS5 პროქსის გამოყენებით დაკავშირება (ნაგულისხმევი პროქსი):</translation>
+        </message>
+        <message>
+            <source>Used for reaching peers via:</source>
+            <translation>კვანძებთან დასაკავშირებლად გამოიყენება:</translation>
+        </message>
+        <message>
+            <source>Shows if the supplied default SOCKS5 proxy is used to reach peers via this network type.</source>
+            <translation>ჩვენება, თუ შეიცვალა შეიცვალებული SOCKS5 პროქსი იყენებს ამ ქსელის ტიპის მეშვეობით პარტნიორებს.</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>Nito ქსელთან დაკავშირება Tor onion სერვისებისთვის განკუთვნილი SOCKS5 პროქსის საშუალებით.</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>გამოიყენეთ განსხვავებული SOCKS&amp;5 პროქსი, რომ Tor onion სერვისით მიაღწიოთ კოლეგებს:</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>სისტემურ პანელზე ხატულას ჩვენება.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;Show Tray Icon-ის მოწყობილობა</translation>
+        </message>
+        <message>
+            <source>Minimize instead of exit the application when the window is closed. When this option is enabled, the application will be closed only after selecting Exit in the menu.</source>
+            <translation>მინიმუმზირეთ, ვიდრე გამოცემა პროგრამა, როდესაც ფანჯარა დახურულია. თუ ეს პარამეტრია ჩართული, პროგრამა დაიკეტება მხოლოდ მენიუს გამოსვლის ღილაკის არჩევის შემდეგ.</translation>
+        </message>
+        <message>
+            <source>The user interface language can be set here. This setting will take effect after restarting %1.</source>
+            <translation>აქ შეგიძლიათ მომხმარებლის ინტერფეისის ენის დაყენება. ეს პარამეტრები%1- ს გადატვირთვის შემდეგ შევა ძალაში.</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>მესამე მხარის URL-ები (მაგალითად, ბლოკის ექსპერტი), რომლებიც ტრაფიკის ჩანართში კონტექსტური მენიუს ელემენტებად გამოჩნდებიან. URL-ში %s ჩანაცვლებულია ტრაფიკის ჰეშით. მრავალჯერადი URL-ები დაახლოებით ერთჯერობით vertical bar-series.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>მესამე მხარის ოპერაციების URL- ები (&amp;T)</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>შრიფტი გადახედვის ჩანართში: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>ამ დიალოგის პარამეტრები გადაწერილია ბრძანების ხაზზე:</translation>
+        </message>
+        <message>
+            <source>Open the %1 configuration file from the working directory.</source>
+            <translation>კონფიგურაციის%1 ფაილის გახსნა სამუშაო დირექტორიიდან.</translation>
+        </message>
+        <message>
+            <source>Open Configuration File</source>
+            <translation>კონფიგურაციის ფაილის გახსნა</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>კომპილირებულია გარე ხელმოწერის მხარდაჭერის გარეშე (გარე ხელმოწერის საჭიროება)</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>მიმდინარე პარამეტრების სარეზერვო ასლი "%1" - ში იქნება.</translation>
+        </message>
+        <message>
+            <source>Client will be shut down. Do you want to proceed?</source>
+            <extracomment>Text asking the user to confirm if they would like to proceed with a client shutdown.</extracomment>
+            <translation>კლიენტი დასრულდება. გსურთ გააკეთოთ მომავალი?</translation>
+        </message>
+        <message>
+            <source>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</source>
+            <extracomment>Explanatory text about the priority order of instructions considered by client. The order from high to low being: command-line, configuration file, GUI settings.</extracomment>
+            <translation>კონფიგურაციის ფაილი გამოიყენება მომხმარებლის დამატებითი პარამეტრების მითითებისთვის, რომლებიც გადააჭარბებენ გრაფიკული ინტერფეისის პარამეტრებს. დამატებით, ნებისმიერი ბრძანების ხაზის პარამეტრები გადააჭარბებს ამ კონფიგურაციის ფაილს.</translation>
+        </message>
+        <message>
+            <source>The configuration file could not be opened.</source>
+            <translation>კონფიგურაციის ფაილის გახსნა ვერ მოხერხდა.</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1550,11 +2167,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>გამჭვირვალე:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>პირადი :</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1574,7 +2191,39 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>მიმდინარეობს საფულის სკანირება. გამჭვირვალე და პირადი ნაშთები შესაძლოა ჯერ კიდევ იტვირთებოდეს.</translation>
+        </message>
+        <message>
+            <source>Unconfirmed transactions to watch-only addresses</source>
+            <translation>დაუდასტურებელი ტრანზაქციები მხოლოდ დაკვირვების მისამართებზე</translation>
+        </message>
+        <message>
+            <source>Mined balance in watch-only addresses that has not yet matured</source>
+            <translation>მხოლოდ დაკვირვების მისამართებზე მოპოვებული თანხა, რომლის დახარჯვაც ჯერ არ შეიძლება</translation>
+        </message>
+        <message>
+            <source>Current total balance in watch-only addresses</source>
+            <translation>მიმდინარე საერთო ბალანსი მხოლოდ დაკვირვების მისამართებში</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>გამჭვირვალე UTXO-ებში არსებული დასახარჯი ნაშთი</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>პირად კუპიურებში არსებული დასახარჯი ნაშთი</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>გამოშვებანი</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>Privacy mode დააქტიურებული tab Overview. მნიშვნელობის გასახსნელად, ამოიწურეთ პარამეტრები-&gt;მასკის მნიშვნელობები.</translation>
         </message>
     </context>
     <context>
@@ -1684,6 +2333,50 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Transaction status is unknown.</source>
             <translation>ტრანზაქციის სტატუსი უცნობია.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT ოპერაციები</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>ტრანზაქცია წარმატებით დამოწმდა ხელმოწერით და მზადაა გასავრცელებლად.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>გაფრთხილება! ეს კონფიდენციალური PSBT შეიცავს ტრანზაქციის სენსიტიურ დეტალებს. დააკოპირეთ ან შეინახეთ ის მხოლოდ სანდო ადგილას.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>%1- ს გაგზავნა%2- მდე</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>კონფიდენციალურად აგზავნის %1 თანხას მისამართზე %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>კონფიდენციალურად დაბრუნებული ხურდა</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>კონფიდენციალური ტრანზაქციის ხელმოწერის განზრახვის ფორმატი არასწორია.</translation>
+        </message>
+        <message>
+            <source>Pays transaction fee: </source>
+            <translation>ტრანზაქციის საკომისიო: </translation>
+        </message>
+        <message>
+            <source>(But this wallet cannot sign transactions.)</source>
+            <translation>(მაგრამ ეს საფულე ვერ ახდენს ტრანზაქციების ხელმოწერას.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(მაგრამ ამ პორტფელში არ არის სწორი ღილაკი.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>ტრანზაქცია სრულად ხელმოწერილია და მზადაა გასავრცელებლად.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -1710,6 +2403,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Payment request file handling</source>
             <translation>გადახდის მოთხოვნის ფაილის დამუშავება</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>გადახდის მოთხოვნის დამუშავება ვერ ხერხდება, რადგან BIP70 არ მიიღება.
+BIP70-ის უსაფრთხოების შეცდომების გამო, მკაცრად გირჩევთ, რომ ყველა სავაჭრო ინსტრუქცია, რომელიც პორტფელის შეცვლას ეხება, იგნორირება მოხდეს.
+თუ თქვენ მიიღებთ ეს შეცდომა, გთხოვთ, რომ მოვაჭრე უზრუნველყოს BIP21 თავსებადი URI.</translation>
         </message>
     </context>
     <context>
@@ -1768,6 +2469,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>გამავალი</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2008,6 +2714,314 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>No</source>
             <translation>არა</translation>
         </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Datar</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>მონაცემთა დირექტორიის არანაგულისხმევი ადგილმდებარეობის დასახელებისთვის გამოიყენეთ '%1' პარამეტრები.</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>ბლოკების საქაღალდე</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>ბლოკების დირექტორიის არანაგულისხმო ადგილმდებარეობის დასახელებისთვის გამოიყენეთ '%1' პარამეტრები.</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>მიმდინარე ბლოკის სიმაღლე</translation>
+        </message>
+        <message>
+            <source>Memory Pool</source>
+            <translation>Memory Pool-ის</translation>
+        </message>
+        <message>
+            <source>Current number of transactions</source>
+            <translation>მიმდინარე ოპერაციების რაოდენობა</translation>
+        </message>
+        <message>
+            <source>Memory usage</source>
+            <translation>Memory გამოყენება</translation>
+        </message>
+        <message>
+            <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
+            <translation>%1 განბზიკვის ჟურნალის ფაილის გახსნა მიმდინარე მონაცემთა დირექტორიიდან. ეს შეიძლება მიიღოს რამდენიმე წამში დიდი ლოგის ფაილი.</translation>
+        </message>
+        <message>
+            <source>&amp;Peers</source>
+            <translation>კვანძები (&amp;P)</translation>
+        </message>
+        <message>
+            <source>Banned peers</source>
+            <translation>Banned პეერები</translation>
+        </message>
+        <message>
+            <source>Select a peer to view detailed information.</source>
+            <translation>აირჩიეთ peer, რათა ნახოთ დეტალური ინფორმაცია.</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>კავშირის მიმართულება და ტიპი:%1</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>ტრანსპორტირების საფარის ვერსია:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transports</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 სეზონი ID string in hex, თუ არსებობს.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>სეანსის ID</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>ქსელის პროტოკოლი ამ კავშირი დაკავშირებულია: IPv4, IPv6, Onion, I2P, ან CJDNS.</translation>
+        </message>
+        <message>
+            <source>Version</source>
+            <translation>ვერსია</translation>
+        </message>
+        <message>
+            <source>Services</source>
+            <translation>მომსახურება</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>ვუგზავნით თუ არა ამ კვანძს ტრანზაქციებს.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>ტრანზაქციების გადაცემა</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>BIP152 კომპაქტური ბლოკის რელე:%1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>მაღალი bandwidth</translation>
+        </message>
+        <message>
+            <source>Starting Block</source>
+            <translation>დაწყების ბლოკი</translation>
+        </message>
+        <message>
+            <source>Synced Headers</source>
+            <translation>Synced Headers საწყისი</translation>
+        </message>
+        <message>
+            <source>Synced Blocks</source>
+            <translation>სინქრონიზაციის ბლოკები</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>დრო, რაც გავიდა ახალი ბლოკის მიღებიდან, რომელიც გადის დაწყებითი მართებულობის შემოწმებას ამ კავშირიდან.</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>გასული დრო ამ კვანძიდან ახალი ტრანზაქციის მიღების შემდეგ, რომელიც ჩვენმა მემპულმა მიიღო.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>ბოლო გარიგება</translation>
+        </message>
+        <message>
+            <source>Last Receive</source>
+            <translation>ბოლო მიღება</translation>
+        </message>
+        <message>
+            <source>The duration of a currently outstanding ping.</source>
+            <translation>ამჟამად გამოჩენის ping- ის სიგრძე.</translation>
+        </message>
+        <message>
+            <source>Ping Wait</source>
+            <translation>პინგის პასუხის მოლოდინი</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Ping მინი</translation>
+        </message>
+        <message>
+            <source>Time Offset</source>
+            <translation>დრო offset</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>ავტონომიური სისტემა, რომელიც გამოიყენება პარტნიორების არჩევის გასამრავალფეროვნებლად</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>შესაბამისი ავტონომიური სისტემა</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>გადავუგზავნოთ თუ არა მისამართები ამ კავშირს</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Relay მისამართი</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>ამ კავშირიდან მიღებული და დამუშავებული მისამართების საერთო რაოდენობა (გამორიცხულია მისამართები, რომლებიც კავშირის სიჩქარის შეზღუდვის გამო დაიშალა).</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>ამ კავშირიდან მიღებული მისამართების საერთო რაოდენობა, რომლებიც გადააგდეს (არ იქნა დამუშავებული) სიჩქარის შეზღუდვის გამო.</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Inbound: დაწყებული Peer</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>გამომავალი სრული რელე: default</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: არ გაგზავნა გადახდის ან მისამართები</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>გამომავალი სახელმძღვანელო: RPC%1 ან%2/%3 კონფიგურაციის პარამეტრების გამოყენებით დაემატა</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>გამომავალი ელფოსტის ფილერი: მცირევადიანი, მისამართების ტესტებისთვის</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>გამომავალი მისამართის მიღება: მოკლევადიანი, მისამართების მოთხოვნისთვის</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>იპოვნა: პაროლი შეიძლება იყოს v1 ან v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: არ ჩიპტირებული, პლატექსტური გადაზიდვის პროტოკოლი</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 დაშიფრული ტრანსპორტირების პროტოკოლი</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>ჩვენ ვირჩევთ peer for მაღალი bandwidth relay</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>The Peer აირჩიე ჩვენთვის მაღალი bandwidth relay</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>არ არის მონიშნული მაღალი სიჩქარის რელე</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>1 &amp;hour</source>
+            <translation>1 საათი (&amp;H)</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 დღე (&amp;A)</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>მოგესალმებით %1-ის RPC კონსოლში.
+ისტორიის სანახავად გამოიყენეთ ზედა და ქვედა ისრები, ეკრანის გასასუფთავებლად კი %2.
+შრიფტის გასადიდებლად ან შესამცირებლად გამოიყენეთ %3 და %4.
+ხელმისაწვდომი ბრძანებების სანახავად აკრიფეთ %5.
+კონსოლის გამოყენების შესახებ დამატებითი ინფორმაციისთვის აკრიფეთ %6.
+
+%7გაფრთხილება: თაღლითები მომხმარებლებს აქ ბრძანებების შეყვანას სთხოვენ და საფულიდან თანხას ჰპარავენ. ნუ გამოიყენებთ ამ კონსოლს, თუ ბრძანების შედეგები სრულად არ გესმით.%8</translation>
+        </message>
+        <message>
+            <source>Executing command using "%1" wallet</source>
+            <translation>ბრძანების შესრულება "%1" საფულეზე</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>შესრულება...</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(პროტოკოლი:%1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>%1- ზე</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>კვანძის ფანჯარა - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2025,7 +3039,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>არააუცილებელი მესიჯი, რომელიც ერთვის გადახდის მოთხოვნას და ნაჩვენები იქნება მოთხოვნის გახსნისას. შენიშვნა: მესიჯი არ გაყვება გადახდას ბითქოინის ქსელში.</translation>
+            <translation>გადახდის მოთხოვნას დამატებითი შეტყობინება, რომელიც გამოჩნდება, როდესაც მოთხოვნა გაიხსნება. შენიშვნა: შეტყობინება არ გაგზავნება Nito ქსელის გადახდასთან ერთად.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
@@ -2101,27 +3115,63 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>P2SH-ით დაფარული SegWit მისამართის შექმნა, რომელიც იწყება 3-ით.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>იღებს legacy მისამართი, რომელიც იწყება 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>გენერირებს ადგილობრივ segwit მისამართს.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network-ის პირადი ტრანზაქციები გააქტიურდება ბლოკზე %1. მიმდინარე ბლოკი: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>აუცილებლობის შემთხვევაში ჭდე, რომელიც ასოცირდება ახალ მიმღებ მისამართთან (გამოიყენებთ ანგარიშის იდენტიფიცირებისთვის). იგი ასევე დაკავშირებულია გადახდის მოთხოვნას.</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>ოფციონალური შეტყობინება, რომელიც დაკავშირებულია გადახდის მოთხოვნას და შეიძლება გამოჩნდეს მიმღებისათვის.</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>მესიჯის კოპირება (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) არის Bech32- ის განახლება, პორტატული მხარდაჭერა ჯერ კიდევ შეზღუდულია.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Bech32x Orchard- ის მიღების მისამართის შექმნა, რომელიც იწყება nito1x- ით.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>არ შეუძლია ახალი %1 მისამართი</translation>
         </message>
     </context>
     <context>
@@ -2174,6 +3224,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Request payment to %1</source>
             <translation>%1-ის გადაზდის მოთხოვნა</translation>
         </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>ამ მისამართის შემოწმება მაგ. ელექტრონული საფულეების ეკრანზე</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -2196,6 +3250,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(no message)</source>
             <translation>(მესიჯები არ არის)</translation>
+        </message>
+        <message>
+            <source>(no amount requested)</source>
+            <translation>(არანაირი თანხა არ მოთხოვნილა)</translation>
+        </message>
+        <message>
+            <source>Requested</source>
+            <translation>მოთხოვნილი</translation>
         </message>
     </context>
     <context>
@@ -2250,7 +3312,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>დახარჯეთ Bech32x-ის პირადი ჩანაწერები. გამჭვირვალე UTXO-ების დასახარჯად დატოვეთ მოუნიშნავი.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2306,11 +3368,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>გამჭვირვალე:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>პირადი :</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2350,11 +3412,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>პირადი ბალანსი</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>გამჭვირვალე ნაშთი</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -2380,8 +3442,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>You can increase the fee later (signals Replace-By-Fee, BIP-125).</source>
-            <translation>საკომისიო [fee] შეგიძლიათ შცვალოთ მოგვიანებით (სიგნალები Replace-By-Fee, BIP-125}.
- </translation>
+            <translation>საკომისიო [fee] შეგიძლიათ შცვალოთ მოგვიანებით (სიგნალები Replace-By-Fee, BIP-125}.</translation>
         </message>
         <message>
             <source>Transaction fee</source>
@@ -2413,9 +3474,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>დადასტურების დაწყება%n ბლოკში.</numerusform>
+                <numerusform>დადასტურების დაწყება%n ბლოკში.</numerusform>
             </translation>
         </message>
         <message>
@@ -2468,15 +3529,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>ამოირჩიეთ არაუმეტეს%1 დადასტურებული პირადი შენიშვნა.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>შეამცირეთ პირადი მიმღებების რაოდენობა.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>პირადი გარიგების გაკეთება...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2554,6 +3615,160 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Immediate maximum unavailable</source>
             <translation>დაუყოვნებლივ გასაგზავნი მაქსიმალური თანხა მიუწვდომელია</translation>
         </message>
+        <message>
+            <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
+            <translation>Fallback fee-ს გამოყენება შეიძლება გამოიწვიოს ტრანზაქციის გაგზავნა, რომლის დადასტურებაც რამდენიმე საათს ან დღეს (ან არასდროს) დასჭირდება. გთხოვთ გააკეთოთ თქვენი ფასი manually ან დაველოდოთ, სანამ თქვენ გააკეთა სრული ქსელის.</translation>
+        </message>
+        <message>
+            <source>Warning: Fee estimation is currently not possible.</source>
+            <translation>გაფრთხილება: ფასის დადგენა ამჟამად შეუძლებელია.</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>მიუთითეთ საკომისიო ტრანზაქციის ვირტუალური ზომის თითოეულ კილობაიტზე (1 000 ბაიტი).
+
+საკომისიო ითვლება თითო ბაიტზე. თუ ტარიფია 100 ნიტოში თითო kvB-ზე, 500 ვირტუალური ბაიტის (ნახევარი kvB) ტრანზაქციის საკომისიო მხოლოდ 50 ნიტოში იქნება.</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>კილობაიტზე</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>როდესაც არსებობს ნაკლები სავაჭრო მოცულობა, ვიდრე სართული ბლოკებში, მინერები და რედაქტირების ღონისძიებები შეიძლება მოცულოს მინიმალური გადახდის. მხოლოდ ამ მინიმალური გადახდის გადახდის მხოლოდ კარგი, მაგრამ გაითვალისწინეთ, რომ ეს შეიძლება გამოწვევა არასდროს დადასტურებელი გადახდის, როდესაც Nito გადახდის მოთხოვნა უფრო მეტია, ვიდრე ქსელი შეუძლია დამუშავება.</translation>
+        </message>
+        <message>
+            <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
+            <translation>ძალიან დაბალი ფასი შეიძლება გამოწვევა არასდროს დადასტურებელი სავაჭრო (იხილეთ ინსტრუმენტი რჩევები)</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(საკომისიოს ავტომატური შეფასება ჯერ მზად არ არის. ამას ჩვეულებრივ რამდენიმე ბლოკი სჭირდება…)</translation>
+        </message>
+        <message>
+            <source>Confirmation time target:</source>
+            <translation>დადასტურების დრო:</translation>
+        </message>
+        <message>
+            <source>Enable Replace-By-Fee</source>
+            <translation>უფრო მაღალი საკომისიოთი ჩანაცვლების ჩართვა</translation>
+        </message>
+        <message>
+            <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
+            <translation>Replace-By-Fee (BIP-125) საშუალებას გაძლევთ გაზრდის გადახდის გადახდა, როდესაც გადახდის გაგზავნა. თუ არა, შეიძლება აღწერილი იყოს მაღალი გადახდის, რათა შეამციროს გაზრდილი ტრეანსიის შეზღუდვის რისკი.</translation>
+        </message>
+        <message>
+            <source>%1 (%2 blocks)</source>
+            <translation>%1 (%2 ბლოკი)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>მოწყობილობაზე ხელმოწერა</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>ჯერ თქვენი ქარხნული პორტფელი დაკავშირეთ.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>მიუთითეთ გარე ხელმომწერის სკრიპტის მდებარეობა პარამეტრებში → საფულე</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>შექმენით ხელმოუწერელი (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>შექმნის ნაწილობრივ ხელმოწერილ Nito ოპერაციას (PSBT), რომელიც გამოიყენება მაგალითად%1 დისტანციურ საფულესთან ან PSBT- სთვის თავსებად აპარატურულ საფულესთან</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 საწყისი პორტატული '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 - დან '%2'</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>გსურთ ამ ტრანზაქციის შექმნა?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>გთხოვთ, შეამოწმეთ თქვენი სავაჭრო პროექტი. ეს შექმნის ნაწილობრივ ხელმოწერილ Nito ოპერაციას (PSBT), რომელსაც შეგიძლიათ შენახოთ ან ასლი და შემდეგ ხელი მოაწეროთ, მაგალითად,%1 ქსელიდან გასვლის საფულეზე ან PSBT- სთვის თავსებად აპარატურულ საფულეზე.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>გთხოვთ, შეამოწმეთ თქვენი სავაჭრო. თქვენ შეგიძლიათ შექმნათ და გადაცემთ ამ გადახდის ან შექმნათ Partly Signed Nito Transaction (PSBT), რომელიც შეგიძლიათ გადარჩენა ან კუპირება და შემდეგ დარეგისტრირდით, მაგალითად, offline %1 პანელი, ან PSBT- ს თავსებადი ჰორმალური პანელი.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction.</source>
+            <extracomment>Text to prompt a user to review the details of the transaction they are attempting to send.</extracomment>
+            <translation>გთხოვთ, შეამოწმეთ თქვენი სავაჭრო.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>ფინანსების წყარო</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>არ არის შეტყობინება Replace-by-Fee, BIP-125.</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>მიმღების სიის გადასახედად დააჭირეთ "დეტალების ჩვენება..."</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>ხელმოწერა ვერ შედგა</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>გარე ხელმომწერი ვერ მოიძებნა</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>გარე ხელმომწერის შეცდომა</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>გარე ბალანსი :</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>მხოლოდ დათვალიერების ბალანსი:</translation>
+        </message>
+        <message>
+            <source>The recipient address is not valid. Please recheck.</source>
+            <translation>მიმღების მისამართი არასწორია. გადაამოწმეთ.</translation>
+        </message>
+        <message>
+            <source>A fee higher than %1 is considered an absurdly high fee.</source>
+            <translation>%1- ზე მეტი გადასახადი აბსურდულად მაღალი გადასახადად ითვლება.</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>პორტფელი შეიცავს ბევრ მცირე UTXO- ს თანხა შემცირდა ერთ სტანდარტულ ტრანზაქციაში შესატანი ყველაზე დიდი მნიშვნელობის დონემდე გაგზავნა დადასტურების შემდეგ, კონსოლიდაციის გაგრძელებისთვის.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2596,6 +3811,34 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>მესიჯი, რომელიც თან ერთვის მონეტებს:  URI, რომელიც შეინახება ტრანსაქციასთან ერთად თქვენთვის. შენიშვნა: მესიჯი არ გაყვება გადახდას ბითქოინის ქსელში.</translation>
+        </message>
+        <message>
+            <source>The Nito address to send the payment to</source>
+            <translation>Nito- ს მისამართი, სადაც გადახდა უნდა გაგზავნოთ</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>გასაგზავნი თანხა არჩეულ ერთეულში</translation>
+        </message>
+        <message>
+            <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+            <translation>გადახდის ღირებულება გადაიხადოს გადახდის თანხზე. მიმღები მიიღებს ნაკლებ NITO- ს ვიდრე თქვენ ჩაწერეთ თანხის სფეროში თუკი რამდენიმე მიმღები აირჩიეთ, გადასახადი თანაბრად გაიყოფა</translation>
+        </message>
+        <message>
+            <source>S&amp;ubtract fee from amount</source>
+            <translation>თანხიდან საკომისიოს გამოკლება (&amp;U)</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Nito: URI- ს დაკავშირებული შეტყობინება, რომელიც თქვენს ცნობადობაში გადარიცხვის დროს შეინახება. შენიშვნა: ეს შეტყობინება Nito ქსელში არ გაგზავნება.</translation>
         </message>
     </context>
     <context>
@@ -2653,7 +3896,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>მოაწერეთ ხელი იმის დასადასტურებლად, რომ ეს მისამართი თქვენია</translation>
+            <translation>დარეგისტრირეთ ეს შეტყობინება, რათა უზრუნველყოს, რომ თქვენ გაქვთ ამ Nito მისამართი</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -2735,6 +3978,42 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Message verified.</source>
             <translation>მესიჯი ვერიფიცირებულია.</translation>
         </message>
+        <message>
+            <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
+            <translation>შეგიძლიათ თქვენი მისამართებით ხელი მოაწეროთ შეტყობინებებსა და შეთანხმებებს, რათა დაადასტუროთ, რომ ამ მისამართებზე გაგზავნილი NITO-ს მიღება შეგიძლიათ. არ მოაწეროთ ხელი ბუნდოვან ან შემთხვევით ტექსტს. თაღლითებმა შესაძლოა თქვენი ხელმოწერა თქვენი სახელით მოქმედებისთვის გამოიყენონ. ხელი მოაწერეთ მხოლოდ სრულად აღწერილ განცხადებებს, რომლებსაც ეთანხმებით.</translation>
+        </message>
+        <message>
+            <source>The Nito address to sign the message with</source>
+            <translation>Nito-ს მისამართი შეტყობინების ხელმოსაწერად</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>შეყვანეთ მიმღების მისამართი, შეტყობინება (დაიცავით ხაზის გადაკვეთის, სფეროების, ტაბების და ა.შ. ზუსტი კოპირება) და ხელმოწერა ქვემოთ, რომ შეამოწმოთ შეტყობინება. ნუ წაიკითხავთ ხელმოწერაში იმაზე მეტს, ვიდრე ხელმოწერილ შეტყობინებაშია, რათა თავიდან აიცილოთ "კაცი შუაში" ავანტიურის ჩადენა შეამოწმეთ, რომ ეს მხოლოდ შეამოწმებს, რომ მხატვრები მიიღებენ მისამართი, ეს არ შეიძლება შეამოწმოს გადაცემის ნებისმიერი გადაზიდვის!</translation>
+        </message>
+        <message>
+            <source>The Nito address the message was signed with</source>
+            <translation>Nito-ს მისამართი, რომლითაც შეტყობინებას ხელი მოეწერა</translation>
+        </message>
+        <message>
+            <source>The signed message to verify</source>
+            <translation>ხელმოწერილი შეტყობინება, რომლის შემოწმებაც გსურთ</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>ხელმოწერა, რომელიც მიეცემა შეტყობინების ხელმოწერისას</translation>
+        </message>
+        <message>
+            <source>No error</source>
+            <translation>არ არის შეცდომა</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -2801,9 +4080,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>დაიხარჯება კიდევ %n ბლოკის შემდეგ</numerusform>
+                <numerusform>დაიხარჯება კიდევ %n ბლოკის შემდეგ</numerusform>
             </translation>
         </message>
         <message>
@@ -2888,23 +4167,79 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Source Address არ არის ხელმისაწვდომი</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 შეყვანის მისამართები</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>შეტანის მისამართების ჩვენება</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>შეყვანის მისამართების დამალვა</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>ზოგიერთი შეყვანის მისამართი მიუწვდომელია.</translation>
+        </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>კონფლიქტი ტრანზაქციასთან%1 დადასტურებით</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/უარყოფილი, მეხსიერების ბაზში</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/უარყოფილი, მეხსიერების ბაზში არ არის</translation>
+        </message>
+        <message>
+            <source>abandoned</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an abandoned transaction.</extracomment>
+            <translation>დატოვებული</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>კონფიდენციალურობის</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x პირადი ტრანზაქცია</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>პირადი კრედიტი</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>გამომავალი ინდექსი (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>პირადი ნაშთიდან ჩამოჭრა</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>პირადი ღირებულების ბალანსი</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>მხოლოდ ყურება</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>მრავალი მიმღები</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (სასრულებელი არ არის შეამოწმებული)</translation>
         </message>
     </context>
     <context>
@@ -2912,6 +4247,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>This pane shows a detailed description of the transaction</source>
             <translation>ტრანსაქციის დაწვრილებითი აღწერილობა</translation>
+        </message>
+        <message>
+            <source>Details for %1</source>
+            <translation>%1- ს დეტალები</translation>
         </message>
     </context>
     <context>
@@ -2994,7 +4333,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x პირადი ჩანაწერი</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3002,23 +4341,43 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x- დან გამჭვირვალემდე</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>პირადად მიღებული</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>პირადად გაგზავნილი</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Internal გადაზიდვა</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>საკუთარი საფულე</translation>
+        </message>
+        <message>
+            <source>Abandoned</source>
+            <translation>დატოვებული</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>მხოლოდ ყურება</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>მრავალჯერადი მიმღები</translation>
+        </message>
+        <message>
+            <source>Whether or not a watch-only address is involved in this transaction.</source>
+            <translation>მონაწილეობს თუ არა ამ ტრანზაქციაში მხოლოდ დაკვირვებისთვის განკუთვნილი მისამართი.</translation>
+        </message>
+        <message>
+            <source>User-defined intent/purpose of the transaction.</source>
+            <translation>ოპერაციის მიზანი/გამიზანი, რომელიც მომხმარებლის მიერა განსაზღვრულია.</translation>
         </message>
     </context>
     <context>
@@ -3173,6 +4532,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>to</source>
             <translation>-</translation>
         </message>
+        <message>
+            <source>Enter address, transaction id, or label to search</source>
+            <translation>შეყვანეთ ძიების მისამართი, ტრანზაქციის ID ან ჭდე</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3186,7 +4553,35 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>საფულეების იმპორტი ან შექმნა</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>არ არის დატვირთული პაკეტი.
+ფულის ყუთის ჩატვირთვისთვის გადადით ფაილი &gt; ფულის ყუთის გახსნა.
+ან -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>ვერ ხერხდება PSBT- ს დეკოდირება ბუფერიდან (მცდარი base64)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>Transaction მონაცემები</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>ნაწილობრივ ხელმოწერილი ოპერაცია (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>PSBT ფაილი უნდა იყოს მცირე, ვიდრე 100 MB</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>PSBT დეკოდირება ვერ ხერხდება</translation>
         </message>
     </context>
     <context>
@@ -3201,15 +4596,64 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network-ის პირადი ტრანზაქციები გააქტიურდება ბლოკზე %1. მიმდინარე ბლოკი: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network-ის პირადი ტრანზაქციები ამ ქსელში არ არის აქტიური.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>შეცდომა ტრანსაქციის შექმნისას!</translation>
+        </message>
+        <message>
+            <source>Fee bump error</source>
+            <translation>საკომისიოს გაზრდის შეცდომა</translation>
+        </message>
+        <message>
+            <source>Increasing transaction fee failed</source>
+            <translation>ტრანზაქციის საფასურის გაზრდა ვერ შედგა</translation>
+        </message>
+        <message>
+            <source>Do you want to increase the fee?</source>
+            <extracomment>Asks a user if they would like to manually increase the fee of a transaction that has already been created.</extracomment>
+            <translation>გსურთ გაზრდის ფასი?</translation>
+        </message>
+        <message>
+            <source>Current fee:</source>
+            <translation>მიმდინარე საკომისიო:</translation>
+        </message>
+        <message>
+            <source>Increase:</source>
+            <translation>გაზრდა:</translation>
+        </message>
+        <message>
+            <source>New fee:</source>
+            <translation>ახალი ფასი:</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>გაფრთხილება: ეს შეიძლება დამატებითი გადასახადის გადახდა იყოს, გამონატანების შემცირებით ან შეყვანების დამატებით, საჭიროების შემთხვევაში. ეს შეიძლება დაემატოს ახალი ცვლილების გამონატანი, თუ ის უკვე არ არსებობს. ამ ცვლილებების შეიძლება შეხვდეს კონფიდენციალურობის გაზომვა.</translation>
+        </message>
+        <message>
+            <source>Confirm fee bump</source>
+            <translation>დაადასტურეთ საკომისიოს გაზრდა</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>ტრანზაქციის მონახაზის შექმნა ვერ მოხერხდა.</translation>
+        </message>
+        <message>
+            <source>Can't sign transaction.</source>
+            <translation>ტრანზაქციაზე ხელმოწერა ვერ მოხერხდა.</translation>
+        </message>
+        <message>
+            <source>Could not commit transaction</source>
+            <translation>არ შეუძლია გააკეთა სავაჭრო</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>ვერ ვხედავ მისამართს</translation>
         </message>
     </context>
     <context>
@@ -3253,11 +4697,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Recovery ფრაზი</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>აღდგენის ფრაზის ჩვენება</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3294,6 +4738,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Recovery ფრაზიის კონტროლი ფული გამოწვეული მისი დოკუმენტული მოცულობა. შენარჩუნეთ wallet.dat backups V3 ან ინპორტებული გადარჩენის კლიენტებს. მხოლოდ გამოხატოთ ფრაზიტი პირადი ადგილი და შენახვა offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>ამ საფულეზე საჭიროა BIP39 პაროლი, რომელიც თქვენ განსაკუთრებით შენახეთ. პაროლი აქ არ ჩანს. აღდგენა მხოლოდ აღდგენის ფრაზის გამოყენებით სხვა საფულე გახსნის.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>ჩაიწერეთ სიტყვები მოცემული თანმიმდევრობით. ამ ფრაზის მცოდნე ნებისმიერ ადამიანს შეუძლია დახარჯოს თანხა, რომელსაც ფრაზა აკონტროლებს. V3-დან განახლებულ საფულეს ძველი გამჭვირვალე გასაღებებისთვის კვლავ სჭირდება wallet.dat-ის სარეზერვო ასლი.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 პაროლის ფრაზა საჭიროა: პაროლის ფრაზა არ არის ასახული ან შენახული ამ სიტყვებთან ერთად. თქვენ უნდა შეინახოთ პაროლი განსხვავებული გზით; მხოლოდ აღდგენის ფრაზა იხსნება სხვა საფულეში.</translation>
         </message>
     </context>
     <context>
@@ -3586,6 +5046,14 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>The transaction amount is too small to pay the fee</source>
+            <translation>გადახდის რაოდენობა ძალიან მცირე, რომ გადახდის გადახდის</translation>
+        </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>პორტფონები დახურულია.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -3634,6 +5102,116 @@ Continue?</translation>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>საფულე წარმატებით აღდგა.</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
+            <translation>საფულის აღდგენა</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>პორტფონის რედაქტირება &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>პორტფელის აღდგენა ვერ შედგა</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>პორტფელის გაფრთხილების აღდგენა</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>პორტფელის შეტყობინების აღდგენა</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Migrate პაკეტი</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>ნამდვილად გსურთ პორტფელის გადატანა? &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>მიგრაციისას ეს საფულე გარდაიქმნება ერთ ან მეტ დესკრიპტორების საფულედ. საჭირო იქნება საფულის ახალი სარეზერვო ასლის შექმნა.
+თუ საფულე შეიცავს მხოლოდ დაკვირვებისთვის განკუთვნილ სკრიპტებს, მათთვის შეიქმნება ახალი საფულე.
+თუ საფულეში არის ამოხსნადი სკრიპტები, რომლებსაც არ აკვირდებით, მათთვის კიდევ ერთი ცალკე საფულე შეიქმნება.
+
+მიგრაციის დაწყებამდე შეიქმნება საფულის სარეზერვო ასლი. ფაილი სახელად &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak განთავსდება ამ საფულის საქაღალდეში. თუ მიგრაცია არასწორად შესრულდა, ასლის აღდგენა შეგიძლიათ ფუნქციით „საფულის აღდგენა“.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrate პაკეტი</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>საფულე მიგრაციაზეა &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>'%1' საფულე წარმატებით მიგრირებულია.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>მხოლოდ დაკვირვების სკრიპტები მიგრირებულია ახალ საფულეზე სახელწოდებით '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>გადასაჭრელი, მაგრამ უხილავი სკრიპტები მიგრირებულია ახალ საფულეზე სახელწოდებით '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>მიგრაცია ვერ შედგა</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>მიგრაცია წარმატებით დასრულდა</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>ვერ ვახერხებ "%1" პარამეტრის წაკითხვას,%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>UnitDisplayStatusBarControl</name>
+        <message>
+            <source>Unit to show amounts in. Click to select another unit.</source>
+            <translation>ერთეული რაოდენობათა საჩვენებლად. ერთეულის შესაცვლელად დააჭირეთ.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

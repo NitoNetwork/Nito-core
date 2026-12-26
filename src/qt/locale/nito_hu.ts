@@ -165,7 +165,7 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Figyelmeztetés: Ha titkosítja a pénztárcáját, és elveszíti a jelszót, &lt;b&gt;Elveszíti az összes NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -185,7 +185,7 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Ne feledje, hogy a pénztárca titkosítása nem tudja teljes mértékben megvédeni a NITO-t a számítógépet megfertőző rosszindulatú programok ellopásától.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -413,12 +413,78 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
                 <numerusform>%n év</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Beágyazva "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Alapértelmezett betűtípus "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Egyedi…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Áttekintés</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -563,7 +629,7 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Beállítások</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -894,11 +960,24 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Helyreállítási kifejezés megjelenítése…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>A pénztárca BIP39 helyreállítási kifejezésének megjelenítése</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Ez a pénztárca a( z)%1 gépen fut. Az érméknek nincs értéke.</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1048,7 +1127,7 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Eltérhet +/- %1 satoshi-val bemenetenként.</translation>
+            <translation>Eltérhet +/- %1 nitoshi-val bemenetenként.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1061,6 +1140,10 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         <message>
             <source>(change)</source>
             <translation>(visszajáró)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1093,7 +1176,7 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Tárca visszaállítása</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1101,19 +1184,19 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>A pénztárca rendelkezésre álló pénzének helyreállítása &lt;b&gt;%1&lt;/b&gt; A helyreállítási kifejezésből...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>A pénztárca visszaállítása &lt;b&gt;%1&lt;/b&gt; A biztonsági mentés fájljából...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Tárca visszaállítása sikertelen</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Tárcavisszaállítási figyelmeztetés</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1201,7 +1284,7 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; tárca megnyitása...</translation>
         </message>
     </context>
     <context>
@@ -1332,43 +1415,97 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Helyreállító kifejezés</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Visszaállítás</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Visszaállítás helyreállítási kifejezésből</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>szó1 szó2 ... szó12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Pénztárca létrehozása vagy visszaállítása</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Hozzon létre egy új pénztárcát, vagy állítsa vissza a meglévő pénztárcáját.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Adjon meg egy pénztárca nevet, majd válassza ki, hogyan folytatja.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>A pénztárca visszaállítása egy meglévő wallet.dat biztonsági mentési fájlból. Ezzel a pénztárca története ebben a fájlban tárolódik.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Visszaállítása a wallet.dat fájlból</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Hozza létre ezt a pénztárcát egy BIP39 helyreállítási kifejezésből. A teljes lánc származékos tranzakciós előzményeket és az aktuális felhasználható pénzeszközöket automatikusan visszaállítják, mielőtt a pénztárca megnyílik.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Írja be a 12 vagy 24 BIP39 angol szavakat, amelyek helyek között vannak elválasztva. A teljes lánc származékos tranzakciós előzményeket és az aktuális felhasználható pénzeszközöket automatikusan visszaállítják, mielőtt a pénztárca megnyílik. A meglévő láncokhoz a pénztárca története indexek és a nem megkötött blokkadatok szükségesek.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Adjon hozzá egy külön BIP39 jelszót a helyreállítási mondathoz. Ez nem a wallet.dat titkosítási jelszó.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Opcionális BIP39 jelszó használata</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Ez a jelszó egy további titkos kulcs a helyreállítási kifejezéshez.
+Írja be pontosan: egy másik érték egy másik pénztárcát nyit meg.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 jelszó</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Erősítse meg a BIP39 jelszót</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mutat</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Ez különálló a wallet.dat titkosítását lehetővé tevő jelszótól. A szóközök, a nagybetűk és az összes karakter jelentős.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Ezt a BIP39-es jelszót pontosan és külön mentettem a helyreállítási mondattól.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Elrejtés</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>A BIP39 jelszó megerősítése nem egyezik.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Ellenőrizze, hogy pontosan és külön mentette-e a BIP39-es jelszót.</translation>
         </message>
     </context>
     <context>
@@ -1534,7 +1671,7 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Ha az OK-ra kattint, %1 megkezdi a teljes %4 blokklánc letöltését és feldolgozását (%2GB) a legkorábbi tranzakciókkal kezdve %3 -ben, amikor a %4 bevezetésre került.</translation>
+            <translation>Ha az OK gombra kattint, a %1 elkezdi letölteni és feldolgozni a teljes blokkláncot (%2 GB).</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1547,6 +1684,10 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         <message>
             <source>Use a custom data directory:</source>
             <translation>Saját adatkönyvtár használata:</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1583,7 +1724,7 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>A hálózat nem fogadja el a még nem megjelenített tranzakciók által érintett NITO-k elköltésére tett kísérleteket.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1635,15 +1776,15 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Wallet történelem index</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Ismeretlen...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Előfordulhat, hogy a közelmúltbeli tranzakciók még nem láthatók, ezért a pénztárca egyenlege nem megfelelő. Ezek az információk akkor lesznek helyesek, ha a pénztárcád befejezte a szinkronizálást a Nito hálózattal, az alábbiak szerint.</translation>
         </message>
     </context>
     <context>
@@ -1656,6 +1797,14 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Cím beillesztése a vágólapról</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito URI megnyitása</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1985,35 +2134,67 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Privát Bech32x fogadó címek engedélyezése</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy/P2SH címek fogadásának engedélyezése</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Bech32x privát fogadó címek, privát egyenlegek és privát egyenlege ellenőrzések megjelenítése az aktiválási blokk után.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>A Legacy (P2PKH) és a P2SH-SegWit megjelenítése a fogadó cím típusválasztóban.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Cérnák Orchard proofokhoz</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automatikus</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>A CPU szálak korlátozása a privát tranzakciós bizonyítékok létrehozásához. Automatikus használata legfeljebb %1 elérhető szálak.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>Proxy &amp;IP cím:</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;A kikötő:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>A Főoldal fül betűtípusa: </translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2079,11 +2260,11 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Átlátszó:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privát:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2119,7 +2300,23 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>A pénztárca szkennelése folyamatban van. Az átlátható és privát egyenlegek még mindig betöltődhetnek.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Elkölthető egyenleg átlátható UTXO-kban</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Elkölthető egyenleg privát jegyekben</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Kibocsátások</translation>
         </message>
     </context>
     <context>
@@ -2257,6 +2454,22 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
             <source>Transaction status is unknown.</source>
             <translation>Tranzakció állapota ismeretlen.</translation>
         </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Figyelem! Ez a privát PSBT érzékeny tranzakciós adatokat tartalmaz. Csak megbízható helyre másolja vagy mentse.</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Privát módon küld %1 összeget erre a címre: %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>privát visszajáró</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>A privát tranzakció aláírási szándékának formátuma hibás.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2280,7 +2493,9 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
             <source>Cannot process payment request because BIP70 is not supported.
 Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
 If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
-            <translation>A fizetési kérelmet nem lehet feldolgozni, mert a BIP70 nem támogatott. A jól ismert biztonsági hiányosságok miatt a BIP70-re való váltásra történő felhívásokat hagyja figyelmen kívül. Amennyiben ezt az üzenetet látja kérjen egy új, BIP21 kompatibilis URI-t.</translation>
+            <translation>Nem lehet feldolgozni a fizetési kérelmet, mert a BIP70 nem támogatott.
+A BIP70 által elterjedt biztonsági hibák miatt erősen ajánlott, hogy a kereskedő bármely utasítását figyelmen kívül hagyja a pénztárcák váltására.
+Ha ezt a hibát kapja, kérje meg a kereskedőt, hogy adjon meg egy BIP21-kompatibilis URI-t.</translation>
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
@@ -2347,6 +2562,11 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Kimenő</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2806,12 +3026,13 @@ For more information on using this console, type %6.
 
 %7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
             <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
-            <translation>Üdv a(z) %1 RPC konzoljában.
-Használja a fel- és le nyilakat az előzményekben való navigáláshoz, és %2-t a képernyő törléséhez.
-Használja %3-t és %4-t a betűméret növeléséhez vagy csökkentéséhez.
-Gépeljen %5 az elérhető parancsok áttekintéséhez. Több információért a konzol használatáról, gépeljen %6.
+            <translation>Üdvözöljük a %1 RPC konzolon.
+A fel- és lefelé mutató nyílokat használja a történelem navigálásához, a %2-et pedig a képernyő tisztításához.
+A betűméret növeléséhez vagy csökkentéséhez használja a%3 és%4 parancsot.
+A rendelkezésre álló parancsok áttekintéséhez írja be a %5 parancsot.
+A konzol használatáról a %6 paranccsal kaphat további információt.
 
-%7FIGYELMEZTETÉS: Csalók megpróbálnak felhasználókat rávenni, hogy parancsokat írjanak be ide, és ellopják a tárcájuk tartalmát. Ne használja ezt a konzolt akkor, ha nincs teljes mértékben tisztában egy-egy parancs kiadásának a következményeivel.%8</translation>
+%7FIGYELMEZTETÉS: Csalók aktívak voltak, azt mondták a felhasználóknak, hogy írjanak ide parancsokat, ellopja a pénztárca tartalmát. Ne használja ezt a konzolt anélkül, hogy teljes mértékben megértené a parancs következményeit.%8</translation>
         </message>
         <message>
             <source>Executing…</source>
@@ -2853,6 +3074,46 @@ Gépeljen %5 az elérhető parancsok áttekintéséhez. Több információért a
         <message>
             <source>Unknown</source>
             <translation>Ismeretlen</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Csomópont ablak - [%1]</translation>
         </message>
     </context>
     <context>
@@ -2983,27 +3244,43 @@ Gépeljen %5 az elérhető parancsok áttekintéséhez. Több információért a
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>P2SH-be csomagolt SegWit címet generál, amely 3-mal kezdődik.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>1 kezdődő címmel kezdődő örökletes címet generál.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Natív segwit címet generál.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>A Nito.network privát tranzakciók a(z) %1 blokkban aktiválódnak. Aktuális blokk: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Bech32x Orchard fogadó címet generál, amely a nito1x-el kezdődik.</translation>
         </message>
     </context>
     <context>
@@ -3144,7 +3421,7 @@ Gépeljen %5 az elérhető parancsok áttekintéséhez. Több információért a
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Töltsön Bech32x privát jegyzeteket. Hagyja kijelöletlennek, hogy átlátszó UTXO-kat költsön.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -3208,7 +3485,7 @@ Gépeljen %5 az elérhető parancsok áttekintéséhez. Több információért a
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Adjon meg egy egyéni díjat a tranzakció virtuális méretének 1 kilobájtjához (1000 bájt).
 
-Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nként"-ként megadott díj egy 500 virtuális bájt (1kvB fele) méretű tranzakció végül csak 50 satoshi-s díjat jelentene.</translation>
+Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 nitoshi kvB-nként"-ként megadott díj egy 500 virtuális bájt (1kvB fele) méretű tranzakció végül csak 50 nitoshi-s díjat jelentene.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3244,11 +3521,11 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Átlátszó:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privát:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3288,11 +3565,11 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Privát egyenleg</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Átlátszó egyensúly</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3375,7 +3652,7 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>Kérjük nézze át a tranzakciós javaslatot. Ez létrehoz egy részlegesen aláírt nito tranzakciót (PSBT) amit elmenthet vagy kimásolhat amit később aláírhatja offline %1 tárcával vagy egy PSBT kompatibilis hardvertárcával.</translation>
+            <translation>Kérlek nézd át a tranzakciós javaslatot. Ez létrehoz egy Részlegesen Aláírt Nito Tranzakciót (PSBT) amit elmenthetsz vagy kimásolhatsz. Aztán aláírhatod: offline %1 tárcával vagy egy PSBT kompatibilis hardver tárcával.</translation>
         </message>
         <message>
             <source>%1 from wallet '%2'</source>
@@ -3389,7 +3666,7 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         <message>
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation>Kérjük nézze át a tranzakció részleteit. Véglegesítheti és elküldheti ezt a tranzakciót vagy létrehozhat egy részlegesen aláírt nito tranzakciót (PSBT) amit elmentve vagy átmásolva aláírhat egy offline %1 tárcával, vagy PSBT-t támogató hardvertárcával.</translation>
+            <translation>Kérjük, vizsgálja felül a tranzakciót. Létrehozhatja és elküldheti ezt a tranzakciót, vagy létrehozhat egy részlegesen aláírt Nito-tranzakciót (PSBT), amelyet menthet vagy másolhat, majd aláírhat például egy offline %1 pénztárcával vagy egy PSBT-kompatibilis hardverpénztárcával.</translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -3522,15 +3799,15 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Válassza ki a legfeljebb %1 megerősített privát jegyzeteket.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Csökkentse a privát címzettek számát.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Privát tranzakció előkészítése…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3608,6 +3885,32 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
             <source>Immediate maximum unavailable</source>
             <translation>Az azonnal küldhető legnagyobb összeg nem érhető el</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Ha a tranzakciók mennyisége kisebb, mint a blokkok térfogata, a bányászok és a továbbító csomópontok minimális díjat érvényesíthetnek. Csak ez a minimális díj fizetése jó, de vegye figyelembe, hogy ez soha nem erősítheti meg a tranzakciót, ha több Nito tranzakcióra van szükség, mint a hálózat.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>A finanszírozás forrása</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>A címzett lista ellenőrzéséhez kattintson a "További részletek" gombra.</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>A pénztárcában sok kis UTXO van. Az összeget a legmagasabb értékre csökkentették, amely egy standard tranzakcióban illik. A megerősítés után küldje el újra, hogy folytassa a konszolidációt.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3666,6 +3969,18 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Egy üzenet a nito: URI-hoz csatolva, amely a tranzakciócal együtt lesz eltárolva az Ön számára. Megjegyzés: Ez az üzenet nem kerül elküldésre a Nito hálózaton keresztül.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Egy üzenet, amely a Nito: URI-hez volt csatolva, amelyet a tranzakcióval együtt tárolnak az Ön hivatkozása érdekében. Megjegyzés: Ez az üzenet nem fog küldeni a Nito hálózaton keresztül.</translation>
         </message>
     </context>
     <context>
@@ -3832,6 +4147,14 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         <message>
             <source>Message verified.</source>
             <translation>Üzenet ellenőrizve.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -4013,23 +4336,51 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Forrás cím nem elérhető</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 bemeneti cím</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Bemeneti címek megjelenítése</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Bemeneti címek elrejtése</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Néhány bemeneti cím nem érhető el.</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Adatvédelem</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x privát tranzakció</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Magánhitel</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>A kiadás index (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Privát terhelés</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Magánérték-egyensúly</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>több címzett</translation>
         </message>
     </context>
     <context>
@@ -4139,7 +4490,7 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x privát jegyzet</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -4147,23 +4498,27 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x átlátszó</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Privát fogadott</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Privát küldés</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Belső átutalás</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>Saját pénztárca</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Több címzett esetén</translation>
         </message>
     </context>
     <context>
@@ -4367,7 +4722,7 @@ A "Fájl &gt; Tárca megnyitása" menüben tölthet be egyet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importálás vagy pénztárca létrehozása</translation>
         </message>
     </context>
     <context>
@@ -4440,15 +4795,15 @@ A "Fájl &gt; Tárca megnyitása" menüben tölthet be egyet.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>A Nito.network privát tranzakciók a(z) %1 blokkban aktiválódnak. Aktuális blokk: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>A Nito.network privát tranzakciók nem aktívak ezen a hálózaton.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Tranzakció létrehozása sikertelen!</translation>
         </message>
     </context>
     <context>
@@ -4492,11 +4847,11 @@ A "Fájl &gt; Tárca megnyitása" menüben tölthet be egyet.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Helyreállító kifejezés</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Helyreállító kifejezés megjelenítése</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4533,6 +4888,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>A helyreállítási kifejezés szabályozza a dokumentált hatóköréből származó pénzeszközöket. Tartsa a wallet.dat biztonsági mentéseket a V3-ra vagy az importált átlátszó kulcsokra. Csak a kifejezést fedjük fel egy privát helyen, és tároljuk offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Ehhez a pénztárcához szükség van a külön mentett BIP39 jelszóra. A jelszó itt nem jelenik meg. A helyreállítás a helyreállítási kifejezéssel egyedül egy másik pénztárcát nyit meg.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Írd le ezeket a szavakat sorrendben. Bárki, aki ezt a mondatot használja, kiadhatja a fedezett pénzeket. A V3-ból frissített pénztárca még mindig wallet.dat biztonsági mentést igényel a régebbi átlátszó kulcsokhoz.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39-es jelszó szükséges: a jelszó nem jelenik meg vagy tárolódik ezekkel a szavakkal. Szüksége van a pontos jelszó külön-külön mentésre; a helyreállítási kifejezés egyedül egy másik pénztárcát nyit meg.</translation>
         </message>
     </context>
     <context>
@@ -5583,6 +5954,10 @@ A tárca biztonsági mentésének visszaállítása sikertelen.</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>A pénztárca zárolva van.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5624,6 +5999,26 @@ A tárca biztonsági mentésének visszaállítása sikertelen.</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Részletek elrejtése...</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

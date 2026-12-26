@@ -59,13 +59,13 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>Это ваши биткоин-адреса для отправки платежей. Всегда проверяйте сумму и адрес получателя перед отправкой перевода.</translation>
+            <translation>Это ваши адреса Nito для отправки платежей. Всегда проверяйте количество и адрес получателя перед отправкой перевода.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Это ваши биткоин-адреса для приема платежей. Используйте кнопку "Создать новый адрес получения" на вкладке получения, чтобы создать новые адреса.
-Подпись возможна только с адресами типа "устаревший".</translation>
+            <translation>Это ваши адреса Nito для получения платежей. Используйте кнопку "Создать новый адрес получателя" на вкладке "Получение" для создания новых адресов.
+Подписание возможно только с адресами типа «наследие».</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -308,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>Введите биткоин-адрес (например,%1)</translation>
+            <translation>Введите адрес Nito (например, %1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -445,6 +445,52 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%1 GB</source>
             <translation>%1 ГБ</translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Встроенный "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Системный шрифт по умолчанию "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Пользовательское значение...</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
@@ -520,7 +566,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>Отправить средства на Биткоин адрес</translation>
+            <translation>Отправить средства на Нито адрес</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -564,7 +610,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>Подписать сообщения своими Биткоин кошельками, что-бы доказать, что вы ими владеете</translation>
+            <translation>Подписать сообщения своими Нито кошельками, что-бы доказать, что вы ими владеете</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -572,7 +618,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>Проверяйте сообщения, чтобы убедиться, что они подписаны конкретными биткоин-адресами</translation>
+            <translation>Проверить сообщения, чтобы удостовериться, что они были подписаны определённым адресом Nito</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
@@ -688,7 +734,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>Загрузить частично подписанную биткоин-транзакцию (PSBT)</translation>
+            <translation>Загрузка частично подписанной сделки Nito</translation>
         </message>
         <message>
             <source>Load PSBT from &amp;clipboard…</source>
@@ -696,7 +742,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>Загрузить частично подписанную биткоин-транзакцию из буфера обмена</translation>
+            <translation>Загрузить частично подписанную транзакцию Nito из буфера обмена</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -754,7 +800,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>Показать справку %1 со списком доступных параметров командной строки</translation>
+            <translation>Показать сообщение помощи %1 для получения списка возможных опций командной строки Nito</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -935,11 +981,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Показать фразу восстановления…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Показать фразу восстановления BIP39 кошелька</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1089,7 +1143,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Может меняться на +/- %1 сатоши за каждый вход.</translation>
+            <translation>Может меняться на +/- %1 нитоши за каждый вход.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1102,6 +1156,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(сдача)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1372,11 +1430,11 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Фраза восстановления</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Восстановить</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1384,27 +1442,27 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>слово1 слово2 ... слово12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Создание или восстановление кошелька</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Создайте новый кошелек или восстановите существующий.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Укажите имя кошелька, а затем выберите, как продолжить.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Восстановить этот кошелек из существующего файла резервной копии wallet.dat. Это сохраняет историю кошелька, хранящуюся в этом файле.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Восстановить из файла wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -1456,6 +1514,14 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>Подтвердите, что вы сохранили парольную фразу BIP39 в точности и отдельно.</translation>
         </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Создайте кошелёк из фразы восстановления BIP39. Перед открытием кошелька автоматически восстанавливаются полная история транзакций из блокчейна и доступный баланс.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Введите 12 или 24 английских слова из списка BIP39 через пробел. Перед открытием кошелька автоматически восстанавливаются полная история транзакций из блокчейна и доступный баланс. Для существующей цепочки необходимы индексы истории кошелька и полные, не урезанные данные блоков.</translation>
+        </message>
     </context>
     <context>
         <name>EditAddressDialog</name>
@@ -1493,7 +1559,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>Введенный адрес "%1" недействителен в сети Биткоин.</translation>
+            <translation>Введенный адрес "%1" недействителен в сети Нито.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1628,7 +1694,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Когда вы нажмете ОК, %1 начнет загружать и обрабатывать полную цепочку блоков %4 (%2 ГБ)  начиная с самых ранних транзакций в %3, когда %4 был первоначально запущен.</translation>
+            <translation>При нажатии на кнопку «ОК» %1 начнет загружать и обрабатывать полную блокчейн (%2 ГБ).</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1641,6 +1707,10 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Use a custom data directory:</source>
             <translation>Использовать пользовательский каталог данных:</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1733,7 +1803,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Неизвестно...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
@@ -1750,6 +1820,14 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Вставить адрес из буфера обмена</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Открыть URI Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1900,7 +1978,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Whether to show PSBT controls.</source>
             <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
-            <translation>Показать элементы управления частично подписанными биткоин-транзакциями (PSBT)</translation>
+            <translation>Показывать ли элементы управления PSBT.</translation>
         </message>
         <message>
             <source>External Signer (e.g. hardware wallet)</source>
@@ -1912,7 +1990,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>Автоматически открыть порт биткоин-клиента на маршрутизаторе. Работает, если ваш маршрутизатор поддерживает UPnP, и данная функция на нём включена.</translation>
+            <translation>Автоматически открыть порт для Nito-клиента на роутере. Работает только если Ваш роутер поддерживает UPnP, и данная функция включена.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1920,7 +1998,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>Автоматически открыть порт биткоин-клиента на роутере. Сработает только если ваш роутер поддерживает NAT-PMP, и данная функция на нём включена. Внешний порт может быть случайным.</translation>
+            <translation>Автоматически открыть клиентский порт Nito на маршрутизаторе. Это работает только тогда, когда ваш маршрутизатор поддерживает NAT-PMP и он включен. Внешний порт может быть случайным.</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
@@ -2098,7 +2176,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Включить адреса приема Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -2106,7 +2184,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Показывать Legacy (P2PKH) и P2SH-SegWit в списке типов адрес для получения.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -2123,6 +2201,22 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Current settings will be backed up at "%1".</source>
             <translation>Резервная копия текущих настроек будет сохранена в «%1».</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Шрифт на вкладке «Обзор»: </translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2196,11 +2290,11 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Прозрачный:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Частные:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2237,6 +2331,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>Идет сканирование кошелька. Прозрачные и приватные балансы могут еще загружаться.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Доступный баланс в прозрачных UTXO</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Доступный баланс в приватных нотах</translation>
         </message>
     </context>
     <context>
@@ -2370,6 +2472,26 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Transaction status is unknown.</source>
             <translation>Статус транзакции неизвестен.</translation>
         </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Внимание! Эта приватная PSBT содержит конфиденциальные данные о транзакции. Копируйте или сохраняйте её только в надёжном месте.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>* Отправляет %1 на %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Отправляет %1 в приватном режиме получателю %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>приватная сдача</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Неверный формат данных о намерении подписать приватную транзакцию.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2399,7 +2521,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>Не удалось обработать URI! Это может быть вызвано тем, что биткоин-адрес неверен или параметры URI сформированы неправильно.</translation>
+            <translation>Не удалось обработать URI! Это может быть связано с неверным адресом Nito или неправильными параметрами URI.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
@@ -2971,6 +3093,50 @@ For more information on using this console, type %6.
             <source>Unknown</source>
             <translation>Неизвестно</translation>
         </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Широкополосный ретранслятор компактных блоков BIP152: %1</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Окно ноды - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -3100,19 +3266,19 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Создает P2SH-обернутые SegWit адрес, начиная с 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Создает наследный адрес, начинающийся с 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Создание родного адреса segwit.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Старый формат (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
@@ -3120,7 +3286,15 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
         </message>
     </context>
     <context>
@@ -3325,7 +3499,7 @@ For more information on using this console, type %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Укажите пользовательскую комиссию за КБ (1000 байт) виртуального размера транзакции.
 
-Примечание: комиссия рассчитывается пропорционально размеру в байтах. Так при комиссии "100 сатоши за kvB (виртуальный КБ)" для транзакции размером 500 виртуальных байт (половина 1 kvB) комиссия будет всего 50 сатоши.</translation>
+Примечание: комиссия рассчитывается пропорционально размеру в байтах. Так при комиссии "100 нитоши за kvB (виртуальный КБ)" для транзакции размером 500 виртуальных байт (половина 1 kvB) комиссия будет всего 50 нитоши.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3361,11 +3535,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Прозрачный:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Частные:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3435,7 +3609,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>Создает частично подписанную биткоин-транзакцию (PSBT), чтобы использовать её, например, с офлайновым кошельком %1, или PSBT-совместимым аппаратным кошельком.</translation>
+            <translation>Создает частично подписанную транзакцию Nito (PSBT) для использования, например, с автономным кошельком%1 или совместимым с PSBT аппаратным кошельком.</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -3492,7 +3666,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>Пожалуйста, проверьте черновик вашей транзакции. Будет создана частично подписанная биткоин-транзакция (PSBT), которую можно сохранить или скопировать, после чего подписать, например, офлайновым кошельком %1 или PSBT-совместимым аппаратным кошельком.</translation>
+            <translation>Пожалуйста, пересмотрите ваше предложение по сделке. Это создаст частично подписанную транзакцию Nito (PSBT), которую вы можете сохранить или скопировать, а затем подписать, например, автономным кошельком%1 или аппаратным кошельком, совместимым с PSBT.</translation>
         </message>
         <message>
             <source>Do you want to create this transaction?</source>
@@ -3502,7 +3676,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation>Пожалуйста, проверьте вашу транзакцию. Вы можете создать и отправить эту транзакцию, либо создать частично подписанную биткоин-транзакцию (PSBT), которую можно сохранить или скопировать, после чего подписать, например, офлайновым кошельком %1 или PSBT-совместимым аппаратным кошельком.</translation>
+            <translation>Пожалуйста, пересмотрите свою транзакцию. Вы можете создать и отправить эту транзакцию или создать частично подписанную транзакцию Nito (PSBT), которую можно сохранить или скопировать, а затем подписать, например, автономным кошельком%1 или аппаратным кошельком, совместимым с PSBT.</translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -3731,6 +3905,28 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>Максимальная сумма для немедленной отправки недоступна</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Когда объем транзакций меньше, чем пространство в блоках, майнеры, а также передатчики могут ввести минимальную плату. Платить только этот минимальный сбор просто хорошо, но помните, что это может привести к транзакции, которая никогда не подтверждается, когда существует больше спроса на транзакции Nito, чем сеть может обработать.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1из кошелька '%2'</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>У кошелька много небольших UTXO. Сумма была уменьшена до наибольшей стоимости, которая вписывается в одну стандартную транзакцию. После подтверждения отправьте повторно, чтобы продолжить консолидацию.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3752,7 +3948,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>Биткоин-адрес, на который нужно отправить платёж</translation>
+            <translation>Нито-адрес, на который нужно отправить платёж</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3768,7 +3964,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-            <translation>Комиссия будет вычтена из отправляемой суммы. Получателю придёт меньше биткоинов, чем вы ввели в поле "Сумма". Если выбрано несколько получателей, комиссия распределится поровну.</translation>
+            <translation>Комиссия будет вычтена из отправляемой суммы. Получателю придёт меньше NITO, чем вы ввели в поле "Сумма". Если выбрано несколько получателей, комиссия распределится поровну.</translation>
         </message>
         <message>
             <source>S&amp;ubtract fee from amount</source>
@@ -3789,6 +3985,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Сообщение, которое было прикреплено к URI. Оно будет сохранено вместе с транзакцией для вашего удобства. Обратите внимание: это сообщение не будет отправлено в сеть Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Сообщение, которое было приложено к URI Nito: и которое будет сохранено с транзакцией для справки. Примечание: Это сообщение не будет отправлено по сети Nito.</translation>
         </message>
     </context>
     <context>
@@ -3826,11 +4034,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
-            <translation>Вы можете подписывать сообщения/соглашения своими адресами, чтобы доказать, что вы можете получать биткоины на них. Будьте осторожны и не подписывайте непонятные или случайные сообщения, так как мошенники могут таким образом пытаться присвоить вашу личность. Подписывайте только такие сообщения, с которыми вы согласны вплоть до мелочей.</translation>
+            <translation>Вы можете подписывать сообщения/соглашения своими адресами, чтобы доказать, что вы можете получать NITO на них. Будьте осторожны и не подписывайте непонятные или случайные сообщения, так как мошенники могут таким образом пытаться присвоить вашу личность. Подписывайте только такие сообщения, с которыми вы согласны вплоть до мелочей.</translation>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>Биткоин-адрес, которым подписать сообщение</translation>
+            <translation>Нито-адрес, которым подписать сообщение</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -3854,7 +4062,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>Подписать сообщение, чтобы доказать владение биткоин-адресом</translation>
+            <translation>Подписать сообщение, чтобы доказать владение адресом Nito</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3874,11 +4082,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
-            <translation>Введите ниже адрес получателя, сообщение (убедитесь, что переводы строк, пробелы, знаки табуляции и т.п. скопированы в точности) и подпись, чтобы проверить сообщение. Не придавайте сообщению большего смысла, чем в нём содержится, чтобы не стать жертвой атаки "человек посередине". Обратите внимание, что подпись доказывает лишь то, что подписавший может получать биткоины на этот адрес, но никак не то, что он отправил какую-либо транзакцию!</translation>
+            <translation>Введите ниже адрес получателя, сообщение (убедитесь, что переводы строк, пробелы, знаки табуляции и т.п. скопированы в точности) и подпись, чтобы проверить сообщение. Не придавайте сообщению большего смысла, чем в нём содержится, чтобы не стать жертвой атаки "человек посередине". Обратите внимание, что подпись доказывает лишь то, что подписавший может получать NITO на этот адрес, но никак не то, что он отправил какую-либо транзакцию!</translation>
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>Биткоин-адрес, которым было подписано сообщение</translation>
+            <translation>Нито-адрес, которым было подписано сообщение</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
@@ -3890,7 +4098,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>Проверить сообщение, чтобы убедиться, что оно действительно подписано указанным биткоин-адресом</translation>
+            <translation>Проверить сообщение, чтобы убедиться, что оно было подписано указанным адресом Nito</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -3955,6 +4163,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Message verified.</source>
             <translation>Сообщение проверено.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -4105,7 +4321,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Output index (vout)</source>
-            <translation>?????? ?????? (vout)</translation>
+            <translation>Индекс выхода (vout)</translation>
         </message>
         <message>
             <source>Merchant</source>
@@ -4182,6 +4398,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Some input addresses are unavailable.</source>
             <translation>Некоторые адреса входов недоступны.</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Сертификат не был подтверждён)</translation>
         </message>
     </context>
     <context>
@@ -4523,7 +4743,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Импортировать или создать кошелек</translation>
         </message>
     </context>
     <context>
@@ -5747,6 +5967,10 @@ Unable to restore backup of wallet.</source>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Недопустимое значение -orchardthreads. Укажите 0 для автоматического выбора или число от 1 до 16 для фиксированного ограничения.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Бумажник заблокирован.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5788,6 +6012,19 @@ Unable to restore backup of wallet.</source>
         <message>
             <source>Hide Details...</source>
             <translation>Скрыть подробности...</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

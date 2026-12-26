@@ -64,7 +64,8 @@
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Detta är dina Nitoadresser för att ta emot betalningar. Använd knappen 'Skapa ny mottagaradress' i mottagsfliken för att skapa nya adresser. Signering är bara tillgänglig för adresser av typen 'legacy'</translation>
+            <translation>Dessa är dina Nito adresser för att ta emot betalningar. Använd knappen "Skapa ny mottagningsadress" i fliken ta emot för att skapa nya adresser.
+Signering är endast möjlig med adresser av typen 'legacy'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -90,8 +91,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>There was an error trying to save the address list to %1. Please try again.</source>
             <extracomment>An error message. %1 is a stand-in argument for the name of the file we attempted to save to.</extracomment>
-            <translation>Ett fel inträffade när adresslistan skulle sparas till %1.
-Försök igen.</translation>
+            <translation>Ett fel inträffade när adresslistan skulle sparas till %1. Försök igen.</translation>
         </message>
         <message>
             <source>Sending addresses - %1</source>
@@ -165,7 +165,7 @@ Försök igen.</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Varning: Om du krypterar din plånbok och förlorar ditt lösenord, kommer du att &lt;b&gt;Förlora alla dina NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -185,7 +185,7 @@ Försök igen.</translation>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Kom ihåg att kryptering av din plånbok inte kan helt skydda din NITO från att bli stulen av skadlig kod som infekterar din dator.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -340,37 +340,37 @@ Försök igen.</translation>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n sekund</numerusform>
+                <numerusform>%n sekunder</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n minut</numerusform>
+                <numerusform>%n minuter</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n timme</numerusform>
+                <numerusform>%n timmar</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n dag</numerusform>
+                <numerusform>%n dagar</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n vecka</numerusform>
+                <numerusform>%n veckor</numerusform>
             </translation>
         </message>
         <message>
@@ -379,17 +379,118 @@ Försök igen.</translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n år</numerusform>
+                <numerusform>%n år</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Kan inte dirigeras</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Manuell</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Testanslutning</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Adress Fetch</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Inbäddad "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Standard systemfont "%1" för att</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Anpassad...</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Översikt</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -534,7 +635,7 @@ Försök igen.</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Inställningar</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -863,11 +964,28 @@ Försök igen.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Show Recovery Frase ...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Visa plånbokens BIP39-återställningsfras</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Denna plånbok körs på %1. Dess mynt har inget värde.</translation>
+        </message>
+        <message>
+            <source>Information</source>
+            <translation>Information om</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1017,7 +1135,7 @@ Försök igen.</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Kan variera +/- %1 satoshi per inmatning.</translation>
+            <translation>Kan variera +/- %1 nitoshi per inmatning.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1030,6 +1148,10 @@ Försök igen.</translation>
         <message>
             <source>(change)</source>
             <translation>(växel)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1062,7 +1184,7 @@ Försök igen.</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Återställ Plånbok</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1070,19 +1192,19 @@ Försök igen.</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Återställ tillgängliga medel för Wallet &lt;b&gt;%1&lt;/b&gt; från återhämtning fras...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Återställ plånbok &lt;b&gt;%1&lt;/b&gt; från säkerhetskopia...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Det gick inte att återställa plånboken</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Återställ plånboksvarning</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1105,7 +1227,7 @@ Försök igen.</translation>
         </message>
         <message>
             <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
-            <translation>Är du säker att du vill migrera plånboken 1 %1 1  ?</translation>
+            <translation>Är du säker att du vill migrera plånboken &lt;i&gt;%1&lt;/i&gt; ?</translation>
         </message>
         <message>
             <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
@@ -1113,9 +1235,11 @@ If this wallet contains any watchonly scripts, a new wallet will be created whic
 If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
 
 The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
-            <translation>Migrering av plånboken kommer att konvertera denna plånbok till en eller flera deskriptorplånböcker. En ny säkerhetskopia av plånboken måste skapas.
-Om den här plånboken innehåller watchonly-skript skapas en ny plånbok som innehåller dessa watchonly-skript.
-Om den här plånboken innehåller lösbara</translation>
+            <translation>Migrera plånboken kommer att konvertera denna plånbok till en eller flera beskrivande plånböcker. En ny plånbok måste säkerhetskopieras.
+Om denna plånbok innehåller några watchonly-skript, kommer en ny plånbok att skapas som innehåller dessa watchonly-skript.
+Om den här plånboken innehåller några löstagbara men inte tittade skript skapas en annan och ny plånbok som innehåller dessa skript.
+
+Migrationsprocessen kommer att skapa en säkerhetskopia av plånboken innan migrering. Denna backupfil kommer att kallas &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak och kan hittas i katalogen för denna plånbok Vid felaktig migrering kan säkerhetskopian återställas med funktionen "Återställ plånbok".</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
@@ -1136,6 +1260,14 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Migration Successful</source>
             <translation>Migrering genomförd</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Watchonly skript har migrerats till en ny plånbok som heter '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Lösbara men inte tittade skript har migrerats till en ny plånbok som heter '%1'.</translation>
         </message>
     </context>
     <context>
@@ -1160,7 +1292,7 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Öppnar plånboken &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1291,43 +1423,97 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Återhämtningsfras</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Återställ</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Återställ från återställningsfras</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>ord1 ord2 ... ord12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Skapa eller återställa plånbok</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Skapa en ny plånbok eller återställa en befintlig plånbok.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Ange ett plånboknamn och välj sedan hur du ska fortsätta.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Återställ den här plånboken från en befintlig wallet.dat-säkerhetskopieringsfil. Detta håller plånbokshistoriken lagrad i den filen.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Återställ från wallet.dat fil</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Skapa denna plånbok från en BIP39 återhämtning fras. Fullständig kedjederivattransaktionshistorik och nuvarande utnyttjbara medel återställs automatiskt innan plånboken öppnas.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Ange 12 eller 24 BIP39 Engelska ord åtskilda av utrymmen. Fullständig kedjederivattransaktionshistorik och nuvarande utnyttjbara medel återställs automatiskt innan plånboken öppnas. Befintliga kedjor kräver plånbokshistorikindex och obeskurna blockdata.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Lägg till en separat BIP39 passfras till återställningsfrasen. Detta är inte krypteringslösenordet för wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Använd en valfri BIP39 passfras</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Denna passfras är en extra hemlighet som är associerad med din återhämtningsfras.
+Ange det exakt: ett annat värde öppnar en annan plånbok.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 passfras</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Bekräfta BIP39 passfras</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Visa</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Detta är separat från lösenordet som krypterar wallet.dat. Spaces, kapitalisering och alla tecken är betydelsefulla.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Jag har sparat denna BIP39 passfras exakt och separat från återställningsfrasen.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Dölj</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 passfras bekräftelse matchar inte.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Bekräfta att du har sparat BIP39 passfrasen exakt och separat.</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1693,14 @@ Om den här plånboken innehåller lösbara</translation>
             <source>Use a custom data directory:</source>
             <translation>Använd en anpassad datakatalog:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>När du klickar på OK börjar %1 ladda ner och bearbeta hela blockkedjan (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1517,6 +1711,10 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Command-line options</source>
             <translation>Kommandoradsalternativ</translation>
+        </message>
+        <message>
+            <source>version</source>
+            <translation>versionen</translation>
         </message>
     </context>
     <context>
@@ -1538,7 +1736,7 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Försök att spendera NITO som påverkas av ännu inte-visade transaktioner kommer inte att accepteras av nätverket.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1578,15 +1776,27 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Wallet historia index</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Okänt...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Senaste transaktioner kanske inte är synliga ännu, och därför kan din plånboks balans vara felaktig. Denna information kommer att vara korrekt när din plånbok har slutfört synkronisering med Nito-nätverket, som beskrivs nedan.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>Okänd. Synkar huvuden (%1, %2%)...</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Okänd. För-synkar rubriker (%1, %2%)...</translation>
         </message>
     </context>
     <context>
@@ -1599,6 +1809,14 @@ Om den här plånboken innehåller lösbara</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Klistra in adress från Urklipp</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Öppna Nito-URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1874,35 +2092,121 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Aktivera privata Bech32x mottagande adresser</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Aktivera Legacy/P2SH mottagning av adresser</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Visa Bech32x privata mottagningsadresser, privata saldon och privata saldonskontroller efter aktiveringsblocket.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Visa Legacy (P2PKH) och P2SH-SegWit i mottagande adress typ väljare.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Trådar för Orchard-provtryck</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automatisk</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Begränsa CPU-trådar för att skapa privata transaktionsbevis. Automatiskt använder upp till%1 tillgängliga trådar.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;Ok</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>Aktivering av ansning reducerar diskutrymmet som behövs för att lagra transaktioner. Alla block är fortfarande fullt validerade. Inaktivering av denna funktion betyder att hela blockkedjan måste laddas ner på nytt.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Maximal storlek för databasens cacheminne. Större cache kan bidra till snabbare synkronisering, dock blir fördelen mindre uppenbar för de flesta användningsområdena efter den initiala synkroniseringen. En lägre storlek på databasens cacheminne minskar minnesanvändningen. Mempoolens outnyttjade minne delas med denna cache.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Sätt antalet trådar för skriptverifiering. Negativa värden motsvarar antalet kärnor som skall lämnas tillgängliga för systemet.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Detta tillåter dig eller ett tredjepartsverktyg att kommunicera med noden genom kommandotolken och JSON-RPC-kommandon.</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Huruvida du ska ställa avdragsavgift från beloppet som standard eller inte.</translation>
+        </message>
+        <message>
+            <source>Expert</source>
+            <translation>Experten</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Om PSBT-kontroller ska visas.</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>&amp;Extern signer script path</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Hela sökvägen till ett %1 kompatibelt script (t,ex. C:\Downloads\hwi.exe eller /Users/du/Downloads/hwi.py). Varning: Skadlig programvara kan stjäla dina mynt!</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Kar&amp;tport med NAT-PMP</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Port:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>Tredjeparts-URL:er (t.ex. en block explorer) som visas på fliken Transaktioner som kontextmenyobjekt. %s i URL:en ersätts av transaktionshash. Flera webbadresser separeras med ett lodrätt streck |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>&amp;Transaktionsadresser från tredje part</translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Alternativ som anges i denna dialog åsidosätts av kommandoraden:</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>De aktuella inställningarna kommer att säkerhetskopieras till "%1".</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1961,11 +2265,11 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Genomskinlig:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2001,7 +2305,23 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Wallet scan på gång. Transparenta och privata balansräkningar kan fortfarande vara laddade.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Tillgängligt saldo i transparenta UTXO:er</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Tillgängligt saldo i privata sedlar</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Utsläpp</translation>
         </message>
     </context>
     <context>
@@ -2092,7 +2412,7 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>(But no wallet is loaded.)</source>
-            <translation>&lt;br&gt;(</translation>
+            <translation>(Men ingen plånbok är laddad.)</translation>
         </message>
         <message>
             <source>(But this wallet cannot sign transactions.)</source>
@@ -2105,6 +2425,55 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Transaction status is unknown.</source>
             <translation>Transaktionens status är okänd.</translation>
+        </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT Operationer</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Kan inte signera ingångar medan plånboken är låst.</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>Signat %1 ingångar, men fler signaturer behövs fortfarande.</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>Undertecknade transaktionen framgångsrikt. Transaktionen är klar att sändas.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>Transaktionen sändes framgångsrikt! Transaktions- ID:%1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>Transaktion sändning misslyckades: %1</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Delvis signerad transaktion (binär)</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Varning! Denna privata PSBT innehåller känsliga transaktionsuppgifter. Kopiera eller spara den bara på en plats du litar på.</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Skickar %1 privat till %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>privat växel</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Avsikten att signera den privata transaktionen har fel format.</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>Transaktionen är helt signerad och redo för sändning.</translation>
         </message>
     </context>
     <context>
@@ -2132,6 +2501,14 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Payment request file handling</source>
             <translation>Hantering av betalningsbegäransfil</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Kan inte behandla betalningsförfrågan eftersom BIP70 inte stöds.
+På grund av utbredda säkerhetsbrister i BIP70 rekommenderas det starkt att alla instruktioner från handlare att byta plånbok ignoreras.
+Om du får det här felet bör du be handlaren att tillhandahålla en BIP21-kompatibel URI.</translation>
         </message>
     </context>
     <context>
@@ -2185,6 +2562,16 @@ Om den här plånboken innehåller lösbara</translation>
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Utgående</translation>
+        </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Motpart</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2521,6 +2908,218 @@ Om den här plånboken innehåller lösbara</translation>
             <source>Unknown</source>
             <translation>Okänd</translation>
         </message>
+        <message>
+            <source>&amp;Information</source>
+            <translation>&amp;Information om</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>Aktuell blockhöjd</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Riktning och typ för peeranslutning:%1</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Transportskikt version: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transporten</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 session ID sträng i hex, om någon.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Sessions-ID</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Nätverksprotokollet som denna peer är ansluten till: IPv4, IPv6, Onion, I2P eller CJDNS.</translation>
+        </message>
+        <message>
+            <source>Version</source>
+            <translation>versionen</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Om vi vidarebefordrar transaktioner till denna peer.</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Hög bandbredd BIP152 kompakt blockrelä: %1</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Tid har gått sedan ett nytt block som passerade de första giltighetskontrollerna mottogs från denna peer.</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Tid har gått sedan en ny transaktion accepterades i vår mempool mottogs från denna peer.</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Lägsta pingtid</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>Det kartlagda autonoma systemet som används för att diversifiera peer-urval.</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Om vi vidarebefordrar adresser till denna peer.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Adress Relay</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Det totala antalet adresser som mottagits från denna peer som behandlats (exkluderar adresser som droppades på grund av prisbegränsning).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Adresser som bearbetas</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Det totala antalet adresser som mottagits från denna peer som droppades (bearbetades inte) på grund av prisbegränsning.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Adresser Rate-Limited</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Inbound: initierat av peer</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Utgående Full Relay: Standard</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: inte vidarebefordrar transaktioner eller adresser</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Utgående manual: läggs till med RPC %1 eller %2/%3 konfigurationsalternativ</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Utgående Feeler: kortlivad, för att testa adresser</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Outbound Address Fetch: kortlivad, för att söka adresser</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>upptäcker: peer kan vara v1 eller v2</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>vi valde peer för hög bandbredd relä</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>peer valde oss för hög bandbredd relä</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>inget högbandbreddsrelä valt</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Kopiera IP/Netmask</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Välkommen till %1 RPC konsolen.
+Använd upp och ned pilar för att navigera i historiken och %2 för att rensa skärmen.
+Använd %3 och %4 för att öka eller minska teckensnittsstorleken.
+Skriv %5 för en översikt över tillgängliga kommandon.
+Om du vill ha mer information om hur du använder den här konsolen skriver du %6.
+
+%7VARNING: Bedragare har varit aktiva, ber användare att skriva kommandon här, stjäla deras plånbok innehåll. Använd inte den här konsolen utan att helt förstå kommandotillskottet.%8</translation>
+        </message>
+        <message>
+            <source>In:</source>
+            <translation>I :</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(peer:%1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>via%1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Nodfönster - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2622,27 +3221,55 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Genererar en P2SH-inslagen SegWit-adress som börjar med 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Skapar en arvad adress som börjar med 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Genererar en inbyggd segwit adress.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network privata transaktioner aktiveras vid block %1. Aktuellt block:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>En valfri etikett som ska associeras med den nya mottagningsadressen (används av dig för att identifiera en faktura) och som också bifogas betalningsförfrågan.</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>Ett valfritt meddelande som bifogas betalningsförfrågan och kan visas för avsändaren.</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) är en uppgradering till Bech32, plånboksstöd är fortfarande begränsat.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Genererar en Bech32x Orchard mottagande adress som börjar med nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2694,6 +3321,10 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Request payment to %1</source>
             <translation>Begär betalning till %1</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Kontrollera den här adressen på t.ex. en skärm för hårdvaruplånbok</translation>
         </message>
     </context>
     <context>
@@ -2779,7 +3410,7 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Spendera Bech32x privata anteckningar. Lämna okontrollerad för att spendera transparenta UTXOs.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2863,11 +3494,11 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Genomskinlig:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2907,11 +3538,11 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Privat balans</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Transparent balans</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3019,9 +3650,9 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Uppskattas till att påbörja bekräftelse inom %n block.</numerusform>
+                <numerusform>Uppskattas till att påbörja bekräftelse inom %n block.</numerusform>
             </translation>
         </message>
         <message>
@@ -3082,15 +3713,15 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Välj med högst %1 bekräftade privata anteckningar.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Minska antalet privata mottagare.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Förbereder privat transaktion…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3168,6 +3799,85 @@ Om den här plånboken innehåller lösbara</translation>
             <source>Immediate maximum unavailable</source>
             <translation>Maxbelopp för omedelbar överföring saknas</translation>
         </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Ange en anpassad avgift per kB (1 000 byte) av transaktionens virtuella storlek.
+
+Obs: Eftersom avgiften beräknas per byte, skulle en avgift på "100 nitoshis per kvB" för en transaktionsstorlek på 500 virtuella bytes (halva 1 kvB) i slutändan ge en avgift på endast 50 nitoshis.</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>per kilobytes</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>När det finns mindre transaktionsvolym än utrymme i blocken, kan gruvarbetare och relä noder ålägga en minsta avgift. Att bara betala denna minsta avgift är bara bra, men var medveten om att detta kan resultera i en aldrig bekräftande transaktion när det finns mer efterfrågan på Nito-transaktioner än nätverket kan bearbeta.</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Smart avgift inte initierat ännu. Det brukar ta några block...)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Logga in på enheten</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Ställ in en extern signatur skriptväg i Alternativ -&gt; Plånbok</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 från plånbok '%2'</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Vänligen granska din transaktion. Du kan skapa och skicka den här transaktionen eller skapa en delvis signerad Nito-transaktion (PSBT), som du kan spara eller kopiera och sedan signera med t.ex. en offline-plånbok %1 eller en PSBT-kompatibel maskinvaruplånbok.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Finansieringskälla</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>För att gå igenom mottagarlistan, tryck "Visa Detaljer..."</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Extern signerare hittades inte</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Extern signerare misslyckades</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Extern balans :</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>Saldo för enbart bevakning:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Plånboken har många små UTXO. Beloppet reducerades till det största värdet som passar i en standardtransaktion. Skicka igen efter bekräftelse för att fortsätta konsolidera.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3226,6 +3936,18 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Ett meddelande som bifogades nito: -URIn och som sparas med transaktionen som referens. Obs: Meddelandet sänds inte över Nito-nätverket.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Ett meddelande som bifogades Nito: URI som kommer att lagras med transaktionen för din referens. Obs! Detta meddelande kommer inte att skickas via Nito-nätverket.</translation>
         </message>
     </context>
     <context>
@@ -3393,12 +4115,24 @@ Om den här plånboken innehåller lösbara</translation>
             <source>Message verified.</source>
             <translation>Meddelande verifierat.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
         <message>
             <source>(press q to shutdown and continue later)</source>
             <translation>(Tryck på q för att stänga av och fortsätt senare)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>tryck q för att stänga av</translation>
         </message>
     </context>
     <context>
@@ -3465,9 +4199,9 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>mognar om %n mer block</numerusform>
+                <numerusform>mognar om %n fler block</numerusform>
             </translation>
         </message>
         <message>
@@ -3552,23 +4286,69 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Källadress ej tillgänglig</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 Inmatningsadresser</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Visa inmatningsadresser</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Dölj inmatningsadresser</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Vissa inmatningsadresser är inte tillgängliga.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/obekräftad, i minnespool</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/obekräftad, inte i minnespoolen</translation>
+        </message>
+        <message>
+            <source>Status</source>
+            <translation>Status</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Sekretess</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x privat transaktion</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Privat kredit</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Index för utgång (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Privat debitering</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Privat värdebalans</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Flera mottagare</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (certifikatet verifierades inte)</translation>
         </message>
     </context>
     <context>
@@ -3674,7 +4454,7 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x Privat anteckning</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3682,23 +4462,31 @@ Om den här plånboken innehåller lösbara</translation>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x till transparent</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Privat mottagna</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Skickat privat</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Intern överföring</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>egen plånbok</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Flera mottagare</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
@@ -3832,6 +4620,35 @@ Om den här plånboken innehåller lösbara</translation>
             <source>to</source>
             <translation>till</translation>
         </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Kopie&amp;ra rå transaktion</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Kopiera alla transaktions&amp;detaljer</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>Öka transaktionsavgi&amp;ft</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>Av&amp;bryt transaktionen</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Edit adress etikett</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Visa i%1</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3873,7 +4690,7 @@ Gå till Fil &gt; Öppna plånbok för att läsa in en plånbok.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importera eller skapa en plånbok</translation>
         </message>
     </context>
     <context>
@@ -3933,15 +4750,23 @@ Gå till Fil &gt; Öppna plånbok för att läsa in en plånbok.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network privata transaktioner aktiveras vid block %1. Aktuellt block:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network privata transaktioner är inte aktiva på detta nätverk.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Transaktionen gick inte att skapa!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Varning: Detta kan betala den extra avgiften genom att minska förändringsutgångar eller lägga till ingångar, vid behov. Det kan lägga till en ny ändringsutgång om en inte redan finns. Dessa ändringar kan potentiellt läcka sekretess.</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>Kan inte utforma transaktion.</translation>
         </message>
     </context>
     <context>
@@ -3985,11 +4810,11 @@ Gå till Fil &gt; Öppna plånbok för att läsa in en plånbok.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Återhämtning fras</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Visa återhämtning fras</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4026,6 +4851,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Återhämtningsfrasen styr de medel som härrör från dess dokumenterade omfattning. Håll wallet.dat säkerhetskopior för V3 eller importerade transparenta nycklar. Avslöja bara frasen på en privat plats och lagra den offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Den här plånboken kräver BIP39 lösenord du sparat separat. Passfrasen visas inte här. Återställning med återställningsfrasen ensam öppnar en annan plånbok.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Skriv ner dessa ord i ordning. Vem som helst med denna fras kan spendera de medel som den täcker. En plånbok som uppgraderats från V3 kräver fortfarande sin wallet.dat-säkerhetskopia för äldre transparenta nycklar.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 passfras krävs: passfrasen visas inte eller lagras med dessa ord. Du behöver den exakta passfrasen som sparas separat; återställningsfrasen ensam öppnar en annan plånbok.</translation>
         </message>
     </context>
     <context>
@@ -4642,6 +5483,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Plånboken är låst.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4683,6 +5528,33 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Dölj detaljer...</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Det gick inte att läsa inställningen "%1",%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

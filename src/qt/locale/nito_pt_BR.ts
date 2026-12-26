@@ -59,7 +59,7 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>Estes são os seus endereços para enviar pagamentos. Sempre confira o valor e o endereço do destinatário antes de enviar NITO.</translation>
+            <translation>Estes são os seus endereços Nito para enviar pagamentos. Verifique sempre o valor e o endereço de receção antes de enviar moedas.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
@@ -193,7 +193,7 @@ Só é possível assinar com endereços do tipo 'legado'.</translation>
         </message>
         <message>
             <source>Your wallet is about to be encrypted. </source>
-            <translation>Your wallet is about to be encrypted. </translation>
+            <translation>Sua carteira será criptografada em instantes. </translation>
         </message>
         <message>
             <source>Your wallet is now encrypted. </source>
@@ -272,6 +272,10 @@ Só é possível assinar com endereços do tipo 'legado'.</translation>
         <message>
             <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
             <translation>Ocorreu um erro interno. %1 vai tentar prosseguir com segurança. Este é um erro inesperado que você pode reportar como descrito abaixo.</translation>
+        </message>
+        <message>
+            <source>Runaway exception</source>
+            <translation>Exceção de Runaway</translation>
         </message>
     </context>
     <context>
@@ -381,6 +385,105 @@ Só é possível assinar com endereços do tipo 'legado'.</translation>
                 <numerusform>%n ano</numerusform>
                 <numerusform>%nanos </numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Não roteável</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Retransmissão total</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Retransmissão de Blocos</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Manual</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Antena</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Procura de endreços</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
         </message>
     </context>
     <context>
@@ -865,11 +968,24 @@ Só é possível assinar com endereços do tipo 'legado'.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Mostrar frase de recuperação…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Mostrar a frase de recuperação BIP39 da carteira</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Dados da carteira</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1007,7 +1123,7 @@ Só é possível assinar com endereços do tipo 'legado'.</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Pode variar +/- %1 satoshi(s) por entrada</translation>
+            <translation>Pode variar +/- %1 nitoshi(s) por entrada</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1020,6 +1136,22 @@ Só é possível assinar com endereços do tipo 'legado'.</translation>
         <message>
             <source>(change)</source>
             <translation>(troco)</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>&amp;Bloquear não gasto</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>&amp;Desbloquear não gasto</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1278,11 +1410,11 @@ O processo de migração criará um backup da carteira antes da migração. Este
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Frase de recuperação</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Restaurar</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1290,27 +1422,27 @@ O processo de migração criará um backup da carteira antes da migração. Este
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>palavra1 palavra2 ... palavra12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Criar ou restaurar carteira</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Crie uma nova carteira ou restaure uma carteira existente.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Forneça um nome de carteira e, em seguida, escolha como continuar.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Restaurar esta carteira de um arquivo de backup wallet.dat existente. Isso mantém o histórico da carteira armazenado nesse arquivo.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Restaurar a partir do arquivo wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -1362,6 +1494,27 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>Confirme que salvou a frase-senha BIP39 exatamente e separadamente.</translation>
         </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Crie esta carteira a partir de uma frase de recuperação BIP39. Antes de a carteira abrir, o histórico completo das transações na cadeia e os fundos disponíveis são restaurados automaticamente.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Insira 12 ou 24 palavras em inglês da lista BIP39 separadas por espaços. Antes de a carteira abrir, o histórico completo das transações na cadeia e os fundos disponíveis são restaurados automaticamente. Para uma cadeia existente, são necessários os índices do histórico da carteira e os dados de todos os blocos sem poda.</translation>
+        </message>
+        <message>
+            <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
+            <translation>Utilize um dispositivo de assinatura externo tal com uma carteira de hardware. Configure primeiro o script de assinatura nas preferências da carteira.</translation>
+        </message>
+        <message>
+            <source>External signer</source>
+            <translation>Signatário externo</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Compilado sem suporte de assinatura externa. (necessário para assinatura externa)</translation>
+        </message>
     </context>
     <context>
         <name>EditAddressDialog</name>
@@ -1399,7 +1552,7 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>O endereço digitado "%1" não é um endereço válido.</translation>
+            <translation>O endereço inserido "%1" não é um endereço Nito válido.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1530,7 +1683,7 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Quando clicar em OK, %1 iniciará o download e irá processar a cadeia de blocos completa %4 (%2 GB) iniciando com as mais recentes transações em %3 enquanto %4 é processado. </translation>
+            <translation>Quando você clicar em OK, %1 começará a baixar e processar a cadeia de blocos completa (%2 GB).</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1543,6 +1696,10 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         <message>
             <source>Use a custom data directory:</source>
             <translation>Use um diretório de dados personalizado:</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1788,15 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Desconhecido...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>As transações recentes podem ainda não estar visíveis e o saldo da carteira pode estar incorreto. A informação ficará correta quando a carteira terminar a sincronização com a rede Nito, como indicado abaixo.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Sair</translation>
         </message>
     </context>
     <context>
@@ -1648,6 +1809,14 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Colar o endereço da área de transferência</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Abrir URI do Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1810,7 +1979,7 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>Conectar na rede Nito através de um proxy SOCKS5.</translation>
+            <translation>Ligar à rede Nito através de um proxy SOCKS5.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1956,7 +2125,7 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Habilitar endereços de recebimento Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -1964,7 +2133,7 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Mostrar Legacy (P2PKH) e P2SH-SegWit no seletor de tipo de endereço de recebimento.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -1981,6 +2150,63 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>A ativação do pruning reduz significativamente o espaço em disco necessário para armazenar transações. Todos os blocos ainda estão totalmente validados. Reverter esta configuração requer que faça novamente o download de toda a blockchain.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>Signatário externo (ex: carteira física)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>&amp;Caminho do script para signatário externo</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Abrir automaticamente a porta do cliente Nito no seu router. Isto só funciona quando o seu router suporta NAT-PMP e este está ativado. A porta externa pode ser aleatória.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Mapear porta usando &amp;NAT-PMP</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Mostrar o ícone na barra de ferramentas.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;Mostrar ícone de bandeja</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Compilado sem suporte de assinatura externa. (necessário para assinatura externa)</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuar</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2082,15 +2308,27 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparente:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privado:</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>Varredura da carteira em andamento. Saldos transparentes e privados ainda podem estar carregando.</translation>
+        </message>
+        <message>
+            <source>Total:</source>
+            <translation>Total do:</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Saldo disponível em UTXOs transparentes</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Saldo disponível em notas privadas</translation>
         </message>
     </context>
     <context>
@@ -2223,6 +2461,27 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
             <source>Transaction status is unknown.</source>
             <translation>Situação da transação é desconhecida</translation>
         </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Transação parcialmente assinada (Binário)</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Atenção! Esta PSBT privada contém dados confidenciais da transação. Copie ou salve a PSBT apenas em um destino confiável.</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Envia %1 de forma privada para %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>troco privado</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>O formato da intenção de assinatura privada é inválido.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2244,11 +2503,19 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>A URI não pode ser analisada! Isto pode ser causado por um endereço inválido ou um parâmetro URI malformado.</translation>
+            <translation>URI não foi lido corretamente! Isto pode ser causado por um endereço Nito inválido ou por parâmetros URI malformados.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
             <translation>Manipulação de arquivo de cobrança</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Não é possível processar o pagamento pedido porque o BIP70 não é suportado.
+Devido a falhas de segurança no BIP70, é recomendado que todas as instruçōes ao comerciante para mudar de carteiras sejam ignorada.
+Se está a receber este erro, deverá pedir ao comerciante para fornecer um URI compatível com BIP21.</translation>
         </message>
     </context>
     <context>
@@ -2303,6 +2570,16 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Saída</translation>
         </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Latência</translation>
+        </message>
+        <message>
+            <source>User Agent</source>
+            <extracomment>Title of Peers Table column which contains the peer's User Agent string.</extracomment>
+            <translation>Agente do utilizador</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -2329,6 +2606,11 @@ Digite-a exatamente: um valor diferente abre uma carteira diferente.</translatio
         <message>
             <source>Save QR Code</source>
             <translation>Salvar código QR</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>Imagem PNG</translation>
         </message>
     </context>
     <context>
@@ -2726,6 +3008,125 @@ Para mais informações sobre a utilização desse console. digite %6.
             <source>Unknown</source>
             <translation>Desconhecido</translation>
         </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>User Agent</source>
+            <translation>Agente do utilizador</translation>
+        </message>
+        <message>
+            <source>&amp;Console</source>
+            <translation>&amp;Consola</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>A direção e o tipo de conexão ao par: %1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>Direção/tipo</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>O protocolo de rede pelo qual este par está conectado: IPv4, IPv6, Onion, I2P ou CJDNS.</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Relé de bloco compacto BIP152 de largura de banda elevada: %1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Alta largura de banda</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Tempo decorrido desde que um novo bloco que passou as verificações de validade iniciais foi recebido deste par.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Último bloco</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Tempo decorrido desde que uma nova transação aceite para a nossa mempool foi recebida deste par.</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Entrando: iniciado por par</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Relé completo de saída: predefinição</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Relé de bloco de saída: não retransmite transações ou endereços</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Saída manual: adicionado utilizando as opções de configuração RPC %1 ou %2/%3</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Sensor (feeler) de saída: de curta duração, para testar endereços</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Obtenção de endereço de saída: de curta duração, para solicitar endereços</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>selecionámos o par para uma retransmissão de alta banda larga</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>o par selecionou-nos para uma retransmissão de alta banda larga</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>nenhum retransmissor de alta banda larga selecionado</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 di&amp;a</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(par: %1)</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Nunca</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2847,27 +3248,39 @@ Para mais informações sobre a utilização desse console. digite %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Gera um endereço SegWit P2SH-envolto começando com 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Gera um endereço legado começando com 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Gerar um endereço segwit nativo.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Formato antigo (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network transações privadas ativadas no bloco %1. Bloco atual: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>Copiar &amp;mensagem</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
         </message>
     </context>
     <context>
@@ -2915,6 +3328,14 @@ Para mais informações sobre a utilização desse console. digite %6.
         <message>
             <source>Request payment to %1</source>
             <translation>Pedido de pagamento para %1</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;Verificar</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Verifique este endreço, por exemplo, no ecrã de uma wallet física</translation>
         </message>
     </context>
     <context>
@@ -3060,7 +3481,7 @@ Para mais informações sobre a utilização desse console. digite %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Especifique uma taxa personalizada por kB (1.000 bytes) do tamanho virtual da transação.
 
-Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para um tamanho de transação de 500 bytes virtuais (metade de 1 kvB) resultaria em uma taxa de apenas 50 satoshis.</translation>
+Nota: Como a taxa é calculada por byte, uma taxa de "100 nitoshis por kvB" para um tamanho de transação de 500 bytes virtuais (metade de 1 kvB) resultaria em uma taxa de apenas 50 nitoshis.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3096,11 +3517,11 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparente:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privado :</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3436,6 +3857,56 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
             <source>Immediate maximum unavailable</source>
             <translation>Valor máximo para envio imediato indisponível</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Quando há menos volume de transação do que espaço nos blocos, os mineiros e os nós de relançamento podem impor uma taxa mínima. Pagar apenas essa taxa mínima é bom, mas esteja ciente de que isso pode resultar em uma transação nunca confirmada uma vez que há mais demanda por transações Nito do que a rede pode processar.</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>entrar no dispositivo</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Por favor conecte a sua wallet física primeiro.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Defina o caminho do script do assinante externo em Opções -&gt; Carteira</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Signatário externo não encontrado</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Falha do signatário externo</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Balanço externo:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>A carteira tem muitos UTXOs pequenos. O valor foi reduzido para o maior valor que se encaixa em uma transação padrão. Envie novamente após a confirmação para continuar consolidando.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3494,6 +3965,18 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>A mensagem que foi anexada ao nito: URI na qual será gravada na transação para sua referência. Nota: Essa mensagem não será gravada publicamente na rede Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Uma mensagem que foi anexada ao Nito: URI que será armazenado com a transação para sua referência. Nota: Esta mensagem não será enviada através da rede Nito.</translation>
         </message>
     </context>
     <context>
@@ -3661,6 +4144,14 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
             <source>Message verified.</source>
             <translation>Mensagem verificada.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -3798,12 +4289,11 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
         </message>
         <message>
             <source>Output index (vout)</source>
-            <translation>?ndice de sa?da (vout)</translation>
+            <translation>Índice de saída (vout)</translation>
         </message>
         <message>
             <source>%1 (Certificate was not verified)</source>
-            <translation>
-%1 (O certificado não foi verificado)</translation>
+            <translation>%1 (O certificado não foi verificado)</translation>
         </message>
         <message>
             <source>Merchant</source>
@@ -3880,6 +4370,10 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
         <message>
             <source>Some input addresses are unavailable.</source>
             <translation>Alguns endereços de entrada estão indisponíveis.</translation>
+        </message>
+        <message>
+            <source>Status</source>
+            <translation>Estado</translation>
         </message>
     </context>
     <context>
@@ -4015,6 +4509,10 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
             <source>Multiple recipients</source>
             <translation>Vários destinatários</translation>
         </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
+        </message>
     </context>
     <context>
         <name>TransactionView</name>
@@ -4144,6 +4642,38 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
             <source>to</source>
             <translation>para</translation>
         </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>Cop&amp;iar Id. da transação</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Copiar &amp;transação bruta</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Copie toda a transação &amp;details</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>Mo&amp;strar detalhes da transação</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>Aumentar &amp;taxa da transação</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>A&amp;bandonar transação</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Editar etiqueta do endereço</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4151,7 +4681,9 @@ Nota: Como a taxa é calculada por byte, uma taxa de "100 satoshis por kvB" para
             <source>No wallet has been loaded.
 Go to File &gt; Open Wallet to load a wallet.
 - OR -</source>
-            <translation>Nenhuma carteira foi carregada. Vá para o menu Arquivo &gt; Abrir Carteira para carregar sua Carteira. -OU-</translation>
+            <translation>Nenhuma carteira foi carregada
+Ir para o arquivo &gt; Abrir carteira para carregar a carteira
+- OU -</translation>
         </message>
         <message>
             <source>Create a new wallet</source>
@@ -4183,7 +4715,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importar ou criar uma carteira</translation>
         </message>
     </context>
     <context>
@@ -4248,15 +4780,23 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network transações privadas ativadas no bloco %1. Bloco atual: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>As transações privadas do Nito.network não estão ativas nesta rede.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
             <translation>Não foi possível criar a transação.</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Aviso: pode pagar a taxa adicional reduzindo as saídas ou aumentando as entradas, quando necessário. Poderá ser acrescentada uma nova moeda, caso ainda não exista nenhuma. Estas alterações podem potencialmente causar fugas de privacidade.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Não é possível exibir o endereço</translation>
         </message>
     </context>
     <context>
@@ -4344,6 +4884,11 @@ Continuar?</translation>
         <message>
             <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
             <translation>Frase-senha BIP39 necessária: a frase-senha não é exibida nem armazenada com estas palavras. Você precisa da frase-senha exata salva separadamente; a frase de recuperação sozinha abre uma carteira diferente.</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Dados da carteira</translation>
         </message>
     </context>
     <context>
@@ -5334,6 +5879,10 @@ Impossível restaurar backup da carteira.</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Valor inválido para -orchardthreads. Use 0 para a seleção automática ou um valor de 1 a 16 para definir um limite fixo.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>A carteira está trancada.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5375,6 +5924,26 @@ Impossível restaurar backup da carteira.</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Ocultar detalhes...</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

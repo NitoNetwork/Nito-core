@@ -51,7 +51,7 @@
         </message>
         <message>
             <source>Choose the address to receive coins with</source>
-            <translation>பிட்காயின்களை பெற முகவரியைத் தேர்வுசெய்யவும்</translation>
+            <translation>நாணயங்களைப் பெறுவதற்கான முகவரியைத் தேர்ந்தெடுக்கவும்</translation>
         </message>
         <message>
             <source>C&amp;hoose</source>
@@ -59,13 +59,13 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>இவை பணம் அனுப்புவதற்கு உங்களின் பிட்காயின் முகவரிகள். பிட்காயின்களை அனுப்புவதற்கு முன் எப்பொழுதும் தொகையும் பெறுதலையும் சரிபார்க்கவும்.</translation>
+            <translation>இது உங்கள் Nito முகவரிகள் செலுத்த அனுப்புவதற்கு. நாணயங்களை அனுப்புவதற்கு முன் எப்போதும் பெறுநர் முகவரி மற்றும் பணத்தின் அளவை சரிபார்க்கவும்.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>பிட்காயின் பெறுவதற்காக உங்கள் முகவரி இவை. புதிய முகவரிகளை உருவாக்க 'புதிய முகவரியை உருவாக்கு' என்ற பட்டனை கிளிக் செய்யவும்.
-கையொப்பமிடுவது 'மரபு' வகையின் முகவரிகளால் மட்டுமே சாத்தியமாகும்.</translation>
+            <translation>இவை உங்கள் Nito முகவரிகள் பெறுவதற்கு செலுத்துகிறது. புதிய முகவரிகளை உருவாக்க பெறு தத்தலில் 'புதிய பெறு முகவரியை உருவாக்கு' பொத்தானை பயன்படுத்தவும்.
+'லெகசி' வகை முகவரிகளுக்கான கையொப்பம் மட்டுமே சாத்தியம்.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -96,6 +96,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Exporting Failed</source>
             <translation>ஏக்ஸ்போர்ட் தோல்வியடைந்தது</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>முகவரிகள் அனுப்பப்படுகின்றன - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>வரவேற்கும் முகவரிகள் - %1</translation>
         </message>
     </context>
     <context>
@@ -157,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>எச்சரிக்கை: நீங்கள் உங்கள் சுருக்குப்பையை மறையாக்கிவிட்டு உங்கள் கடவுச்சொல்லை இழந்தால், நீங்கள் &lt;b&gt;உங்கள் NITO அனைத்து இழக்க&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -169,7 +177,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>வாலட்டை பாதுகாக்க புதிய கடவுச்சொல்லை உல்லிடவும். பத்து அல்லது அதற்கு மேற்பட்ட எழுத்துகள் அல்லது எட்டு அல்லது அதற்கு மேற்பட்ட எழுத்துக்களை கடவுச்சொல்லாக பயன்படுத்தவும்.</translation>
+            <translation>சுருக்குப்பையை அடைய புதிய கடவுச்சொல்லை உள்ளிடு.&lt;br/&gt;தயவு செய்து கடவுச்சொல்லை பயன்படுத்தவும் &lt;b&gt;பத்து அல்லது அதற்கு மேற்பட்ட குறிப்பிடத்தக்க எழுத்துக்கள்&lt;/b&gt;, அல்லது &lt;b&gt;எட்டு அல்லது அதற்கு மேற்பட்ட வார்த்தை&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
@@ -177,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>உங்கள் பணம் குறியீடு உங்கள் NITO உங்கள் கணினி அணுகுவதற்கு மாயமான மென்பொருள் மூலம் அழிந்துவிடும் இருந்து முழுமையாக பாதுகாக்க முடியாது என்று நினைவில் கொள்ளுங்கள்.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -223,12 +231,28 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>எச்சரிக்கை: Caps Lock விசை இயக்கத்தில் உள்ளது!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>பணப்பையின் மறையாக்கத்தை நீக்க உள்ளிட்ட கடவுச்சொற்றொடர் தவறானது. அதில் ஒரு பூஜ்ஜிய எழுத்து (மதிப்பு பூஜ்ஜியமான ஒரு பைட்) உள்ளது. இந்த மென்பொருளின் 25.0 பதிப்புக்கு முந்தைய பதிப்பில் கடவுச்சொற்றொடரை அமைத்திருந்தால், முதல் பூஜ்ஜிய எழுத்துக்கு முன்னுள்ள எழுத்துகளை மட்டும் உள்ளிட்டு மீண்டும் முயலவும். அந்தப் பூஜ்ஜிய எழுத்தைச் சேர்க்க வேண்டாம். வெற்றி பெற்றால், இச்சிக்கல் மீண்டும் வராமல் இருக்கப் புதிய கடவுச்சொற்றொடரை அமைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>கடவுச்சொல் மாற்றம் தோல்வியடைந்தது</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>பணப்பையின் மறையாக்கத்தை நீக்க உள்ளிட்ட பழைய கடவுச்சொற்றொடர் தவறானது. அதில் ஒரு பூஜ்ஜிய எழுத்து (மதிப்பு பூஜ்ஜியமான ஒரு பைட்) உள்ளது. இந்த மென்பொருளின் 25.0 பதிப்புக்கு முந்தைய பதிப்பில் கடவுச்சொற்றொடரை அமைத்திருந்தால், முதல் பூஜ்ஜிய எழுத்துக்கு முன்னுள்ள எழுத்துகளை மட்டும் உள்ளிட்டு மீண்டும் முயலவும். அந்தப் பூஜ்ஜிய எழுத்தைச் சேர்க்க வேண்டாம்.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
         <message>
             <source>Banned Until</source>
             <translation>வரை தடை செய்யப்பட்டது</translation>
+        </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP / Netmask இல்</translation>
         </message>
     </context>
     <context>
@@ -247,7 +271,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
-            <translation>உள் பிழை ஏற்பட்டது. 1%1  தொடர முயற்சிக்கும். இது எதிர்பாராத பிழை, கீழே விவரிக்கப்பட்டுள்ளபடி புகாரளிக்கலாம்.</translation>
+            <translation>உள் பிழை ஏற்பட்டது. %1  தொடர முயற்சிக்கும். இது எதிர்பாராத பிழை, கீழே விவரிக்கப்பட்டுள்ளபடி புகாரளிக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Settings file %1 might be corrupt or invalid.</source>
+            <translation>அமைப்புக் கோப்பு%1 பழுதடைந்திருக்கலாம் அல்லது செல்லாததாக இருக்கலாம்.</translation>
         </message>
     </context>
     <context>
@@ -280,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>ஒரு விக்கிபீடியா முகவரியை உள்ளிடவும் (எ.கா. %1)</translation>
+            <translation>ஒரு Nito முகவரியை உள்ளிடு (உ. ம்.%1)</translation>
         </message>
         <message>
             <source>Inbound</source>
@@ -298,37 +326,37 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n நொடி</numerusform>
+                <numerusform>%n நொடிகள்</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n நிமிடங்கள்</numerusform>
+                <numerusform>%n நிமிடங்கள்</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n மணி</numerusform>
+                <numerusform>%n மணிகள்</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n நாள்</numerusform>
+                <numerusform>%n நாட்கள்</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n வாரங்கள்</numerusform>
+                <numerusform>%n வாரங்கள்</numerusform>
             </translation>
         </message>
         <message>
@@ -337,17 +365,132 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ஆண்டு</numerusform>
+                <numerusform>%n ஆண்டுகள்</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>வழிப்படுத்த இயலாது</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>முழு மறுஅனுப்பல்</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Block Relay இல்</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>manual உபயோக</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>பிழை</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>முகவரி பெறு</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>உட்பொதிந்த "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>கணினியின் முன்னிருப்பு மின்னெழுத்து "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>விருப்ப…</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;கண்ணோட்டம்</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -408,11 +551,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</source>
-            <translation>ப்ராக்ஸி இயக்கப்பட்டது: %1</translation>
+            <translation>ப்ராக்ஸி &lt;b&gt;இயக்கப்பட்டது&lt;/b&gt;: %1</translation>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>ஒரு விக்கிபீடியா முகவரிக்கு நாணயங்களை அனுப்பவும்</translation>
+            <translation>ஒரு Nito முகவரிக்கு நாணயங்களை அனுப்பவும்</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -444,11 +587,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>உங்கள் பிட்டினின் முகவரியுடன் செய்திகளை உங்களிடம் வைத்திருப்பதை நிரூபிக்க</translation>
+            <translation>உங்கள் Nito முகவரிகளுடன் கையொப்பமிடு அஞ்சல்களை நீங்கள் அவற்றின் உரிமையாளர் என்பதை நிரூபிக்க</translation>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>குறிப்பிடப்பட்ட விக்கிபீடியா முகவர்களுடன் கையொப்பமிடப்பட்டதை உறுதிப்படுத்த, செய்திகளை சரிபார்க்கவும்</translation>
+            <translation>குறிப்பிட்ட Nito முகவரிகளைக் கொண்டு கையொப்பமிடப்பட்டதை உறுதிப்படுத்தச் செய்திகளைச் சரிபார்க்கவும்</translation>
         </message>
         <message>
             <source>Open &amp;URI…</source>
@@ -460,7 +603,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;அமைப்பு</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -489,8 +632,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
+                <numerusform>பரிவர்த்தனை வரலாற்றில் %n ப்லாக் செயலாக்கப்பட்டது.</numerusform>
+                <numerusform>பரிவர்த்தனை வரலாற்றில் %n ப்லாக்ககள் செயலாக்கப்பட்டன.</numerusform>
             </translation>
         </message>
         <message>
@@ -523,8 +666,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation> ஓரளவு கையொப்பமிடப்பட்ட பிட்காயின் பரிவர்த்தனையை ஏற்றவும்
-</translation>
+            <translation>ஓரளவு கையொப்பமிடப்பட்ட Nito பரிவர்த்தனையை ஏற்றவும்</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -544,7 +686,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Open a nito: URI</source>
-            <translation>திற பிட்காயின்: URI</translation>
+            <translation>nito: URI-ஐத் திறக்கவும்</translation>
         </message>
         <message>
             <source>Open Wallet</source>
@@ -606,9 +748,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%nசெயல்படுகிற இணைப்புகள் Nito வலைப்பின்னலுக்கு</numerusform>
+                <numerusform>%nசெயல்படுகிற இணைப்புகள் Nito வலைப்பின்னலுக்கு</numerusform>
             </translation>
         </message>
         <message>
@@ -665,23 +807,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>HD key generation is &lt;b&gt;enabled&lt;/b&gt;</source>
-            <translation>HD முக்கிய தலைமுறை இயக்கப்பட்டது</translation>
+            <translation>HD முக்கிய தலைமுறை &lt;b&gt;இயக்கப்பட்டது&lt;/b&gt;</translation>
         </message>
         <message>
             <source>HD key generation is &lt;b&gt;disabled&lt;/b&gt;</source>
-            <translation>HD முக்கிய தலைமுறை முடக்கப்பட்டுள்ளது</translation>
+            <translation>HD முக்கிய தலைமுறை &lt;b&gt;முடக்கப்பட்டுள்ளது&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Private key &lt;b&gt;disabled&lt;/b&gt;</source>
-            <translation>தனிப்பட்ட விசை முடக்கப்பட்டது</translation>
+            <translation>தனிப்பட்ட விசை &lt;b&gt;முடக்கப்பட்டது&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;unlocked&lt;/b&gt;</source>
-            <translation>Wallet குறியாக்கப்பட்டு தற்போது திறக்கப்பட்டது</translation>
+            <translation>Wallet &lt;b&gt;குறியாக்கப்பட்டு&lt;/b&gt; தற்போது &lt;b&gt;திறக்கப்பட்டது&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;locked&lt;/b&gt;</source>
-            <translation>Wallet குறியாக்கப்பட்டு தற்போது பூட்டப்பட்டுள்ளது</translation>
+            <translation>Wallet &lt;b&gt;குறியாக்கப்பட்டு&lt;/b&gt; தற்போது &lt;b&gt;பூட்டப்பட்டுள்ளது&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Original message:</source>
@@ -689,11 +831,161 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>மீட்பு வாக்கியத்தை காட்டு...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>சுருக்குப்பையினுடைய BIP39 மீட்பு வாக்கியத்தை காட்டு</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>&amp;Encrypt Wallet…</source>
+            <translation>&amp;பணப்பையை குறியாக்குக…</translation>
+        </message>
+        <message>
+            <source>&amp;Change Passphrase…</source>
+            <translation>&amp;கடவுச்சொல்லை மாற்றுக…</translation>
+        </message>
+        <message>
+            <source>Sign &amp;message…</source>
+            <translation>கையொப்பம்  செய்தி… (&amp;M)</translation>
+        </message>
+        <message>
+            <source>&amp;Verify message…</source>
+            <translation>&amp;செய்தியை சரிபார்க்கவும்...</translation>
+        </message>
+        <message>
+            <source>&amp;Load PSBT from file…</source>
+            <translation>118 கோப்பிலிருந்து PSBT ஐ ஏற்றவும் ..… (&amp;L)</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>பிடிப்புபலகத்திலிருந்து PSBT ஏற்றுக... (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction from clipboard</source>
+            <translation>பகுதியளவு கையொப்பமிட்ட Nito பரிவர்த்தனையை இடைநிலைப் பலகையிலிருந்து ஏற்றவும்</translation>
+        </message>
+        <message>
+            <source>Close Wallet…</source>
+            <translation>வாலட்டை மூடு…</translation>
+        </message>
+        <message>
+            <source>Create Wallet…</source>
+            <translation>வாலட்டை உருவாக்கு…</translation>
+        </message>
+        <message>
+            <source>Restore Wallet…</source>
+            <extracomment>Name of the menu item that restores wallet from a backup file.</extracomment>
+            <translation>பணப்பையை மீட்டெடுக்க…</translation>
+        </message>
+        <message>
+            <source>Restore a wallet from a backup file</source>
+            <extracomment>Status tip for Restore Wallet menu item</extracomment>
+            <translation>Backup File ல் இருந்து ஒரு wallet மீண்டும்</translation>
+        </message>
+        <message>
+            <source>Close All Wallets…</source>
+            <translation>அனைத்து சுருக்குப்பையை மூடு</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrate பணம்</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>பணப்பையை இடமாற்றவும்</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>பணம் data</translation>
+        </message>
+        <message>
+            <source>Load Wallet Backup</source>
+            <extracomment>The title for Restore Wallet File Windows</extracomment>
+            <translation>பணப்பையின் காப்புப் பிரதியை ஏற்றவும்</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
+            <translation>பணப்பையை மீட்டெடுக்க</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>இந்த சுருக்குப்பையை%1ல் இயக்கு அவருடைய பணம் எந்த மதிப்பும் இல்லை.</translation>
+        </message>
+        <message>
+            <source>&amp;Hide</source>
+            <translation>மறை (&amp;H)</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>காண்பி (&amp;H)</translation>
+        </message>
+        <message>
+            <source>Click for more actions.</source>
+            <extracomment>A substring of the tooltip. "More actions" are available via the context menu.</extracomment>
+            <translation>மேலும் செயல்களுக்கு சொடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Show Peers tab</source>
+            <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
+            <translation>Peers Tab காட்சிகள்</translation>
+        </message>
+        <message>
+            <source>Disable network activity</source>
+            <extracomment>A context menu item.</extracomment>
+            <translation>பிணைய செயல்பாட்டை முடக்கு</translation>
+        </message>
+        <message>
+            <source>Enable network activity</source>
+            <extracomment>A context menu item. The network activity was disabled previously.</extracomment>
+            <translation>இணைய செயல்பாட்டை இயக்கு</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>தலைப்புகளை ஒத்திசைக்கிறது (%1%)…</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>தலைப்புகளின் முன் ஒத்திசைவு நடைபெறுகிறது (%1%)…</translation>
+        </message>
+        <message>
+            <source>Synchronizing with network…</source>
+            <translation>நெட்வொர்க்குடன் ஒத்திசை…</translation>
+        </message>
+        <message>
+            <source>Indexing blocks on disk…</source>
+            <translation>வட்டில் தொகுதிகளை குறியாக்குகிறது…</translation>
+        </message>
+        <message>
+            <source>Processing blocks on disk…</source>
+            <translation>வட்டில் தொகுதிகள் செயலாக்கப்படுகின்றன…</translation>
+        </message>
+        <message>
+            <source>Connecting to peers…</source>
+            <translation>சக இணைக்கும்…</translation>
+        </message>
+        <message>
+            <source>Catching up…</source>
+            <translation>பிடித்துகொள்…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>பணப்பையை உருவாக்குவதில் பிழை</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>புதிய பணம் உருவாக்க முடியாது, மென்பொருள் sqlite ஆதரவு இல்லாமல் compiled (required for descriptor wallets)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -833,6 +1125,34 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>(change)</source>
             <translation>(மாற்றம்)</translation>
         </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>முகவரி முகவரியை நகலெடுக்கவும் (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>லேபிளை நகலெடு (&amp;L)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>நகல் நகல் (&amp;A)</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Transact&amp;ion ID and Output Index (பொதுவாக வெளியீடு ID மற்றும் வெளியீடு index)</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>விலக்கு இல்லை (&amp;O)</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>விலக்கு திறக்க (&amp;U)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -851,7 +1171,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>பணப்பையை மீட்டெடுக்க</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -859,23 +1179,36 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>மீட்புச் சொற்றொடரிலிருந்து &lt;b&gt;%1&lt;/b&gt; பணப்பையின் செலவிடக்கூடிய நிதி மீட்கப்படுகிறது...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>காப்புக் கோப்பிலிருந்து &lt;b&gt;%1&lt;/b&gt; பணப்பை மீட்கப்படுகிறது...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>சுருக்குப்பையை மீட்டெடுக்க முடியவில்லை</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>திரும்பவும் wallet warning</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>ஒன்றுக்கும் மேற்பட்ட வெளிப்புறக் கையொப்பச் சாதனங்கள் கண்டறியப்பட்டன. ஒரே நேரத்தில் ஒரு சாதனத்தை மட்டும் இணைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>வாலட் உருவாக்கம்&lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>கையொப்பமிட்டவர்களை பட்டியலிட முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>அதிகமான வெளி கையொப்பமிட்டவர்கள் கிடைத்தனர்</translation>
         </message>
     </context>
     <context>
@@ -897,6 +1230,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
             <translation>வாலட்டை திற</translation>
         </message>
+        <message>
+            <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
+            <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
+            <translation>வாலட் திறத்தல் &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -915,6 +1253,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Close all wallets</source>
             <translation>அனைத்து பணப்பைகள் மூடு</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close all wallets?</source>
+            <translation>நீங்கள் எல்லா சுருக்குப்பையை மூட வேண்டுமா?</translation>
         </message>
     </context>
     <context>
@@ -965,43 +1307,114 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>மீட்பு வாக்கியம்</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>மீட்டமை</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>மீட்பு வாக்கியத்திலிருந்து மீளமை</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>சொல்1 சொல்2 ... சொல்12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>சுருக்குப்பையை உருவாக்கு அல்லது மீட்டு எடு</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>புதிய சுருக்குப்பையை உருவாக்கவும் அல்லது ஏற்கனவே உள்ள சுருக்குப்பையை மீட்டெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>ஒரு சுருக்குப்பையை பெயர் கொடுக்கவும், பின்னர் எப்படி தொடர வேண்டும் என்பதை தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>இந்த wallet ஒரு existing wallet.dat backup file இருந்து திரும்ப. இந்த கோப்பில் சேமிக்கப்பட்டுள்ள சுருக்குப்பையை வரலாற்றை இது வைத்திருக்கும்.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>wallet.dat கோப்பிலிருந்து மீட்டெடு</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>BIP39 மீட்புச் சொற்றொடரிலிருந்து இந்தப் பணப்பையை உருவாக்கவும். பணப்பை திறக்கும் முன், தொகுதிச் சங்கிலியிலிருந்து பெறப்பட்ட முழுப் பரிவர்த்தனை வரலாறும் தற்போது செலவிடக்கூடிய நிதியும் தானாக மீட்டெடுக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>12 அல்லது 24 BIP39 ஆங்கில வார்த்தைகளை இடைவெளிகளால் பிரித்து உள்ளிடு. முழு வங்கிகளின் வெளியீடுகள் மற்றும் நேரடி செலவு பணங்கள் கையெழுத்து திறக்கும் முன் 자동மாக திரும்பும். ஏற்கனவே உள்ள சங்கிலிகளுக்கு வங்கி வரலாறு சுட்டுவரிசைகள் மற்றும் அறுக்கப்பட்ட தளத் தரவு தேவை.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>மீட்பு வாக்கியத்திற்கு தனியான BIP39 கடவுச்சொல்லை சேர்க்கவும். இது wallet.dat மறையாக்க கடவுச்சொல் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>விருப்பமான BIP39 கடவுச்சொல்லை பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>இந்த passsphrase உங்கள் recovery phrase-க்கு இணைக்கப்பட்ட ஒரு கூடுதல் secret ஆகும்.
+அதை சரியாக சேர்க்கவும்: ஒரு வேறு மதிப்பு ஒரு வேறு பணம் திறக்கிறது.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>BIP39 கடவுச்சொல்லை உறுதிசெய்</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>காண்பி</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>wallet.dat ஐ மறையாக்கும் கடவுச்சொல்லை விட இது வேறுபட்டது. இடைவெளிகள், பெரிய எழுத்துகள், மற்றும் அனைத்து எழுத்துக்களும் முக்கியமானவை.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>நான் இந்த BIP39 கடவுச்சொல்லை சரியாகவும் மீட்பு வாக்கியத்திலிருந்து தனியாகவும் சேமித்தேன்.</translation>
+        </message>
+        <message>
+            <source>Advanced Options</source>
+            <translation>மேம்பட்ட விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
+            <translation>ஹார்ட்வேர் பணப்பை போன்ற வெளிப்புற கையொப்ப சாதனத்தை பயன்படுத்துங்கள். முதலில் பணப்பை விருப்பங்களில் வெளிப்புற கையொப்ப ஸ்கிரிப்டை உள்ளமைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>External signer</source>
+            <translation>வெளி கையொப்பமிட்டவர்</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>மறை</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>வெளி கையொப்பமிடும் ஆதரவின்றி தொகுக்கப்பட்டது (வெளி கையொப்பமிட தேவை)</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 கடவுச்சொல் உறுதிப்படுத்தல் பொருந்தவில்லை.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>நீங்கள் BIP39 கடவுச்சொல்லை சரியாகவும் தனியாகவும் சேமித்துள்ளீர்கள் என்பதை உறுதிப்படுத்தவும்.</translation>
         </message>
     </context>
     <context>
@@ -1040,7 +1453,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>உள்ளிட்ட முகவரி "%1" என்பது செல்லுபடியாகும் விக்கிபீடியா முகவரி அல்ல.</translation>
+            <translation>உள்ளிட்ட முகவரி "%1" செல்லுபடியாகும் Nito முகவரி அல்ல.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1086,9 +1499,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%nGB இடம் கிடைக்கும்</numerusform>
+                <numerusform>%nGB இடம் கிடைக்கும்</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1109,9 +1522,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(%nநாட்கள் பழைய காப்புகளை மீட்டெடுக்க போதுமானது)</numerusform>
+                <numerusform>(%nநாட்கள் பழைய காப்புகளை மீட்டெடுக்க போதுமானது)</numerusform>
             </translation>
         </message>
         <message>
@@ -1162,6 +1575,33 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>தனிப்பயன் தரவு கோப்பகத்தைப் பயன்படுத்தவும்:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>சரி என்பதை க்ளிக் செய்தால்,%1 முழு தொகுதி சங்கிலியை (%2GB) பதிவிறக்கவும் செயலாக்கவும் தொடங்கும்.</translation>
+        </message>
+        <message>
+            <source>Limit block chain storage to</source>
+            <translation>தொகுதிச் சங்கிலியின் சேமிப்பிட வரம்பு</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message numerus="yes">
+            <source>(%n GB needed for full chain)</source>
+            <translation>
+                <numerusform>(%nGB முழு சங்கிலி தேவை)</numerusform>
+                <numerusform>(%nGB முழு சங்கிலி தேவை)</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Data Directory தேர்வு</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1184,6 +1624,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Do not shut down the computer until this window disappears.</source>
             <translation>இந்த விண்டோ மறைந்து போகும் வரை கணினியை ஷட் டவுன் வேண்டாம்.</translation>
         </message>
+        <message>
+            <source>%1 is shutting down…</source>
+            <translation>%1 ஷட் டவுன் செய்யப்படுகிறது…</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1193,7 +1637,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>இதுவரை வெளியிடப்படாத பரிவர்த்தனைகளால் பாதிக்கப்பட்ட NITO ஐ செலுத்த முயற்சிப்பது பிணையத்தால் ஏற்றுக்கொள்ளப்படாது.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1221,15 +1665,39 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Wallet History Index - பணம்</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>தெரியாதது ...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>கடந்த பணிகள் இன்னும் பார்க்கப்படவில்லை, அதனால் உங்கள் பணம் சலுகை தவறான இருக்கலாம். இந்த தகவல் உங்கள் பணம் Nito உடன் சேமிப்பு முடிந்த பிறகு சரியானதாக இருக்கும், கீழே விரிவாக.</translation>
+        </message>
+        <message>
+            <source>Unknown…</source>
+            <translation>அறியப்படாத…</translation>
+        </message>
+        <message>
+            <source>calculating…</source>
+            <translation>கணக்கிடுகிறது...</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 தற்போது ஒத்திசைகிறது. இது தலைப்புகளை மற்றும் குறுக்குவழிகளை சமமானவர்களில் இருந்து பதிவிறக்கம் செய்து குறுக்குவழிச் சங்கிலி முடிவை அடையும் வரை சரிபார்க்கும்.</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>தெரியாத. தலைப்புகளை ஒத்திசைக்கிறது (%1, %2%)…</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>தெரியவில்லை. தலைப்புகளின் முன் ஒத்திசைவு நடைபெறுகிறது (%1, %2%)…</translation>
         </message>
     </context>
     <context>
@@ -1242,6 +1710,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>கிளிப்போர்டிலிருந்து முகவரியை பேஸ்ட் செய்யவும்</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito URI-ஐத் திறக்கவும்</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1481,31 +1957,157 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>தனிப்பட்ட Bech32x பெறும் முகவரிகளை செயல்படுத்து</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>பழைய/P2SH பெறும் முகவரிகளை செயல்படுத்து</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Bech32x தனிப்பட்ட பெறும் முகவரிகளை, தனிப்பட்ட சமன்பாடுகளை மற்றும் தனிப்பட்ட சமன்பாடு கட்டுப்பாட்டை செயல்படுத்தல் தடுப்புக்குப் பிறகு காட்டு.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>பெறு முகவரி வகை தேர்வகத்தில் பழைய (P2PKH) மற்றும் P2SH- SegWit ஐக் காட்டு.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Orchard சான்றுகளுக்கான இழைகள்</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>தானியங்கி</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>தனிப்பட்ட பரிமாற்ற சான்றுகளை உருவாக்க CPU நூல்களைக் கட்டுப்படுத்தவும். தானாகவே%1 வரை உள்ள நூல்களை பயன்படுத்துகிறது.</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>பழைய தொகுதிகளை நீக்கும் வசதியை இயக்கினால் பரிவர்த்தனைகளைச் சேமிக்கத் தேவையான வட்டு இடம் கணிசமாகக் குறையும். எல்லாத் தொகுதிகளும் தொடர்ந்து முழுமையாகச் சரிபார்க்கப்படும். இந்த அமைப்பை மீட்டமைக்க முழுத் தொகுதிச் சங்கிலியையும் மீண்டும் பதிவிறக்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>அதிகபட்ச தரவுத்தள தற்காலிக நினைவக அளவு. ஒரு பெரிய தற்காலிக நினைவகம் வேகமான ஒத்திசைவுக்கு பங்களிக்க முடியும், அதன் பிறகு பல பயன்பாடுகளுக்கு பயன்பாடு குறைவாக உள்ளது. தற்காலிக நினைவகத்தின் அளவை குறைப்பது நினைவக பயன்பாட்டை குறைக்கும். பயன்படுத்தப்படாத mempool நினைவகம் இந்த தற்காலிக நினைவகத்திற்கு பகிரப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>எழுத்துரு சரிபார்ப்பு நூல்களின் எண்ணிக்கையை அமைக்கவும். Negative values corresponds to the number of cores you want to leave free to the system.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>இதன் மூலம் நீங்கள் அல்லது ஒரு மூன்றாவது தரப்பு கருவி, command-line மற்றும் JSON-RPC commands மூலம் குறுக்கே தொடர்பு கொள்ள முடியும்.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>R&amp;PC சேவையகத்தை செயல்படுத்து</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>இயல்பாகவே தொகையிலிருந்து கட்டணத்தைக் கழிக்க வேண்டுமா என்பதை அமைக்கும்.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>இயல்பாகத் தொகையிலிருந்து கட்டணத்தைக் கழி (&amp;F)</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>&amp;PSBT கட்டுப்பாட்டை செயல்படுத்து</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>PSBT கட்டுப்பாட்டை காட்ட வேண்டுமா</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>External Signer (e.g. hardware wallet) - அணுகுமுறை</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>வெளிப்புறக் கையொப்பமிடும் நிரலின் பாதை (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>%1 உடன் பொருந்தக்கூடிய சிறுநிரலின் முழு பாதை (உ. ம். C:\இறக்கல்கள்\hwi.exe அல்லது /பயனர்கள்/நீங்கள்/இறக்கல்கள்/hwi.py) எச்சரிக்கை: கெட்ட மென்பொருள் உங்கள் நாணயங்களை திருடலாம்!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Nito Client Port ஐ ரேட்டர் மூலம் திறக்கவும். இது உங்கள் ரோட்டர் NAT-PMP ஆதரிக்கிறது மற்றும் அது திறக்கப்படும் போது மட்டுமே வேலை செய்கிறது. வெளி துறைமுகம் random ஆக இருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>NA&amp;T-PMP பயன்படுத்தி Map Port</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>Nito உடன் தொடர்பு கொள்ளவும், ஒரு தனிப்பட்ட SOCKS5 proxy மூலம் Tor ஐப்யூன் சேவைகள்.</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>SOCKS&amp;5 Proxy ஐ பயன்படுத்தி, Tor onion சேவைகளைப் பயன்படுத்தி peers-க்கு அணுகலாம்:</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Icon ஐ system tray இல் காணலாம்.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>கணினித் தட்டில் சின்னத்தைக் காட்டு (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>மூன்றாம் தரப்பு URLs (e.g. block explorer) கள், பரிமாற்ற தத்தலில் உள்ளடக்க பட்டியல் பொருளாக தோன்றும். URL ல் %s பரிமாற்ற ஹாஷ் மூலம் மாற்றப்படுகிறது. பல யுஆர்எல்கள் செங்குத்து பட்டியில் | ஐக் கொண்டு பிரிக்கப்பட்டுள்ளன.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>மூன்றாம் தரப்புப் பரிவர்த்தனை URL முகவரிகள் (&amp;T)</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>சுருக்கம் தத்தலில் உள்ள எழுத்துரு: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>இந்த உரையாடலில் அமைக்கப்பட்ட விருப்பத்தேர்வுகள் கட்டளை வரி மூலம் மீறப்படும்:</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>வெளி கையொப்பமிடும் ஆதரவின்றி தொகுக்கப்பட்டது (வெளி கையொப்பமிட தேவை)</translation>
+        </message>
+        <message>
+            <source>none</source>
+            <translation>யாரும்</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>தற்போதைய அமைப்புகள் "%1" இல் காப்புச் செய்யப்படும்.</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>தொடரவும்</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1524,7 +2126,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>காட்டப்படும் தகவல் காலாவதியானதாக இருக்கலாம். ஒரு இணைப்பு நிறுவப்பட்ட பிறகு, உங்கள் பணப்பை தானாக பிட்கோடு நெட்வொர்க்குடன் ஒத்திசைக்கிறது, ஆனால் இந்த செயல்முறை இன்னும் முடிவடையவில்லை.</translation>
+            <translation>காட்டப்பட்ட தகவல் காலாவதியாகிவிடலாம். உங்கள் பணம் ஒரு இணைப்பு அமைக்கப்பட்ட பிறகு Nito உடன் 자동மாக இணைக்கிறது, ஆனால் இந்த செயல்பாடு இன்னும் முடிவடைந்துவிட்டது.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -1564,11 +2166,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparent ஆங்கிலம் :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>தனிப்பட்ட:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1596,7 +2198,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>பணப்பை ஸ்கேன் செய்யப்படுகிறது. வெளிப்படையான மற்றும் தனிப்பட்ட இருப்புகள் இன்னும் ஏற்றப்பட்டுக் கொண்டிருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>வெளிப்படையான UTXO-களில் செலவிடக்கூடிய இருப்பு</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>தனிப்பட்ட பணத்தாள்களில் செலவிடக்கூடிய இருப்பு</translation>
+        </message>
+        <message>
+            <source>Spendable:</source>
+            <translation>செலவிடக்கூடிய தொகை:</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>வெளியீடுகள்</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>Privacy mode is activated for the Overview tab. - உள்நுழைவு நிலை திறக்கப்பட்டுள்ளது. மதிப்பை மறைக்க, அமைப்புகள்-&gt;மறை மதிப்பை தேர்ந்தெடுக்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -1621,6 +2247,135 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>or</source>
             <translation>அல்லது</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT செயல்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>Broadcast Tx</source>
+            <translation>ஒலிபரப்பு Tx</translation>
+        </message>
+        <message>
+            <source>Copy to Clipboard</source>
+            <translation>Clipboard க்கு பதிவிறக்க</translation>
+        </message>
+        <message>
+            <source>Save…</source>
+            <translation>காப்பாற்று...</translation>
+        </message>
+        <message>
+            <source>Failed to load transaction: %1</source>
+            <translation>செயல்களை ஏற்ற முடியவில்லை:%1</translation>
+        </message>
+        <message>
+            <source>Failed to sign transaction: %1</source>
+            <translation>செயல் கையொப்பமிட முடியவில்லை:%1</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>சுருக்குப்பையை பூட்டும்போது உள்ளீடுகளை கையொப்பமிட முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Could not sign any more inputs.</source>
+            <translation>மேலும் உள்ளீடுகளை கையெழுத்திட முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>%1 உள்ளீடுகள் கையெழுத்திடப்பட்டன, ஆனால் இன்னும் கையெழுத்திட வேண்டியுள்ளது.</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>செயல் வெற்றிகரமாக கையெழுத்திடப்பட்டது. பரிமாற்றம் ஒளிபரப்பு தயாராக உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Unknown error processing transaction.</source>
+            <translation>பரிவர்த்தனையைச் செயலாக்கும்போது தெரியாத பிழை ஏற்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>Transaction Successfully வெளியிடப்பட்டது! வணிக ID: %1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>செயல்பாடு பரப்புதலில் தோல்வியுற்றது:%1</translation>
+        </message>
+        <message>
+            <source>PSBT copied to clipboard.</source>
+            <translation>PSBT பிடிப்புபலகத்திற்கு நகலெடுக்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Save Transaction Data</source>
+            <translation>Transaction Data சேமிப்பு</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>பகுதியாக கையெழுத்திடப்பட்ட பரிமாற்றம் (இரும)</translation>
+        </message>
+        <message>
+            <source>PSBT saved to disk.</source>
+            <translation>PSBT வட்டுக்கு சேமிக்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>எச்சரிக்கை! இந்தத் தனிப்பட்ட PSBT-இல் பரிவர்த்தனை குறித்த இரகசிய விவரங்கள் உள்ளன. இதை நம்பகமான இடத்தில் மட்டுமே நகலெடுக்கவும் அல்லது சேமிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>%1 ஐ%2க்கு அனுப்புகிறது</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>%2 முகவரிக்குத் தனிப்பட்ட முறையில் %1 அனுப்புகிறது</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>தனிப்பட்ட முறையில் திரும்பக் கிடைக்கும் மீதித் தொகை</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>தனிப்பட்ட பரிவர்த்தனையில் கையொப்பமிடும் நோக்கத்தின் வடிவம் தவறானது.</translation>
+        </message>
+        <message>
+            <source>Unable to calculate transaction fee or total transaction amount.</source>
+            <translation>பரிமாற்ற கட்டணத்தை அல்லது மொத்த பரிமாற்ற அளவை கணக்கிட முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Pays transaction fee: </source>
+            <translation>பரிமாற்ற கட்டணம் செலுத்துகிறது: </translation>
+        </message>
+        <message>
+            <source>Transaction has %1 unsigned inputs.</source>
+            <translation>ஒரு வணிகம் %1 unsigned input உள்ளன.</translation>
+        </message>
+        <message>
+            <source>Transaction is missing some information about inputs.</source>
+            <translation>நுழைவுகள் பற்றிய தகவல்கள் பரிமாற்றத்தில் காணவில்லை.</translation>
+        </message>
+        <message>
+            <source>Transaction still needs signature(s).</source>
+            <translation>பரிமாற்றம் இன்னும் கையொப்பங்கள் தேவை.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(ஆனால் சுருக்குப்பையில் ஏற்றப்படவில்லை.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet cannot sign transactions.)</source>
+            <translation>(ஆனால் இந்த சுருக்குப்பையில் பரிமாற்றங்களை கையெழுத்திட முடியாது.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(ஆனால் இந்த சுருக்குப்பையில் சரியான விசை இல்லை.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>ஒப்பந்தம் முழுமையாக கையெழுத்திடப்பட்டு, ஒளிபரப்ப தயாராக உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Transaction status is unknown.</source>
+            <translation>Transaction status தெரியாது.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -1642,11 +2397,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>URI அலச முடியாது! தவறான பிட்கின் முகவரி அல்லது தவறான URI அளவுருக்கள் காரணமாக இது ஏற்படலாம்.</translation>
+            <translation>URI களைப் பிரிக்க முடியாது! இது ஒரு தவறான Nito Address அல்லது தவறான URI parameter காரணமாக இருக்கலாம்.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
             <translation>பணம் கோரிக்கை கோப்பு கையாளுதல்</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>BIP70 ஆதரவு இல்லாததால் செலுத்தல் கோரிக்கையை செயல்படுத்த முடியவில்லை.
+BIP70 இல் பரவலாக பாதுகாப்பு குறைபாடுகள் காரணமாக, பைகளை மாற்றுவதற்கான எந்த வணிகரின் வழிகாட்டல்களையும் புறக்கணிக்க வேண்டும் என்று வலியுறுத்தப்படுகிறது.
+இந்த பிழை ஏற்பட்டால், நீங்கள் விற்பவருக்கு BIP21 பொருந்தக்கூடிய URI யை வழங்குமாறு கேட்டுக் கொள்ள வேண்டும்.</translation>
         </message>
     </context>
     <context>
@@ -1701,6 +2464,16 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>வெளி செல்லும்</translation>
         </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>இணை முனை</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>வயது</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -1723,6 +2496,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Save QR Code</source>
             <translation>QR குறியீடு சேமிக்கவும்</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>படத்தை சேமி… (&amp;S)</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>PNG பிம்பம்</translation>
         </message>
     </context>
     <context>
@@ -1975,6 +2757,270 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Unknown</source>
             <translation>அறியப்படாத</translation>
         </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>Datadir</source>
+            <translation>தரவு அடைவு</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Blocksபடுக</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>தற்போதைய கட்டு உயரம்</translation>
+        </message>
+        <message>
+            <source>Permissions</source>
+            <translation>அனுமதிகள்</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>இணை இணைப்பின் திசை மற்றும் வகை:%1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>திசை/வகை</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>போக்குவரத்து அடுக்கின் பதிப்பு: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>போக்குவரத்து</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 Session ID string ஐ hex இல், இருந்தால்</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>அமர்வு அடையாளம்</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>இந்த peer ஐ தொடர்பு கொள்ளும் Network Protocol: IPv4, IPv6, Onion, I2P, or CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>இந்த இணை முனைக்குப் பரிவர்த்தனைகளை மறுஅனுப்புகிறோமா என்பதைக் காட்டுகிறது.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>பரிவர்த்தனைகளை மறுஅனுப்புதல்</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>BIP152 Compact Block Relay: %1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>High Bandwidth விவரங்கள்</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>ஒரு புதிய பிளாக் முதல் முறையாக உத்தரவுகளைப் பெற இந்த peer இருந்து ஒரு நேரம் கடந்தது.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>கடைசி தொகுதி</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>நமது பரிவர்த்தனைக் காத்திருப்பகத்தில் ஏற்கப்பட்ட ஒரு புதிய பரிவர்த்தனையை இந்த இணை முனையிடமிருந்து பெற்றது முதல் கடந்த நேரம்.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>கடைசிச் செயல்</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>பரிமாற்றம் செய்யும் பரிமாற்றம் செய்யும் தேர்வு செய்ய பயன்படுத்தப்படும் வரைபடப்படுத்தப்பட்ட சுயநிர்ணய அமைப்பு.</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>தொடர்புடைய தன்னாட்சி அமைப்பு</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>இந்த இணை முனைக்கு முகவரிகளை மறுஅனுப்புகிறோமா என்பதைக் காட்டுகிறது.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>முகவரிகளை மறுஅனுப்புதல்</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>இந்த peer-க்குப் பெற்ற முகவரிகள் மொத்த எண்ணிக்கை (rate-limiting காரணமாக இழுத்து விட்ட முகவரிகளைத் தவிர்க்க).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>முகவரிகள் செயலாக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>இந்த இணையத்திலிருந்து பெறப்பட்ட முகவரிகளின் மொத்த எண்ணிக்கை, இது விகித- வரம்பு காரணமாக இழக்கப்பட்டது (செயல்படுத்தப்படவில்லை).</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>விகித- வரையறுக்கப்பட்ட முகவரிகள்</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Inbound: peer மூலம் தொடங்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>முழுமையான வெளிப்புறம்: default</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: Transactions அல்லது Addresss ஐ அனுப்பவில்லை</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>வெளியேறும் கையேடு: RPC%1 அல்லது%2/%3வடிவமைப்பு விருப்பங்களை பயன்படுத்தி சேர்க்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: Short-life, for testing addresses - வெளியேற்ற உணர்வகம்</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>வெளியேறும் முகவரிகளை பெறு: குறுகிய காலம், முகவரிகளை கோரவும்</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>கண்காணிப்பு: peer v1 அல்லது v2 இருக்க முடியும்</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: Unencrypted, plaintext transport protocol - இலவசமாக அனுப்பப்பட்ட</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 மறையாக்கப்பட்ட போக்குவரத்து நெறிமுறை</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>அதிக அலைவரிசையில் மறுஅனுப்ப இந்த இணை முனையைத் தேர்ந்தெடுத்தோம்</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>The peer selected us for high bandwidth ரேல்</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>No High Bandwidth Relay தேர்வு செய்யப்பட்ட</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <extracomment>Context menu action to copy the address of a peer.</extracomment>
+            <translation>முகவரி முகவரியை நகலெடுக்கவும் (&amp;C)</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 நாள் (&amp;A)</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;IP / Netmask ஐப் பதிவிறக்க</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>%1 RPC பணியகத்திற்கு வரவேற்கிறோம்.
+வரலாற்றில் நகர மேல், கீழ் அம்புக்குறிகளையும் திரையை அழிக்க %2 ஐயும் பயன்படுத்தவும்.
+எழுத்துரு அளவைக் கூட்ட அல்லது குறைக்க %3 மற்றும் %4 ஐப் பயன்படுத்தவும்.
+கிடைக்கும் கட்டளைகளைப் பார்க்க %5 எனத் தட்டச்சு செய்யவும்.
+இப்பணியகத்தைப் பயன்படுத்துவது பற்றி மேலும் அறிய %6 எனத் தட்டச்சு செய்யவும்.
+
+%7எச்சரிக்கை: மோசடி செய்பவர்கள் இங்கே கட்டளைகளை உள்ளிடச் சொல்லிப் பயனர்களின் பணப்பையிலுள்ள நிதியைத் திருடியுள்ளனர். ஒரு கட்டளையின் விளைவுகளை முழுமையாகப் புரிந்துகொள்ளாமல் இந்தப் பணியகத்தைப் பயன்படுத்த வேண்டாம்.%8</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>செயல்படுத்தப்படுகிறது...</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(பயன்:%1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>%1 மூலம்</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>முடிச்சு சாளரம் - [%1]</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>ஒருகாலம் இல்லை</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2000,7 +3046,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Use this form to request payments. All fields are &lt;b&gt;optional&lt;/b&gt;.</source>
-            <translation>பணம் செலுத்த வேண்டுமெனில் இந்த படிவத்தைப் பயன்படுத்தவும். அனைத்து துறைகள் விருப்பமானவை.</translation>
+            <translation>பணம் செலுத்த வேண்டுமெனில் இந்த படிவத்தைப் பயன்படுத்தவும். அனைத்து துறைகள் &lt;b&gt;விருப்பமானவை&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>An optional amount to request. Leave this empty or zero to not request a specific amount.</source>
@@ -2008,7 +3054,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Create new receiving address</source>
-            <translation>&amp;புதிய பிட்காயின் பெறும் முகவரியை உருவாக்கு</translation>
+            <translation>புதிய பெறும் முகவரியை &amp;உருவாக்கவும்</translation>
         </message>
         <message>
             <source>Clear all fields of the form.</source>
@@ -2056,27 +3102,75 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>ஒரு P2SH-வடிகட்டப்பட்ட SegWit முகவரியை உருவாக்குகிறது, இது3இல் தொடங்குகிறது.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>1 இல் தொடங்கும் ஒரு பழைய முகவரியை உருவாக்குகிறது.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>ஒரு இயல்பான segwit முகவரியை உருவாக்குகிறது.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network தனிப்பட்ட பரிமாற்றங்கள்%1 தொகுதியில் செயல்படுத்தப்பட்டன. தற்போதைய குறுக்கு:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>புதிய பெறுநர் முகவரிக்கு இணைக்க விருப்பமான அடையாளம் (பணக்கணக்கை அடையாளம் காண நீங்கள் பயன்படுத்தியுள்ளது). இது பணம் செலுத்தும் கோரிக்கையுடன் இணைக்கப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>ஒரு விருப்பமான செய்தி, இது செலுத்தும் கோரிக்கையுடன் இணைக்கப்படும் மற்றும் அனுப்புநருக்குக் காட்டப்படும்.</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>முகவரி முகவரியை நகலெடுக்கவும் (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>லேபிளை நகலெடு (&amp;L)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>செய்தியை நகலெடுக்கவும் (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>நகல் நகல் (&amp;A)</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) ஒரு Bech32 மேம்படுத்தல், பையில் ஆதரவு இன்னும் குறைவு.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>nito1x உடன் தொடங்கும் ஒரு Bech32x Orchard பெறும் முகவரியை உருவாக்குகிறது.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>புதிய%1 முகவரியை உருவாக்க முடியவில்லை</translation>
         </message>
     </context>
     <context>
@@ -2108,6 +3202,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Request payment to %1</source>
             <translation>%1 க்கு கட்டணம் கோரவும்</translation>
+        </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>செலுத்த வேண்டுகோள்...</translation>
+        </message>
+        <message>
+            <source>Address:</source>
+            <translation>முகவரி:</translation>
+        </message>
+        <message>
+            <source>Label:</source>
+            <translation>லேபிள்:</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>சரிபார் (&amp;V)</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>இந்த முகவரியை உ. த. வன்பொருள் சுருக்குப்பையை காட்டும் திரையில் சரிபார்க்கவும்</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>படத்தை சேமி… (&amp;S)</translation>
         </message>
     </context>
     <context>
@@ -2193,7 +3311,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Bech32x தனிப்பட்ட குறிப்புகளை செலவிடவும். வெளிச்சம் தெரியும் UTXOகளை செலவழிக்க தேர்வு செய்யப்படாததாக விட்டுவிடவும்.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2269,11 +3387,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparent ஆங்கிலம் :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>தனிப்பட்ட:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2313,15 +3431,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>தனிப்பட்ட Balance</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>வெளிப்படையான இருப்பு</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
-            <translation>%1 (%2 ப்ளாக்ஸ்)</translation>
+            <translation>%1 (%2 தொகுதிகள்)</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -2358,7 +3476,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Confirm send coins</source>
-            <translation>அனுப்பும் பிட்காயின்களை உறுதிப்படுத்தவும்</translation>
+            <translation>நாணயங்களை அனுப்புவதை உறுதிப்படுத்தவும்</translation>
         </message>
         <message>
             <source>The recipient address is not valid. Please recheck.</source>
@@ -2382,9 +3500,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n பிளாக் உறுதிப்படுத்தலைத் தொடங்க மதிப்பிடப்பட்டுள்ளது.</numerusform>
+                <numerusform>%n பிளாக்குள் உறுதிப்படுத்தலைத் தொடங்க மதிப்பிடப்பட்டுள்ளது.</numerusform>
             </translation>
         </message>
         <message>
@@ -2417,7 +3535,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>உள்ளீடுகள்…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2449,15 +3567,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>அதிகபட்சமாக%1 உறுதி செய்யப்பட்ட தனிப்பட்ட குறிப்புகளை தேர்ந்தெடு</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Private Recipients எண் குறைக்க</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>தனிப்பட்ட பரிமாற்றத்தை தயார்படுத்துகிறது...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2535,6 +3653,123 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Immediate maximum unavailable</source>
             <translation>இப்போது அனுப்பக்கூடிய அதிகபட்சத் தொகை கிடைக்கவில்லை</translation>
         </message>
+        <message>
+            <source>Choose…</source>
+            <translation>தேர்வுசெய்…</translation>
+        </message>
+        <message>
+            <source>Hide transaction fee settings</source>
+            <translation>மாற்று கட்டண அமைப்புகளை மறை</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>ஒரு தனிப்பட்ட கட்டணம் (kB) (1,000 bytes) ஒரு வணிக virtual size.
+
+குறிப்பு: கட்டணம் ஒவ்வொரு பாட் அடிப்படையில் கணக்கிடப்படுகிறது என்பதால், 500 virtual bytes (half of 1 kvB) ஒரு பணத்தை ஒரு transaction size for "100 nitoshis per kvB" என்ற கட்டணம் முடிவில் 50 nitoshis மட்டுமே ஒரு கட்டணம் வழங்கும்.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>ப்ளக்களில் உள்ள இடத்தை விட குறைவான பரிமாற்ற அளவு இருக்கும் போது, சுரங்கத் தொழிலாளர்கள் மற்றும் மீளுருவாக்கக் கோடுகள் குறைந்தபட்ச கட்டணத்தை விதிக்கலாம். இந்த குறைந்த கட்டணம் மட்டுமே செலுத்தும் நல்லது, ஆனால் இந்த Nito பணிகளைப் பற்றி உள்நுழைவு செய்ய முடியும் என்று போது ஒரு முறை ஒரு எப்போதும் உறுதி செய்ய முடியாத பணியை முடிவு செய்ய முடியும் என்பதை அறிந்து கொள்ளுங்கள்.</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(அறிவுப்பூர்வ கட்டணம் இன்னும் துவக்கப்படவில்லை இது பொதுவாக சில தடுப்புகள் எடுத்துக் கொள்ளும்…)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>சாதனத்தில் கையொப்பமிடு</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>உங்கள் வன்பொருள் சுருக்குப்பையை முதலில் இணைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>External Signer Script Path ஐ Options -&gt; Wallet இல் அமைக்கவும்</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>கையொப்பமிடாமல் உருவாக்கு (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>இணைய இணைப்பில்லாத %1 பணப்பை அல்லது PSBT ஆதரவுள்ள வன்பொருள் பணப்பை போன்றவற்றில் பயன்படுத்தப் பகுதியளவு கையொப்பமிட்ட Nito பரிவர்த்தனையை (PSBT) உருவாக்குகிறது.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 இருந்து wallet '%2'</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>இந்த பரிமாற்றத்தை உருவாக்க வேண்டுமா?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>தயவு செய்து, உங்கள் ஒப்பந்தம் பரிந்துரை பரிசீலிக்கவும். இந்த ஒரு அளவு Signed Nito Transaction (PSBT) உருவாக்கப்படும், நீங்கள் சேமிக்க அல்லது குறியீடு மற்றும் பின்னர் ஒரு அநேகமாக %1 அநேகம் பணம், அல்லது ஒரு PSBT ஒப்பிடும் ஹோட்டல் பணம் மூலம் எழுத முடியும்.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>தயவு செய்து, உங்கள் பரிமாற்றம் பரிசீலிக்கவும். நீங்கள் இந்த வணிகத்தை உருவாக்க மற்றும் அனுப்பலாம் அல்லது ஒரு Partly Signed Nito Transaction (PSBT) உருவாக்கலாம், நீங்கள் அதை சேமிக்க அல்லது குறியீடு செய்யவும், பின்னர், ஒரு அநுபவமாக %1 பணம் அல்லது PSBT-களுடன் ஒத்துழைக்கப்படும் ஹோட்டல் பணம் மூலம் பதிவு செய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>நிதி மூலங்கள்</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>பெறுநரின் பட்டியலை சரிபார்க்க "விவரங்களைக் காண்பி ..." என்பதைக் கிளிக் செய்யவும்</translation>
+        </message>
+        <message>
+            <source>The total exceeds your balance when the %1 transaction fee is included.</source>
+            <translation>%1 பரிவர்த்தனைக் கட்டணம் சேர்க்கப்படும்போது மொத்த தொகை உங்கள் மீதம் உள்ள தொகையை மீறுகிறது.</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>கையொப்பமிட முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>External Signator காணப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>வெளி கையொப்பமிட்டவர் தோல்வியடைந்தார்</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>வெளிச் சமநிலை:</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>கவன- மட்டும் சமநிலை:</translation>
+        </message>
+        <message>
+            <source>A fee higher than %1 is considered an absurdly high fee.</source>
+            <translation>எந்த ஒரு கட்டணம் %1 ஐ விட அதிகமாக இருந்தால் அது அபத்தமான உயர் கட்டணமாக கருதப்படும்.</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>பணப்பையில் பல சிறிய UTXO-கள் உள்ளன. ஒரு வழக்கமான பரிவர்த்தனையில் அனுப்பக்கூடிய அதிகபட்ச மதிப்புக்குத் தொகை குறைக்கப்பட்டுள்ளது. ஒருங்கிணைப்பைத் தொடர உறுதிப்படுத்திய பின் மீண்டும் அனுப்பவும்.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2556,7 +3791,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>கட்டணத்தை அனுப்ப பிட்காயின் முகவரி</translation>
+            <translation>பணம் அனுப்ப வேண்டிய Nito முகவரி</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -2568,7 +3803,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-            <translation>அனுப்பப்படும் தொகையிலிருந்து கட்டணம் கழிக்கப்படும். நீங்கள் உள்ளிடும் தொகையை விட பெறுநர் குறைவான பிட்காயின்களைப் பெறுவார். பல பெறுநர்கள் தேர்ந்தெடுக்கப்பட்டால், கட்டணம் சமமாக பிரிக்கப்படும்.</translation>
+            <translation>அனுப்பப்படும் தொகையிலிருந்து கட்டணம் கழிக்கப்படும். நீங்கள் தொகைப் புலத்தில் உள்ளிட்டதைவிடக் குறைவான NITO நாணயங்களையே பெறுநர் பெறுவார். பல பெறுநர்கள் தேர்ந்தெடுக்கப்பட்டால் கட்டணம் சமமாகப் பிரிக்கப்படும்.</translation>
         </message>
         <message>
             <source>S&amp;ubtract fee from amount</source>
@@ -2589,6 +3824,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>பிட்காயினுடன் இணைக்கப்பட்ட செய்தி: உங்கள் எதிர்கால குறிப்புக்காக பரிவர்த்தனையுடன் யூஆர்ஐ சேமிக்கப்படும். குறிப்பு: இந்த செய்தி பிட்காயின் வலையமைப்பிற்கு அனுப்பப்படாது.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>தேர்ந்தெடுக்கப்பட்ட அலகில் அனுப்ப வேண்டிய தொகை</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Nito: URI க்கு இணைக்கப்பட்ட ஒரு செய்தி, இது உங்கள் குறிப்புக்கான பரிமாற்றத்துடன் சேமிக்கப்படும். குறிப்பு: இந்த தகவல் Nito உடன் அனுப்பப்படவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -2626,11 +3877,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
-            <translation>மற்றவர்களுக்கு அனுப்பப்பட்ட பிட்காயின்களைப் நீங்கள் பெறலாம் என்பதை நிரூபிக்க உங்கள் முகவரிகளுடன் செய்திகள் / ஒப்பந்தங்களில் கையொப்பமிடலாம். தெளிவற்ற அல்லது சீரற்ற எதையும் கையொப்பமிடாமல் கவனமாக இருங்கள், ஏனெனில் ஃபிஷிங் தாக்குதல்கள் உங்கள் அடையாளத்தை அவர்களிடம் கையொப்பமிட்டு ஏமாற்ற முயற்சிக்கும். நீங்கள் ஒப்புக்கொள்ளும் முழுமையான மற்றும் விரிவான அறிக்கைகளில் மட்டுமே கையொப்பமிடுங்கள்.</translation>
+            <translation>உங்கள் முகவரிகளுக்கு அனுப்பப்படும் NITO-வை உங்களால் பெற முடியும் என்பதை நிரூபிக்க, அந்த முகவரிகளைக் கொண்டு செய்திகளிலும் ஒப்பந்தங்களிலும் கையொப்பமிடலாம். உங்கள் அடையாளத்தைத் தவறாகப் பயன்படுத்த மோசடியாளர்கள் உங்களை ஏமாற்றிக் கையொப்பமிட வைக்கலாம். தெளிவற்ற அல்லது தற்செயலான உரைகளில் கையொப்பமிடாதீர்கள். முழு விவரங்களையும் படித்து நீங்கள் ஏற்கும் அறிக்கைகளில் மட்டுமே கையொப்பமிடுங்கள்.</translation>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>செய்தியை கையொப்பமிட பிட்காயின் முகவரி</translation>
+            <translation>செய்தியில் கையொப்பமிடப் பயன்படுத்த வேண்டிய Nito முகவரி</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -2654,7 +3905,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>இந்த பிட்காயின் முகவரி உங்களுக்கு சொந்தமானது என்பதை நிரூபிக்க செய்தியை கையொப்பமிடுங்கள்</translation>
+            <translation>இந்த Nito address ஐ நீங்கள் வைத்திருப்பதை உறுதிப்படுத்த பதிவு செய்யவும்</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -2674,7 +3925,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>செய்தி கையொப்பமிடப்பட்ட பிட்காயின் முகவரி</translation>
+            <translation>The Nito address the message was signed with (இந்தக் கதை எழுதப்பட்டிருந்தது)</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
@@ -2682,7 +3933,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>குறிப்பிட்ட பிட்காயின் முகவரியுடன் கையொப்பமிடப்பட்டதா என்பதை உறுதிப்படுத்த இந்த செய்தியைச் சரிபார்க்கவும்</translation>
+            <translation>குறிப்பிட்ட Nito முகவரியைக் கொண்டு கையொப்பமிடப்பட்டதை உறுதிப்படுத்தச் செய்தியைச் சரிபார்க்கவும்</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -2748,12 +3999,32 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Message verified.</source>
             <translation>செய்தி சரிபார்க்கப்பட்டது.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>பெறுநரின் முகவரி, செய்தி (வரி இடைவெளிகள், தத்தல்கள், போன்றவற்றை சரியாக நகலெடுத்திருக்கிறீர்கள் என்பதை உறுதிசெய்யவும்) மற்றும் கையொப்பத்தை கீழே உள்ளிடவும். கையொப்பமிடப்பட்ட செய்தியில் உள்ளதை விட அதிகமாக கையொப்பத்தை படிக்க வேண்டாம், இதனால் ஒரு நடுவர் தாக்குதலால் ஏமாற்றப்படாமல் இருக்கலாம். இது கையொப்பமிடும் கட்சி முகவரியை பெற்றுவிட்டது என்பதை மட்டுமே நிரூபிக்கிறது என்பதை கவனியுங்கள், இது எந்தவொரு பரிமாற்றத்தின் அனுப்புநர் என்பதை நிரூபிக்க முடியாது!</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>செய்தி கையெழுத்திடப்பட்ட போது கொடுக்கப்பட்ட கையெழுத்து</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
         <message>
             <source>press q to shutdown</source>
             <translation>ஷட்டவுன் செய்ய, "q" ஐ அழுத்தவும்</translation>
+        </message>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(q அழுத்தி நிறுத்தவும் பின்னர் தொடரவும்)</translation>
         </message>
     </context>
     <context>
@@ -2824,9 +4095,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>மேலும் %n பிளாக்குகளில் முதிர்ச்சியடைகிறது</numerusform>
+                <numerusform>மேலும் %n பிளாக்குகளில் முதிர்ச்சியடைகிறது</numerusform>
             </translation>
         </message>
         <message>
@@ -2907,23 +4178,69 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>மூல முகவரி கிடைக்கவில்லை</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 உள்ளீட்டு முகவரிகள்</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>உள்ளீட்டு முகவரிகளைக் காட்டு</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>உள்ளீட்டு முகவரிகளை மறை</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>சில உள்ளீட்டு முகவரிகள் கிடைக்கவில்லை.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/Unconfirmed, in memory pool ஞாபகம்</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/Unconfirmed, Not in memory pool  நினைவகத்தில் இல்லை</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>தனியுரிமை</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x தனிப்பட்ட பரிமாற்றம்</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Private Credit கடன்</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>வெளியீட்டுக் குறியீடு (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>தனியார் கடன்</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>தனியார் மதிப்பு சமநிலை</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>பல பெறுநர்கள்</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (சான்றிதழ் சரிபார்க்கப்படவில்லை)</translation>
+        </message>
+        <message>
+            <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
+            <translation>உருவாக்கப்பட்ட நாணயங்கள் செலவிடுவதற்கு முன்%1 தொகுதிகளை வயது வரம்புக்குள் இருக்க வேண்டும். நீங்கள் இந்த தடுப்பை உருவாக்கிய போது, தடுப்பின் சங்கிலிக்குள் சேர்க்க இது பிணையத்திற்கு ஒலிபரப்பப்பட்டது. இது சங்கிலிக்குள் செல்ல முடியாவிட்டால், அதன் நிலை "ஏற்றுக்கொள்ளப்படவில்லை" என மாற்றப்படும் மற்றும் அது செலவிடப்படாது. இது ஒரு சில நொடிகளில் மற்றொரு முடிச்சு ஒரு தடுப்பை உருவாக்கினால் சில நேரங்களில் நடக்கலாம்.</translation>
         </message>
     </context>
     <context>
@@ -2931,6 +4248,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>This pane shows a detailed description of the transaction</source>
             <translation>இந்த பலகம் பரிவர்த்தனை பற்றிய விரிவான விளக்கத்தைக் காட்டுகிறது</translation>
+        </message>
+        <message>
+            <source>Details for %1</source>
+            <translation>%1 க்கான விவரங்கள்</translation>
         </message>
     </context>
     <context>
@@ -3021,7 +4342,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x தனிப்பட்ட குறிப்பு</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3029,23 +4350,35 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x ஊடுருவலுக்கு</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>தனிப்பட்ட பெறப்பட்டது</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>தனிப்பட்ட அனுப்பப்பட்டது</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Internal transfer உபயோக</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>சொந்தப் பணப்பை</translation>
+        </message>
+        <message>
+            <source>Confirmed (%1 confirmations)</source>
+            <translation>உறுதிப்படுத்தப்பட்டது (%1 உறுதிப்படுத்தல்கள்)</translation>
+        </message>
+        <message>
+            <source>Immature (%1 confirmations, will be available after %2)</source>
+            <translation>முதிர்ச்சியடையவில்லை (%1 உறுதிப்படுத்தல்கள்,%2 க்குப் பிறகு கிடைக்கும்)</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>பல பெறுநர்கள்</translation>
         </message>
     </context>
     <context>
@@ -3159,6 +4492,55 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>to</source>
             <translation>இதற்கு அனுப்பு</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>எல்லை…</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>முகவரி முகவரியை நகலெடுக்கவும் (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>லேபிளை நகலெடு (&amp;L)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>நகல் நகல் (&amp;A)</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>பரிவர்த்தனை ஐடியை நகலெடு (&amp;I)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>மூல பரிவர்த்தனையை காபி செய் (&amp;R)</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>முழு பரிவர்த்தனை விவரங்களையும் காபி செய் (&amp;D)</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>பரிவர்த்தனையின் விவரங்களைக் காட்டு (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>பரிவர்த்தனையின் கட்டணத்தை உயர்த்துக (&amp;F)</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>பரிவர்த்தனையை கைவிடவும் (&amp;B)</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Edit Address Labels அட்டை</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>%1 இல் காட்டு</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3172,7 +4554,35 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>சுருக்குப்பையை இறக்குமதி செய் அல்லது உருவாக்கு</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>சுருக்குப்பையை ஏற்ற முடியவில்லை.
+ஒரு சுருக்குப்பையை ஏற்ற கோப்பு &gt; சுருக்குப்பையை திறக்க செல்லவும்.
+- அல்லது -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>பிடிப்புபலகத்திலிருந்து PSBT ஐ மறையாக்க முடியவில்லை (மதிப்பற்ற base64)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>பரிமாற்றத் தகவல்களை ஏற்றுக</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>பகுதியாக கையெழுத்திடப்பட்ட பரிமாற்றம் (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>PSBT கோப்பு 100 MiB விட சிறியதாக இருக்க வேண்டும்</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>PSBT ஐ மறையாக்க முடியவில்லை</translation>
         </message>
     </context>
     <context>
@@ -3228,15 +4638,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network தனிப்பட்ட பரிமாற்றங்கள்%1 தொகுதியில் செயல்படுத்தப்பட்டன. தற்போதைய குறுக்கு:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network தனிப்பட்ட பரிமாற்றங்கள் இந்த பிணையத்தில் செயல்படவில்லை.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>பரிவர்த்தனை உருவாக்கம் தோல்வியடைந்தது!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>எச்சரிக்கை: தேவைப்படும் போது மாற்று வெளியீடுகளை குறைப்பதன் மூலம் அல்லது உள்ளீடுகளை சேர்ப்பதன் மூலம் கூடுதல் கட்டணத்தை செலுத்தலாம். இது ஒரு புதிய மாற்று வெளியீட்டை சேர்க்கலாம், அது ஏற்கனவே இல்லை என்றால். இந்த மாற்றங்கள் தனிப்பட்ட தகவல்களை வெளியிடும் வாய்ப்பு உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>முகவரியை காட்ட முடியவில்லை</translation>
         </message>
     </context>
     <context>
@@ -3275,11 +4693,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>மீட்பு வாக்கியம்</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>மீட்பு வாக்கியத்தை காட்டு</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3316,6 +4734,27 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>பணம் data</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>ஆவணத்தில் குறிப்பிடப்பட்ட வரம்புக்குள் பெறப்பட்ட நிதியை மீட்புச் சொற்றொடர் கட்டுப்படுத்துகிறது. V3 அல்லது இறக்குமதி செய்யப்பட்ட வெளிப்படையான விசைகளுக்கு wallet.dat காப்புப் பிரதிகளை வைத்திருங்கள். தனியிடத்தில் மட்டுமே சொற்றொடரைக் காட்டி, இணைய இணைப்பின்றிச் சேமிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>இந்த சுருக்குப்பையை நீங்கள் தனியாக சேமித்த BIP39 கடவுச்சொல் தேவைப்படுகிறது. கடவுச்சொல் இங்கே காட்டப்படவில்லை. மீட்பு வாக்கியத்தை மட்டும் கொண்டு மீட்டெடுப்பது வேறு சுருக்குப்பையை திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>இந்த வார்த்தைகளை முறைப்படி எழுதவும். இந்த வாக்கியம் யார் யார் அதைக் குறிக்கும் நிதி செலவிட முடியும். V3 இல் இருந்து மேம்படுத்தப்பட்ட ஒரு சுருக்குப்பையை இன்னும் அதன் wallet.dat காப்புப்பிரதி பழைய வெளிச்சம் விசைகளுக்கு தேவைப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 Passphrase தேவை: Passphrases இந்த வார்த்தைகள் மூலம் காட்டப்படவில்லை அல்லது சேமிக்கப்படவில்லை. உங்களுக்கு சரியான கடவுச்சொல் தனியாக சேமிக்க வேண்டும்; மீட்பு வாக்கியம் தனியாக வேறு சுருக்குப்பையை திறக்கும்.</translation>
         </message>
     </context>
     <context>
@@ -3752,6 +5191,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>பை பூட்டப்பட்டுள்ளது.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -3803,6 +5246,109 @@ Continue?</translation>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>பணப்பை வெற்றிகரமாக மீட்டெடுக்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
+            <translation>பணப்பையை மீட்டெடுக்க</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>சுருக்குப்பையை மீட்டெடுக்கிறது &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>சுருக்குப்பையை மீட்டெடுக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>திரும்பவும் wallet warning</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>மீண்டும் wallet message</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Migrate wallet கடன்</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>நீங்கள் பணம் migrating விரும்புகிறீர்களா? &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>இடமாற்றத்தின்போது இந்தப் பணப்பை ஒன்று அல்லது அதற்கு மேற்பட்ட விவரிப்பான் பணப்பைகளாக மாற்றப்படும். புதிய காப்புப் பிரதி எடுக்க வேண்டும்.
+கண்காணிப்புக்கு மட்டுமான நிரல்கள் இந்தப் பணப்பையில் இருந்தால், அவற்றுக்காகப் புதிய பணப்பை உருவாக்கப்படும்.
+தீர்க்கக்கூடிய ஆனால் கண்காணிக்கப்படாத நிரல்கள் இருந்தால், அவற்றுக்கு வேறொரு புதிய பணப்பை உருவாக்கப்படும்.
+
+இடமாற்றம் தொடங்கும் முன் பணப்பையின் காப்புப் பிரதி எடுக்கப்படும். &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak என்ற பெயருடைய இந்தக் கோப்பை இந்தப் பணப்பையின் அடைவில் காணலாம். இடமாற்றத்தில் பிழை ஏற்பட்டால், “பணப்பையை மீட்டெடு” வசதி மூலம் காப்புப் பிரதியை மீட்டெடுக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrate பணம்</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Migration கடன் &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>பணம் '%1' வெற்றிகரமாக மாற்றப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Watchonly scripts ஒரு புதிய wallet பெயர் '%1' என்று மாற்றப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Solvable ஆனால் not watched scripts have been migrated to a new wallet named '%1' என்று ஒரு புதிய பட்ஜெட்.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>மாற்றம் தோல்வியடைந்தது</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>migratory வெற்றி</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>அமைப்பை படிக்க முடியவில்லை "%1",%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

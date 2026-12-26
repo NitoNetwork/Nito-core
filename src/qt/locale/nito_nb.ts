@@ -64,7 +64,8 @@
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Dette er dine Nito adresser for å motta betalinger. Bruk 'Lag ny mottaksadresse' knappen i motta tabben for å lage nye adresser. Signering er bare mulig for adresser av typen 'legacy'.</translation>
+            <translation>Dette er din Nito adresser for å motta betalinger. Bruk knappen "Lag ny mottakeradresse" i mottakerfanen for å opprette nye adresser.
+Signering er kun mulig med adresser av typen 'legacy'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -95,6 +96,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Exporting Failed</source>
             <translation>Eksportering feilet</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>sende adresser - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>motta adresser - %1</translation>
         </message>
     </context>
     <context>
@@ -156,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Advarsel: Hvis du krypterer lommeboken og mister passordet, vil du &lt;b&gt;Miste alle dine NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -168,7 +177,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>Angi den nye passordfrasen for lommeboken.&lt;br/&gt; Vennglist bruk en passordfrase med &lt;b&gt; ti eller flere tilfeldige tegn &lt;/b&gt;, eller &lt;b&gt; åtte eller flere ord.</translation>
+            <translation>Skriv inn den nye passfrasen for lommeboken.&lt;br/&gt;Vennligst bruk en passfrase på &lt;b&gt;ti eller flere tilfeldige tegn&lt;/b&gt;, eller &lt;b&gt;åtte eller flere ord&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
@@ -176,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Husk at kryptering av lommeboken din ikke kan beskytte NITO-en din fullstendig mot å bli stjålet av skadelig programvare som infiserer datamaskinen din.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -222,6 +231,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Advarsel: Caps Lock er på!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Passordet som ble skrevet inn for dekryptering av lommeboken er feil. Det inneholder et nulltegn (dvs. en null byte). Hvis passordet ble satt med en versjon av denne programvaren før 25.0, prøv igjen med bare tegnene frem til – men ikke inkludert – det første nulltegnet. Hvis dette lykkes, vennligst sett et nytt passord for å unngå dette problemet i fremtiden.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>Passordendring feilet</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Det gamle passordet som ble skrevet inn for dekryptering av lommeboken er feil. Det inneholder et nulltegn (dvs. en null byte). Hvis passordet ble satt med en versjon av denne programvaren før 25.0, prøv igjen med bare tegnene frem til – men ikke inkludert – det første nulltegnet.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -251,6 +272,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
             <translation>En intern feil har oppstått. %1 vil forsøke å fortsette trygt. Dette er en uventet feil som kan bli rapportert som forklart nedenfor.</translation>
+        </message>
+        <message>
+            <source>Settings file %1 might be corrupt or invalid.</source>
+            <translation>Innstillingsfilen %1 kan være ødelagt eller ugyldig.</translation>
         </message>
     </context>
     <context>
@@ -382,12 +407,90 @@ Signing is only possible with addresses of the type 'legacy'.</source>
                 <numerusform>%n år</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Innebygd «%1»</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Standard system skrifttype "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Egendefinert…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Oversikt</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -528,7 +631,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>Inn&amp;stillinger</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -577,8 +680,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
+                <numerusform>%n blokk med transaksjonshistorikk er prosessert.</numerusform>
+                <numerusform>%n blokker med transaksjonshistorikk er prosessert.</numerusform>
             </translation>
         </message>
         <message>
@@ -823,11 +926,66 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Vis gjenopprettingsfrase   …</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Vis lommebokens BIP39- gjenopprettingsfrase</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Last inn PSBT fra &amp;utklippstavle…</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrer Lommebok</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Migrer en lommebok</translation>
+        </message>
+        <message>
+            <source>&amp;Minimize</source>
+            <translation>&amp;Minimer</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Zoom</source>
+            <translation>Zoom</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Denne lommeboken kjører på %1. Myntene har ingen verdi.</translation>
+        </message>
+        <message>
+            <source>&amp;Hide</source>
+            <translation>&amp;Skjul</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>V&amp;is</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Feil ved oppretting av lommebok</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Kan ikke opprette ny lommebok, programvaren ble kompilert uten sqlite-støtte (kreves for deskriptor lommebøker)</translation>
+        </message>
+        <message>
+            <source>Type: %1
+</source>
+            <translation>Type:%1
+</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -969,7 +1127,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Kan variere +/- %1 satoshi(er) per input.</translation>
+            <translation>Kan variere +/- %1 nitoshi(er) per input.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -983,6 +1141,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>(change)</source>
             <translation>(veksel)</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Byte:</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Kopier transaksjons-&amp;ID og outputindeks</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -994,7 +1164,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
-            <translation>Lager lommebok &lt;b&gt;%1&lt;b&gt;...</translation>
+            <translation>Opprette lommebok &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Create wallet failed</source>
@@ -1010,7 +1180,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Gjenopprett lommebok</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1018,23 +1188,27 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Gjenopprette tilgjengelige midler for Wallet &lt;b&gt;%1&lt;/b&gt; fra gjenopprettingsfrase   …</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Restaurering av lommebok &lt;b&gt;%1&lt;/b&gt; fra sikkerhetskopifil   …</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Gjenoppretting av lommebok mislyktes</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Gjenopprette Wallet Advarsel</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Fant flere eksterne signeringsenheter. Koble til bare én om gangen.</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>For mange eksterne signere funnet</translation>
         </message>
     </context>
     <context>
@@ -1067,7 +1241,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Åpner Lommebok &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1080,6 +1254,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Lommeboken er gjenopprettet.</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Restaurering av lommebok &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Gjenoppretting av lommebok mislyktes</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Gjenopprette Wallet Advarsel</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Gjenopprette Wallet-meldinger</translation>
         </message>
     </context>
     <context>
@@ -1099,6 +1293,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Are you sure you wish to close all wallets?</source>
             <translation>Er du sikker på at du vil lukke alle lommebøker?</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Er du sikker på at du vil lukke lommeboken &lt;i&gt;%1&lt;/i&gt;?</translation>
         </message>
     </context>
     <context>
@@ -1166,43 +1364,97 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Gjenopprettingsfrase</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Gjenopprett</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Gjenopprett fra gjenopprettingsfrase</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>ord1 ord2 ... ord12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Opprett eller gjenopprett lommebok</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Opprett en ny lommebok eller gjenopprett en eksisterende lommebok.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Gi et lommeboknavn, og velg deretter hvordan du skal fortsette.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Gjenopprette denne lommeboken fra en eksisterende wallet.dat backup-fil. Dette holder lommebokhistorikken lagret i den filen.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Gjenopprette fra wallet.dat fil</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Lag denne lommeboken fra en BIP39 gjenopprettingsfrase. Komplett kjede-avledt transaksjonshistorikk og nåværende utgiftsmidler gjenopprettes automatisk før lommeboken åpnes.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Skriv inn 12 eller 24 BIP39 Engelsk ord adskilt av mellomrom. Komplett kjede-avledt transaksjonshistorikk og nåværende utgiftsmidler gjenopprettes automatisk før lommeboken åpnes. Eksisterende kjeder krever lommebokhistorikken og ubeskjære blokkdata.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Legg til en separat BIP39 passfrase til gjenopprettingsfrasen. Dette er ikke wallet.dat krypteringspassordet.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Bruk et valgfritt BIP39 passfrase</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Denne passfrasen er en ekstra hemmelighet forbundet med gjenopprettingsfrasen din.
+Skriv det inn nøyaktig: en annen verdi åpner en annen lommebok.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 passfrase</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Bekreft BIP39 passfrase</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Vis</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Dette er skilt fra passordet som krypterer wallet.dat. Spaces, kapitalisering og alle tegn er betydningsfulle.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Jeg har lagret denne BIP39 passsphrase nøyaktig og separat fra gjenopprettingsfrasen.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skjul</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 passfrase bekreftelse ikke samsvarer.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Bekreft at du har lagret BIP39 passfrase nøyaktig og separat.</translation>
         </message>
     </context>
     <context>
@@ -1287,9 +1539,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB ledig plass</numerusform>
+                <numerusform>%n GB ledig plass</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1378,6 +1630,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>Bruk en egendefinert datamappe:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Når du klikker OK, vil%1 begynne å laste ned og behandle hele blokkkjeden (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Velg data katalog</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1413,7 +1677,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Forsøk på å bruke NITO påvirket av ikke- ennå-viste transaksjoner vil ikke bli akseptert av nettverket.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1457,15 +1721,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Wallet historie indeks</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Ukjent...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Nylige transaksjoner er kanskje ikke synlige ennå, og derfor kan lommebokens saldo være feil. Denne informasjonen vil være korrekt når lommeboken din er ferdig med å synkronisere med Nito-nettverket, som beskrevet nedenfor.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>Ukjent. Synkroniserer blokkhoder (%1, %2%)…</translation>
         </message>
     </context>
     <context>
@@ -1478,6 +1750,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Lim inn adresse fra utklippstavlen</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Åpne Nito-URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1738,35 +2018,136 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Aktiver privat Bech32x-mottak av adresser</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Aktiver Legacy/P2SH for å motta adresser</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Vis Bech32x private mottaksadresser, private balanser og private balansekontroller etter aktiveringsblokken.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Vis Legacy (P2PKH) og P2SH-SegWit i mottakeradressetypevelgeren.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Tråder for Orchard-bevis</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automatisk</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Begrens CPU-tråder for å lage private transaksjonsbevis. Automatisk bruker opptil%1 tilgjengelige tråder.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>Aktivering av beskjæring reduserer diskplassen som kreves for å lagre transaksjoner, betydelig. Alle blokker er fortsatt fullstendig validert. Å reversere denne innstillingen krever at hele blockchain lastes ned på nytt.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Maksimal størrelse på databasebuffer. En større cache kan bidra til raskere synkronisering, hvoretter fordelen er mindre uttalt for de fleste bruksområder. Redusere cache-størrelsen vil redusere minnebruken. Ubrukte mempool-minne deles for denne cachen.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Angi antall skriptverifiseringstråd. Negative verdier tilsvarer antall kjerner du vil la være ledige for systemet.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Dette gjør det mulig for deg eller et tredjepartsverktøy å kommunisere med noden via kommandolinje og JSON-RPC-kommandoer.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>Slå &amp;på RPC- tjener</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Om du skal sette fradragsgebyr fra beløpet som standard eller ikke.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>&amp;Fjern gebyr fra beløp ved standard</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>Aktiver &amp;PSBT-kontrollene</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Om PSBT- kontroller skal vises.</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Full vei til et %1 kompatibelt skript (f.eks. C:\Downloads\hwi.exe eller /Brukere/du/Downloads/hwi.py). Vær forsiktig: malware kan stjele myntene dine!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Åpne Nito klientporten på ruteren automatisk. Dette fungerer bare når ruteren støtter NAT-PMP og det er aktivert. Den eksterne porten kan være tilfeldig.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Kar&amp;tport ved hjelp av NAT-PMP</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>Proxy &amp;IP til:</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Port av:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>Tredjeparts URL-er (f.eks. en blokkutforsker) som vises i transaksjonsfanen som kontekstmenyelementer. %s i URL-en er erstattet med transaksjonshash. Flere URL-er er atskilt med en loddrett strek |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>&amp;Tredjeparts transaksjons-URL-er</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Skrift i fanen Oversikt: </translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Nåværende innstillinger vil bli sikkerhetskopiert til "%1".</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1825,11 +2206,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Gjennomsiktig:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1865,7 +2246,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Wallet scan på gang. Transparente og private balanse kan fortsatt være lastet.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Disponibel saldo i transparente UTXO-er</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Disponibel saldo i private sedler</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Utgivelser</translation>
         </message>
     </context>
     <context>
@@ -1991,6 +2388,34 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Transaction status is unknown.</source>
             <translation>Transaksjonsstatus er ukjent.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT operasjoner</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Kan ikke registrere innspill mens lommeboken er låst.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Advarsel! Denne private PSBT-en inneholder sensitive opplysninger om transaksjonen. Kopier eller lagre den bare på et sted du stoler på.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Sender%1 til%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Sender %1 privat til %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>private vekslepenger</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Hensikten om å signere den private transaksjonen har ugyldig format.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2020,7 +2445,7 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>URI kan ikke fortolkes! Dette kan være forårsaket av en ugyldig nito-adresse eller feilformede URI-parametre.</translation>
+            <translation>URI kan ikke parses! Dette kan skyldes en ugyldig Nito-adresse eller misformede URI-parametere.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
@@ -2083,6 +2508,11 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Utgående</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <extracomment>Title of Peers Table column which describes the type of peer connection. The "type" describes why the connection exists.</extracomment>
+            <translation>Type</translation>
         </message>
     </context>
     <context>
@@ -2485,6 +2915,152 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
             <source>Unknown</source>
             <translation>Ukjent</translation>
         </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>For å spesifisere en ikke-standardplassering av datakatalogen, bruk alternativet '%1'.</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Blokkmappe</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>For å spesifisere en ikke-standardplassering for blokkeringsmappen bruker du alternativet '%1'.</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Transportlagets versjon:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transport</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324-session-ID-strengen i hex, hvis noen.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Økt- ID</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Om vi sender transaksjoner til denne peer.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Transaksjonsrelé</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Høy båndbredde BIP152 kompaktblokk relay: %1</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Om vi skal videresende adresser til denne noden.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Adresser Relay</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Det totale antall adresser mottatt fra denne peer som ble behandlet (ekskluderer adresser som ble droppet på grunn av prisbegrensning).</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Det totale antall adresser mottatt fra denne peer som ble droppet (ikke behandlet) på grunn av prisbegrensning.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Adresser Rate-Limited</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Utgående håndbok: lagt til ved hjelp av RPC %1 eller %2/%3 konfigurasjonsalternativer</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>oppdager: peer kan være v1 eller v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: ukryptert, klartekst transportprotokoll</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 kryptert transportprotokoll</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Kopier IP/Netmask</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Velkommen til %1 RPC konsollen.
+Bruk opp og ned pilene for å navigere i historikken, og %2 for å rydde skjermen.
+Bruk%3 og%4 for å øke eller redusere skriftstørrelsen.
+Skriv %5 for en oversikt over tilgjengelige kommandoer.
+Hvis du vil ha mer informasjon om bruk av dette konsollet, skriver du%6.
+
+%7VARSEL: Svindlere har vært aktive, og ber brukerne skrive kommandoer her, stjele innholdet i lommeboken. Ikke bruk denne konsollen uten å forstå konsekvensene av en kommando.%8</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>via%1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Node vindu - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2594,27 +3170,47 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Genererer en P2SH-pakket SegWit adresse som begynner med 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Genererer en arvingsadresse som begynner med 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Genererer en innfødt segwit adresse.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network private transaksjoner aktiveres på blokk %1. Gjeldende blokk:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) er en oppgradering til Bech32, lommebok støtte er fortsatt begrenset.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Genererer en Bech32x Orchard mottakende adresse som begynner med nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2751,7 +3347,7 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Tilbring Bech32x private notater. La være umerket for å bruke gjennomsiktige UTXOer.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2839,11 +3435,11 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Gjennomsiktig:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2879,11 +3475,11 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Privat balanse</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Gjennomsiktig balanse</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3011,9 +3607,9 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Antatt bekreftelsesbegynnelse innen %n blokk.</numerusform>
+                <numerusform>Antatt bekreftelsesbegynnelse innen %n blokker.</numerusform>
             </translation>
         </message>
         <message>
@@ -3074,15 +3670,15 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Velg med maksimalt %1 bekreftet private notater.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Reduser antall private mottakere.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Forbereder privat transaksjon...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3160,6 +3756,74 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
             <source>Immediate maximum unavailable</source>
             <translation>Maksbeløpet som kan sendes nå, er utilgjengelig</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Byte:</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Angi en egendefinert avgift per kB (1 000 byte) av transaksjonens virtuelle størrelse.
+
+Merk: Siden gebyret beregnes på per byte, vil en gebyr på "100 nitoshis per kvB" for en transaksjonsstørrelse på 500 virtuelle byter (halvparten av 1 kvB) til slutt gi et gebyr på bare 50 nitoshis.</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>per kilobyte</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Når det er mindre transaksjonsvolum enn plass i blokker, kan gruvearbeidere og relaying noder håndheve et minimum gebyr. Å betale bare denne minimumsgebyret er bare fint, men vær oppmerksom på at dette kan resultere i en aldri-bekreftelse transaksjon når det er mer etterspørsel etter Nito transaksjoner enn nettverket kan behandle.</translation>
+        </message>
+        <message>
+            <source>S&amp;end</source>
+            <translation>S&amp;ende</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Angi ekstern signatur skriptvei i Alternativer -&gt; Wallet</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Oppretter en delvis signert Nito-transaksjon (PSBT) for bruk med f.eks. en offline%1 lommebok eller en PSBT-kompatibel maskinvarelommebok.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 fra lommeboken '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 til '%2'</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Vennligst se gjennom transaksjonen din. Du kan opprette og sende denne transaksjonen eller opprette en delvis signert Nito- transaksjon (PSBT), som du kan lagre eller kopiere og deretter signere med, for eksempel, en frakoblet%1- lommebok eller en PSBT- kompatibel maskinvarelommebok.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Finansieringskilde</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>For å se gjennom mottakerlisten, klikk "Vis detaljer ..."</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Lommeboken har mange små UTXO. Beløpet ble redusert til den største verdien som passer i en standardtransaksjon. Send igjen etter bekreftelse for å fortsette konsolideringen.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3218,6 +3882,18 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>En melding som var tilknyttet nitoen: URI vil bli lagret med transaksjonen for din oversikt. Denne meldingen vil ikke bli sendt over Nito-nettverket.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>En melding som ble lagt ved Nito: URI som vil bli lagret med transaksjonen for din referanse. Merk: Denne meldingen vil ikke bli sendt over Nito-nettverket.</translation>
         </message>
     </context>
     <context>
@@ -3385,6 +4061,14 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
             <source>Message verified.</source>
             <translation>Melding bekreftet.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -3544,23 +4228,73 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Kildeadresse utilgjengelig</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 Innspillingsadresse</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Vis inndataadresser</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Skjul inntaksadresser</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Noen inntastingsadresser er ikke tilgjengelige.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/ukonfirmert, i minnebassenget</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/ukonfirmert, ikke i minnebassenget</translation>
+        </message>
+        <message>
+            <source>Status</source>
+            <translation>Status</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Personvern</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x privat transaksjon</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Privat kreditt</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Utdata- indeks (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Privat gjeld</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Privat verdibalanse</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>flere mottakere</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Sertifikatet ble ikke bekreftet)</translation>
+        </message>
+        <message>
+            <source>Inputs</source>
+            <translation>Inndata</translation>
         </message>
     </context>
     <context>
@@ -3662,7 +4396,7 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x privat notat</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3670,23 +4404,35 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x til gjennomsiktig</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Privat mottatt</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Privat sendt</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Intern overføring</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>egen lommebok</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Type</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Flere mottakere</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
@@ -3828,6 +4574,27 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
             <source>to</source>
             <translation>til</translation>
         </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Kopie&amp;r råtransaksjon</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>Av&amp;bryt transaksjon</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Vis i%1</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Type</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3869,7 +4636,7 @@ Gå til Fil &gt; Åpne lommebok for å laste en lommebok.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importere eller opprette en lommebok</translation>
         </message>
     </context>
     <context>
@@ -3937,15 +4704,15 @@ Gå til Fil &gt; Åpne lommebok for å laste en lommebok.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network private transaksjoner aktiveres på blokk %1. Gjeldende blokk:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network private transaksjoner er ikke aktive på dette nettverket.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Opprettelse av transaksjon mislyktes!</translation>
         </message>
     </context>
     <context>
@@ -3989,11 +4756,11 @@ Gå til Fil &gt; Åpne lommebok for å laste en lommebok.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Gjenopprettingsfrase</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Vis gjenoppretting Phrase</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4030,6 +4797,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Gjenopprettingsfrasen styrer midlene som er avledet fra det dokumenterte omfanget. Hold wallet.dat sikkerhetskopier for V3 eller importerte gjennomsiktige nøkler. Bare avsløre setningen på et privat sted og lagre den offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Denne lommeboken krever BIP39 passfrasen du lagret separat. Passordet er ikke vist her. Å gjenopprette med gjenopprettingsfrasen alene åpner en annen lommebok.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Skriv disse ordene ned i rekkefølge. Alle med denne setningen kan bruke midlene det dekker. En lommebok oppgradert fra V3 krever fortsatt sin wallet.dat backup for eldre gjennomsiktige nøkler.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 passfrase nødvendig: passfrasen vises ikke eller lagres med disse ordene. Du trenger den nøyaktige passfrasen lagret separat; gjenopprettingsfrasen alene åpner en annen lommebok.</translation>
         </message>
     </context>
     <context>
@@ -4725,6 +5508,10 @@ Mangler løsningsdata for å estimere transaksjonsstørrelse</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Lommeboken er låst.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4766,6 +5553,84 @@ Mangler løsningsdata for å estimere transaksjonsstørrelse</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Skjul detaljer...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Migrere lommebok</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Er du sikker på at du vil migrere lommeboken &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Overføring av lommeboken vil konvertere denne lommeboken til en eller flere beskrivende lommebøker. En ny lommebok sikkerhetskopi må gjøres.
+Hvis denne lommeboken inneholder noen watchonly-skript, vil en ny lommebok bli opprettet som inneholder disse watchonly-skriptene.
+Hvis denne lommeboken inneholder noen løselige, men ikke sett skript, vil en annen og ny lommeboka bli opprettet som inneholder disse skriptene.
+
+Migreringsprocessen vil opprette en sikkerhetskopi av lommeboken før migrasjon. Denne sikkerhetskopifila vil bli kalt &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak og kan finnes i katalogen for denne lommeboken. I tilfelle en feil overføring, kan backup gjenopprettes med funksjonen "Gjenopprette lommeboken".</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrer Lommebok</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Overfører lommebok &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Lommeboka «%1 » ble vellykket overført.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Watchonly-skript har blitt overført til en ny lommebok kalt '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Løselige, men ikke sett skript har blitt overført til en ny lommebok kalt '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Migrering mislyktes</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Migrering lykkes</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Kan ikke lese innstillingen "%1", %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

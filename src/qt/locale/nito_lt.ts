@@ -97,6 +97,14 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Exporting Failed</source>
             <translation>Eksportavimas nepavyko</translation>
         </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Siuntimo adresai -%1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Gaunami adresai - %1</translation>
+        </message>
     </context>
     <context>
         <name>AddressTableModel</name>
@@ -157,7 +165,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Įspėjimas: Jei užšifruosite savo piniginę ir prarasite slaptafrazę, &lt;b&gt;Prarasti visus savo NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -215,6 +223,26 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Įspėjimas: įjungtas Caps Lock klavišas!</translation>
         </message>
+        <message>
+            <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
+            <translation>Įveskite naują piniginės slaptafrazę. &lt;br/&gt; Naudokite &lt;b&gt; 10 ar daugiau atsitiktinių simbolių &lt;/b&gt;, arba &lt;b&gt; 8 ar daugiau žodžių slaptafrazę&lt;/b&gt;.</translation>
+        </message>
+        <message>
+            <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
+            <translation>Atminkite, kad užšifruojant piniginę negalima visiškai apsaugoti NITO nuo pavogimo kenkėjiškomis programomis, užkrėtusiomis jūsų kompiuterį.</translation>
+        </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Piniginės iššifravimui įvesta slaptafrazė yra neteisinga. Jame yra nulinis simbolis (t. y. - nulis baitų). Jei slaptažodis buvo nustatytas su šios programinės įrangos versija prieš 25.0, bandykite dar kartą su tik simbolių iki - bet ne įskaitant - pirmąjį null simbolį. Jei tai pavyksta, prašome nustatyti naują slaptažodį, kad ateityje būtų išvengta šios problemos.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>Slaptažodžio keitimas nepavyko</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Senoji slaptafrazė, įvesta piniginės iššifravimui, yra neteisinga. Jame yra nulinis simbolis (t. y. - nulis baitų). Jei slaptažodis buvo nustatytas su šios programinės įrangos versija prieš 25.0, bandykite dar kartą su tik simbolių iki - bet ne įskaitant - pirmąjį null simbolį.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -236,6 +264,18 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>Internal error</source>
             <translation>Vidinė klaida</translation>
+        </message>
+        <message>
+            <source>Runaway exception</source>
+            <translation>Ištrūkimo išimtis</translation>
+        </message>
+        <message>
+            <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
+            <translation>Atsirado mirtina klaida. %1 nebegali saugiai tęsti ir nutrauks.</translation>
+        </message>
+        <message>
+            <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
+            <translation>Įvyko vidinė klaida. %1 bandys tęsti saugiai. Tai netikėta klaida, kurią galima pranešti, kaip aprašyta žemiau.</translation>
         </message>
     </context>
     <context>
@@ -285,42 +325,42 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n sekundė</numerusform>
+                <numerusform>%n sekundžių</numerusform>
+                <numerusform>%n sekundžių</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n minutė</numerusform>
+                <numerusform>%n minučių</numerusform>
+                <numerusform>%n minučių</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n valandą</numerusform>
+                <numerusform>%n valandas</numerusform>
+                <numerusform>%n valandų</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n dieną</numerusform>
+                <numerusform>%n dienas</numerusform>
+                <numerusform>%n dienų</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n savaitę</numerusform>
+                <numerusform>%n savaites</numerusform>
+                <numerusform>%n savaičių</numerusform>
             </translation>
         </message>
         <message>
@@ -329,18 +369,134 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n metus</numerusform>
+                <numerusform>%n metus</numerusform>
+                <numerusform>%n metų</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Neįveikiamas</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Pilna relė</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Blokų relė</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Klaida</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Adreso gavimas</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Do you want to reset settings to default values, or to abort without making changes?</source>
+            <extracomment>Explanatory text shown on startup when the settings file cannot be read. Prompts user to make a choice between resetting or aborting.</extracomment>
+            <translation>Ar norite iš naujo nustatyti numatytąsias nuostatų reikšmes arba nutraukti neatlikdami pakeitimų?</translation>
+        </message>
+        <message>
+            <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
+            <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
+            <translation>Atsirado mirtina klaida. Patikrinkite, ar nustatymų failas yra rašomas, arba pabandykite paleisti su -nosettings.</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Įdėta „%1 “</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Numatytasis sistemos šriftas „%1 “</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Kitas…</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Apžvalga</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -445,7 +601,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Nustatymai</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -474,9 +630,9 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
-                <numerusform />
+                <numerusform>Apdirbtas %n blokas transakcijų istorijoje.</numerusform>
+                <numerusform>Apdirbti %n blokas transakcijų istorijoje.</numerusform>
+                <numerusform>Apdirbti %n blokas transakcijų istorijoje.</numerusform>
             </translation>
         </message>
         <message>
@@ -579,10 +735,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message numerus="yes">
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n aktyvių ryšių su Nito tinklu.</numerusform>
+                <numerusform>%n aktyvių ryšių su Nito tinklu.</numerusform>
+                <numerusform>%n aktyvių ryšių su Nito tinklu.</numerusform>
             </translation>
         </message>
         <message>
@@ -673,11 +829,171 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Rodyti atkūrimo frazę…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Rodyti piniginės BIP39 atkūrimo frazę</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>&amp;Encrypt Wallet…</source>
+            <translation>&amp; Užšifruoti piniginę</translation>
+        </message>
+        <message>
+            <source>&amp;Backup Wallet…</source>
+            <translation>&amp;Sukurti Piniginės atsarginę kopiją…</translation>
+        </message>
+        <message>
+            <source>&amp;Change Passphrase…</source>
+            <translation>&amp;Keisti slaptafrazę…</translation>
+        </message>
+        <message>
+            <source>Sign &amp;message…</source>
+            <translation>&amp;Pasirašyti žinutę…</translation>
+        </message>
+        <message>
+            <source>&amp;Verify message…</source>
+            <translation>&amp;Tikrinti žinutę…</translation>
+        </message>
+        <message>
+            <source>&amp;Load PSBT from file…</source>
+            <translation>Įke&amp;lti PSBT iš failo…</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Įkrovimas PSBT iš &amp;clipboard...</translation>
+        </message>
+        <message>
+            <source>Open node debugging and diagnostic console</source>
+            <translation>Atviras mazgas debugging ir diagnostikos konsolė</translation>
+        </message>
+        <message>
+            <source>Open &amp;URI…</source>
+            <translation>Atidaryti &amp;URI…</translation>
+        </message>
+        <message>
+            <source>Open a nito: URI</source>
+            <translation>Atidaryti tinklą: URI</translation>
+        </message>
+        <message>
+            <source>Close Wallet…</source>
+            <translation>Uždaryti Piniginę…</translation>
+        </message>
+        <message>
+            <source>Create Wallet…</source>
+            <translation>Sukurti Piniginę…</translation>
+        </message>
+        <message>
+            <source>Restore Wallet…</source>
+            <extracomment>Name of the menu item that restores wallet from a backup file.</extracomment>
+            <translation>Atkurti Piniginę…</translation>
+        </message>
+        <message>
+            <source>Restore a wallet from a backup file</source>
+            <extracomment>Status tip for Restore Wallet menu item</extracomment>
+            <translation>Atkurti piniginę iš atsarginės kopijos failo</translation>
+        </message>
+        <message>
+            <source>Close All Wallets…</source>
+            <translation>Uždaryti visas pinigines…</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Perkelti piniginę</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Migracija į piniginę</translation>
+        </message>
+        <message>
+            <source>&amp;Mask values</source>
+            <translation>&amp;Kaukės vertės</translation>
+        </message>
+        <message>
+            <source>Mask the values in the Overview tab</source>
+            <translation>Slėpti reikšmes skirtuke Apžvalga</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Piniginės duomenys</translation>
+        </message>
+        <message>
+            <source>Load Wallet Backup</source>
+            <extracomment>The title for Restore Wallet File Windows</extracomment>
+            <translation>Įkelti Piniginės atsarginę kopiją</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
+            <translation>Atkurti piniginę</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Ši piniginė veikia%1. Monetos neturi jokios vertės.</translation>
+        </message>
+        <message>
+            <source>&amp;Hide</source>
+            <translation>&amp;Slėpti</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>&amp;Rodyti</translation>
+        </message>
+        <message>
+            <source>Click for more actions.</source>
+            <extracomment>A substring of the tooltip. "More actions" are available via the context menu.</extracomment>
+            <translation>Spustelėkite daugiau veiksmų.</translation>
+        </message>
+        <message>
+            <source>Show Peers tab</source>
+            <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
+            <translation>Rodyti peers tab</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>Sinchronizuojamos Antraštės (%1%)…</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Iš anksto sinchronizuojamos antraštės (%1%)…</translation>
+        </message>
+        <message>
+            <source>Synchronizing with network…</source>
+            <translation>Sinchronizavimas su tinklu…</translation>
+        </message>
+        <message>
+            <source>Indexing blocks on disk…</source>
+            <translation>Blokai iš naujo indeksuojami…</translation>
+        </message>
+        <message>
+            <source>Processing blocks on disk…</source>
+            <translation>Blokai apdirbami diske…</translation>
+        </message>
+        <message>
+            <source>Connecting to peers…</source>
+            <translation>Prisijungiama su peers…</translation>
+        </message>
+        <message>
+            <source>Catching up…</source>
+            <translation>Vejamasi…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Klaida kuriant piniginę</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Nepavyksta sukurti naujos piniginės, programinė įranga buvo sukompiliuota be sqlite palaikymo (būtina deskriptorių piniginėms)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -803,7 +1119,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Gali svyruoti nuo +/-%1 satoshi(-ų) vienam įvedimui.</translation>
+            <translation>Gali svyruoti nuo +/-%1 nitoshi(-ų) vienam įvedimui.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -816,6 +1132,34 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>(change)</source>
             <translation>(graža)</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Kopijuoti adresą</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>&amp;Kopijuoti žymę</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>&amp;Kopijuoti sumą</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Kop&amp;ijuoti operacijos ID ir išvesties indeksą</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>Užrakinti nepanaud&amp;otus</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>Atrakinti nepana&amp;udotus</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -840,7 +1184,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Atkurti piniginę</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -848,23 +1192,31 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Piniginėje turimų lėšų atkūrimas &lt;b&gt;%1&lt;/b&gt; iš atkūrimo frazės...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Piniginės atkūrimas &lt;b&gt;%1&lt;/b&gt; iš atsarginės kopijos failo...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Atkurti piniginę nepavyko</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Atkurti piniginės įspėjimą</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Rasti keli išoriniai pasirašymo įrenginiai. Vienu metu prijunkite tik vieną.</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>Negalima pateikti pasirašiusiųjų sąrašo</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>Rasta per daug išorinių pasirašiusiųjų</translation>
         </message>
     </context>
     <context>
@@ -889,7 +1241,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Atidaroma Piniginė &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -905,6 +1257,14 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>Close all wallets</source>
             <translation>Uždaryti visas pinigines</translation>
+        </message>
+        <message>
+            <source>Closing the wallet for too long can result in having to resync the entire chain if pruning is enabled.</source>
+            <translation>Uždarant piniginę per ilgai gali sukelti, kad reikia iš naujo sinchronizuoti visą grandinę, jei įjungtas pjovimas.</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close all wallets?</source>
+            <translation>Ar tikrai norite uždaryti visas pinigines?</translation>
         </message>
     </context>
     <context>
@@ -951,43 +1311,118 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Atkūrimo frazė</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Atkurti</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Atkurti iš atkūrimo frazės</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>Word1 Word2 ... Word12 / 24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Piniginės kūrimas arba atkūrimas</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Sukurkite naują piniginę arba atkurkite esamą piniginę.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Pateikite piniginės pavadinimą, tada pasirinkite, kaip tęsti.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Atkurti šį piniginę iš esamo wallet.dat atsarginės kopijos failo. Tai išlaiko piniginės istoriją, saugomą tame faile.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Atkurti iš wallet.dat failo</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Sukurkite šį piniginę iš BIP39 atkūrimo frazės. Visiškas grandinės išvestinių sandorių istorija ir dabartinės išleidžiamos lėšos automatiškai atkuriami prieš atidarant piniginę.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Įveskite 12 arba 24 BIP39 angliškus žodžius atskirtus tarpais. Visiškas grandinės išvestinių sandorių istorija ir dabartinės išleidžiamos lėšos automatiškai atkuriami prieš atidarant piniginę. Esamoms grandinėms reikia piniginės istorijos indeksų ir neapkarpytų blokų duomenų.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Prie atkūrimo frazės pridėkite atskirą BIP39 slaptafrazę. Tai nėra wallet.dat šifravimo slaptažodis.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Naudokite pasirinktinę BIP39 slaptafrazę</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Ši frazė yra papildoma paslaptis, susijusi su jūsų atkūrimo fraze.
+Įveskite tiksliai: skirtinga vertė atveria kitą piniginę.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 slaptafrazė</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Patvirtinkite BIP39 slaptafrazę</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Rodyti</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Tai yra atskira nuo slaptažodžio, kuris šifruoja wallet.dat. Tarpai, didžiosios raidės ir visi simboliai yra reikšmingi.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Aš išsaugojau šį BIP39 slaptažodį tiksliai ir atskirai nuo atkūrimo frazės.</translation>
+        </message>
+        <message>
+            <source>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</source>
+            <translation>Išjunkite privačius raktus šiam piniginei. Piniginės su išjungtais privačiais raktais neturės privačių raktų ir negali turėti HD sėklų ar importuotų privačių raktelių. Tai idealiai tinka tik laikrodžių piniginėms.</translation>
+        </message>
+        <message>
+            <source>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</source>
+            <translation>Padarykite tuščią piniginę. Tuščios piniginės iš pradžių neturi privačių raktų ar scenarijų. Privatūs raktai ir adresai gali būti importuojami, arba HD sėklos gali būti nustatytas vėliau.</translation>
+        </message>
+        <message>
+            <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
+            <translation>Naudokite išorinį parašo įrenginį, pvz., aparatūros piniginę. Pirmiausia konfigūruokite išorinio parašo scenarijų piniginės nuostatose.</translation>
+        </message>
+        <message>
+            <source>External signer</source>
+            <translation>Išorinis pasirašytojas</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Slėpti</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Sudarytas be išorinio parašo palaikymo (reikalingas išoriniam parašui)</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 slaptažodžio patvirtinimas nesutampa.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Patvirtinkite, kad BIP39 slaptažodį išsaugojote tiksliai ir atskirai.</translation>
         </message>
     </context>
     <context>
@@ -1072,10 +1507,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB laisvos vietos</numerusform>
+                <numerusform>%n GB laisvos vietos</numerusform>
+                <numerusform>%n GB laisvos vietos</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1088,10 +1523,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(%n GB reikia visai grandinei)</numerusform>
+                <numerusform>(%n GB reikia visai grandinei)</numerusform>
+                <numerusform>(%n GB reikia visai grandinei)</numerusform>
             </translation>
         </message>
         <message>
@@ -1105,10 +1540,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(pakanka atkurti atsargines kopijas %n dienų senumo)</numerusform>
+                <numerusform>(pakanka atkurti atsargines kopijas %n dienų senumo)</numerusform>
+                <numerusform>(pakanka atkurti atsargines kopijas %n dienų senumo)</numerusform>
             </translation>
         </message>
         <message>
@@ -1159,6 +1594,26 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Use a custom data directory:</source>
             <translation>Naudoti kitą duomenų katalogą:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Spustelėję Gerai,%1 pradės atsisiųsti ir apdoroti visą blokų grandinę (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Limit block chain storage to</source>
+            <translation>Apriboti blokų grandinės saugyklą iki</translation>
+        </message>
+        <message>
+            <source>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</source>
+            <translation>Norint atkurti šį nustatymą, reikia iš naujo atsisiųsti visą blokų grandinę. Tai greičiau atsisiųsti visą grandinę pirmiausia ir pjaustyti jį vėliau. Išjungti kai kurias pažangias funkcijas.</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Pasirinkite duomenų katalogą</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1181,6 +1636,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Do not shut down the computer until this window disappears.</source>
             <translation>Neišjunkite kompiuterio tol, kol šis langas neišnyks.</translation>
         </message>
+        <message>
+            <source>%1 is shutting down…</source>
+            <translation>%1 išsijungia…</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1190,7 +1649,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Bandymas išleisti NITO, kurio poveikį turi dar nerodytos operacijos, tinkle nebus priimtas.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1226,15 +1685,31 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Piniginės istorijos indeksas</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Nežinomas...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Galbūt neseniai atlikti sandoriai dar nėra matomi, todėl jūsų piniginės balansas gali būti neteisingas. Ši informacija bus teisinga, kai jūsų piniginė baigsis sinchronizuoti su „Nito“ tinklu, kaip išsamiai aprašyta toliau.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 šiuo metu sinchronizuojasi. Jis atsiųs antraštes ir blokus iš kitų narių ir patikrins juos, kol pasieks blokų grandinės galą.</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>Nežinomas. Sinchronizuojamos Antraštės (%1, %2%)…</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Nežinomas. Išankstinio sinchronizavimo galvutės (%1, %2%)...</translation>
         </message>
     </context>
     <context>
@@ -1243,6 +1718,14 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Įvesti adresą iš mainų atminties</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Atverti „Nito“ URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1478,31 +1961,161 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Įgalinti privačius Bech32x priėmimo adresus</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Įgalinti Legacy / P2SH priėmimo adresus</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Rodyti Bech32x privačius gavimo adresus, privačius balansus ir privačius balanso valdiklius po aktyvinimo bloko.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Rodyti Legacy (P2PKH) ir P2SH-SegWit priėmimo adreso tipo parinkiklis.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Siūlai Orchard proofs</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automatinė</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Apriboti CPU siūles, kad būtų galima kurti privačius sandorių įrodymus. Automatinis naudoja iki%1 laisvų gijų.</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>Leidimas pjaustyti žymiai sumažina diskų erdvę, reikalingą sandoriams saugoti. Visi blokai vis dar yra visiškai patvirtinti. Norint atkurti šį nustatymą, reikia iš naujo atsisiųsti visą blokų grandinę.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Maksimalus duomenų bazės talpyklos dydis. Didesnis talpyklos talpa gali prisidėti prie greitesnio sinchronizavimo, po kurio nauda yra mažiau ryški daugumoje naudojimo atvejų. Sumažinus talpyklos dydį, sumažės atminties naudojimas. Nenaudojama mempool atmintis yra dalijamasi šiai talpyklai.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Nustatykite scenarijų tikrinimo siūlių skaičių. Neigiamos vertės atitinka branduolių skaičių, kurį norite palikti laisvai sistemai.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Tai leidžia jums ar trečiosios šalies įrankiui bendrauti su mazgu per komandų eilutę ir JSON-RPC komandas.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>Įgalinti R&amp;PC serverį</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Ar nustatyti atimti mokestį nuo sumos kaip numatytąjį, ar ne.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>&amp;Atimkite mokestį nuo sumos pagal numatytuosius nustatymus</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>Įgalinti &amp;PSBT valdiklius</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Ar rodyti PSBT valdiklius.</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>Išorinis pasirašantis asmuo (pvz., aparatūrinė piniginė)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>Išorinio pasirašančiojo sc&amp;enarijaus kelias</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Pilnas kelias į %1 suderinamą scenarijų (pvz. C:\Downloads\hwi.exe arba /Users/you/Downloads/hwi.py). Saugokitės: kenkėjiškos programos gali pavogti jūsų monetas!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Automatiškai atidaryti Nito kliento prievadą maršrutizatoriuje. Tai veikia tik tada, kai jūsų maršrutizatorius palaiko NAT-PMP ir jis yra įjungtas. Išorinis uostas gali būti atsitiktinis.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Prievado žemėlapis naudojan&amp;t NAT-PMP</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>Prisijunkite prie Nito tinklo per atskirą SOCKS5 proxy Tor onion paslaugoms.</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>Naudokite atskirą SOCKS&amp;5 proxy, kad pasiektumėte bendraamžius per Tor svogūnų paslaugas:</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Rodyti piktogramą sistemos dėkle.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;Rodyti dėklo piktogramą</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>Trečiųjų šalių URL (pvz., bloko tyrinėtojas), kurie rodomi skirtuke „Transakcijos“ kaip kontekstinio meniu elementai. %s URL pakeičiamas sandorių hash. Keli URL yra atskirti vertikaliąja brūkšnine |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>&amp;Trečiųjų šalių sandorių URL</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Šriftas ant tab Overview: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Šiame dialoge nustatytos parinktys yra perrašomos komandų eilutėje:</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Sudarytas be išorinio parašo palaikymo (reikalingas išoriniam parašui)</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Dabartiniai nustatymai bus atsarginiai „%1“.</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Tęsti</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1561,11 +2174,11 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Skaidrus:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privatus:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1597,7 +2210,27 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Piniginės skenavimas vyksta. Skaidri ir privati balansai vis dar gali būti pakraunami.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Galimas išleisti likutis skaidriose UTXO išvestyse</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Galimas išleisti likutis privačiuose banknotuose</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Išlaisvinta</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>Privatumo režimas įjungtas skirtuke Apžvalga. Norėdami atmaskuoti reikšmes, atžymėkite Nustatymai-&gt;Kaukės reikšmės.</translation>
         </message>
     </context>
     <context>
@@ -1621,6 +2254,135 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>or</source>
             <translation>ar</translation>
+        </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT operacijos</translation>
+        </message>
+        <message>
+            <source>Sign Tx</source>
+            <translation>Pasirašyti operaciją</translation>
+        </message>
+        <message>
+            <source>Broadcast Tx</source>
+            <translation>Transliacija Tx</translation>
+        </message>
+        <message>
+            <source>Copy to Clipboard</source>
+            <translation>Kopijuoti į Clipboard</translation>
+        </message>
+        <message>
+            <source>Failed to load transaction: %1</source>
+            <translation>Nepavyko įkelti operacijos:%1</translation>
+        </message>
+        <message>
+            <source>Failed to sign transaction: %1</source>
+            <translation>Nepavyko pasirašyti operacijos:%1</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Negalima pasirašyti įvesties, kol piniginė yra užrakinta.</translation>
+        </message>
+        <message>
+            <source>Could not sign any more inputs.</source>
+            <translation>Nepavyko pasirašyti daugiau įvesties.</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>Pasirašyta%1 įrašų, bet vis dar reikia daugiau parašų.</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>Sėkmingai pasirašė sandorį. Sandorio transliacijai paruošta.</translation>
+        </message>
+        <message>
+            <source>Unknown error processing transaction.</source>
+            <translation>Nežinomos klaidos apdorojimo operacijos.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>Sandorio transliacija sėkmingai! Transakcijos ID:%1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>Transakcijos transliacija nepavyko:%1</translation>
+        </message>
+        <message>
+            <source>PSBT copied to clipboard.</source>
+            <translation>PSBT nukopijuota į iškarpinę.</translation>
+        </message>
+        <message>
+            <source>Save Transaction Data</source>
+            <translation>Išsaugoti sandorių duomenis</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Dalinai pasirašytos sandoriai (binari)</translation>
+        </message>
+        <message>
+            <source>PSBT saved to disk.</source>
+            <translation>PSBT išsaugotas į diską.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Įspėjimas! Šiame privačiame PSBT yra neskelbtinų operacijos duomenų. Kopijuokite ar įrašykite jį tik į patikimą vietą.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Siunčiama%1 į%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Privačiai siunčia %1 adresu %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>privati grąža</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Ketinimo pasirašyti privačią operaciją formatas netinkamas.</translation>
+        </message>
+        <message>
+            <source>Unable to calculate transaction fee or total transaction amount.</source>
+            <translation>Nepavyko apskaičiuoti operacijos mokesčio arba bendros operacijos sumos.</translation>
+        </message>
+        <message>
+            <source>Pays transaction fee: </source>
+            <translation>Mokėti sandorio mokestį: </translation>
+        </message>
+        <message>
+            <source>Transaction has %1 unsigned inputs.</source>
+            <translation>Sandoris turi %1 nepasirašytų įvesties.</translation>
+        </message>
+        <message>
+            <source>Transaction is missing some information about inputs.</source>
+            <translation>Transakcijai trūksta informacijos apie įvestis.</translation>
+        </message>
+        <message>
+            <source>Transaction still needs signature(s).</source>
+            <translation>Sandoriui vis dar reikia parašų.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Bet nėra piniginės įkelta.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet cannot sign transactions.)</source>
+            <translation>(Bet šis piniginė negali pasirašyti sandorių.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(Bet ši piniginė neturi tinkamų raktų.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>Transakcija yra visiškai pasirašyta ir paruošta transliacijai.</translation>
+        </message>
+        <message>
+            <source>Transaction status is unknown.</source>
+            <translation>Sandorio statusas nežinomas.</translation>
         </message>
     </context>
     <context>
@@ -1648,6 +2410,14 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>Payment request file handling</source>
             <translation>Mokėjimo užklausos failų tvarkymas</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Negalima apdoroti mokėjimo užklausos, nes BIP70 nepalaikomas.
+Dėl plačiai paplitusių BIP70 saugumo trūkumų primygtinai rekomenduojama ignoruoti bet kokias prekybininkų instrukcijas perjungti pinigines.
+Jei gaunate šią klaidą, turėtumėte paprašyti pardavėjo pateikti su BIP21 suderinamą URI.</translation>
         </message>
     </context>
     <context>
@@ -1697,6 +2467,21 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Išsiunčiamas</translation>
         </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Lygiavertis mazgas</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Amžius</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -1724,6 +2509,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>PNG Image</source>
             <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
             <translation>PNG paveikslėlis</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>Iš&amp;saugoti nuotrauką…</translation>
         </message>
     </context>
     <context>
@@ -1984,6 +2773,262 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Unknown</source>
             <translation>Nežinomas</translation>
         </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Datų</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Blokų aplankas</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>Dabartinis bloko aukštis</translation>
+        </message>
+        <message>
+            <source>Memory Pool</source>
+            <translation>Atminties baseinas</translation>
+        </message>
+        <message>
+            <source>Memory usage</source>
+            <translation>Atminties naudojimas</translation>
+        </message>
+        <message>
+            <source>&amp;Peers</source>
+            <translation>&amp;Lygiaverčiai mazgai</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Lygio jungties kryptis ir tipas:%1</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Transporto sluoksnio versija: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transporto</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 sesijos ID eilutė hex, jei yra.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Sesijos ID</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Tinklo protokolas šis pusbrolis yra prijungtas per: IPv4, IPv6, Onion, I2P arba CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Ar mes perduodame sandorius šiam peer.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Operacijų persiuntimas</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Didelio pralaidumo BIP152 kompaktiška blokinė relė:%1</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Praėjo laikas, kai iš šio bendraamžių buvo gautas naujas blokas, kuris praėjo pradinius galiojimo patikrinimus.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Paskutinis blokas</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Praėjo laikas, kai naujas sandoris, priimtas į mūsų mempool, buvo gautas iš šio bendraamžių.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Paskutinis sandoris</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>Autonominė sistema, naudojama įvairinti bendraamžių atranką.</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>Susieta AS</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Ar mes perduodame adresus šiam peer.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Adresų persiuntimas</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Bendras adresų, gautų iš šio bendraamžių, skaičius, kuris buvo apdorotas (išskyrus adresus, kurie buvo pašalinti dėl tarifų apribojimo).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Adresai apdorojami</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Bendras adresų, gautų iš šio bendraamžių, skaičius, kuris buvo pašalintas (neapdorotas) dėl tarifų apribojimo.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Adresai Rate-Limited</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Įeinantysis ryšys, kurį užmezgė lygiavertis mazgas</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Išvykstanti pilna relė: numatytoji</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Išeinanti blokų perdavimo funkcija: neperduoda operacijų ar adresų</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Išėjimo vadovas: pridėta naudojant RPC %1 arba %2/%3 konfigūracijos parinktis</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Išvykstantis Feeler: trumpalaikis, skirtas testavimo adresus</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Išeinamojo adreso iškvietimas: trumpalaikis, skirtas gauti adresus</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>aptikimas: peer gali būti v1 arba v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: nešifruotas, paprasto teksto transporto protokolas</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 užšifruotas transporto protokolas</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>Mes pasirinkome peer aukšto pralaidumo relė</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>„Peer“ pasirinko mus didelio pralaidumo ryšio ryšiams</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>nepasirinkta didelės spartos relė</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <extracomment>Context menu action to copy the address of a peer.</extracomment>
+            <translation>&amp;Kopijuoti adresą</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 dien&amp;a</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;IP / Netmask kopija</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Sveiki atvykę į%1 RPC konsolę.
+Naudokite aukštyn ir žemyn rodyklių rodykles, kad galėtumėte naršyti istoriją, ir %2 išvalyti ekraną.
+Naudokite %3 ir %4 norėdami padidinti arba sumažinti šrifto dydį.
+Įveskite%5, kad pamatytumėte galimų komandų apžvalgą.
+Norėdami gauti daugiau informacijos apie šios konsolės naudojimą, įveskite %6.
+
+%7ĮSPĖJIMAS: Sukčiai buvo aktyvūs, prašydami naudotojų čia įvesti komandas, pavogdami jų piniginių turinį. Nenaudokite šios konsolės, jei visiškai nesuprantate komandos pasekmių.%8</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Vykdyti...</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(lygis:%1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Mazgo langas - [%1]</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Niekada</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2061,27 +3106,79 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Generuoja P2SH-apvyniotą SegWit adresą, prasidedantį nuo 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Sukuria paveldėtą adresą, prasidedančią 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Generuoja gimtąjį segwit adresą.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network privatūs sandoriai aktyvuojami bloke %1. Dabartinis blokas:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>Neprivaloma etiketė, kurią reikia susieti su nauju gavėjo adresu (naudojama sąskaitai identifikuoti) ir kuri taip pat pridedama prie mokėjimo prašymo.</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>Pasirenkamas pranešimas, kuris pridedamas prie mokėjimo prašymo ir gali būti rodomas siuntėjui.</translation>
+        </message>
+        <message>
+            <source>&amp;Create new receiving address</source>
+            <translation>&amp;Sukurti naują gavėjo adresą</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Kopijuoti adresą</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>&amp;Kopijuoti žymę</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>&amp;Kopijuoti žinutę</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>&amp;Kopijuoti sumą</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) yra Bech32 atnaujinimas, piniginės palaikymas vis dar ribotas.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Generuoja Bech32x Orchard priėmimo adresą, prasidedantį nito1x.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>Nepavyko sugeneruoti naujo%1 adreso</translation>
         </message>
     </context>
     <context>
@@ -2117,6 +3214,26 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>Request payment to %1</source>
             <translation>Reikalauti mokėjimo į %1</translation>
+        </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Prašykite mokėjimo į …</translation>
+        </message>
+        <message>
+            <source>Address:</source>
+            <translation>Adresas:</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;Patikrinti</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Patikrinkite šį adresą, pvz., aparatūros piniginės ekrane</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>Iš&amp;saugoti nuotrauką…</translation>
         </message>
     </context>
     <context>
@@ -2202,7 +3319,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Praleisti Bech32x asmeninius užrašus. Palikite nepatikrintą, kad išleistumėte skaidrius UTXOs.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2278,11 +3395,11 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Skaidrus:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privatus:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2322,11 +3439,11 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Privatus balansas</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Skaidrus balansas</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -2399,10 +3516,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Apskaičiuota, kad bus pradėtas patvirtinimas per %n bloką.</numerusform>
+                <numerusform>Apskaičiuota, kad bus pradėtas patvirtinimas per %n blokus.</numerusform>
+                <numerusform>Apskaičiuota, kad bus pradėtas patvirtinimas per %n blokus.</numerusform>
             </translation>
         </message>
         <message>
@@ -2435,7 +3552,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>Duomenys…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2467,15 +3584,15 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Pasirinkite ne daugiau kaip %1 patvirtintų privačių įrašų.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Sumažinkite privačių gavėjų skaičių.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Rengiamas privatus sandoris…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2553,6 +3670,115 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Immediate maximum unavailable</source>
             <translation>Didžiausia suma, kurią galima siųsti iš karto, nežinoma</translation>
         </message>
+        <message>
+            <source>Choose…</source>
+            <translation>Pasirinkti…</translation>
+        </message>
+        <message>
+            <source>Hide transaction fee settings</source>
+            <translation>Paslėpti sandorių mokesčio nustatymus</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Nurodykite pasirinktinį mokestį už kiekvieną KB (1 000 baitų) operacijos virtualaus dydžio.
+
+Pastaba: kadangi mokestis apskaičiuojamas pagal byte, mokestis, kuris yra "100 nitoshis per kvB" už sandorio dydį 500 virtualių baitų (pusė 1 kvB) galiausiai duotų mokestį tik 50 nitoshis.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Kai yra mažiau sandorių apimties nei erdvė blokuose, kasyklos, taip pat perdavimo mazgai gali taikyti minimalų mokestį. Mokėti tik šį minimalų mokestį yra gerai, bet atkreipkite dėmesį, kad tai gali sukelti niekada nepatvirtinantį sandorį, kai yra daugiau Nito sandorių, nei tinklas gali apdoroti.</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Smart fee dar nepradėta. Tai paprastai užtrunka keletą blokų…)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Pasirašyti įrenginyje</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Pirmiausia prijunkite savo aparatūros piniginę.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Nustatykite išorinio pasirašančiojo scenarijaus kelią Parinktys -&gt; Piniginė</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>Sukurti n&amp;epasirašytą</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Sukuria iš dalies pasirašytą Nito sandorį (PSBT), skirtą naudoti su, pvz., neprisijungusiu %1 piniginiu arba PSBT suderinamu aparatūros piniginiu.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 iš piniginės '%2'</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Ar norite sukurti šią operaciją?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>Prašome peržiūrėti savo sandorio pasiūlymą. Tai sukurs iš dalies pasirašytą Nito sandorį (PSBT), kurį galite išsaugoti arba nukopijuoti ir pasirašyti, pvz., neprisijungus %1 pinigine arba PSBT suderinamu aparatūros pinigine.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Prašome peržiūrėti savo sandorį. Galite sukurti ir išsiųsti šią operaciją arba sukurti iš dalies pasirašytą Nito operaciją (PSBT), kurią galite išsaugoti arba nukopijuoti ir tada pasirašyti, pvz., neprisijungusia%1 pinigele arba PSBT suderinama aparatūrine pinigele.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Finansavimo šaltinis</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>Neatspindi pakaitinio mokesčio, BIP-125.</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Norėdami peržiūrėti gavėjų sąrašą spustelėkite „Rodyti detales...“</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Išorinis pasirašantis asmuo nerastas</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Išorinis pasirašytojo nesėkmė</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Išorės balansas:</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>Tik laikrodžio balansas:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Piniginė turi daug mažų UTXO. Ši suma sumažinta iki didžiausios vertės, kuri tinka vienai standartinei operacijai. Siųsti dar kartą po patvirtinimo tęsti konsolidavimą.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2607,6 +3833,22 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Pranešimas, kuris buvo pridėtas prie nito: URI, kuris bus saugomas kartu su sandoriu jūsų nuoroda. Pastaba: šis pranešimas nebus išsiųstas per „Nito“ tinklą.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>Siunčiama suma pasirinktoje vieneto</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Žinutė, kuri buvo pridėta prie Nito: URI, kuri bus saugoma kartu su sandoriu jūsų nuoroda. Pastaba: Šis pranešimas nebus siunčiamas per Nito tinklą.</translation>
         </message>
     </context>
     <context>
@@ -2668,7 +3910,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>Registruotis žinute įrodymuii, kad turite šį adresą</translation>
+            <translation>Pasirašykite žinutę, kad įrodytumėte, jog esate šio Nito adreso savininkas</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -2754,6 +3996,34 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Message verified.</source>
             <translation>Žinutė patikrinta.</translation>
         </message>
+        <message>
+            <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
+            <translation>Galite pasirašyti pranešimus / susitarimus su savo adresais, kad įrodytumėte, kad galite gauti NITO, išsiųstą jiems. Būkite atsargūs, kad nepasirašytumėte nieko neaiškaus ar atsitiktinio, nes sukčiavimo atakos gali bandyti apgauti jus, kad pasirašytume jūsų tapatybę. Pasirašykite tik visiškai išsamius pareiškimus, su kuriais sutinkate.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>Įveskite gavėjo adresą, žinutę (įsitikinkite, kad tiksliai nukopijavote eilučių lūžius, tarpus, tabuliatorius ir pan.) ir parašą žemiau, kad patvirtintumėte žinutę. Būkite atsargūs, kad neskaitytumėte daugiau parašo nei yra pačiame pasirašytame laiške, kad nebūtumėte apgauti per tarpininko ataką. Atkreipkite dėmesį, kad tai tik įrodo, kad pasirašiusi šalis gauna su adresu, ji negali įrodyti siuntimo bet kokią operaciją!</translation>
+        </message>
+        <message>
+            <source>The signed message to verify</source>
+            <translation>Parašytas pranešimas patikrinti</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>Parašas, pateiktas, kai pranešimas buvo pasirašytas</translation>
+        </message>
+        <message>
+            <source>No error</source>
+            <translation>Nėra klaidų</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDesc</name>
@@ -2823,10 +4093,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>brandina per %n daugiau blokų</numerusform>
+                <numerusform>brandina per %n daugiau blokų</numerusform>
+                <numerusform>brandina per %n daugiau blokų</numerusform>
             </translation>
         </message>
         <message>
@@ -2899,23 +4169,73 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Šaltinio adresas nepasiekiamas</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 įvesties adresai</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Rodyti įvesties adresus</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Slėpti įvesties adresus</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Kai kurie įvesties adresai yra nepasiekiami.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/nepatvirtinta, atminties baseine</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/ nepatvirtinta, ne atminties baseine</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privatumas</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x privatus sandoris</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Privatus kreditas</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Išėjimo indeksas (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Privatusis skolinimas</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Privati vertės balansas</translation>
+        </message>
+        <message>
+            <source>Transaction virtual size</source>
+            <translation>Virtualios sandorių dydžio</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Daugybė gavėjų</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (sertifikatas nebuvo patikrintas)</translation>
+        </message>
+        <message>
+            <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
+            <translation>Generuotos monetos turi sudaryti%1 blokus, kad jas būtų galima išleisti. Kai sukūrėte šį bloką, jis buvo transliuojamas į tinklą, kad būtų pridėtas prie blokų grandinės. Jei jis nepavyksta patekti į grandinę, jo būsena pasikeis į "nepriimta" ir jis nebus išleidžiamas. Tai gali atsitikti, jei kitas mazgas sukuria bloką per kelias sekundes nuo jūsų.</translation>
         </message>
     </context>
     <context>
@@ -3021,7 +4341,7 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x asmeninė žinutė</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3029,23 +4349,31 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x į skaidrų</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Privačiai gautas</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Išsiųsta privačiai</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Vidaus perdavimas</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>Savo piniginė</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Daugybė gavėjų</translation>
+        </message>
+        <message>
+            <source>Whether or not a watch-only address is involved in this transaction.</source>
+            <translation>Nurodo, ar šioje operacijoje naudojamas tik stebėti skirtas adresas.</translation>
         </message>
     </context>
     <context>
@@ -3155,6 +4483,59 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>to</source>
             <translation>skirta</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>Diapazonas…</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Kopijuoti adresą</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>&amp;Kopijuoti žymę</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>&amp;Kopijuoti sumą</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>Sandor&amp;io ID</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Kopijuoti neapdi&amp;rbtą sandorį</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Kopijuoti visą san&amp;dorio informaciją</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>Rodyti &amp;sandorio informaciją</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>&amp;Padidinkite sandorio mokestį</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>&amp;Apleisti sandorį</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>R&amp;edaguoti adreso etiketę</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Rodyti%1</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3168,7 +4549,35 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importuoti arba sukurti piniginę</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Piniginė nebuvo pakrauta.
+Eikite į failą &gt; Atidaryti piniginę, kad įkeltumėte piniginę.
+arba –</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>Nepavyksta dekoduoti PSBT iš mainų srities (negaliojantis base64)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>Transakcijų duomenų įkėlimas</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>Iš dalies pasirašytas sandoris (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>PSBT failas turi būti mažesnis nei 100 MiB</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>Nepavyksta dekoduoti PSBT</translation>
         </message>
     </context>
     <context>
@@ -3220,15 +4629,27 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network privatūs sandoriai aktyvuojami bloke %1. Dabartinis blokas:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network privatūs sandoriai šioje tinkle nėra aktyvūs.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Sandorio sudarymas nepavyko!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Įspėjimas: tai gali apmokėti papildomą mokestį, kai reikia, sumažinant pakeitimų išvestį arba pridedant įvestis. Tai gali pridėti naują pakeitimo išvestį, jei jis dar neegzistuoja. Šie pakeitimai gali potencialiai ištrinti privatumą.</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>Nepavyko parengti operacijos juodraščio.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Nepavyksta rodyti adreso</translation>
         </message>
     </context>
     <context>
@@ -3267,11 +4688,11 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Atkūrimo frazė</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Rodyti atkūrimo frazę</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3308,6 +4729,27 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Piniginės duomenys</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Atkūrimo frazė kontroliuoja lėšas, gautas iš jos dokumentuotos apimties. Laikykite wallet.dat atsargines kopijas V3 arba importuojami skaidrūs raktai. Tik atskleiskite frazę privačioje vietoje ir saugokite ją neprisijungus.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Šiai pinigelei reikalinga BIP39 slaptafrazė, kurią išsaugojote atskirai. Slaptafrazė čia nerodoma. Atkurti su atkūrimo fraze atveria kitą piniginę.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Užrašykite šiuos žodžius tvarka. Kiekvienas, turintis šią frazę, gali išleisti lėšas, kurias ji apima. Piniginėje, atnaujintoje iš V3, vis dar reikia savo wallet.dat atsarginės kopijos senesniems skaidriems raktams.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 passphrase reikalingas: passphrases nėra rodomas arba saugomi su šiais žodžiais. Jums reikia tikslios slaptažodžio frazės, įrašytos atskirai; vien tik atkūrimo frazė atveria kitą piniginę.</translation>
         </message>
     </context>
     <context>
@@ -3628,6 +5070,14 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>The transaction amount is too small to pay the fee</source>
+            <translation>Sandorio suma yra per maža, kad būtų sumokėtas mokestis</translation>
+        </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Piniginė užrakinta.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -3679,6 +5129,120 @@ Continue?</translation>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Piniginė sėkmingai atkurta.</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
+            <translation>Atkurti piniginę</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Piniginės atkūrimas &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Atkurti piniginę nepavyko</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Atkurti piniginės įspėjimą</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Atkurti piniginės pranešimą</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Perkelti piniginę</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Ar esate tikri, kad norite perkelti piniginę &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Piniginės perkėlimas konvertuos šią piniginę į vieną ar daugiau deskriptorių piniginių. Reikės sukurti naują piniginės atsarginę kopiją.
+Jei šiame piniginėje yra bet kokių watchonly scenarijų, bus sukurtas naujas piniginė, kurioje yra tie watchonly skriptai.
+Jei šiame piniginėje yra bet kokių išpirkamų, bet ne žiūrėtų scenarijų, bus sukurtas skirtingas ir naujas piniginė, kurioje yra tie scenarijai.
+
+Migracijos procesas sukurs piniginės atsarginę kopiją prieš perkeliant. Šis atsarginės kopijos failas bus pavadintas &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak ir galima rasti šio piniginės kataloge. Jei migracija yra neteisinga, atsarginę kopiją galima atkurti naudojant „Restauruoti piniginę“ funkciją.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Perkelti piniginę</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Piniginės migracija &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Piniginė „%1“ buvo sėkmingai perkelta.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Tik laikrodžio scenarijai buvo perkelti į naują piniginę, pavadintą „%1“.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Išsprendžiami, bet nežiūrimi scenarijai buvo perkelti į naują piniginę, pavadintą "%1".</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Migracijos nesėkmė</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Migracija sėkminga</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Nepavyko nuskaityti nustatymo „%1 “,%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(paspauskite q išjungti ir tęsti vėliau)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>paspauskite q išjungti</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

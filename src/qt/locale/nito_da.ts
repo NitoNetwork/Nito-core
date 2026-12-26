@@ -64,7 +64,8 @@
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Disse er dine Nito adresser til at modtage betalinger. Benyt 'Opret ny modtager adresse' knappen i modtag fanen for at oprette nye adresser.</translation>
+            <translation>Dette er dine Nito adresser til modtagelse af betalinger. Brug knappen "Opret ny modtagende adresse" i fanen Modtag for at oprette nye adresser.
+Signering er kun mulig med adresser af typen 'legacy'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -95,6 +96,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Exporting Failed</source>
             <translation>Eksport mislykkedes</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Afsender adresser -%1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Modtager adresser -%1</translation>
         </message>
     </context>
     <context>
@@ -156,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Advarsel: Hvis du krypterer din tegnebog og mister din adgangskode, vil du &lt;b&gt;Miste alle dine NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -176,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Husk, at kryptering af din tegnebog ikke fuldt ud kan beskytte din NITO mod at blive stjålet af malware, der inficerer din computer.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -222,6 +231,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Advarsel: Caps Lock-tasten er aktiveret!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Passfrasen, der er indtastet til dekryptering af tegnebogen, er forkert. Den indeholder et null-tegn (dvs. en nul-byte). Hvis passfrasen blev angivet med en version af denne software før 25.0, skal du prøve igen med kun tegnene op til - men ikke inkluderet - det første null tegn. Hvis dette lykkes, skal du indstille en ny passfrase for at undgå dette problem i fremtiden.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>Passphrase ændring mislykkedes</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Den gamle passfrase, der er indtastet til pengepungens dekryptering, er forkert. Den indeholder et null-tegn (dvs. en nul-byte). Hvis passfrasen blev angivet med en version af denne software før 25.0, skal du prøve igen med kun tegnene op til - men ikke inkluderet - det første null tegn.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -238,7 +259,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>NitoApplication</name>
         <message>
             <source>Settings file %1 might be corrupt or invalid.</source>
-            <translation>Indstillings filen 1%1 kan være korrupt eller invalid.</translation>
+            <translation>Indstillings filen %1 kan være korrupt eller invalid.</translation>
         </message>
         <message>
             <source>Runaway exception</source>
@@ -382,12 +403,94 @@ Signing is only possible with addresses of the type 'legacy'.</source>
                 <numerusform>%n år</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Indlejret "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Standard system skrifttype "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Brugertilpasset…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Oversigt</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -528,7 +631,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Opsætning</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -817,11 +920,72 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Vis gendannelsessætning…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Vis tegnebogen BIP39 genopretning sætning</translation>
+        </message>
+        <message>
+            <source>&amp;Send</source>
+            <translation>Af&amp;send</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Overfør tegnebog</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Overfør en tegnebog</translation>
+        </message>
+        <message>
+            <source>Load Wallet Backup</source>
+            <extracomment>The title for Restore Wallet File Windows</extracomment>
+            <translation>Lade Wallet Backup</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
+            <translation>Gendan pung</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Zoom</source>
+            <translation>Zoom</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Denne tegnebog kører på%1. Dens mønter har ingen værdi.</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Forhåndssynkroniserer overskrifter (%1%)...</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Fejl ved oprettelse af tegnebog</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Kan ikke oprette ny tegnebog, softwaren blev kompileret uden sqlite support (kræves til deskriptor tegnebøger)</translation>
+        </message>
+        <message>
+            <source>Information</source>
+            <translation>Informationerne</translation>
+        </message>
+        <message>
+            <source>Type: %1
+</source>
+            <translation>Type:%1
+</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -971,7 +1135,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Kan variere med ±%1 satoshi per input.</translation>
+            <translation>Kan variere med ±%1 nitoshi per input.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -984,6 +1148,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(byttepange)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1012,7 +1180,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Gendan pung</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1020,23 +1188,27 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Genopretning af tilgængelige midler til Wallet &lt;b&gt;%1&lt;/b&gt; fra genoprettelses sætning...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Gendannelse af Wallet &lt;b&gt;%1&lt;/b&gt; fra sikkerhedskopifil...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Gendannelse af tegnebog mislykkedes</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Advarsel ved gendannelse af tegnebog</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Der blev fundet flere eksterne signeringsenheder. Tilslut kun én enhed ad gangen.</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>For mange eksterne underskrivere fundet</translation>
         </message>
     </context>
     <context>
@@ -1069,7 +1241,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Åbner Tegnebog &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1160,43 +1332,97 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Gendannelsesfrase</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Gendan</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Gendanne fra genopretning sætning</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>ord1 ord2 ... ord12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Opret eller gendan en tegnebog</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Opret en ny tegnebog eller gendan en eksisterende tegnebog.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Angiv et tegnebognavn, og vælg derefter, hvordan du fortsætter.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Gendan denne tegnebog fra en eksisterende wallet.dat-sikkerhedskopifil. Dette holder wallet-historikken gemt i den fil.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Gendanne fra wallet.dat fil</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Opret denne tegnebog fra en BIP39 gendannelsesfras. Komplet kæde-afledt transaktionshistorik og aktuelle brugbare midler gendannes automatisk, før tegnebogen åbnes.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Indtast 12 eller 24 BIP39 Engelsk ord adskilt af mellemrum. Komplet kæde-afledt transaktionshistorik og aktuelle brugbare midler gendannes automatisk, før tegnebogen åbnes. Eksisterende kæder kræver indekserne for tegnebogens historie og ubeskårne blokdata.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Tilføj en separat BIP39 passsphrase til genoprettelsesfrasen. Dette er ikke wallet.dat krypteringsadgangskode.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Brug en valgfri BIP39 passfrase</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Denne passfrase er en ekstra hemmelighed forbundet med din opsving sætning.
+Indtast det præcist: en anden værdi åbner en anden tegnebog.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 adgangssætning</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Bekræftelse af BIP39 passphrase</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Vis</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Dette er adskilt fra adgangskoden, der krypterer wallet.dat. Spaces, kapitalisering og alle tegn er betydningsfulde.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Jeg har gemt denne BIP39 passsphrase nøjagtigt og adskilt fra genoprettelsesfrasen.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skjul</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 passfrase bekræftelse matcher ikke.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Bekræft, at du har gemt BIP39 passsphrase nøjagtigt og separat.</translation>
         </message>
     </context>
     <context>
@@ -1281,9 +1507,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB fri plads tilgængelig</numerusform>
+                <numerusform>%n GB fri plads tilgængelig</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1372,6 +1598,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>Brug tilpasset mappe for data:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Når du klikker på OK, begynder %1 at downloade og behandle den fulde blokkæde (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Vælg data katalog</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1382,6 +1620,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Command-line options</source>
             <translation>Kommandolinjetilvalg</translation>
+        </message>
+        <message>
+            <source>version</source>
+            <translation>Version af</translation>
         </message>
     </context>
     <context>
@@ -1403,7 +1645,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Forsøg på at bruge NITO påvirket af ikke-endnu-visede transaktioner vil ikke blive accepteret af netværket.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1447,15 +1689,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Wallet historie indeks</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Ukendt…</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Seneste transaktioner er muligvis ikke synlige endnu, og derfor kan din wallets saldo være forkert. Disse oplysninger vil være korrekte, når din tegnebog er færdig med at synkronisere med Nito-netværket, som beskrevet nedenfor.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Det ukendte. Forhåndssynkroniserer overskrifter (%1,%2%)...</translation>
         </message>
     </context>
     <context>
@@ -1468,6 +1718,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Indsæt adresse fra udklipsholderen</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Åbn Nito-URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1792,31 +2050,72 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Aktiver private Bech32x modtagende adresser</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Aktiver Legacy/P2SH modtagelse af adresser</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Vis Bech32x private modtageadresser, private saldi og private balance kontrol efter aktiveringsblokken.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Vis Legacy (P2PKH) og P2SH-SegWit i modtageadressetypens vælger.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Tråde til Orchard-beviser</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automatisk</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Begræns CPU tråde til at skabe private transaktion beviser. Automatisk bruger op til%1 tilgængelige tråde.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Fuld sti til et %1-kompatibelt script (f.eks. C:\Downloads\hwi.exe eller /Users/you/Downloads/hwi.py). Pas på: malware kan stjæle dine mønter!</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;af havnen:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Skrifttype på fanen Oversigt: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Valgmuligheder, der er angivet i denne dialog, tilsidesættes af kommandolinjen:</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Aktuelle indstillinger vil blive sikkerhedskopieret til "%1".</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1903,15 +2202,35 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Gennemsigtig:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Wallet scan i gang. Transparente og private saldi kan stadig være belastet.</translation>
+        </message>
+        <message>
+            <source>Total:</source>
+            <translation>I alt:</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Disponibel saldo i gennemsigtige UTXO’er</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Disponibel saldo i private noter</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Udgivelser</translation>
         </message>
     </context>
     <context>
@@ -2041,6 +2360,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Transaction status is unknown.</source>
             <translation>Transaktionsstatus er ukendt.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT-operationer</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Advarsel! Denne private PSBT indeholder følsomme transaktionsoplysninger. Kopiér eller gem den kun et sted, du har tillid til.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Sender%1 til%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Sender %1 privat til %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>private byttepenge</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Hensigten om at underskrive den private transaktion har et ugyldigt format.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2123,6 +2466,21 @@ Hvis du modtager denne fejl, skal du anmode forhandleren om en BIP21-kompatibel 
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Udgående</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>alder</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <extracomment>Title of Peers Table column which describes the type of peer connection. The "type" describes why the connection exists.</extracomment>
+            <translation>Type af</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2562,6 +2920,115 @@ For mere information om brug af denne konsol, skriv %6.
             <source>Unknown</source>
             <translation>Ukendt</translation>
         </message>
+        <message>
+            <source>&amp;Information</source>
+            <translation>&amp;Informationerne</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Den transportlag version: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transporten</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 session ID-strengen i hex, hvis nogen.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Sessions-ID</translation>
+        </message>
+        <message>
+            <source>Version</source>
+            <translation>Version af</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Om vi videresender transaktioner til denne peer.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Transaktionsrelæ</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Det samlede antal adresser, der er modtaget fra denne peer, som er blevet behandlet (eksklusivt adresser, som blev droppet på grund af rate-limiting).</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Det samlede antal adresser, der er modtaget fra denne peer, som er blevet droppet (ikke behandlet) på grund af rate-limiting.</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>detektering: peer kunne være v1 eller v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: ukrypteret, simpel tekst transport protokol</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 krypteret transportprotokol</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(peer:%1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>via%1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Nodevindue - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2671,27 +3138,47 @@ For mere information om brug af denne konsol, skriv %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Genererer en P2SH-indpakket SegWit adresse, der starter med 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Genererer en arvede adresse, der starter med 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Genererer en indfødt segwit adresse.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network private transaktioner aktiveres ved blok %1. Aktuel blok:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) er en opgradering til Bech32, wallet support er stadig begrænset.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Genererer en Bech32x Orchard modtageradresse, der starter med nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2832,7 +3319,7 @@ For mere information om brug af denne konsol, skriv %6.
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Tilbring Bech32x private noter. Lad det være ukontrolleret at bruge gennemsigtige UTXOs.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2896,7 +3383,7 @@ For mere information om brug af denne konsol, skriv %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Angiv et brugerdefineret gebyr pr. kB (1.000 bytes) af transaktionens virtuelle størrelse.
 
-Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 satoshis pr. kvB" for en transaktionsstørrelse på 500 virtuelle bytes (halvdelen af 1 kvB) i sidste ende kun give et gebyr på 50 satoshis.</translation>
+Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 nitoshis pr. kvB" for en transaktionsstørrelse på 500 virtuelle bytes (halvdelen af 1 kvB) i sidste ende kun give et gebyr på 50 nitoshis.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -2932,11 +3419,11 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Gennemsigtig:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2976,11 +3463,11 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Privat balance</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Gennemsigtig balance</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3189,15 +3676,15 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Vælg med højst %1 bekræftede private noter.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Reducer antallet af private modtagere.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Forberedelse af privat transaktion...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3275,6 +3762,40 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
             <source>Immediate maximum unavailable</source>
             <translation>Maksimum for øjeblikkelig afsendelse er ikke tilgængeligt</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Når der er mindre transaktionsvolumen end plads i blokke, kan minearbejdere samt relaying noder håndhæve et minimum gebyr. Betaling af kun denne minimumsgebyr er bare fint, men vær opmærksom på, at dette kan resultere i en aldrig-bekræftelse transaktion, når der er mere efterspørgsel efter Nito transaktioner, end netværket kan behandle.</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Opretter en delvist signeret Nito- transaktion (PSBT) til brug med f.eks. en offline%1- tegnebog eller en PSBT- kompatibel hardware- tegnebog.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 fra tegnebog '%2'</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Finansieringskilde</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>For at vurdere modtager listen tryk "Vis Detaljer..."</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Pungen har mange små UTXO'er. Beløbet blev reduceret til den største værdi, der passer i en standardtransaktion. Send igen efter bekræftelse for at fortsætte med at konsolidere.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3333,6 +3854,18 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>En besked, som blev føjet til “nito:”-URI'en, som vil gemmes med transaktionen til din reference. Bemærk: Denne besked vil ikke blive sendt over Nito-netværket.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>En meddelelse, der blev vedhæftet Nito: URI, som vil blive gemt med transaktionen til din reference. Bemærk: Denne besked vil ikke blive sendt over Nito netværket.</translation>
         </message>
     </context>
     <context>
@@ -3500,6 +4033,14 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
             <source>Message verified.</source>
             <translation>Besked verificeret.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -3663,23 +4204,69 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Kildeadresse ikke tilgængelig</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 indgangsadresser</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Vis input adresser</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Skjul indgangsadresser</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Nogle indgangsadresser er ikke tilgængelige.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/ukonfirmeret, i hukommelsespool</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/ikke bekræftet, ikke i hukommelsespulje</translation>
+        </message>
+        <message>
+            <source>Status</source>
+            <translation>Status</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privatliv</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x privat transaktion</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Privat kredit</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Udgangsindeks (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Privat debitering</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Private værdibalance</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Flere modtagere</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Certifikatet blev ikke verificeret)</translation>
         </message>
     </context>
     <context>
@@ -3781,7 +4368,7 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x privat note</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3789,23 +4376,35 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x til gennemsigtig</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Privat modtaget</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Privat afsendt</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Intern overførsel</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>egen tegnebog</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Type af</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Flere modtagere</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
@@ -3960,6 +4559,14 @@ Bemærk: Da gebyret beregnes på per-byte-basis, ville en gebyrsats på "100 sat
             <source>to</source>
             <translation>til</translation>
         </message>
+        <message>
+            <source>Type</source>
+            <translation>Type af</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4001,7 +4608,7 @@ Gå til Fil &gt; Åbn Pung for, at indlæse en pung.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importere eller oprette en tegnebog</translation>
         </message>
     </context>
     <context>
@@ -4069,15 +4676,15 @@ Gå til Fil &gt; Åbn Pung for, at indlæse en pung.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network private transaktioner aktiveres ved blok %1. Aktuel blok:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network private transaktioner er ikke aktive på dette netværk.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Oprettelse af transaktion mislykkedes!</translation>
         </message>
     </context>
     <context>
@@ -4121,11 +4728,11 @@ Gå til Fil &gt; Åbn Pung for, at indlæse en pung.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Gendannelsesfrase</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Vis gendannelsesfrase</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4162,6 +4769,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Gendannelsessætningen styrer de midler, der stammer fra dens dokumenterede omfang. Hold wallet.dat backups for V3 eller importerede gennemsigtige nøgler. Kun afsløre sætningen i et privat sted og gemme det offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Denne tegnebog kræver BIP39 passfrase, som du har gemt separat. Passfrasen er ikke vist her. Gendannelse med genoprettelsesfrasen alene åbner en anden tegnebog.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Skriv disse ord ned i rækkefølge. Enhver med denne sætning kan bruge de midler, det dækker. En tegnebog opgraderet fra V3 kræver stadig sin wallet.dat-sikkerhedskopi for ældre gennemsigtige nøgler.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 passphrase kræves: passphrasen vises ikke eller gemmes med disse ord. Du har brug for den nøjagtige passfrase gemt separat; genoprettelsesfrasen alene åbner en anden tegnebog.</translation>
         </message>
     </context>
     <context>
@@ -4942,6 +5565,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Pungen er låst.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4990,6 +5617,109 @@ Continue?</translation>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Tegnebogen er blevet gendannet.</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
+            <translation>Gendan pung</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Gendannelse af Wallet &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Gendannelse af tegnebog mislykkedes</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Advarsel ved gendannelse af tegnebog</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Gendanne wallet besked</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Overfør tegnebog</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Er du sikker på, at du vil overføre tegnebogen &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Overførsel af tegnebogen vil konvertere denne tegnebog til en eller flere beskrivende tegnebøger. Der skal udarbejdes en ny backup af tegnebogen.
+Hvis denne tegnebog indeholder watchonly-scripts, vil der blive oprettet en ny tegnebog, som indeholder disse watchonly-scripts.
+Hvis denne tegnebog indeholder scripts, der kan løses, men ikke overvåges, vil der blive oprettet en anden og ny tegnebog, som indeholder disse scripts.
+
+Denne migreringsproces vil skabe en backup af tegnebogen før migrering. Denne sikkerhedskopifil vil blive navngivet &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak og kan findes i mappen for denne tegnebog. I tilfælde af en ukorrekt migration kan backupen gendannes med funktionen "Gendanne tegnebog".</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Overfør tegnebog</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Migrationsplånbokse &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Pungen '%1' blev migreret med succes.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Watchonly-scripts er blevet overført til en ny tegnebog med navnet '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Solvable men ikke-se skripter er blevet migreret til en ny tegnebog kaldet '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Overførslen mislykkedes</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>En vellykket migration</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Kunne ikke læse indstilling "%1",%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

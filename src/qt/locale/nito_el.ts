@@ -89,6 +89,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Exporting Failed</source>
             <translation>Αποτυχία εξαγωγής</translation>
         </message>
+        <message>
+            <source>Right-click to edit address or label</source>
+            <translation>Δεξί-κλικ για επεξεργασία της διεύθυνσης ή της ετικέτας</translation>
+        </message>
+        <message>
+            <source>Create a new address</source>
+            <translation>Δημιουργία νέας διεύθυνσης</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Διευθύνσεις αποστολής - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Διευθύνσεις λήψης - %1</translation>
+        </message>
     </context>
     <context>
         <name>AddressTableModel</name>
@@ -149,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Προσοχή! Εάν κρυπτογραφήσετε το πορτοφόλι σας και χάσετε τη συνθηματική φράση, &lt;b&gt;θα χάσετε όλα τα NITO σας&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -169,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Θυμηθείτε ότι η κρυπτογράφηση του πορτοφολιού σας δεν μπορεί να προστατεύσει πλήρως το NITO σας από την κλοπή από κακόβουλο λογισμικό που μολύνει τον υπολογιστή σας.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -233,6 +249,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Banned Until</source>
             <translation>Απαγορευμένο έως</translation>
+        </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP / Netmask</translation>
         </message>
     </context>
     <context>
@@ -389,12 +409,88 @@ Signing is only possible with addresses of the type 'legacy'.</source>
                 <numerusform>%n έτη</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Ενσωματωμένο "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Προεπιλεγμένη γραμματοσειρά συστήματος "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Προσαρμογή…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Επισκόπηση</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -459,7 +555,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>Στείλε νομίσματα σε μια διεύθυνση nito</translation>
+            <translation>Στείλτε κέρματα σε μια διεύθυνση Nito</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -503,7 +599,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>Υπογράψτε ένα μήνυμα για να βεβαιώσετε πως είστε ο κάτοχος αυτής της διεύθυνσης</translation>
+            <translation>Υπογράψτε μηνύματα με τις διευθύνσεις Nito σας για να αποδείξετε ότι σας ανήκουν</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -539,7 +635,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Ρυθμίσεις</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -872,11 +968,24 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση φράσης ανάκτησης…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Εμφάνιση της φράσης ανάκτησης BIP39 του πορτοφολιού</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Αυτό το πορτοφόλι τρέχει στο%1. Τα κέρματα της δεν έχουν καμία αξία.</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1022,7 +1131,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Μπορεί να ποικίλει +/-%1 satoshi(s) ανά είσοδο.</translation>
+            <translation>Μπορεί να ποικίλει +/-%1 nitoshi(s) ανά είσοδο.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1035,6 +1144,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(αλλαγή)</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1067,7 +1184,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Επαναφορά Πορτοφολιού</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1075,19 +1192,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Επαναφορά διαθέσιμων κεφαλαίων για το Πορτοφόλι &lt;b&gt;%1&lt;/b&gt; από τη φράση ανάκτησης...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Επαναφορά πορτοφολιού &lt;b&gt;%1&lt;/b&gt; από αντίγραφο ασφαλείας…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Αποτυχία επαναφοράς πορτοφολιού</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Προειδοποίηση επαναφοράς πορτοφολιού</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1175,7 +1292,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Άνοιγμα Πορτοφολιού &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1306,43 +1423,97 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Η φράση ανάκαμψη</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Επαναφορά</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Επαναφορά από τη φράση ανάκτησης</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>λέξη1 λέξη2 ... λέξη12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Δημιουργία ή αποκατάσταση πορτοφολιού</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Δημιουργήστε ένα νέο πορτοφόλι ή επαναφέρετε ένα υπάρχον πορτοφολιέ.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Παρέχετε ένα όνομα πορτοφολιού και, στη συνέχεια, επιλέξτε πώς να συνεχίσετε.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Επαναφέρετε αυτό το πορτοφόλι από ένα υπάρχον αρχείο αντιγράφων ασφαλείας wallet.dat. Αυτό διατηρεί το ιστορικό του πορτοφολιού αποθηκευμένο σε αυτό το αρχείο.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Επαναφορά από το αρχείο wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Δημιουργήστε αυτό το πορτοφόλι από μια φράση ανάκτησης BIP39. Το πλήρες ιστορικό συναλλαγών που προέρχεται από την αλυσίδα και τα τρέχοντα διαθέσιμα κεφάλαια αποκαθίστανται αυτόματα πριν ανοίξει το πορτοφόλι.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Εισάγετε 12 ή 24 BIP39 Αγγλικές λέξεις χωρισμένες από διαστήματα. Το πλήρες ιστορικό συναλλαγών που προέρχεται από την αλυσίδα και τα τρέχοντα διαθέσιμα κεφάλαια αποκαθίστανται αυτόματα πριν ανοίξει το πορτοφόλι. Οι υπάρχουσες αλυσίδες απαιτούν τα ευρετήρια ιστορικού πορτοφολιών και τα μη αποκομμένα δεδομένα μπλοκ.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Προσθέστε μια ξεχωριστή φράση BIP39 στη φράση ανάκτησης. Αυτό δεν είναι το password κρυπτογράφησης wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Χρησιμοποιήστε μια προαιρετική διαφάνεια BIP39</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Αυτή η φράση πρόσβασης είναι ένα πρόσθετο μυστικό που σχετίζεται με τη φράση ανάκτησης.
+Εισάγετε το ακριβώς: μια διαφορετική τιμή ανοίγει ένα διαφορετικό πορτοφόλι.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>Κωδικός πρόσβασης BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Βεβαιωθείτε ότι έχετε το BIP39 Passfrase</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Εμφάνιση</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Αυτό είναι ξεχωριστό από τον κωδικό πρόσβασης που κρυπτογραφεί το wallet.dat. Τα κενά διαστήματα, η κεφαλαιοποίηση και όλοι οι χαρακτήρες είναι σημαντικοί.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Έχω αποθηκεύσει αυτό το BIP39 passsphrase ακριβώς και ξεχωριστά από τη φράση ανάκτησης.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Απόκρυψη</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>Η επιβεβαίωση του BIP39 δεν ταιριάζει.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Επιβεβαιώστε ότι έχετε αποθηκεύσει την φράση BIP39 με ακρίβεια και ξεχωριστά.</translation>
         </message>
     </context>
     <context>
@@ -1504,7 +1675,7 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Αφού πατήσετε OK, το %1 θα ξεκινήσει τη λήψη και την επεξεργασία της πλήρους αλυσίδας μπλοκ %4 (%2GB) ξεκινώντας με τις πρώτες συναλλαγές στο %3 όταν πρωτο-ξεκίνησε το %4.</translation>
+            <translation>Όταν κάνετε κλικ στο OK, το %1 θα αρχίσει να κατεβάζει και να επεξεργάζεται το πλήρες blockchain (%2 GB).</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1517,6 +1688,18 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Use a custom data directory:</source>
             <translation>Προσαρμογή του φακέλου δεδομένων:</translation>
+        </message>
+        <message>
+            <source>As this is the first time the program is launched, you can choose where %1 will store its data.</source>
+            <translation>Καθώς αυτή είναι η πρώτη φορά που εκκινείται το πρόγραμμα, μπορείτε να επιλέξετε πού θα αποθηκεύει το %1 τα δεδομένα του.</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1553,7 +1736,7 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Προσπάθειες να δαπανηθεί το NITO που επηρεάζεται από συναλλαγές που δεν έχουν ακόμη εμφανιστεί δεν θα γίνουν αποδεκτές από το δίκτυο.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1605,15 +1788,15 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Ευρετήριο ιστορικού πορτοφολιού</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Άγνωστο...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Οι πρόσφατες συναλλαγές μπορεί να μην είναι ακόμα ορατές και επομένως το υπόλοιπο του πορτοφολιού σας μπορεί να είναι εσφαλμένο. Αυτές οι πληροφορίες θα είναι σωστές μόλις το πορτοφόλι σας ολοκληρώσει το συγχρονισμό με το δίκτυο Nito, όπως αναφέρεται λεπτομερώς παρακάτω.</translation>
         </message>
     </context>
     <context>
@@ -1626,6 +1809,14 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Επικόλληση διεύθυνσης από το βιβλίο διευθύνσεων</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Άνοιγμα URI του Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1938,8 +2129,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Configuration options</source>
             <extracomment>Window title text of pop-up box that allows opening up of configuration file.</extracomment>
-            <translation> 
-Επιλογές διαμόρφωσης</translation>
+            <translation>Επιλογές διαμόρφωσης</translation>
         </message>
         <message>
             <source>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</source>
@@ -1972,31 +2162,51 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Ενεργοποίηση της ιδιωτικής λήψης διευθύνσεων Bech32x</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Ενεργοποίηση της λήψης διευθύνσεων Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Εμφάνιση Bech32x ιδιωτικές διευθύνσεις παραλαβής, ιδιωτικά υπόλοιπα και ιδιωτικά στοιχεία ελέγχου ισοζυγίου μετά το μπλοκ ενεργοποίησης.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση κληρονομιάς (P2PKH) και P2SH-SegWit στον επιλέκτη τύπου διεύθυνσης παραλαβής.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Νήματα για αποδείξεις Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Αυτόματη</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Περιορίστε τα νήματα CPU για τη δημιουργία αποδείξεων ιδιωτικών συναλλαγών. Η αυτόματη χρήση χρησιμοποιεί έως και%1 διαθέσιμα νήματα.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Γραμματοσειρά στην καρτέλα Επισκόπηση: </translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2062,11 +2272,11 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Διαφανής :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Ιδιωτικά:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2102,7 +2312,23 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Η σάρωση του πορτοφολιού βρίσκεται σε εξέλιξη. Τα διαφανή και τα ιδιωτικά υπόλοιπα ενδέχεται να φορτώνονται ακόμη.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Διαθέσιμο υπόλοιπο σε διαφανή UTXO</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Διαθέσιμο υπόλοιπο σε ιδιωτικά γραμμάτια</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Εκδόσεις</translation>
         </message>
     </context>
     <context>
@@ -2161,8 +2387,7 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Transaction broadcast successfully! Transaction ID: %1</source>
-            <translation>Έγινε επιτυχής αναμετάδοση της συναλλαγής!
-ID Συναλλαγής: %1</translation>
+            <translation>Έγινε επιτυχής αναμετάδοση της συναλλαγής! ID Συναλλαγής: %1</translation>
         </message>
         <message>
             <source>Transaction broadcast failed: %1</source>
@@ -2240,6 +2465,22 @@ ID Συναλλαγής: %1</translation>
         <message>
             <source>Transaction status is unknown.</source>
             <translation>Η κατάσταση της συναλλαγής είναι άγνωστη.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Προειδοποίηση! Αυτή η ιδιωτική PSBT περιέχει ευαίσθητα στοιχεία συναλλαγής. Αντιγράψτε ή αποθηκεύστε τη μόνο σε αξιόπιστο προορισμό.</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Στέλνει ιδιωτικά %1 προς %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>ιδιωτικά ρέστα</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Η πρόθεση υπογραφής της ιδιωτικής συναλλαγής έχει εσφαλμένη μορφή.</translation>
         </message>
     </context>
     <context>
@@ -2333,6 +2574,11 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Εξερχόμενα</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Χρόνος απόκρισης</translation>
         </message>
     </context>
     <context>
@@ -2666,8 +2912,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Executing command using "%1" wallet</source>
-            <translation> 
-Εκτελέστε εντολή χρησιμοποιώντας το πορτοφόλι "%1"</translation>
+            <translation>Εκτελέστε εντολή χρησιμοποιώντας το πορτοφόλι "%1"</translation>
         </message>
         <message>
             <source>Executing…</source>
@@ -2709,6 +2954,178 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <source>Unknown</source>
             <translation>Άγνωστο(α)</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>Για να καθορίσετε μια ξεχωριστή θέση του φακέλου δεδομένων χρησιμοποιήστε την επιλογή '%1'.</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Η κατεύθυνση και ο τύπος της σύνδεσης κόμβου: %1</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Αναγνωριστικό περιόδου σύνδεσης</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Το πρωτόκολλο δικτύου αυτού του κόμβου συνδέεται μέσω: IPv4, IPv6, Onion, I2P ή CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Αν αναμεταδίδουμε συναλλαγές σε αυτόν τον κόμβο.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Αναμετάδοση Συναλλαγής</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Υψηλής ταχύτητας μετάδοση BIP152 συμπαγών block: %1</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Ο χρόνος που έχει παρέλθει από τη λήψη ενός νέου block - που πέρασε τους αρχικούς ελέγχους εγκυρότητας - ελήφθη από αυτόν τον κόμβο.</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Ο χρόνος που έχει παρέλθει από τη λήψη νέας συναλλαγής που έγινε δεκτή στο mempool από αυτόν τον κόμβο.</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Αν αναμεταδίδουμε διευθύνσεις σε αυτόν τον κόμβο.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Αναμετάδοση Διεύθυνσης</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Ο συνολικός αριθμός των διευθύνσεων που ελήφθησαν από αυτόν τον κόμβο και υποβλήθηκαν σε επεξεργασία (εξαιρούνται οι διευθύνσεις που απορρίφθηκαν λόγω περιορισμού ποσοστού).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Επεξεργασμένες Διευθύνσεις</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Ο συνολικός αριθμός των διευθύνσεων που ελήφθησαν από αυτόν τον κόμβο και απορρίφθηκαν (δεν υποβλήθηκαν σε επεξεργασία) λόγω περιορισμού ρυθμού.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Διευθύνσεις με Περιορισμό-Ρυθμού</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Πλήρες Εξερχόμενη Αναμετάδοση: προεπιλογή</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Μπλοκ Εξερχόμενης Αναμετάδοσης: δεν αναμεταδίδει συναλλαγές ή διευθύνσεις</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Χειροκίνητη Εξερχόμενη: προστέθηκε χρησιμοποιώντας RPC %1 ή %2/%3 επιλογών διαμόρφωσης</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Δοκιμαστική Εξερχόμενη: βραχύβια, για τον έλεγχο διευθύνσεων</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Ανάκτηση Εξερχόμενης Διεύθυνσης: βραχύβια, για την αναζήτηση διευθύνσεων</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>ανίχνευση: ο κόμβος μπορεί να είναι v1 ή v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: μη κρυπτογραφημένο, πρωτόκολλο μεταφοράς απλού κειμένου</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 κρυπτογραφημένο πρωτόκολλο μεταφοράς</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>επιλέξαμε τον κόμβο για υψηλή ταχύτητα αναμετάδοσης</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>δεν επιλέχθηκε υψηλού εύρους ζώνη αναμετάδοσης</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 η&amp;μέρα</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Καλώς ήρθατε στην %1 κονσόλα RPC.
+Χρησιμοποιήστε τα πάνω και τα κάτω βέλη για πλοήγηση στο ιστορικό και %2 εκκαθάριση της οθόνης.
+Χρησιμοποιήστε %3 και %4 για να αυξήσετε ή να μειώσετε το μέγεθος της γραμματοσειράς.
+Πληκτρολογήστε %5 για επισκόπηση των διαθέσιμων εντολών.
+Για περισσότερες πληροφορίες σχετικά με τη χρήση αυτής της κονσόλας, πληκτρολογήστε %6.
+
+%7ΠΡΟΕΙΔΟΠΟΙΗΣΗ: Οι απατεώνες/scammers είναι ενεργοί, λέγοντας στους χρήστες να πληκτρολογούν εντολές εδώ, κλέβοντας το περιεχόμενο του πορτοφολιού τους. Μην χρησιμοποιείτε αυτήν την κονσόλα χωρίς να κατανοήσετε πλήρως τις συνέπειες μιας εντολής.%8</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Παράθυρο κόμβου - [%1]</translation>
         </message>
     </context>
     <context>
@@ -2819,27 +3236,47 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργεί μια διεύθυνση SegWit P2SH που αρχίζει με 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργεί μια κληρονομική διεύθυνση που αρχίζει με το 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργεί μια εγγενή διεύθυνση.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Οι ιδιωτικές συναλλαγές του Nito.network ενεργοποιούνται στο μπλοκ %1. Τρέχουσα μπλοκ:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Το Bech32m (BIP-350) είναι μια αναβάθμιση στο Bech32, η υποστήριξη πορτοφολιού εξακολουθεί να είναι περιορισμένη.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Δημιουργεί μια διεύθυνση λήψης Bech32x Orchard που αρχίζει με nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2976,7 +3413,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Πάρτε Bech32x ιδιωτικά σημειώματα. Αφήστε το ανεξέλεγκτο για να δαπανήσετε διαφανείς UTXOs.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2992,8 +3429,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Warning: Fee estimation is currently not possible.</source>
-            <translation> 
-Προειδοποίηση: Προς το παρόν δεν είναι δυνατή η εκτίμηση των εξόδων..</translation>
+            <translation>Προειδοποίηση: Προς το παρόν δεν είναι δυνατή η εκτίμηση των εξόδων..</translation>
         </message>
         <message>
             <source>per kilobyte</source>
@@ -3041,7 +3477,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Καθορίστε μία εξατομικευμένη χρέωση ανά kB (1.000 bytes) του εικονικού μεγέθους της συναλλαγής.
 
-Σημείωση: Εφόσον η χρέωση υπολογίζεται ανά byte, ένας ρυθμός χρέωσης των «100 satoshis ανά kvB» για μέγεθος συναλλαγής 500 ψηφιακών bytes (το μισό του 1 kvB) θα απέφερε χρέωση μόλις 50 satoshis.</translation>
+Σημείωση: Εφόσον η χρέωση υπολογίζεται ανά byte, ένας ρυθμός χρέωσης των «100 nitoshis ανά kvB» για μέγεθος συναλλαγής 500 ψηφιακών bytes (το μισό του 1 kvB) θα απέφερε χρέωση μόλις 50 nitoshis.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3077,11 +3513,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Διαφανής :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Ιδιωτικά:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3121,15 +3557,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Ιδιωτική ισορροπία</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Διαφανής ισορροπία</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
-            <translation>%1 (%2 μπλοκς)</translation>
+            <translation>%1 (%2 μπλοκ)</translation>
         </message>
         <message>
             <source>Sign on device</source>
@@ -3212,8 +3648,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Not signalling Replace-By-Fee, BIP-125.</source>
-            <translation> 
-Δεν σηματοδοτεί την Aντικατάσταση-Aπό-Έξοδο, BIP-125.</translation>
+            <translation>Δεν σηματοδοτεί την Aντικατάσταση-Aπό-Έξοδο, BIP-125.</translation>
         </message>
         <message>
             <source>Total Amount</source>
@@ -3257,9 +3692,9 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Αναμένεται η έναρξη επιβεβαίωσης εντός %n μπλοκ.</numerusform>
+                <numerusform>Αναμένεται η έναρξη επιβεβαίωσης εντός %n μπλοκ.</numerusform>
             </translation>
         </message>
         <message>
@@ -3320,15 +3755,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Επιλέξτε το πολύ%1 επιβεβαιωμένες ιδιωτικές σημειώσεις.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Μείωση του αριθμού των ιδιωτικών αποδεκτών.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Προετοιμασία ιδιωτικής συναλλαγής…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3406,6 +3841,59 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>Το μέγιστο ποσό για άμεση αποστολή δεν είναι διαθέσιμο</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Όταν υπάρχει λιγότερος όγκος συναλλαγών από το χώρο στα μπλοκ, οι εξορυκτές καθώς και οι κόμβοι αναμετάδοσης μπορούν να επιβάλουν ένα ελάχιστο τέλος. Η πληρωμή μόνο αυτής της ελάχιστης αμοιβής είναι εντάξει, αλλά να γνωρίζετε ότι αυτό μπορεί να οδηγήσει σε μια συναλλαγή που δεν επιβεβαιώνεται ποτέ, όταν υπάρχει μεγαλύτερη ζήτηση για συναλλαγές Nito από ό, τι το δίκτυο μπορεί να επεξεργαστεί.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Ορίστε την διαδρομή script εξωτερικού υπογραφέα στις Επιλογές -&gt; Πορτοφόλι</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Δημιουργεί μια συναλλαγή Nito με μερική υπογραφή (PSBT) για χρήση με π.χ. ένα πορτοφόλι %1 εκτός σύνδεσης ή ένα hardware πορτοφόλι συμβατό με PSBT.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 από το πορτοφόλι '%2'</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Παρακαλώ, ελέγξτε τη συναλλαγή σας. Μπορείτε να δημιουργήσετε και να στείλετε αυτήν τη συναλλαγή ή να δημιουργήσετε μια μερικώς υπογεγραμμένη συναλλαγή Nito (PSBT), την οποία μπορείτε να αποθηκεύσετε ή να αντιγράψετε και στη συνέχεια να υπογράψετε, π.χ. με ένα πορτοφόλι εκτός σύνδεσης %1 ή ένα hardware πορτοφόλι συμβατό με PSBT.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Πηγή χρηματοδότησης</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Για να ελέγξετε τη λίστα παραληπτών, κάντε κλικ στην επιλογή "Εμφάνιση Λεπτομερειών..."</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Αποτυχία εξωτερικού υπογραφέα</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Το πορτοφόλι έχει πολλά μικρά UTXO. Το ποσό μειώθηκε στο μεγαλύτερο ποσό που ταιριάζει σε μία τυποποιημένη συναλλαγή. Στείλτε ξανά μετά την επιβεβαίωση για να συνεχίσετε την ενοποίηση.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3460,6 +3948,22 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Ένα μήνυμα που επισυνάφθηκε στο nito: URI το οποίο θα αποθηκευτεί με τη συναλλαγή για αναφορά. Σημείωση: Αυτό το μήνυμα δεν θα σταλεί μέσω του δικτύου Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>S&amp;ubtract fee from amount</source>
+            <translation>Α&amp;φερέστε το τέλος συναλλαγής από το ποσό</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Ένα μήνυμα που επισυνάπτεται στο Nito: URI το οποίο θα αποθηκευτεί με τη συναλλαγή για αναφορά σας. Σημείωση: Αυτό το μήνυμα δεν θα σταλεί μέσω του δικτύου Nito.</translation>
         </message>
     </context>
     <context>
@@ -3627,6 +4131,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Message verified.</source>
             <translation>Το μήνυμα επαληθεύτηκε.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -3707,9 +4219,9 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>ωριμάζει σε %n περισσότερα μπλοκ</numerusform>
+                <numerusform>ωριμάζει σε %n περισσότερα κομμάτια</numerusform>
             </translation>
         </message>
         <message>
@@ -3794,23 +4306,65 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Διεύθυνση πηγής μη διαθέσιμη</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 διευθύνσεις εισόδου</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Εμφάνιση διευθύνσεων εισόδου</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Κρύψτε τις διευθύνσεις εισόδου</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Ορισμένες διευθύνσεις εισόδου δεν είναι διαθέσιμες.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/μη επιβεβαιωμένες, στη mempool</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/μη επιβεβαιωμένες, όχι στη mempool</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Ιδιωτικότητας</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x ιδιωτική συναλλαγή</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Ιδιωτική πίστωση</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Δείκτης εκροής (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Ιδιωτικό χρέος</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Ιδιωτική ισορροπία αξίας</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Πολλαπλοί αποδέκτες</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Το πιστοποιητικό δεν επαληθεύτηκε)</translation>
         </message>
     </context>
     <context>
@@ -3920,7 +4474,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x ιδιωτικό σημειωματάριο</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3928,23 +4482,27 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x για διαφανή</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Ιδιωτικό λήφθηκε</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Ιδιωτική αποστολή</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Εσωτερική μεταφορά</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>Το δικό σας πορτοφόλι</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Πολλαπλοί παραλήπτες</translation>
         </message>
     </context>
     <context>
@@ -4102,6 +4660,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>to</source>
             <translation>προς</translation>
         </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Εμφάνιση σε %1</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4143,7 +4706,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Εισαγωγή ή δημιουργία πορτοφολιού</translation>
         </message>
     </context>
     <context>
@@ -4207,15 +4770,19 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Οι ιδιωτικές συναλλαγές του Nito.network ενεργοποιούνται στο μπλοκ %1. Τρέχουσα μπλοκ:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Οι ιδιωτικές συναλλαγές του Nito.network δεν είναι ενεργές σε αυτό το δίκτυο.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Η δημιουργία της συναλλαγής απέτυχε!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Προειδοποίηση: Αυτό μπορεί να πληρώσει την πρόσθετη προμήθεια μειώνοντας τις εξόδους ρέστων ή προσθέτοντας εισόδους, όταν είναι απαραίτητο. Μπορεί να προσθέσει μια νέα έξοδο ρέστων εάν δεν υπάρχει ήδη. Αυτές οι αλλαγές ενδέχεται να διαρρεύσουν την ιδιωτικότητα.</translation>
         </message>
     </context>
     <context>
@@ -4259,11 +4826,11 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Η φράση ανάκαμψη</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Εμφάνιση της φράσης ανάκτηση</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4300,6 +4867,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Η φράση ανάκτησης ελέγχει τα κεφάλαια που προέρχονται από το τεκμηριωμένο πεδίο εφαρμογής της. Κρατήστε backups wallet.dat για V3 ή εισαγόμενα διαφανή πλήκτρα. Απλώς αποκαλύψτε τη φράση σε ιδιωτικό μέρος και αποθηκεύστε την εκτός σύνδεσης.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Αυτό το πορτοφόλι απαιτεί την BIP39 κωδικοποίηση που έχετε αποθηκεύσει ξεχωριστά. Η φράση πρόσβασης δεν εμφανίζεται εδώ. Η επαναφορά μόνο με τη φράση ανάκτησης ανοίγει ένα διαφορετικό πορτοφόλι.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Γράψτε αυτές τις λέξεις με σειρά. Οποιοσδήποτε με αυτή τη φράση μπορεί να δαπανήσει τα κεφάλαια που καλύπτει. Ένα πορτοφόλι που αναβαθμίστηκε από το V3 εξακολουθεί να απαιτεί το backup wallet.dat για παλαιότερα διαφανή πλήκτρα.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>Απαιτείται διατύπωση BIP39: η διατύπωσή του δεν εμφανίζεται ή αποθηκεύεται μαζί με αυτές τις λέξεις. Χρειάζεστε την ακριβή φράση διαβατηρίου που αποθηκεύεται ξεχωριστά. η φράση ανάκτησης ανοίγει μόνο ένα διαφορετικό πορτοφόλι.</translation>
         </message>
     </context>
     <context>
@@ -4936,6 +5519,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Το πορτοφόλι είναι κλειδωμένο.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4977,6 +5564,26 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Απόκρυψη λεπτομερειών...</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

@@ -193,7 +193,7 @@ Solo es posible firmar con direcciones de tipo legacy.</translation>
         </message>
         <message>
             <source>Your wallet is about to be encrypted. </source>
-            <translation>Your wallet is about to be encrypted. </translation>
+            <translation>Tu billetera está a punto de encriptarse. </translation>
         </message>
         <message>
             <source>Your wallet is now encrypted. </source>
@@ -396,6 +396,94 @@ Solo es posible firmar con direcciones de tipo legacy.</translation>
                 <numerusform>%n año</numerusform>
                 <numerusform>%n años</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Manual</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Sensor</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Error: %1</source>
+            <translation>Error: %1</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>"%1" insertado</translation>
         </message>
     </context>
     <context>
@@ -872,11 +960,32 @@ Solo es posible firmar con direcciones de tipo legacy.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Mostrar frase de recuperación…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Mostrar la frase de recuperación BIP39 del monedero</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Este monedero funciona en la red %1. Sus monedas no tienen valor.</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
+        </message>
+        <message>
+            <source>Error: %1</source>
+            <translation>Error: %1</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1022,7 +1131,7 @@ Solo es posible firmar con direcciones de tipo legacy.</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Puede variar +/- %1 satoshi(s) por entrada.</translation>
+            <translation>Puede variar +/- %1 nitoshi(s) por entrada.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1035,6 +1144,14 @@ Solo es posible firmar con direcciones de tipo legacy.</translation>
         <message>
             <source>(change)</source>
             <translation>(cambio)</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1306,11 +1423,11 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Frase de recuperación</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Restaurar</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1318,31 +1435,85 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>palabra1 palabra2 ... palabra12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Crear o restaurar monedero</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Crea un monedero o restaura uno existente.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Asigna un nombre al monedero y elige cómo continuar.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Restaura este monedero desde una copia de seguridad de wallet.dat. Se conservará el historial del monedero guardado en ese archivo.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Restaurar desde un archivo wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Crea este monedero a partir de una frase de recuperación BIP39. Antes de abrir el monedero, se restauran automáticamente el historial completo de transacciones de la cadena y el saldo disponible.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Introduce 12 o 24 palabras en inglés de la lista BIP39, separadas por espacios. Antes de abrir el monedero, se restauran automáticamente el historial completo de transacciones de la cadena y el saldo disponible. Si ya existe una cadena local, se necesitan los índices del historial del monedero y los datos de los bloques sin podar.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Añada una frase de contraseña BIP39 independiente a la frase de recuperación. No es la contraseña de cifrado de wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Usar una frase de contraseña BIP39 opcional</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Esta frase de contraseña es un secreto adicional asociado a su frase de recuperación.
+Introdúzcala exactamente: un valor diferente abre una cartera diferente.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>Frase de contraseña BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Confirmar frase de contraseña BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostrar</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Es independiente de la contraseña que cifra wallet.dat. Los espacios, las mayúsculas, las minúsculas y todos los caracteres son significativos.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>He guardado esta frase de contraseña BIP39 exactamente y por separado de la frase de recuperación.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ocultar</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>La confirmación de la frase de contraseña BIP39 no coincide.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Confirme que ha guardado la frase de contraseña BIP39 exactamente y por separado.</translation>
         </message>
     </context>
     <context>
@@ -1504,7 +1675,7 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Al hacer clic en OK, %1 iniciará el proceso de descarga y procesará la cadena de bloques %4 completa (%2 GB), empezando con la transacción más antigua en %3 cuando %4 se ejecutó inicialmente.</translation>
+            <translation>Cuando haga clic en OK, %1 comenzará a descargar y procesar la cadena de bloques completa (%2 GB).</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1517,6 +1688,18 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         <message>
             <source>Use a custom data directory:</source>
             <translation>Usar un directorio de datos personalizado:</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
         </message>
     </context>
     <context>
@@ -1605,11 +1788,15 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Desconocido...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>Es posible que las transacciones recientes aún no sean visibles y que el saldo del monedero sea incorrecto. La información será correcta cuando el monedero termine de sincronizarse con la red Nito, como se detalla abajo.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
         </message>
     </context>
     <context>
@@ -1622,6 +1809,14 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Pegar dirección desde el portapapeles</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Abrir URI de Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1959,19 +2154,19 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Activar direcciones de recepción privadas Bech32x</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Habilitar direcciones de recepción Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Mostrar direcciones de recepción privadas Bech32x, saldos privados y controles de saldo privado después del bloque de activación.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Mostrar Legacy (P2PKH) y P2SH-SegWit en el selector de tipo de dirección de recepción.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -1988,6 +2183,30 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2081,15 +2300,35 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparente:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privado:</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Escaneo de la cartera en curso. Los saldos transparentes y privados aún pueden estar cargándose.</translation>
+        </message>
+        <message>
+            <source>Total:</source>
+            <translation>Total:</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Saldo disponible en UTXO transparentes</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Saldo disponible en notas privadas</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Versiones</translation>
         </message>
     </context>
     <context>
@@ -2227,6 +2466,22 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
             <source>Transaction status is unknown.</source>
             <translation>El estado de la transacción es desconocido.</translation>
         </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>¡Atención! Esta PSBT privada contiene datos confidenciales de la transacción. Cópiela o guárdela únicamente en un destino de confianza.</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Envía %1 en privado a %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>cambio privado</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>El formato de la intención de firma privada no es válido.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2319,6 +2574,11 @@ Si recibes este error, debes solicitar al comerciante que te proporcione un URI 
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Saliente</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Sonido</translation>
         </message>
     </context>
     <context>
@@ -2827,6 +3087,46 @@ Para obtener más información sobre cómo usar esta consola, escribe %6.
             <source>No</source>
             <translation>No</translation>
         </message>
+        <message>
+            <source>General</source>
+            <translation>General</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2952,27 +3252,43 @@ Para obtener más información sobre cómo usar esta consola, escribe %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Genera una dirección SegWit envuelta en P2SH que comienza con 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Genera una dirección heredada que comienza con 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Genera una dirección segwit nativa.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Formato antiguo (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Las transacciones privadas de Nito.network se activan en el bloque %1. Bloque actual: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Genera una dirección de recepción Bech32x Orchard que empieza por nito1x.</translation>
         </message>
     </context>
     <context>
@@ -3109,7 +3425,7 @@ Para obtener más información sobre cómo usar esta consola, escribe %6.
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Gastar notas privadas Bech32x. Déjelo sin marcar para gastar UTXO transparentes.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -3173,7 +3489,7 @@ Para obtener más información sobre cómo usar esta consola, escribe %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Especifica una comisión personalizada por kB (1000 bytes) del tamaño virtual de la transacción.
 
-Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por kvB" para una transacción de 500 bytes virtuales (la mitad de 1 kvB) produciría, en última instancia, una comisión de solo 50 satoshis.</translation>
+Nota: Dado que la comisión se calcula por byte, una tasa de "100 nitoshis por kvB" para una transacción de 500 bytes virtuales (la mitad de 1 kvB) produciría, en última instancia, una comisión de solo 50 nitoshis.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3209,11 +3525,11 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparente:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privado:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3253,11 +3569,11 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Saldo privado</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Saldo transparente</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3574,6 +3890,36 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
             <source>Immediate maximum unavailable</source>
             <translation>Máximo para envío inmediato no disponible</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Cuando hay menos volumen de transacciones que espacio en los bloques, los mineros, así como los nodos de retransmisión, pueden imponer una tarifa mínima. Pagar solo esta tarifa mínima está bien, pero tenga en cuenta que esto puede resultar en una transacción que nunca se confirma una vez que hay más demanda de transacciones de Nito de lo que la red puede procesar.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Fuente de fondos</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Para revisar la lista de destinatarios, haz clic en "Mostrar detalles..."</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>La billetera tiene muchos UTXOs pequeños. La cantidad se redujo al valor más grande que cabe en una transacción estándar. Envíe de nuevo después de la confirmación para continuar consolidando.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3632,6 +3978,18 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Un mensaje que se adjuntó al nito: URI que se almacenará con la transacción a modo de referencia. Nota: Este mensaje no se enviará por la red de Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Un mensaje que se adjuntó al URI de Nito: que se almacenará con la transacción para su referencia. Nota: Este mensaje no se enviará a través de la red de Nito.</translation>
         </message>
     </context>
     <context>
@@ -3798,6 +4156,14 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         <message>
             <source>Message verified.</source>
             <translation>Mensaje verificado.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -3998,6 +4364,34 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
             <source>Some input addresses are unavailable.</source>
             <translation>Algunas direcciones de entrada no están disponibles.</translation>
         </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privacidad</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Transacción privada Bech32x</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Crédito privado</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Índice de salida (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Débito privado</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Saldo de valor privado</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>varios destinatarios</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDescDialog</name>
@@ -4106,7 +4500,7 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Nota privada Bech32x</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -4114,7 +4508,7 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x a transparente</translation>
         </message>
         <message>
             <source>Private received</source>
@@ -4131,6 +4525,10 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         <message>
             <source>own wallet</source>
             <translation>monedero propio</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Varios destinatarios</translation>
         </message>
     </context>
     <context>
@@ -4330,7 +4728,11 @@ Ir a "Archivo &gt; Abrir billetera" para cargar una.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importar o crear una billetera</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
         </message>
     </context>
     <context>
@@ -4403,11 +4805,11 @@ Ir a "Archivo &gt; Abrir billetera" para cargar una.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Las transacciones privadas de Nito.network se activan en el bloque %1. Bloque actual: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Las transacciones privadas de Nito.network no están activas en esta red.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
@@ -4455,11 +4857,11 @@ Ir a "Archivo &gt; Abrir billetera" para cargar una.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Frase de recuperación</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Mostrar frase de recuperación</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4496,6 +4898,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>La frase de recuperación controla los fondos derivados de su alcance documentado. Conserve copias de seguridad de wallet.dat para las claves transparentes V3 o importadas. Muestre la frase solo en un lugar privado y guárdela sin conexión.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Esta cartera requiere la frase de contraseña BIP39 que guardó por separado. La frase de contraseña no se muestra aquí. Restaurar solo con la frase de recuperación abre una cartera diferente.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Escriba estas palabras en orden. Cualquiera que tenga esta frase puede gastar los fondos que cubre. Una cartera actualizada desde V3 sigue necesitando su copia de seguridad wallet.dat para las claves transparentes antiguas.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>Se requiere la frase de contraseña BIP39: no se muestra ni se almacena junto con estas palabras. Necesita la frase de contraseña exacta guardada por separado; la frase de recuperación por sí sola abre una cartera diferente.</translation>
         </message>
     </context>
     <context>
@@ -5575,6 +5993,10 @@ No se puede restaurar la copia de seguridad de la billetera.</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Valor no válido para -orchardthreads. Usa 0 para la selección automática o un valor de 1 a 16 para fijar el límite.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>La billetera está bloqueada.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5616,6 +6038,26 @@ No se puede restaurar la copia de seguridad de la billetera.</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Ocultar detalles...</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

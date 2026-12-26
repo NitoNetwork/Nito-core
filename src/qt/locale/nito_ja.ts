@@ -193,7 +193,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Your wallet is about to be encrypted. </source>
-            <translation>Your wallet is about to be encrypted. </translation>
+            <translation>ウォレットは暗号化されようとしています。 </translation>
         </message>
         <message>
             <source>Your wallet is now encrypted. </source>
@@ -416,6 +416,68 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>%1 kB</source>
             <translation>%1 KB</translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>埋込み "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>デフォルトシステムフォント "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>カスタム…</translation>
         </message>
     </context>
     <context>
@@ -903,11 +965,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>リカバリーフレーズを表示…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>ウォレットの BIP39 リカバリーフレーズを表示</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1057,7 +1127,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>インプット毎に %1 satoshi 前後変動する場合があります。</translation>
+            <translation>インプット毎に %1 nitoshi 前後変動する場合があります。</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1070,6 +1140,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>（お釣り）</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1341,11 +1415,11 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>リカバリーフレーズ</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>元に戻す</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1353,27 +1427,27 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>単語1 単語2 ... 単語12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>ウォレットを作成または復元</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>新しいウォレットを作成または既存のウォレットを復元します。</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>ウォレット名を入力してから、次の操作を選択してください。</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>既存の wallet.dat バックアップファイルからウォレットを復元します。ファイルに保存されたウォレットの履歴は保持されます。</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>wallet.dat ファイルから復元</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -1424,6 +1498,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>BIP39パスフレーズを別途、正確に保存したことを確認してください。</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>BIP39 リカバリーフレーズからこのウォレットを作成します。ウォレットを開く前に、ブロックチェーンから取得したすべての取引履歴と現在使用可能な残高が自動的に復元されます。</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>BIP39 の英単語を 12 語または 24 語、スペースで区切って入力してください。ウォレットを開く前に、ブロックチェーンから取得したすべての取引履歴と現在使用可能な残高が自動的に復元されます。既存のチェーンを使用する場合は、ウォレット履歴のインデックスと剪定されていないブロックデータが必要です。</translation>
         </message>
     </context>
     <context>
@@ -1585,7 +1667,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>[OK] をクリックすると、%1 は %4 が最初に起動されたときの %3 のうち最も古い取引から開始して、完全な %4 ブロック チェーン ( %2 GB) のダウンロードと処理を開始します。</translation>
+            <translation>クリックすると、%1 がダウンロードし、完全なブロックチェーンを処理し始めます(%2 GB)。</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1598,6 +1680,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Use a custom data directory:</source>
             <translation>カスタムデータディレクトリを使用:</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1686,11 +1776,15 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>不明...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>最近のトランザクションはまだ表示されていない可能性があり、ウォレット残高が正しくない場合があります。下記のとおりウォレットが Nito ネットワークとの同期を完了すると、この情報は正しくなります。</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
         </message>
     </context>
     <context>
@@ -1703,6 +1797,14 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>クリップボードからアドレスを貼り付け</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito URI を開く</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -2044,7 +2146,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy/P2SH アドレスの受信を有効にする</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -2052,7 +2154,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>受信アドレスタイプ選択器で Legacy (P2PKH) と P2SH-SegWit を表示します。</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -2069,6 +2171,30 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>&amp;OK</source>
             <translation>OK(&amp;O)</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>概要タブのフォント </translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2142,11 +2268,11 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>透明残高:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>プライベート残高:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2183,6 +2309,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>ウォレットをスキャン中です。透明残高とプライベート残高はまだ読み込み中の可能性があります。</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>透明な UTXO として保有する使用可能な残高</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>プライベートノートとして保有する使用可能な残高</translation>
         </message>
     </context>
     <context>
@@ -2320,6 +2454,22 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Transaction status is unknown.</source>
             <translation>取引の状態が不明です。</translation>
         </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>警告！この非公開 PSBT には機密性の高い取引情報が含まれています。コピーや保存は信頼できる場所に限ってください。</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>%1 を %2 に非公開で送金します</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>非公開のお釣り</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>非公開取引の署名意図の形式が正しくありません。</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2412,6 +2562,11 @@ BIP70には広範なセキュリティー上の問題があるので、ウォレ
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>外向き</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2916,6 +3071,50 @@ For more information on using this console, type %6.
             <source>Unknown</source>
             <translation>不明</translation>
         </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>ノードウィンドウ - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -3041,27 +3240,35 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>3 で始まる P2SH 包装 SegWit アドレスを生成します。</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>1 から始まる遺産アドレスを生成します。</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>ネイティブセグウィットアドレスを生成します。</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>従来形式 (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network プライベート取引はブロック %1 で有効になります。 現在のブロック: %2</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
         </message>
     </context>
     <context>
@@ -3266,7 +3473,7 @@ For more information on using this console, type %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>取引の仮想サイズのkB(1000 bytes)当たりのカスタム手数料を設定してください。
 
-注意: 手数料はbyte単位で計算されます。"100 satoshis / kvB"という手数料率のとき、500 仮想バイト (1 kvBの半分)の取引の手数料はたったの50 satoshisと計算されます。</translation>
+注意: 手数料はbyte単位で計算されます。"100 nitoshis / kvB"という手数料率のとき、500 仮想バイト (1 kvBの半分)の取引の手数料はたったの50 nitoshisと計算されます。</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3302,11 +3509,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>透明性:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>プライベート:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3376,7 +3583,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>オフラインの %1 ウォレット、あるいはPSBTに対応したハードウェアウォレットで使用するためのPSBT(部分的に署名された取引)を作成します。</translation>
+            <translation>例えばオフラインの %1 ウォレットや PSBT 互換のハードウェアウォレットで使うための部分署名 Nito トランザクション (PSBT) を作成します。</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -3684,6 +3891,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>すぐに送金できる上限額を取得できません</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>ブロック内のスペースよりも取引量が少ない場合、マイナーやリレーヤーノードは最小料金を課すことができます。 この最低料金だけを支払うことは良いことですが、ネットワークが処理できるよりもNitoの取引の需要が大きくなった場合、これが決して確認できない取引につながる可能性があることをご存知ください。</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>このウォレットには少額の UTXO が多数あるため、金額を標準トランザクション 1 件で送れる最大額まで減らしました。統合を続けるには、承認後にもう一度送信してください。</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3742,6 +3957,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>nito URIに添付されていたメッセージです。これは参照用として取引とともに保存されます。注意: メッセージは Nito ネットワーク上へ送信されません。</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Nito: URI に付属したメッセージは、あなたの参照のために取引と一緒に保存されます。 注意: このメッセージは Nito ネットワークを通して送信されません。</translation>
         </message>
     </context>
     <context>
@@ -3909,6 +4136,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Message verified.</source>
             <translation>メッセージは検証されました。</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -4056,7 +4291,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Output index (vout)</source>
-            <translation>???????? (vout)</translation>
+            <translation>出力インデックス (vout)</translation>
         </message>
         <message>
             <source>%1 (Certificate was not verified)</source>
@@ -4272,6 +4507,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Multiple recipients</source>
             <translation>複数の受取人</translation>
         </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
+        </message>
     </context>
     <context>
         <name>TransactionView</name>
@@ -4429,6 +4668,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>to</source>
             <translation>〜</translation>
         </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4470,7 +4713,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>ウォレットをインポートまたは作成</translation>
         </message>
     </context>
     <context>
@@ -4543,11 +4786,11 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network プライベート取引はブロック %1 で有効になります。 現在のブロック: %2</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network プライベート取引は、このネットワーク上でアクティブではありません。</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
@@ -5710,6 +5953,10 @@ Unable to restore backup of wallet.</source>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>-orchardthreads の値が無効です。自動設定には 0、上限を固定するには 1 から 16 の値を指定してください。</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>財布が閉じられています。</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5751,6 +5998,19 @@ Unable to restore backup of wallet.</source>
         <message>
             <source>Hide Details...</source>
             <translation>詳細を非表示...</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

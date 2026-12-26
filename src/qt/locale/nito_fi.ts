@@ -93,6 +93,18 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Exporting Failed</source>
             <translation>Vienti epäonnistui</translation>
         </message>
+        <message>
+            <source>Right-click to edit address or label</source>
+            <translation>Valitse hiiren kakkospainikkeella muokataksesi osoitetta tai nimikettä</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Osoitteiden lähettäminen - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Vastaanottava osoite - %1</translation>
+        </message>
     </context>
     <context>
         <name>AddressTableModel</name>
@@ -153,7 +165,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Varoitus: Jos salataan lompakko ja menetät salasanasi, voit &lt;b&gt;Menettää kaikki NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -165,7 +177,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>Syötä uusi salasanalause lompakolle &lt;br/&gt;Käytä salasanalausetta, jossa on &lt;b&gt;vähintään kymmenen sattumanvaraista merkkiä tai &lt;b&gt;vähintään kahdeksan sanaa&lt;/b&gt; .</translation>
+            <translation>Kirjoita lompakon uusi salasana.&lt;br/&gt;Käytä siis passin &lt;b&gt;Kymmenen tai useampia satunnaisia merkkejä&lt;/b&gt;, tai &lt;b&gt;Kahdeksan tai useampia sanoja&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
@@ -173,7 +185,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Muista, että salata lompakko ei voi täysin suojata NITO varastettu haittaohjelmia tartuttaa tietokoneeseen.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -376,12 +388,109 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
                 <numerusform>%n vuotta</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Täysi Rele</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Lohko Rele</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Tunturi</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>upotettu "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Järjestelmän oletuskirjasin "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Mukautettu…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Yleisnäkymä</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -526,7 +635,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Asetukset</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -613,11 +722,11 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>Lataa osittain allekirjoitettu nito-siirtotapahtuma</translation>
+            <translation>Lataa osittain allekirjoitettu Nito-liiketoimi</translation>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>Lataa osittain allekirjoitettu nito-siirtotapahtuma leikepöydältä</translation>
+            <translation>Lataa osittain allekirjoitettu Nito-tapahtuma leikepöydältä</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -831,11 +940,52 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Näytä palautuslause…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Näytä lompakon BIP39-palautuslause</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Lataa PSBT &amp;leikepöydältä…</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Siirrä lompakko</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Siirrä lompakko</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Tämä lompakko on käynnissä%1: ssä. Sen kolikoilla ei ole arvoa.</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>N&amp;äytä</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Esi synkronoidaan otsikot (%1%)…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Virhe luodessa lompakkoa</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Uutta lompakkoa ei voi luoda, ohjelmisto on käännetty ilman sqlite-tukea (tarvitaan kuvauslompakoissa)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -977,7 +1127,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Saattaa vaihdella +/- %1 satoshia per syöte.</translation>
+            <translation>Saattaa vaihdella +/- %1 nitoshia per syöte.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -990,6 +1140,18 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         <message>
             <source>(change)</source>
             <translation>(vaihtoraha)</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Kopioi tapahtumatunnus &amp;ID ja tulosindeksi</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>L&amp;kitse käyttämättömät</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1022,7 +1184,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Palauta lompakko</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1030,19 +1192,19 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Käytettävissä olevien varojen palauttaminen Walletiin &lt;b&gt;%1&lt;/b&gt; Toipumisen lauseen...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Lompakon palauttaminen &lt;b&gt;%1&lt;/b&gt; Varmuuskopiotiedostosta...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Lompakon palauttaminen epäonnistui</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Palauta lompakkovaroitus</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1079,7 +1241,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Avataan lompakkoa &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1103,6 +1265,16 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Wallet restored successfully.</source>
             <translation>Lompakon palauttaminen onnistui.</translation>
         </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Palauta lompakkovaroitus</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Palauta lompakkoviesti</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -1121,6 +1293,10 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         <message>
             <source>Are you sure you wish to close all wallets?</source>
             <translation>Haluatko varmasti sulkea kaikki lompakot?</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Haluatko varmasti sulkea lompakon &lt;i&gt;%1&lt;/i&gt;?</translation>
         </message>
     </context>
     <context>
@@ -1188,43 +1364,97 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Palautuslause</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Palauta</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Palauta palautuslauseella</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>sana1 sana2 ... sana12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Luo tai palauta lompakko</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Luo uusi lompakko tai palauta olemassa oleva lompakko.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Anna lompakon nimi ja valitse sitten miten jatkat.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Palauta tämä lompakko olemassa olevasta wallet.dat-varmuuskopiotiedostosta. Tämä pitää lompakon historian tallennettuna kyseiseen tiedostoon.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Palauta wallet.dat-tiedostosta</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Luo tämä lompakko BIP39-palautuslauseesta. Täydellinen ketjujohdannaisten tapahtumahistoria ja nykyiset käytettävissä olevat varat palautetaan automaattisesti ennen lompakon avaamista.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Syötä 12 tai 24 BIP39 Englanti sanat erillään tilat. Täydellinen ketjujohdannaisten tapahtumahistoria ja nykyiset käytettävissä olevat varat palautetaan automaattisesti ennen lompakon avaamista. Olemassa olevat ketjut vaativat lompakkohistorian indeksit ja leikkaamattomat lohkotiedot.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Lisää erillinen BIP39-passfrase palautuslausekkeeseen. Tämä ei ole wallet.dat salauksen salasana.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Käytä valinnaista BIP39-passfrasia</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Tämä salasana on ylimääräinen salaisuus, joka liittyy palautuslauseeseen.
+Syötä se tarkasti: eri arvo avaa eri lompakon.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 passfrase</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Vahvista BIP39-salasana</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Näytä</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Tämä salasana on erillinen kuin wallet.dat-tiedoston salaava salasana. Välilyönnit, isojen kirjainten käyttö ja kaikki merkit ovat merkittäviä.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Olen tallentanut tämän BIP39-passfrasen tarkasti ja erikseen palautuslausekkeesta.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Piilota</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39-salasanan vahvistus ei täsmää.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Vahvista, että olet tallentanut BIP39-salasanan tarkasti ja erikseen.</translation>
         </message>
     </context>
     <context>
@@ -1309,9 +1539,9 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB vapaata tilaa</numerusform>
+                <numerusform>%n GB vapaata tilaa</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1343,9 +1573,9 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(Riittää palauttamaan varmuuskopioita %n päivää vanha)</numerusform>
+                <numerusform>(Riittää palauttamaan varmuuskopioita %n päivää vanha)</numerusform>
             </translation>
         </message>
         <message>
@@ -1404,6 +1634,14 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Use a custom data directory:</source>
             <translation>Määritä oma kansio:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Kun valitset OK, %1 alkaa ladata ja käsitellä koko lohkoketjun (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1439,7 +1677,7 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Verkko ei hyväksy yrityksiä käyttää NITO-varoja, joihin vielä näkymättömät tapahtumat vaikuttavat.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1487,15 +1725,19 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Lompakkohistoriahakemisto</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Tunnistamaton..</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Viimeaikaiset tapahtumat eivät ehkä ole vielä näkyvissä, joten lompakon saldo voi olla virheellinen. Nämä tiedot ovat oikein, kun lompakko on synkronoitu Nito-verkkoon, kuten alla on kuvattu.</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Tuntematon. Esi-synkronointi otsikot (%1, %2%)...</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1750,14 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Liitä osoite leikepöydältä</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Avaa Nito-URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1808,35 +2058,96 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Ota yksityiset Bech32x-vastaanotusosoitteet käyttöön</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Ota Legacy/P2SH-vastaanotusosoitteet käyttöön</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Näytä Bech32x yksityiset vastaanottoosoitteet, yksityiset saldot ja yksityiset saldon valvonta aktivointilohkon jälkeen.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Näytä Legacy (P2PKH) ja P2SH-SegWit vastaanottavan osoitteen tyypin valitsimessa.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Orchard-todisteiden laskentasäikeet</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automaattinen</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Rajoita CPU-virtoja yksityisten transaktioiden todisteiden luomiseksi. Automaattinen käyttää enintään %1 käytettävissä olevia virstanpylväitä.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Aseta komentosarjan vahvistusketjujen määrä. Negatiiviset arvot vastaavat niiden ytimien määrää, jotka haluat jättää järjestelmälle vapaiksi.</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Määritetäänkö summasta vähennysmaksu oletusarvoksi vai ei.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Vähennä &amp;maksu oletuksena summasta</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Näytetäänkö PSBT-ohjaimet.</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>&amp;Ulkoisen allekirjoittajan komentosarjapolku</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Täysi polku %1 yhteensopivaan komentosarjaan (esim. C:\Downloads\hwi.exe tai /Users/you/Downloads/hwi.py). Varo: haittaohjelmat voivat varastaa kolikkosi!</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>Kolmannen osapuolen URL-osoitteet (esimerkiksi lohkokatselija), jotka näkyvät tapahtumien välilehdessä konteksttimenu-kohtien muodossa. %s URL-osoitteessa korvataan tapahtuman hashilla. Useat URL-osoitteet erotetaan toisistaan pystyviiva |:llä.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>&amp;Kolmannen osapuolen tapahtuma-URL-osoitteet</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Fontti Yleiskatsaus-välilehdellä: </translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Nykyiset asetukset varmuuskopioidaan klo"%1"</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1895,11 +2206,11 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Läpinäkyvä:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Yksityinen:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1935,7 +2246,23 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Lompakon skannaus käynnissä. Läpinäkyvät ja yksityiset saldot saattavat olla vielä latautumassa.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Läpinäkyvissä UTXO-tulosteissa käytettävissä oleva saldo</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Käytettävissä oleva saldo yksityisissä seteleissä</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Julkaisut</translation>
         </message>
     </context>
     <context>
@@ -2065,6 +2392,30 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Transaction status is unknown.</source>
             <translation>Siirron tila on tuntematon.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>PSBT-toiminnot</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Varoitus! Tämä yksityinen PSBT sisältää arkaluonteisia siirtotietoja. Kopioi tai tallenna se vain luotettavaan paikkaan.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Lähettää %1 kohteelle %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Lähettää yksityisesti summan %1 osoitteeseen %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>yksityinen vaihtoraha</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Yksityisen siirron allekirjoitusaikomuksen muoto on virheellinen.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2157,6 +2508,11 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Ulosmenevä</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Ikä</translation>
         </message>
     </context>
     <context>
@@ -2530,6 +2886,181 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
             <source>Unknown</source>
             <translation>Tuntematon</translation>
         </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Lohkohakemisto</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Kuljetuskerroksen versio: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Kuljetus</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324-istunto-tunnisteen sarake hexissä, jos sellainen on.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Istunnon tunniste</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Välitämmekö tapahtumat tälle vertaiselle.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Siirtokulu</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Suuren kaistanleveyden BIP152- kompakti lohkorele:%1</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Kulunut aika siitä, kun tältä vertaiskumppanilta vastaanotettiin muistiomme hyväksytty uusi tapahtuma.</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Välitämmekö osoitteet tälle vertaiselle.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Osoitevälitys</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Tältä vertaiselta käsiteltyjen osoitteiden kokonaismäärä (ei sisällä osoitteita, jotka hylättiin nopeusrajoituksen vuoksi).</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Tältä vertaiselta saatujen osoitteiden kokonaismäärä, jotka hylättiin (ei käsitelty) nopeusrajoituksen vuoksi.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Osoitteiden määrärajoitus</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Lähtevä täysi välitys: oletus</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: ei välitä tapahtumia tai osoitteita</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Lähtevä manuaalinen: lisätty käyttämällä RPC%1- tai %2/%3-määritysasetuksia</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: lyhytaikainen, osoitteiden testaamiseen</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Lähtevän osoitteen haku: lyhytkestoinen, osoitteiden pyytämiseen</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>havaitseminen: vertaiskumppani voi olla v1 tai v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: salaamaton, selväkielinen siirtoprotokolla</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324-salattu siirtoprotokolla</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>valitsimme korkean kaistanleveyden releen vertaislaitteen</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>vertaiskumppani valitsi meidät suuren kaistanleveyden välitykseen</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>suuren kaistanleveyden relettä ei ole valittu</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 p&amp;ivä</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Kopioi IP/verkkopeite</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Tervetuloa%1 RPC- konsoliin.
+Käytä ylös- ja alasnuolia navigoidaksesi historiassa ja%2 tyhjentääksesi näytön.
+Käytä%3 ja%4 suurentaaksesi tai pienentääksesi fonttikokoa.
+Kirjoita %5, niin saat yleiskuvan käytettävissä olevista komennoista.
+Saat lisätietoja tämän konsolin käyttämisestä kirjoittamalla %6.
+
+%7VARoitus: Huijarit ovat olleet aktiivisia, kertoneet käyttäjille kirjoittaa komentoja tähän, varastaneet heidän lompakkonsa sisällön. Älä käytä tätä konsolia ymmärtämättä täysin komennon haarautumista.%8</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Silmäluomien ikkuna - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2639,27 +3170,47 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Luo P2SH-kääritty SegWit-osoite, joka alkaa numerolla 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Luo perinnöllisen osoitteen, joka alkaa numerolla 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Luo natiivi segwit osoite.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network yksityiset transaktiot aktivoituvat lohkossa %1. Nykyinen lohko:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) on päivitys Bech32, mutta lompakkojen tuki on edelleen rajallinen.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Luo Bech32x Orchard vastaanottoosoitteen, joka alkaa nito1x:llä.</translation>
         </message>
     </context>
     <context>
@@ -2800,7 +3351,7 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Vietä Bech32x yksityisiä muistiinpanoja. Jätä tarkistamatta kuluttaa läpinäkyviä UTXO: ta.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2888,11 +3439,11 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Läpinäkyvä:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Yksityinen:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2932,11 +3483,11 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Yksityinen tasapaino</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Läpinäkyvä tasapaino</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -2962,7 +3513,7 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>Luo osittain allekirjoitetun nito-siirtotapahtuman (PSBT) käytettäväksi mm. offline %1 lompakko tai PSBT-yhteensopiva hardware-lompakko.</translation>
+            <translation>Luo osittain allekirjoitetun Nito-tapahtuman (PSBT) käytettäväksi esimerkiksi offline-lompakon %1 tai PSBT-yhteensopivan laitteistopalkkinon kanssa.</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -3072,9 +3623,9 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Vahvistuminen alkaa arviolta %n lohkon sisällä.</numerusform>
+                <numerusform>Vahvistuminen alkaa arviolta %n lohkon sisällä.</numerusform>
             </translation>
         </message>
         <message>
@@ -3135,15 +3686,15 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Valitse enintään %1 vahvistettu yksityinen muistiinpanoja.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Vähennä yksityisten vastaanottajien määrää.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Valmistellaan yksityistä transaktiota…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3221,6 +3772,62 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
             <source>Immediate maximum unavailable</source>
             <translation>Heti lähetettävä enimmäismäärä ei ole saatavilla</translation>
         </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Määritä mukautettu maksu kB:n (1 000 baittia) virtuaalisen koon mukaan.
+
+Huomautus: Koska maksu lasketaan per-byte-pohjalta, maksun määrä "100 nitoshia kvB:tä kohti" 500 virtuaalisen bytin (puolet 1 kvB:stä) transaktiokokoonpanosta johtaisi lopulta vain 50 nitoshin maksuun.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Kun kauppamäärä on pienempi kuin lohkojen tilaa, kaivostyöläiset ja siirtoputket voivat määrätä vähimmäismaksun. Maksaminen vain tämä vähimmäismaksu on vain hieno, mutta ole tietoinen siitä, että tämä voi johtaa koskaan vahvistavaan transaktioon, kun Nito-transaktioiden kysyntä on suurempi kuin verkko voi käsitellä.</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Älykäs maksu ei ole vielä alustettu. Tämä vie yleensä muutaman lohkon...)</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 lompakosta '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to %2</source>
+            <translation>%1 -%2</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Ole hyvä ja tarkista tapahtumasi. Voit luoda ja lähettää tämän tapahtuman tai luoda osittain allekirjoitetun Nito-tapahtuman (PSBT), jonka voit tallentaa tai kopioida ja allekirjoittaa esimerkiksi offline-ympäristössä%1lompakkoosi tai PSBT-yhteensopivalla laitteistolompakolla.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Rahoituksen lähde</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Valitse "Näytä yksityiskohdat" nähdäksesi listan vastaanottajsta.</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Ulkoisen allekirjoittajan virhe</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Lompakossa on paljon pieniä UTXO:ita. Summa pieneni suurimpaan arvoon, joka sopii yhteen tavanomaiseen liiketoimeen. Lähetä uudelleen vahvistuksen jälkeen jatkaaksesi konsolidointia.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3279,6 +3886,18 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Viesti joka liitettiin nito: URI:iin tallennetaan rahansiirtoon viitteeksi. Tätä viestiä ei lähetetä Nito-verkkoon.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Viesti, joka liitettiin Nito: URI:ään, joka tallennetaan transaktioon viittaukseksi. Huomautus: Tätä viestiä ei lähetetä Nito-verkoston kautta.</translation>
         </message>
     </context>
     <context>
@@ -3446,6 +4065,14 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
             <source>Message verified.</source>
             <translation>Viesti varmistettu.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
@@ -3526,9 +4153,9 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>kypsyy %n lohkon kuluttua</numerusform>
+                <numerusform>kypsyy %n lohkon kuluttua</numerusform>
             </translation>
         </message>
         <message>
@@ -3613,23 +4240,65 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Lähdeosoite ei ole käytettävissä</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 syöttöosoitteet</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Näytä syöttöosoitteet</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Piilota syöttöosoitteet</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Jotkin syöttöosoitteet eivät ole käytettävissä.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/vahvistamatonta, memory poolissa</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/vahvistamatonta, ei memory poolissa</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Yksityisyys</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x yksityinen transaktio</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Yksityinen luotto</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Tuotos indeksi (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Yksityinen velka</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Yksityinen arvon tasapaino</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Useita vastaanottajia</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Sertifikaattia ei ole todennettu)</translation>
         </message>
     </context>
     <context>
@@ -3739,7 +4408,7 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x yksityinen muistiinpano</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3747,23 +4416,27 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x läpinäkyväksi</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Vastaanotettu yksityisesti</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Yksityinen lähetetty</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Sisäinen siirto</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>Omia lompakkoja</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Useita vastaanottajia</translation>
         </message>
     </context>
     <context>
@@ -3893,6 +4566,39 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
             <source>to</source>
             <translation>vastaanottaja</translation>
         </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Kopioi &amp;raaka tapahtuma</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Kopioi koko tapahtuma  &amp;tiedot</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>&amp;Näytä tapahtuman tiedot</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>Lisää tapahtuman &amp;kuluja</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>H&amp;ylkää tapahtuma</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Muokkaa osoitekenttää</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Näytä %1</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3934,7 +4640,7 @@ Siirry osioon Tiedosto &gt; Avaa lompakko ladataksesi lompakon.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Tuo tai luo lompakko</translation>
         </message>
     </context>
     <context>
@@ -3998,15 +4704,19 @@ Siirry osioon Tiedosto &gt; Avaa lompakko ladataksesi lompakon.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network yksityiset transaktiot aktivoituvat lohkossa %1. Nykyinen lohko:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network yksityiset transaktiot eivät ole aktiivisia tällä verkostolla.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Rahansiirron luonti epäonnistui!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Varoitus: Tämä voi maksaa ylimääräisen maksun vähentämällä vaihtotuloja tai lisäämällä tuloja tarvittaessa. Se voi lisätä uuden vaihtotulojen, jos sellaista ei jo ole. Nämä muutokset voivat mahdollisesti vuotaa yksityisyyttä.</translation>
         </message>
     </context>
     <context>
@@ -4050,11 +4760,11 @@ Siirry osioon Tiedosto &gt; Avaa lompakko ladataksesi lompakon.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Palautuslause</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Näytä palautuslause</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4091,6 +4801,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Palautuslauseke ohjaa varoja, jotka on johdettu sen dokumentoidusta soveltamisalasta. Säilytä wallet.dat varmuuskopioita V3:lle tai tuodut läpinäkyvät avaimet. Vain paljastaa lause yksityisessä paikassa ja tallentaa sen offline-tilassa.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Tämä lompakko vaatii BIP39-salasanan, jonka tallensit erikseen. Passfrasia ei näy tässä. Palauttaminen vain palautuslausekkeen avulla avaa eri lompakon.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Kirjoita nämä sanat järjestyksessä. Jokainen, jolla on tämä lause, voi käyttää rahoja, joita se kattaa. V3:sta päivitetty lompakko vaatii edelleen wallet.dat-varmuuskopion vanhempia läpinäkyviä avaimia varten.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39-passphrase vaaditaan: passsphrase ei näytetä tai tallenneta näiden sanojen kanssa. Tarvitset tarkan salasanat tallennetaan erikseen; pelkästään palautuslause avaa toisen lompakon.</translation>
         </message>
     </context>
     <context>
@@ -4759,6 +5485,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Lompakko on lukittu.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4800,6 +5530,84 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Piilota tiedot...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Siirrä lompakko</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Oletko varma, että haluat siirtää lompakon &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Lompakon siirtäminen muuntaa tämän lompakon yhdeksi tai useammaksi kuvailluksi lompakoksi. Uusi lompakon varmuuskopio on tehtävä.
+Jos tämä lompakko sisältää vain katseltavia skriptejä, luodaan uusi lompakko, joka sisältää nämä katseltavat skriptit.
+Jos tämä lompakko sisältää ratkaistavia mutta ei katsottuja skriptejä, luodaan eri ja uusi lompakko, joka sisältää nämä skriptit.
+
+Siirtoprosessi luo varmuuskopion lompakosta ennen siirtoa. Tämä varmuuskopiotiedosto nimetään &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak ja se löytyy tämän lompakon hakemistosta. Virheellisen siirron sattuessa varmuuskopio voidaan palauttaa "Palauta lompakko" -toiminnolla.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Siirrä lompakko</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Siirretään lompakkoa &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Lompakko '%1' siirrettiin onnistuneesti.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Pelkästään katseltavissa olevat skriptit on siirretty uuteen lompakkoon nimeltä '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Ratkaistavat mutta ei katsotut skriptit on siirretty uuteen lompakkoon nimeltä '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Siirto epäonnistui</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Siirto onnistui</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Ei voinut luke asetusta "%1", %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

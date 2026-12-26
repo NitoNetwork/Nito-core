@@ -4,7 +4,7 @@
         <message>
             <location filename="../forms/addressbookpage.ui" line="+37" />
             <source>Right-click to edit address or label</source>
-            <translation type="unfinished" />
+            <translation>Right-click to edit address or label</translation>
         </message>
         <message>
             <location line="+27" />
@@ -14,7 +14,7 @@
         <message>
             <location line="+3" />
             <source>&amp;New</source>
-            <translation type="unfinished" />
+            <translation>&amp;New</translation>
         </message>
         <message>
             <location line="+14" />
@@ -24,12 +24,12 @@
         <message>
             <location line="+3" />
             <source>&amp;Copy</source>
-            <translation type="unfinished" />
+            <translation>&amp;Copy</translation>
         </message>
         <message>
             <location line="+67" />
             <source>C&amp;lose</source>
-            <translation type="unfinished" />
+            <translation>C&amp;lose</translation>
         </message>
         <message>
             <location line="-53" />
@@ -39,7 +39,7 @@
         <message>
             <location line="-71" />
             <source>Enter address or label to search</source>
-            <translation type="unfinished" />
+            <translation>Enter address or label to search</translation>
         </message>
         <message>
             <location line="+101" />
@@ -60,75 +60,76 @@
         <message>
             <location filename="../addressbookpage.cpp" line="-30" />
             <source>Choose the address to send coins to</source>
-            <translation type="unfinished" />
+            <translation>Choose the address to send coins to</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Choose the address to receive coins with</source>
-            <translation type="unfinished" />
+            <translation>Choose the address to receive coins with</translation>
         </message>
         <message>
             <location line="+5" />
             <source>C&amp;hoose</source>
-            <translation type="unfinished" />
+            <translation>C&amp;hoose</translation>
         </message>
         <message>
             <location line="+6" />
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation type="unfinished" />
+            <translation>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation type="unfinished" />
+            <translation>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+Signing is only possible with addresses of the type 'legacy'.</translation>
         </message>
         <message>
             <location line="+8" />
             <source>&amp;Copy Address</source>
-            <translation type="unfinished" />
+            <translation>&amp;Copy Address</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;Label</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;Label</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&amp;Edit</source>
-            <translation type="unfinished" />
+            <translation>&amp;Edit</translation>
         </message>
         <message>
             <location line="+165" />
             <source>Export Address List</source>
-            <translation type="unfinished" />
+            <translation>Export Address List</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Comma separated file</source>
             <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
-            <translation type="unfinished" />
+            <translation>Comma separated file</translation>
         </message>
         <message>
             <location line="+16" />
             <source>There was an error trying to save the address list to %1. Please try again.</source>
             <extracomment>An error message. %1 is a stand-in argument for the name of the file we attempted to save to.</extracomment>
-            <translation type="unfinished" />
+            <translation>There was an error trying to save the address list to %1. Please try again.</translation>
         </message>
         <message>
             <location line="+32" />
             <source>Sending addresses - %1</source>
-            <translation type="unfinished" />
+            <translation>Sending addresses - %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Receiving addresses - %1</source>
-            <translation type="unfinished" />
+            <translation>Receiving addresses - %1</translation>
         </message>
         <message>
             <location line="-36" />
             <source>Exporting Failed</source>
-            <translation type="unfinished" />
+            <translation>Exporting Failed</translation>
         </message>
     </context>
     <context>
@@ -136,17 +137,17 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location filename="../addresstablemodel.cpp" line="+167" />
             <source>Label</source>
-            <translation type="unfinished" />
+            <translation>Label</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Address</source>
-            <translation type="unfinished" />
+            <translation>Address</translation>
         </message>
         <message>
             <location line="+38" />
             <source>(no label)</source>
-            <translation type="unfinished" />
+            <translation>(no label)</translation>
         </message>
     </context>
     <context>
@@ -174,12 +175,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+14" />
             <source>Show passphrase</source>
-            <translation type="unfinished" />
+            <translation>Show passphrase</translation>
         </message>
         <message>
             <location filename="../askpassphrasedialog.cpp" line="+49" />
             <source>Encrypt wallet</source>
-            <translation type="unfinished" />
+            <translation>Encrypt wallet</translation>
         </message>
         <message>
             <location line="+3" />
@@ -189,17 +190,17 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+5" />
             <source>Unlock wallet</source>
-            <translation type="unfinished" />
+            <translation>Unlock wallet</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Change passphrase</source>
-            <translation type="unfinished" />
+            <translation>Change passphrase</translation>
         </message>
         <message>
             <location line="+47" />
             <source>Confirm wallet encryption</source>
-            <translation type="unfinished" />
+            <translation>Confirm wallet encryption</translation>
         </message>
         <message>
             <location line="+1" />
@@ -215,17 +216,17 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <location line="+18" />
             <location line="+58" />
             <source>Wallet encrypted</source>
-            <translation type="unfinished" />
+            <translation>Wallet encrypted</translation>
         </message>
         <message>
             <location line="-138" />
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation type="unfinished" />
+            <translation>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+15" />
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
-            <translation type="unfinished" />
+            <translation>Enter the old passphrase and new passphrase for the wallet.</translation>
         </message>
         <message>
             <location line="+54" />
@@ -245,70 +246,70 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+7" />
             <source>Your wallet is now encrypted. </source>
-            <translation type="unfinished" />
+            <translation>Your wallet is now encrypted. </translation>
         </message>
         <message>
             <location line="+2" />
             <source>IMPORTANT: Any previous backups you have made of your wallet file should be replaced with the newly generated, encrypted wallet file. For security reasons, previous backups of the unencrypted wallet file will become useless as soon as you start using the new, encrypted wallet.</source>
-            <translation type="unfinished" />
+            <translation>IMPORTANT: Any previous backups you have made of your wallet file should be replaced with the newly generated, encrypted wallet file. For security reasons, previous backups of the unencrypted wallet file will become useless as soon as you start using the new, encrypted wallet.</translation>
         </message>
         <message>
             <location line="+6" />
             <location line="+8" />
             <location line="+62" />
             <source>Wallet encryption failed</source>
-            <translation type="unfinished" />
+            <translation>Wallet encryption failed</translation>
         </message>
         <message>
             <location line="-69" />
             <source>Wallet encryption failed due to an internal error. Your wallet was not encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Wallet encryption failed due to an internal error. Your wallet was not encrypted.</translation>
         </message>
         <message>
             <location line="+8" />
             <location line="+62" />
             <source>The supplied passphrases do not match.</source>
-            <translation type="unfinished" />
+            <translation>The supplied passphrases do not match.</translation>
         </message>
         <message>
             <location line="-49" />
             <location line="+3" />
             <location line="+15" />
             <source>Wallet unlock failed</source>
-            <translation type="unfinished" />
+            <translation>Wallet unlock failed</translation>
         </message>
         <message>
             <location line="-17" />
             <location line="+34" />
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
-            <translation type="unfinished" />
+            <translation>The passphrase entered for the wallet decryption was incorrect.</translation>
         </message>
         <message>
             <location line="-31" />
             <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
-            <translation type="unfinished" />
+            <translation>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Wallet passphrase was successfully changed.</source>
-            <translation type="unfinished" />
+            <translation>Wallet passphrase was successfully changed.</translation>
         </message>
         <message>
             <location line="+7" />
             <location line="+3" />
             <source>Passphrase change failed</source>
-            <translation type="unfinished" />
+            <translation>Passphrase change failed</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
-            <translation type="unfinished" />
+            <translation>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</translation>
         </message>
         <message>
             <location line="+45" />
             <location line="+33" />
             <source>Warning: The Caps Lock key is on!</source>
-            <translation type="unfinished" />
+            <translation>Warning: The Caps Lock key is on!</translation>
         </message>
     </context>
     <context>
@@ -316,12 +317,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location filename="../bantablemodel.cpp" line="+85" />
             <source>IP/Netmask</source>
-            <translation type="unfinished" />
+            <translation>IP/Netmask</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Banned Until</source>
-            <translation type="unfinished" />
+            <translation>Banned Until</translation>
         </message>
     </context>
     <context>
@@ -329,27 +330,27 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location filename="../nito.cpp" line="+275" />
             <source>Settings file %1 might be corrupt or invalid.</source>
-            <translation type="unfinished" />
+            <translation>Settings file %1 might be corrupt or invalid.</translation>
         </message>
         <message>
             <location line="+179" />
             <source>Runaway exception</source>
-            <translation type="unfinished" />
+            <translation>Runaway exception</translation>
         </message>
         <message>
             <location line="+1" />
             <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
-            <translation type="unfinished" />
+            <translation>A fatal error occurred. %1 can no longer continue safely and will quit.</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Internal error</source>
-            <translation type="unfinished" />
+            <translation>Internal error</translation>
         </message>
         <message>
             <location line="+1" />
             <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
-            <translation type="unfinished" />
+            <translation>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</translation>
         </message>
     </context>
     <context>
@@ -392,12 +393,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+3" />
             <source>&amp;About %1</source>
-            <translation type="unfinished" />
+            <translation>&amp;About %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Show information about %1</source>
-            <translation type="unfinished" />
+            <translation>Show information about %1</translation>
         </message>
         <message>
             <location line="+3" />
@@ -412,33 +413,33 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+3" />
             <source>Modify configuration options for %1</source>
-            <translation type="unfinished" />
+            <translation>Modify configuration options for %1</translation>
         </message>
         <message>
             <location line="+44" />
             <source>Create a new wallet</source>
-            <translation type="unfinished" />
+            <translation>Create a new wallet</translation>
         </message>
         <message>
             <location line="+163" />
             <source>&amp;Minimize</source>
-            <translation type="unfinished" />
+            <translation>&amp;Minimize</translation>
         </message>
         <message>
             <location line="+79" />
             <source>Wallet:</source>
-            <translation type="unfinished" />
+            <translation>Wallet:</translation>
         </message>
         <message>
             <location line="+417" />
             <source>Network activity disabled.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation type="unfinished" />
+            <translation>Network activity disabled.</translation>
         </message>
         <message>
             <location line="+451" />
             <source>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</source>
-            <translation type="unfinished" />
+            <translation>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</translation>
         </message>
         <message>
             <location line="-1199" />
@@ -468,12 +469,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+38" />
             <source>&amp;Options…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Options…</translation>
         </message>
         <message>
             <location line="+5" />
             <source>&amp;Encrypt Wallet…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Encrypt Wallet…</translation>
         </message>
         <message>
             <location line="+1" />
@@ -483,17 +484,17 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+2" />
             <source>&amp;Backup Wallet…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Backup Wallet…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>&amp;Change Passphrase…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Change Passphrase…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Sign &amp;message…</source>
-            <translation type="unfinished" />
+            <translation>Sign &amp;message…</translation>
         </message>
         <message>
             <location line="+1" />
@@ -503,7 +504,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+1" />
             <source>&amp;Verify message…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Verify message…</translation>
         </message>
         <message>
             <location line="+1" />
@@ -513,12 +514,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+1" />
             <source>&amp;Load PSBT from file…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Load PSBT from file…</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Open &amp;URI…</source>
-            <translation type="unfinished" />
+            <translation>Open &amp;URI…</translation>
         </message>
         <message>
             <location line="+8" />
@@ -528,7 +529,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+3" />
             <source>Create Wallet…</source>
-            <translation type="unfinished" />
+            <translation>Create Wallet…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -558,7 +559,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+481" />
             <source>Syncing Headers (%1%)…</source>
-            <translation type="unfinished" />
+            <translation>Syncing Headers (%1%)…</translation>
         </message>
         <message>
             <location line="+58" />
@@ -568,12 +569,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+5" />
             <source>Indexing blocks on disk…</source>
-            <translation type="unfinished" />
+            <translation>Indexing blocks on disk…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Processing blocks on disk…</source>
-            <translation type="unfinished" />
+            <translation>Processing blocks on disk…</translation>
         </message>
         <message>
             <location line="+7" />
@@ -583,22 +584,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="-857" />
             <source>Request payments (generates QR codes and nito: URIs)</source>
-            <translation type="unfinished" />
+            <translation>Request payments (generates QR codes and nito: URIs)</translation>
         </message>
         <message>
             <location line="+65" />
             <source>Show the list of used sending addresses and labels</source>
-            <translation type="unfinished" />
+            <translation>Show the list of used sending addresses and labels</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Show the list of used receiving addresses and labels</source>
-            <translation type="unfinished" />
+            <translation>Show the list of used receiving addresses and labels</translation>
         </message>
         <message>
             <location line="+30" />
             <source>&amp;Command-line options</source>
-            <translation type="unfinished" />
+            <translation>&amp;Command-line options</translation>
         </message>
         <message numerus="yes">
             <location line="+769" />
@@ -616,7 +617,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+5" />
             <source>Catching up…</source>
-            <translation type="unfinished" />
+            <translation>Catching up…</translation>
         </message>
         <message>
             <location line="+19" />
@@ -651,57 +652,57 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="-842" />
             <source>Ctrl+Q</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Q</translation>
         </message>
         <message>
             <location line="+26" />
             <source>Load Partially Signed Nito Transaction</source>
-            <translation type="unfinished" />
+            <translation>Load Partially Signed Nito Transaction</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Load PSBT from &amp;clipboard…</source>
-            <translation type="unfinished" />
+            <translation>Load PSBT from &amp;clipboard…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation type="unfinished" />
+            <translation>Load Partially Signed Nito Transaction from clipboard</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Node window</source>
-            <translation type="unfinished" />
+            <translation>Node window</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Open node debugging and diagnostic console</source>
-            <translation type="unfinished" />
+            <translation>Open node debugging and diagnostic console</translation>
         </message>
         <message>
             <location line="+5" />
             <source>&amp;Sending addresses</source>
-            <translation type="unfinished" />
+            <translation>&amp;Sending addresses</translation>
         </message>
         <message>
             <location line="+2" />
             <source>&amp;Receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>&amp;Receiving addresses</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Open a nito: URI</source>
-            <translation type="unfinished" />
+            <translation>Open a nito: URI</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Open Wallet</source>
-            <translation type="unfinished" />
+            <translation>Open Wallet</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Open a wallet</source>
-            <translation type="unfinished" />
+            <translation>Open a wallet</translation>
         </message>
         <message>
             <location line="+4" />
@@ -712,13 +713,13 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <location line="+7" />
             <source>Restore Wallet…</source>
             <extracomment>Name of the menu item that restores wallet from a backup file.</extracomment>
-            <translation type="unfinished" />
+            <translation>Restore Wallet…</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Restore a wallet from a backup file</source>
             <extracomment>Status tip for Restore Wallet menu item</extracomment>
-            <translation type="unfinished" />
+            <translation>Restore a wallet from a backup file</translation>
         </message>
         <message>
             <location line="+3" />
@@ -738,51 +739,51 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+4" />
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation type="unfinished" />
+            <translation>Show the %1 help message to get a list with possible Nito command-line options</translation>
         </message>
         <message>
             <location line="+2" />
             <source>&amp;Mask values</source>
-            <translation type="unfinished" />
+            <translation>&amp;Mask values</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Mask the values in the Overview tab</source>
-            <translation type="unfinished" />
+            <translation>Mask the values in the Overview tab</translation>
         </message>
         <message>
             <location line="+31" />
             <source>default wallet</source>
-            <translation type="unfinished" />
+            <translation>default wallet</translation>
         </message>
         <message>
             <location line="+21" />
             <source>No wallets available</source>
-            <translation type="unfinished" />
+            <translation>No wallets available</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Wallet Data</source>
             <extracomment>Name of the wallet data file format.</extracomment>
-            <translation type="unfinished" />
+            <translation>Wallet Data</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Load Wallet Backup</source>
             <extracomment>The title for Restore Wallet File Windows</extracomment>
-            <translation type="unfinished" />
+            <translation>Load Wallet Backup</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Restore Wallet</source>
             <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
-            <translation type="unfinished" />
+            <translation>Restore Wallet</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Wallet Name</source>
             <extracomment>Label of the input field where the name of the wallet is entered.</extracomment>
-            <translation type="unfinished" />
+            <translation>Wallet Name</translation>
         </message>
         <message>
             <location line="+69" />
@@ -792,32 +793,32 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+3" />
             <source>Ctrl+M</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+M</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Zoom</source>
-            <translation type="unfinished" />
+            <translation>Zoom</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Main Window</source>
-            <translation type="unfinished" />
+            <translation>Main Window</translation>
         </message>
         <message>
             <location line="+279" />
             <source>%1 client</source>
-            <translation type="unfinished" />
+            <translation>%1 client</translation>
         </message>
         <message>
             <location line="+68" />
             <source>&amp;Hide</source>
-            <translation type="unfinished" />
+            <translation>&amp;Hide</translation>
         </message>
         <message>
             <location line="+1" />
             <source>S&amp;how</source>
-            <translation type="unfinished" />
+            <translation>S&amp;how</translation>
         </message>
         <message numerus="yes">
             <location line="+117" />
@@ -832,86 +833,92 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <location line="+10" />
             <source>Click for more actions.</source>
             <extracomment>A substring of the tooltip. "More actions" are available via the context menu.</extracomment>
-            <translation type="unfinished" />
+            <translation>Click for more actions.</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Show Peers tab</source>
             <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
-            <translation type="unfinished" />
+            <translation>Show Peers tab</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Disable network activity</source>
             <extracomment>A context menu item.</extracomment>
-            <translation type="unfinished" />
+            <translation>Disable network activity</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Enable network activity</source>
             <extracomment>A context menu item. The network activity was disabled previously.</extracomment>
-            <translation type="unfinished" />
+            <translation>Enable network activity</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Pre-syncing Headers (%1%)…</source>
-            <translation type="unfinished" />
+            <translation>Pre-syncing Headers (%1%)…</translation>
         </message>
         <message>
             <location line="+139" />
             <source>Error creating wallet</source>
-            <translation type="unfinished" />
+            <translation>Error creating wallet</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
-            <translation type="unfinished" />
+            <translation>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</translation>
         </message>
         <message>
             <location line="+25" />
             <source>Error: %1</source>
-            <translation type="unfinished" />
+            <translation>Error: %1</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Warning: %1</source>
-            <translation type="unfinished" />
+            <translation>Warning: %1</translation>
         </message>
         <message>
             <location line="+108" />
             <source>Date: %1
 </source>
-            <translation type="unfinished" />
+            <translation>Date: %1
+</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Amount: %1
 </source>
-            <translation type="unfinished" />
+            <translation>Amount: %1
+</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Wallet: %1
 </source>
-            <translation type="unfinished" />
+            <translation>Wallet: %1
+</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Type: %1
 </source>
-            <translation type="unfinished" />
+            <translation>Type: %1
+</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Label: %1
 </source>
-            <translation type="unfinished" />
+            <translation>Label: %1
+</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Address: %1
 </source>
-            <translation type="unfinished" />
+            <translation>Address: %1
+</translation>
         </message>
         <message>
             <location line="+1" />
@@ -926,17 +933,17 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+52" />
             <source>HD key generation is &lt;b&gt;enabled&lt;/b&gt;</source>
-            <translation type="unfinished" />
+            <translation>HD key generation is &lt;b&gt;enabled&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+0" />
             <source>HD key generation is &lt;b&gt;disabled&lt;/b&gt;</source>
-            <translation type="unfinished" />
+            <translation>HD key generation is &lt;b&gt;disabled&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Private key &lt;b&gt;disabled&lt;/b&gt;</source>
-            <translation type="unfinished" />
+            <translation>Private key &lt;b&gt;disabled&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+23" />
@@ -951,7 +958,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+119" />
             <source>Original message:</source>
-            <translation type="unfinished" />
+            <translation>Original message:</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
@@ -987,52 +994,52 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location filename="../forms/coincontroldialog.ui" line="+14" />
             <source>Coin Selection</source>
-            <translation type="unfinished" />
+            <translation>Coin Selection</translation>
         </message>
         <message>
             <location line="+37" />
             <source>Quantity:</source>
-            <translation type="unfinished" />
+            <translation>Quantity:</translation>
         </message>
         <message>
             <location line="+29" />
             <source>Bytes:</source>
-            <translation type="unfinished" />
+            <translation>Bytes:</translation>
         </message>
         <message>
             <location line="+45" />
             <source>Amount:</source>
-            <translation type="unfinished" />
+            <translation>Amount:</translation>
         </message>
         <message>
             <location line="+45" />
             <source>Fee:</source>
-            <translation type="unfinished" />
+            <translation>Fee:</translation>
         </message>
         <message>
             <location line="+48" />
             <source>After Fee:</source>
-            <translation type="unfinished" />
+            <translation>After Fee:</translation>
         </message>
         <message>
             <location line="+32" />
             <source>Change:</source>
-            <translation type="unfinished" />
+            <translation>Change:</translation>
         </message>
         <message>
             <location line="+56" />
             <source>(un)select all</source>
-            <translation type="unfinished" />
+            <translation>(un)select all</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Tree mode</source>
-            <translation type="unfinished" />
+            <translation>Tree mode</translation>
         </message>
         <message>
             <location line="+13" />
             <source>List mode</source>
-            <translation type="unfinished" />
+            <translation>List mode</translation>
         </message>
         <message>
             <location line="+56" />
@@ -1042,12 +1049,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+5" />
             <source>Received with label</source>
-            <translation type="unfinished" />
+            <translation>Received with label</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Received with address</source>
-            <translation type="unfinished" />
+            <translation>Received with address</translation>
         </message>
         <message>
             <location line="+5" />
@@ -1057,7 +1064,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+5" />
             <source>Confirmations</source>
-            <translation type="unfinished" />
+            <translation>Confirmations</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1067,88 +1074,92 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location filename="../coincontroldialog.cpp" line="+69" />
             <source>Copy amount</source>
-            <translation type="unfinished" />
+            <translation>Copy amount</translation>
         </message>
         <message>
             <location line="-11" />
             <source>&amp;Copy address</source>
-            <translation type="unfinished" />
+            <translation>&amp;Copy address</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;label</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;label</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;amount</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;amount</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy transaction &amp;ID and output index</source>
-            <translation type="unfinished" />
+            <translation>Copy transaction &amp;ID and output index</translation>
         </message>
         <message>
             <location line="+2" />
             <source>L&amp;ock unspent</source>
-            <translation type="unfinished" />
+            <translation>L&amp;ock unspent</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&amp;Unlock unspent</source>
-            <translation type="unfinished" />
+            <translation>&amp;Unlock unspent</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Copy quantity</source>
-            <translation type="unfinished" />
+            <translation>Copy quantity</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Copy fee</source>
-            <translation type="unfinished" />
+            <translation>Copy fee</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy after fee</source>
-            <translation type="unfinished" />
+            <translation>Copy after fee</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy bytes</source>
-            <translation type="unfinished" />
+            <translation>Copy bytes</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy change</source>
-            <translation type="unfinished" />
+            <translation>Copy change</translation>
         </message>
         <message>
             <location line="+298" />
             <source>(%1 locked)</source>
-            <translation type="unfinished" />
+            <translation>(%1 locked)</translation>
         </message>
         <message>
             <location line="+165" />
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation type="unfinished" />
+            <translation>Can vary +/- %1 nitoshi(s) per input.</translation>
         </message>
         <message>
             <location line="+45" />
             <location line="+54" />
             <source>(no label)</source>
-            <translation type="unfinished" />
+            <translation>(no label)</translation>
         </message>
         <message>
             <location line="-7" />
             <source>change from %1 (%2)</source>
-            <translation type="unfinished" />
+            <translation>change from %1 (%2)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>(change)</source>
-            <translation type="unfinished" />
+            <translation>(change)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1157,18 +1168,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <location filename="../walletcontroller.cpp" line="+246" />
             <source>Create Wallet</source>
             <extracomment>Title of window indicating the progress of creation of a new wallet.</extracomment>
-            <translation type="unfinished" />
+            <translation>Create Wallet</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
-            <translation type="unfinished" />
+            <translation>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <location line="+32" />
             <source>Create wallet failed</source>
-            <translation type="unfinished" />
+            <translation>Create wallet failed</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1181,12 +1192,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+2" />
             <source>Create wallet warning</source>
-            <translation type="unfinished" />
+            <translation>Create wallet warning</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Can't list signers</source>
-            <translation type="unfinished" />
+            <translation>Can't list signers</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1234,68 +1245,68 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+25" />
             <source>Wallet Name</source>
-            <translation type="unfinished" />
+            <translation>Wallet Name</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Wallet</source>
-            <translation type="unfinished" />
+            <translation>Wallet</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Encrypt the wallet. The wallet will be encrypted with a passphrase of your choice.</source>
-            <translation type="unfinished" />
+            <translation>Encrypt the wallet. The wallet will be encrypted with a passphrase of your choice.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Encrypt Wallet</source>
-            <translation type="unfinished" />
+            <translation>Encrypt Wallet</translation>
         </message>
         <message>
             <location line="+26" />
             <source>Advanced Options</source>
-            <translation type="unfinished" />
+            <translation>Advanced Options</translation>
         </message>
         <message>
             <location line="+21" />
             <source>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</source>
-            <translation type="unfinished" />
+            <translation>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Disable Private Keys</source>
-            <translation type="unfinished" />
+            <translation>Disable Private Keys</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</source>
-            <translation type="unfinished" />
+            <translation>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Make Blank Wallet</source>
-            <translation type="unfinished" />
+            <translation>Make Blank Wallet</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
-            <translation type="unfinished" />
+            <translation>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>External signer</source>
-            <translation type="unfinished" />
+            <translation>External signer</translation>
         </message>
         <message>
             <location filename="../createwalletdialog.cpp" line="+22" />
             <source>Create</source>
-            <translation type="unfinished" />
+            <translation>Create</translation>
         </message>
         <message>
             <location line="+68" />
             <source>Compiled without external signing support (required for external signing)</source>
             <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
-            <translation type="unfinished" />
+            <translation>Compiled without external signing support (required for external signing)</translation>
         </message>
         <message>
             <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
@@ -1403,12 +1414,12 @@ Enter it exactly: a different value opens a different wallet.</translation>
         <message>
             <location line="+10" />
             <source>The label associated with this address list entry</source>
-            <translation type="unfinished" />
+            <translation>The label associated with this address list entry</translation>
         </message>
         <message>
             <location line="+17" />
             <source>The address associated with this address list entry. This can only be modified for sending addresses.</source>
-            <translation type="unfinished" />
+            <translation>The address associated with this address list entry. This can only be modified for sending addresses.</translation>
         </message>
         <message>
             <location line="-10" />
@@ -1418,42 +1429,42 @@ Enter it exactly: a different value opens a different wallet.</translation>
         <message>
             <location filename="../editaddressdialog.cpp" line="+29" />
             <source>New sending address</source>
-            <translation type="unfinished" />
+            <translation>New sending address</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Edit receiving address</source>
-            <translation type="unfinished" />
+            <translation>Edit receiving address</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Edit sending address</source>
-            <translation type="unfinished" />
+            <translation>Edit sending address</translation>
         </message>
         <message>
             <location line="+77" />
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation type="unfinished" />
+            <translation>The entered address "%1" is not a valid Nito address.</translation>
         </message>
         <message>
             <location line="+33" />
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
-            <translation type="unfinished" />
+            <translation>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>The entered address "%1" is already in the address book with label "%2".</source>
-            <translation type="unfinished" />
+            <translation>The entered address "%1" is already in the address book with label "%2".</translation>
         </message>
         <message>
             <location line="-28" />
             <source>Could not unlock wallet.</source>
-            <translation type="unfinished" />
+            <translation>Could not unlock wallet.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>New key generation failed.</source>
-            <translation type="unfinished" />
+            <translation>New key generation failed.</translation>
         </message>
     </context>
     <context>
@@ -1494,12 +1505,12 @@ Enter it exactly: a different value opens a different wallet.</translation>
         <message>
             <location line="+4" />
             <source>About %1</source>
-            <translation type="unfinished" />
+            <translation>About %1</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Command-line options</source>
-            <translation type="unfinished" />
+            <translation>Command-line options</translation>
         </message>
     </context>
     <context>
@@ -1512,42 +1523,42 @@ Enter it exactly: a different value opens a different wallet.</translation>
         <message>
             <location line="+9" />
             <source>Welcome to %1.</source>
-            <translation type="unfinished" />
+            <translation>Welcome to %1.</translation>
         </message>
         <message>
             <location line="+26" />
             <source>As this is the first time the program is launched, you can choose where %1 will store its data.</source>
-            <translation type="unfinished" />
+            <translation>As this is the first time the program is launched, you can choose where %1 will store its data.</translation>
         </message>
         <message>
             <location line="+189" />
             <source>Limit block chain storage to</source>
-            <translation type="unfinished" />
+            <translation>Limit block chain storage to</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</source>
-            <translation type="unfinished" />
+            <translation>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</translation>
         </message>
         <message>
             <location line="+7" />
             <source> GB</source>
-            <translation type="unfinished" />
+            <translation> GB</translation>
         </message>
         <message>
             <location line="-32" />
             <source>This initial synchronisation is very demanding, and may expose hardware problems with your computer that had previously gone unnoticed. Each time you run %1, it will continue downloading where it left off.</source>
-            <translation type="unfinished" />
+            <translation>This initial synchronisation is very demanding, and may expose hardware problems with your computer that had previously gone unnoticed. Each time you run %1, it will continue downloading where it left off.</translation>
         </message>
         <message>
             <location line="-10" />
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation type="unfinished" />
+            <translation>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</translation>
         </message>
         <message>
             <location line="+20" />
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
-            <translation type="unfinished" />
+            <translation>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</translation>
         </message>
         <message>
             <location line="-160" />
@@ -1591,17 +1602,17 @@ Enter it exactly: a different value opens a different wallet.</translation>
         <message>
             <location line="+17" />
             <source>Choose data directory</source>
-            <translation type="unfinished" />
+            <translation>Choose data directory</translation>
         </message>
         <message>
             <location line="+55" />
             <source>At least %1 GB of data will be stored in this directory, and it will grow over time.</source>
-            <translation type="unfinished" />
+            <translation>At least %1 GB of data will be stored in this directory, and it will grow over time.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Approximately %1 GB of data will be stored in this directory.</source>
-            <translation type="unfinished" />
+            <translation>Approximately %1 GB of data will be stored in this directory.</translation>
         </message>
         <message numerus="yes">
             <location line="+9" />
@@ -1615,17 +1626,17 @@ Enter it exactly: a different value opens a different wallet.</translation>
         <message>
             <location line="+2" />
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation type="unfinished" />
+            <translation>%1 will download and store a copy of the Nito block chain.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>The wallet will also be stored in this directory.</source>
-            <translation type="unfinished" />
+            <translation>The wallet will also be stored in this directory.</translation>
         </message>
         <message>
             <location line="-144" />
             <source>Error: Specified data directory "%1" cannot be created.</source>
-            <translation type="unfinished" />
+            <translation>Error: Specified data directory "%1" cannot be created.</translation>
         </message>
         <message>
             <location line="+30" />
@@ -1730,13 +1741,13 @@ The migration process will create a backup of the wallet before migrating. This 
             <location line="+26" />
             <location filename="../modaloverlay.cpp" line="+152" />
             <source>Unknown…</source>
-            <translation type="unfinished" />
+            <translation>Unknown…</translation>
         </message>
         <message>
             <location line="+44" />
             <location line="+20" />
             <source>calculating…</source>
-            <translation type="unfinished" />
+            <translation>calculating…</translation>
         </message>
         <message>
             <location line="-77" />
@@ -1766,22 +1777,22 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+3" />
             <source>Esc</source>
-            <translation type="unfinished" />
+            <translation>Esc</translation>
         </message>
         <message>
             <location filename="../modaloverlay.cpp" line="-121" />
             <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
-            <translation type="unfinished" />
+            <translation>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</translation>
         </message>
         <message>
             <location line="+127" />
             <source>Unknown. Syncing Headers (%1, %2%)…</source>
-            <translation type="unfinished" />
+            <translation>Unknown. Syncing Headers (%1, %2%)…</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
-            <translation type="unfinished" />
+            <translation>Unknown. Pre-syncing Headers (%1, %2%)…</translation>
         </message>
         <message>
             <source>Wallet history index</source>
@@ -1802,7 +1813,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+8" />
             <source>URI:</source>
-            <translation type="unfinished" />
+            <translation>URI:</translation>
         </message>
         <message>
             <location line="+14" />
@@ -1810,29 +1821,33 @@ The migration process will create a backup of the wallet before migrating. This 
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Paste address from clipboard</translation>
         </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Open Nito URI</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
         <message>
             <location filename="../walletcontroller.cpp" line="-161" />
             <source>Open wallet failed</source>
-            <translation type="unfinished" />
+            <translation>Open wallet failed</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Open wallet warning</source>
-            <translation type="unfinished" />
+            <translation>Open wallet warning</translation>
         </message>
         <message>
             <location line="+10" />
             <source>default wallet</source>
-            <translation type="unfinished" />
+            <translation>default wallet</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Open Wallet</source>
             <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
-            <translation type="unfinished" />
+            <translation>Open Wallet</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1856,70 +1871,70 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+6" />
             <source>Automatically start %1 after logging in to the system.</source>
-            <translation type="unfinished" />
+            <translation>Automatically start %1 after logging in to the system.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>&amp;Start %1 on system login</source>
-            <translation type="unfinished" />
+            <translation>&amp;Start %1 on system login</translation>
         </message>
         <message>
             <location line="+22" />
             <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
-            <translation type="unfinished" />
+            <translation>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</translation>
         </message>
         <message>
             <location line="+53" />
             <source>Size of &amp;database cache</source>
-            <translation type="unfinished" />
+            <translation>Size of &amp;database cache</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Number of script &amp;verification threads</source>
-            <translation type="unfinished" />
+            <translation>Number of script &amp;verification threads</translation>
         </message>
         <message>
             <location line="+132" />
             <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
-            <translation type="unfinished" />
+            <translation>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</translation>
         </message>
         <message>
             <location line="+99" />
             <location line="+187" />
             <source>IP address of the proxy (e.g. IPv4: 127.0.0.1 / IPv6: ::1)</source>
-            <translation type="unfinished" />
+            <translation>IP address of the proxy (e.g. IPv4: 127.0.0.1 / IPv6: ::1)</translation>
         </message>
         <message>
             <location line="-118" />
             <location line="+23" />
             <location line="+23" />
             <source>Shows if the supplied default SOCKS5 proxy is used to reach peers via this network type.</source>
-            <translation type="unfinished" />
+            <translation>Shows if the supplied default SOCKS5 proxy is used to reach peers via this network type.</translation>
         </message>
         <message>
             <location line="+169" />
             <source>Minimize instead of exit the application when the window is closed. When this option is enabled, the application will be closed only after selecting Exit in the menu.</source>
-            <translation type="unfinished" />
+            <translation>Minimize instead of exit the application when the window is closed. When this option is enabled, the application will be closed only after selecting Exit in the menu.</translation>
         </message>
         <message>
             <location line="+107" />
             <source>Font in the Overview tab: </source>
-            <translation type="unfinished" />
+            <translation>Font in the Overview tab: </translation>
         </message>
         <message>
             <location line="+45" />
             <source>Options set in this dialog are overridden by the command line:</source>
-            <translation type="unfinished" />
+            <translation>Options set in this dialog are overridden by the command line:</translation>
         </message>
         <message>
             <location line="+45" />
             <source>Open the %1 configuration file from the working directory.</source>
-            <translation type="unfinished" />
+            <translation>Open the %1 configuration file from the working directory.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Open Configuration File</source>
-            <translation type="unfinished" />
+            <translation>Open Configuration File</translation>
         </message>
         <message>
             <location line="+10" />
@@ -1939,100 +1954,100 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="-254" />
             <source>Prune &amp;block storage to</source>
-            <translation type="unfinished" />
+            <translation>Prune &amp;block storage to</translation>
         </message>
         <message>
             <location line="+10" />
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <location line="+25" />
             <source>Reverting this setting requires re-downloading the entire blockchain.</source>
-            <translation type="unfinished" />
+            <translation>Reverting this setting requires re-downloading the entire blockchain.</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
             <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
-            <translation type="unfinished" />
+            <translation>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</translation>
         </message>
         <message>
             <location line="+19" />
             <source>MiB</source>
-            <translation type="unfinished" />
+            <translation>MiB</translation>
         </message>
         <message>
             <location line="+27" />
             <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
             <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
-            <translation type="unfinished" />
+            <translation>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</translation>
         </message>
         <message>
             <location line="+16" />
             <source>(0 = auto, &lt;0 = leave that many cores free)</source>
-            <translation type="unfinished" />
+            <translation>(0 = auto, &lt;0 = leave that many cores free)</translation>
         </message>
         <message>
             <location line="+22" />
             <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
             <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
-            <translation type="unfinished" />
+            <translation>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Enable R&amp;PC server</source>
             <extracomment>An Options window setting to enable the RPC server.</extracomment>
-            <translation type="unfinished" />
+            <translation>Enable R&amp;PC server</translation>
         </message>
         <message>
             <location line="+21" />
             <source>W&amp;allet</source>
-            <translation type="unfinished" />
+            <translation>W&amp;allet</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Whether to set subtract fee from amount as default or not.</source>
             <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
-            <translation type="unfinished" />
+            <translation>Whether to set subtract fee from amount as default or not.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Subtract &amp;fee from amount by default</source>
             <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
-            <translation type="unfinished" />
+            <translation>Subtract &amp;fee from amount by default</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Expert</source>
-            <translation type="unfinished" />
+            <translation>Expert</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Enable coin &amp;control features</source>
-            <translation type="unfinished" />
+            <translation>Enable coin &amp;control features</translation>
         </message>
         <message>
             <location line="+7" />
             <source>If you disable the spending of unconfirmed change, the change from a transaction cannot be used until that transaction has at least one confirmation. This also affects how your balance is computed.</source>
-            <translation type="unfinished" />
+            <translation>If you disable the spending of unconfirmed change, the change from a transaction cannot be used until that transaction has at least one confirmation. This also affects how your balance is computed.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>&amp;Spend unconfirmed change</source>
-            <translation type="unfinished" />
+            <translation>&amp;Spend unconfirmed change</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Enable &amp;PSBT controls</source>
             <extracomment>An options window setting to enable PSBT controls.</extracomment>
-            <translation type="unfinished" />
+            <translation>Enable &amp;PSBT controls</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Whether to show PSBT controls.</source>
             <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
-            <translation type="unfinished" />
+            <translation>Whether to show PSBT controls.</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
@@ -2053,12 +2068,12 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+10" />
             <source>External Signer (e.g. hardware wallet)</source>
-            <translation type="unfinished" />
+            <translation>External Signer (e.g. hardware wallet)</translation>
         </message>
         <message>
             <location line="+8" />
             <source>&amp;External signer script path</source>
-            <translation type="unfinished" />
+            <translation>&amp;External signer script path</translation>
         </message>
         <message>
             <location line="+42" />
@@ -2073,32 +2088,32 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+7" />
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation type="unfinished" />
+            <translation>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Map port using NA&amp;T-PMP</source>
-            <translation type="unfinished" />
+            <translation>Map port using NA&amp;T-PMP</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Accept connections from outside.</source>
-            <translation type="unfinished" />
+            <translation>Accept connections from outside.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Allow incomin&amp;g connections</source>
-            <translation type="unfinished" />
+            <translation>Allow incomin&amp;g connections</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation type="unfinished" />
+            <translation>Connect to the Nito network through a SOCKS5 proxy.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
-            <translation type="unfinished" />
+            <translation>&amp;Connect through SOCKS5 proxy (default proxy):</translation>
         </message>
         <message>
             <location line="+9" />
@@ -2121,22 +2136,22 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="-163" />
             <source>Used for reaching peers via:</source>
-            <translation type="unfinished" />
+            <translation>Used for reaching peers via:</translation>
         </message>
         <message>
             <location line="+23" />
             <source>IPv4</source>
-            <translation type="unfinished" />
+            <translation>IPv4</translation>
         </message>
         <message>
             <location line="+23" />
             <source>IPv6</source>
-            <translation type="unfinished" />
+            <translation>IPv6</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Tor</source>
-            <translation type="unfinished" />
+            <translation>Tor</translation>
         </message>
         <message>
             <location line="+130" />
@@ -2146,12 +2161,12 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+6" />
             <source>Show the icon in the system tray.</source>
-            <translation type="unfinished" />
+            <translation>Show the icon in the system tray.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>&amp;Show tray icon</source>
-            <translation type="unfinished" />
+            <translation>&amp;Show tray icon</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2181,7 +2196,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+13" />
             <source>The user interface language can be set here. This setting will take effect after restarting %1.</source>
-            <translation type="unfinished" />
+            <translation>The user interface language can be set here. This setting will take effect after restarting %1.</translation>
         </message>
         <message>
             <location line="+11" />
@@ -2197,27 +2212,27 @@ The migration process will create a backup of the wallet before migrating. This 
             <location line="+11" />
             <location line="+13" />
             <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
-            <translation type="unfinished" />
+            <translation>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</translation>
         </message>
         <message>
             <location line="-10" />
             <source>&amp;Third-party transaction URLs</source>
-            <translation type="unfinished" />
+            <translation>&amp;Third-party transaction URLs</translation>
         </message>
         <message>
             <location line="-517" />
             <source>Whether to show coin control features or not.</source>
-            <translation type="unfinished" />
+            <translation>Whether to show coin control features or not.</translation>
         </message>
         <message>
             <location line="+300" />
             <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
-            <translation type="unfinished" />
+            <translation>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
-            <translation type="unfinished" />
+            <translation>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</translation>
         </message>
         <message>
             <location line="+424" />
@@ -2233,7 +2248,7 @@ The migration process will create a backup of the wallet before migrating. This 
             <location filename="../optionsdialog.cpp" line="+152" />
             <source>Compiled without external signing support (required for external signing)</source>
             <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
-            <translation type="unfinished" />
+            <translation>Compiled without external signing support (required for external signing)</translation>
         </message>
         <message>
             <location line="+12" />
@@ -2243,7 +2258,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+74" />
             <source>none</source>
-            <translation type="unfinished" />
+            <translation>none</translation>
         </message>
         <message>
             <location line="+109" />
@@ -2274,18 +2289,18 @@ The migration process will create a backup of the wallet before migrating. This 
             <location line="+20" />
             <source>Configuration options</source>
             <extracomment>Window title text of pop-up box that allows opening up of configuration file.</extracomment>
-            <translation type="unfinished" />
+            <translation>Configuration options</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</source>
             <extracomment>Explanatory text about the priority order of instructions considered by client. The order from high to low being: command-line, configuration file, GUI settings.</extracomment>
-            <translation type="unfinished" />
+            <translation>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Continue</source>
-            <translation type="unfinished" />
+            <translation>Continue</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2300,12 +2315,12 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+0" />
             <source>The configuration file could not be opened.</source>
-            <translation type="unfinished" />
+            <translation>The configuration file could not be opened.</translation>
         </message>
         <message>
             <location line="+42" />
             <source>This change would require a client restart.</source>
-            <translation type="unfinished" />
+            <translation>This change would require a client restart.</translation>
         </message>
         <message>
             <location line="+28" />
@@ -2338,7 +2353,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location filename="../optionsmodel.cpp" line="+230" />
             <source>Could not read setting "%1", %2.</source>
-            <translation type="unfinished" />
+            <translation>Could not read setting "%1", %2.</translation>
         </message>
     </context>
     <context>
@@ -2369,12 +2384,12 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="-127" />
             <source>Watch-only:</source>
-            <translation type="unfinished" />
+            <translation>Watch-only:</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Available:</source>
-            <translation type="unfinished" />
+            <translation>Available:</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2384,7 +2399,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+35" />
             <source>Pending:</source>
-            <translation type="unfinished" />
+            <translation>Pending:</translation>
         </message>
         <message>
             <location line="-200" />
@@ -2404,7 +2419,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="-150" />
             <source>Balances</source>
-            <translation type="unfinished" />
+            <translation>Balances</translation>
         </message>
         <message>
             <location line="+140" />
@@ -2427,37 +2442,45 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+74" />
             <source>Your current balance in watch-only addresses</source>
-            <translation type="unfinished" />
+            <translation>Your current balance in watch-only addresses</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Spendable:</source>
-            <translation type="unfinished" />
+            <translation>Spendable:</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Recent transactions</source>
-            <translation type="unfinished" />
+            <translation>Recent transactions</translation>
         </message>
         <message>
             <location line="-275" />
             <source>Unconfirmed transactions to watch-only addresses</source>
-            <translation type="unfinished" />
+            <translation>Unconfirmed transactions to watch-only addresses</translation>
         </message>
         <message>
             <location line="+38" />
             <source>Mined balance in watch-only addresses that has not yet matured</source>
-            <translation type="unfinished" />
+            <translation>Mined balance in watch-only addresses that has not yet matured</translation>
         </message>
         <message>
             <location line="+110" />
             <source>Current total balance in watch-only addresses</source>
-            <translation type="unfinished" />
+            <translation>Current total balance in watch-only addresses</translation>
         </message>
         <message>
             <location filename="../overviewpage.cpp" line="+184" />
             <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
-            <translation type="unfinished" />
+            <translation>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Spendable balance held in transparent UTXOs</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Spendable balance held in private notes</translation>
         </message>
     </context>
     <context>
@@ -2465,27 +2488,27 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location filename="../forms/psbtoperationsdialog.ui" line="+14" />
             <source>PSBT Operations</source>
-            <translation type="unfinished" />
+            <translation>PSBT Operations</translation>
         </message>
         <message>
             <location line="+72" />
             <source>Sign Tx</source>
-            <translation type="unfinished" />
+            <translation>Sign Tx</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Broadcast Tx</source>
-            <translation type="unfinished" />
+            <translation>Broadcast Tx</translation>
         </message>
         <message>
             <location line="+20" />
             <source>Copy to Clipboard</source>
-            <translation type="unfinished" />
+            <translation>Copy to Clipboard</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Save…</source>
-            <translation type="unfinished" />
+            <translation>Save…</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2495,138 +2518,154 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location filename="../psbtoperationsdialog.cpp" line="+60" />
             <source>Failed to load transaction: %1</source>
-            <translation type="unfinished" />
+            <translation>Failed to load transaction: %1</translation>
         </message>
         <message>
             <location line="+25" />
             <source>Failed to sign transaction: %1</source>
-            <translation type="unfinished" />
+            <translation>Failed to sign transaction: %1</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Cannot sign inputs while wallet is locked.</source>
-            <translation type="unfinished" />
+            <translation>Cannot sign inputs while wallet is locked.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Could not sign any more inputs.</source>
-            <translation type="unfinished" />
+            <translation>Could not sign any more inputs.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Signed %1 inputs, but more signatures are still required.</source>
-            <translation type="unfinished" />
+            <translation>Signed %1 inputs, but more signatures are still required.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
-            <translation type="unfinished" />
+            <translation>Signed transaction successfully. Transaction is ready to broadcast.</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Unknown error processing transaction.</source>
-            <translation type="unfinished" />
+            <translation>Unknown error processing transaction.</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Transaction broadcast successfully! Transaction ID: %1</source>
-            <translation type="unfinished" />
+            <translation>Transaction broadcast successfully! Transaction ID: %1</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Transaction broadcast failed: %1</source>
-            <translation type="unfinished" />
+            <translation>Transaction broadcast failed: %1</translation>
         </message>
         <message>
             <location line="+9" />
             <source>PSBT copied to clipboard.</source>
-            <translation type="unfinished" />
+            <translation>PSBT copied to clipboard.</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Save Transaction Data</source>
-            <translation type="unfinished" />
+            <translation>Save Transaction Data</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Partially Signed Transaction (Binary)</source>
             <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
-            <translation type="unfinished" />
+            <translation>Partially Signed Transaction (Binary)</translation>
         </message>
         <message>
             <location line="+7" />
             <source>PSBT saved to disk.</source>
-            <translation type="unfinished" />
+            <translation>PSBT saved to disk.</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Sends %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>Sends %1 to %2</translation>
         </message>
         <message>
             <location line="+4" />
             <source>own address</source>
-            <translation type="unfinished" />
+            <translation>own address</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Unable to calculate transaction fee or total transaction amount.</source>
-            <translation type="unfinished" />
+            <translation>Unable to calculate transaction fee or total transaction amount.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Pays transaction fee: </source>
-            <translation type="unfinished" />
+            <translation>Pays transaction fee: </translation>
         </message>
         <message>
             <location line="+12" />
             <source>Total Amount</source>
-            <translation type="unfinished" />
+            <translation>Total Amount</translation>
         </message>
         <message>
             <location line="+3" />
             <source>or</source>
-            <translation type="unfinished" />
+            <translation>or</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Transaction has %1 unsigned inputs.</source>
-            <translation type="unfinished" />
+            <translation>Transaction has %1 unsigned inputs.</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Transaction is missing some information about inputs.</source>
-            <translation type="unfinished" />
+            <translation>Transaction is missing some information about inputs.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Transaction still needs signature(s).</source>
-            <translation type="unfinished" />
+            <translation>Transaction still needs signature(s).</translation>
         </message>
         <message>
             <location line="+3" />
             <source>(But no wallet is loaded.)</source>
-            <translation type="unfinished" />
+            <translation>(But no wallet is loaded.)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>(But this wallet cannot sign transactions.)</source>
-            <translation type="unfinished" />
+            <translation>(But this wallet cannot sign transactions.)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>(But this wallet does not have the right keys.)</source>
-            <translation type="unfinished" />
+            <translation>(But this wallet does not have the right keys.)</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Transaction is fully signed and ready for broadcast.</source>
-            <translation type="unfinished" />
+            <translation>Transaction is fully signed and ready for broadcast.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Transaction status is unknown.</source>
-            <translation type="unfinished" />
+            <translation>Transaction status is unknown.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Sends %1 privately to %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>private change</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Private signing intent is malformed.</translation>
         </message>
     </context>
     <context>
@@ -2634,12 +2673,12 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location filename="../paymentserver.cpp" line="+149" />
             <source>Payment request error</source>
-            <translation type="unfinished" />
+            <translation>Payment request error</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Cannot start nito: click-to-pay handler</source>
-            <translation type="unfinished" />
+            <translation>Cannot start nito: click-to-pay handler</translation>
         </message>
         <message>
             <location line="+48" />
@@ -2647,12 +2686,12 @@ The migration process will create a backup of the wallet before migrating. This 
             <location line="+6" />
             <location line="+7" />
             <source>URI handling</source>
-            <translation type="unfinished" />
+            <translation>URI handling</translation>
         </message>
         <message>
             <location line="-29" />
             <source>'nito://' is not a valid URI. Use 'nito:' instead.</source>
-            <translation type="unfinished" />
+            <translation>'nito://' is not a valid URI. Use 'nito:' instead.</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2660,17 +2699,19 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Cannot process payment request because BIP70 is not supported.
 Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
 If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
-            <translation type="unfinished" />
+            <translation>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</translation>
         </message>
         <message>
             <location line="-10" />
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation type="unfinished" />
+            <translation>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Payment request file handling</source>
-            <translation type="unfinished" />
+            <translation>Payment request file handling</translation>
         </message>
     </context>
     <context>
@@ -2679,55 +2720,55 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <location filename="../peertablemodel.h" line="+112" />
             <source>User Agent</source>
             <extracomment>Title of Peers Table column which contains the peer's User Agent string.</extracomment>
-            <translation type="unfinished" />
+            <translation>User Agent</translation>
         </message>
         <message>
             <location line="-9" />
             <source>Ping</source>
             <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Ping</translation>
         </message>
         <message>
             <location line="-18" />
             <source>Peer</source>
             <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
-            <translation type="unfinished" />
+            <translation>Peer</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Age</source>
             <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
-            <translation type="unfinished" />
+            <translation>Age</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Direction</source>
             <extracomment>Title of Peers Table column which indicates the direction the peer connection was initiated from.</extracomment>
-            <translation type="unfinished" />
+            <translation>Direction</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Sent</source>
             <extracomment>Title of Peers Table column which indicates the total amount of network information we have sent to the peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Sent</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Received</source>
             <extracomment>Title of Peers Table column which indicates the total amount of network information we have received from the peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Received</translation>
         </message>
         <message>
             <location line="-18" />
             <source>Address</source>
             <extracomment>Title of Peers Table column which contains the IP/Onion/I2P address of the connected peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Address</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Type</source>
             <extracomment>Title of Peers Table column which describes the type of peer connection. The "type" describes why the connection exists.</extracomment>
-            <translation type="unfinished" />
+            <translation>Type</translation>
         </message>
         <message>
             <location line="+3" />
@@ -2739,13 +2780,13 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <location filename="../peertablemodel.cpp" line="+77" />
             <source>Inbound</source>
             <extracomment>An Inbound Connection from a Peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Inbound</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Outbound</translation>
         </message>
     </context>
     <context>
@@ -2758,124 +2799,124 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location filename="../guiutil.cpp" line="+133" />
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation type="unfinished" />
+            <translation>Enter a Nito address (e.g. %1)</translation>
         </message>
         <message>
             <location line="+288" />
             <source>Ctrl+W</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+W</translation>
         </message>
         <message>
             <location line="+257" />
             <source>Unroutable</source>
-            <translation type="unfinished" />
+            <translation>Unroutable</translation>
         </message>
         <message>
             <location line="+2" />
             <source>IPv4</source>
             <comment>network name</comment>
             <extracomment>Name of IPv4 network in peer info</extracomment>
-            <translation type="unfinished" />
+            <translation>IPv4</translation>
         </message>
         <message>
             <location line="+2" />
             <source>IPv6</source>
             <comment>network name</comment>
             <extracomment>Name of IPv6 network in peer info</extracomment>
-            <translation type="unfinished" />
+            <translation>IPv6</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Onion</source>
             <comment>network name</comment>
             <extracomment>Name of Tor network in peer info</extracomment>
-            <translation type="unfinished" />
+            <translation>Onion</translation>
         </message>
         <message>
             <location line="+2" />
             <source>I2P</source>
             <comment>network name</comment>
             <extracomment>Name of I2P network in peer info</extracomment>
-            <translation type="unfinished" />
+            <translation>I2P</translation>
         </message>
         <message>
             <location line="+2" />
             <source>CJDNS</source>
             <comment>network name</comment>
             <extracomment>Name of CJDNS network in peer info</extracomment>
-            <translation type="unfinished" />
+            <translation>CJDNS</translation>
         </message>
         <message>
             <location line="+14" />
             <source>Inbound</source>
             <extracomment>An inbound connection from a peer. An inbound connection is a connection initiated by a peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Inbound</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Outbound</source>
             <extracomment>An outbound connection to a peer. An outbound connection is a connection initiated by us.</extracomment>
-            <translation type="unfinished" />
+            <translation>Outbound</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Full Relay</source>
             <extracomment>Peer connection type that relays all network information.</extracomment>
-            <translation type="unfinished" />
+            <translation>Full Relay</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Block Relay</source>
             <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
-            <translation type="unfinished" />
+            <translation>Block Relay</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Manual</source>
             <extracomment>Peer connection type established manually through one of several methods.</extracomment>
-            <translation type="unfinished" />
+            <translation>Manual</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Feeler</source>
             <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
-            <translation type="unfinished" />
+            <translation>Feeler</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Address Fetch</source>
             <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Address Fetch</translation>
         </message>
         <message>
             <location line="+12" />
             <location line="+12" />
             <source>%1 d</source>
-            <translation type="unfinished" />
+            <translation>%1 d</translation>
         </message>
         <message>
             <location line="-11" />
             <location line="+12" />
             <source>%1 h</source>
-            <translation type="unfinished" />
+            <translation>%1 h</translation>
         </message>
         <message>
             <location line="-11" />
             <location line="+12" />
             <source>%1 m</source>
-            <translation type="unfinished" />
+            <translation>%1 m</translation>
         </message>
         <message>
             <location line="-10" />
             <location line="+11" />
             <location line="+26" />
             <source>%1 s</source>
-            <translation type="unfinished" />
+            <translation>%1 s</translation>
         </message>
         <message>
             <location line="-12" />
             <source>None</source>
-            <translation type="unfinished" />
+            <translation>None</translation>
         </message>
         <message>
             <location line="+6" />
@@ -2885,7 +2926,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+1" />
             <source>%1 ms</source>
-            <translation type="unfinished" />
+            <translation>%1 ms</translation>
         </message>
         <message numerus="yes">
             <location line="+18" />
@@ -2931,7 +2972,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+0" />
             <source>%1 and %2</source>
-            <translation type="unfinished" />
+            <translation>%1 and %2</translation>
         </message>
         <message numerus="yes">
             <location line="+0" />
@@ -2944,66 +2985,66 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+8" />
             <source>%1 B</source>
-            <translation type="unfinished" />
+            <translation>%1 B</translation>
         </message>
         <message>
             <location line="+2" />
             <location filename="../rpcconsole.cpp" line="+1006" />
             <source>%1 kB</source>
-            <translation type="unfinished" />
+            <translation>%1 kB</translation>
         </message>
         <message>
             <location line="+2" />
             <location filename="../rpcconsole.cpp" line="+2" />
             <source>%1 MB</source>
-            <translation type="unfinished" />
+            <translation>%1 MB</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 GB</source>
-            <translation type="unfinished" />
+            <translation>%1 GB</translation>
         </message>
         <message>
             <location filename="../nito.cpp" line="-282" />
             <source>Do you want to reset settings to default values, or to abort without making changes?</source>
             <extracomment>Explanatory text shown on startup when the settings file cannot be read. Prompts user to make a choice between resetting or aborting.</extracomment>
-            <translation type="unfinished" />
+            <translation>Do you want to reset settings to default values, or to abort without making changes?</translation>
         </message>
         <message>
             <location line="+20" />
             <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
             <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
-            <translation type="unfinished" />
+            <translation>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</translation>
         </message>
         <message>
             <location line="+423" />
             <source>Error: %1</source>
-            <translation type="unfinished" />
+            <translation>Error: %1</translation>
         </message>
         <message>
             <location line="+73" />
             <source>%1 didn't yet exit safely…</source>
-            <translation type="unfinished" />
+            <translation>%1 didn't yet exit safely…</translation>
         </message>
         <message>
             <location filename="../modaloverlay.cpp" line="-40" />
             <source>unknown</source>
-            <translation type="unfinished" />
+            <translation>unknown</translation>
         </message>
         <message>
             <location filename="../optionsdialog.cpp" line="-389" />
             <source>Embedded "%1"</source>
-            <translation type="unfinished" />
+            <translation>Embedded "%1"</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Default system font "%1"</source>
-            <translation type="unfinished" />
+            <translation>Default system font "%1"</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Custom…</translation>
         </message>
     </context>
     <context>
@@ -3011,38 +3052,38 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location filename="../qrimagewidget.cpp" line="+30" />
             <source>&amp;Save Image…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Save Image…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&amp;Copy Image</source>
-            <translation type="unfinished" />
+            <translation>&amp;Copy Image</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Resulting URI too long, try to reduce the text for label / message.</source>
-            <translation type="unfinished" />
+            <translation>Resulting URI too long, try to reduce the text for label / message.</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Error encoding URI into QR Code.</source>
-            <translation type="unfinished" />
+            <translation>Error encoding URI into QR Code.</translation>
         </message>
         <message>
             <location line="+41" />
             <source>QR code support not available.</source>
-            <translation type="unfinished" />
+            <translation>QR code support not available.</translation>
         </message>
         <message>
             <location line="+30" />
             <source>Save QR Code</source>
-            <translation type="unfinished" />
+            <translation>Save QR Code</translation>
         </message>
         <message>
             <location line="+3" />
             <source>PNG Image</source>
             <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
-            <translation type="unfinished" />
+            <translation>PNG Image</translation>
         </message>
     </context>
     <context>
@@ -3104,27 +3145,27 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+15" />
             <source>General</source>
-            <translation type="unfinished" />
+            <translation>General</translation>
         </message>
         <message>
             <location line="+56" />
             <source>Datadir</source>
-            <translation type="unfinished" />
+            <translation>Datadir</translation>
         </message>
         <message>
             <location line="+10" />
             <source>To specify a non-default location of the data directory use the '%1' option.</source>
-            <translation type="unfinished" />
+            <translation>To specify a non-default location of the data directory use the '%1' option.</translation>
         </message>
         <message>
             <location line="+19" />
             <source>Blocksdir</source>
-            <translation type="unfinished" />
+            <translation>Blocksdir</translation>
         </message>
         <message>
             <location line="+10" />
             <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
-            <translation type="unfinished" />
+            <translation>To specify a non-default location of the blocks directory use the '%1' option.</translation>
         </message>
         <message>
             <location line="+19" />
@@ -3140,7 +3181,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="-937" />
             <source>Name</source>
-            <translation type="unfinished" />
+            <translation>Name</translation>
         </message>
         <message>
             <location line="+23" />
@@ -3155,27 +3196,27 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+59" />
             <source>Memory Pool</source>
-            <translation type="unfinished" />
+            <translation>Memory Pool</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Current number of transactions</source>
-            <translation type="unfinished" />
+            <translation>Current number of transactions</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Memory usage</source>
-            <translation type="unfinished" />
+            <translation>Memory usage</translation>
         </message>
         <message>
             <location line="+94" />
             <source>Wallet: </source>
-            <translation type="unfinished" />
+            <translation>Wallet: </translation>
         </message>
         <message>
             <location line="+11" />
             <source>(none)</source>
-            <translation type="unfinished" />
+            <translation>(none)</translation>
         </message>
         <message>
             <location line="+211" />
@@ -3186,252 +3227,252 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <location line="+80" />
             <location line="+760" />
             <source>Received</source>
-            <translation type="unfinished" />
+            <translation>Received</translation>
         </message>
         <message>
             <location line="-680" />
             <location line="+657" />
             <source>Sent</source>
-            <translation type="unfinished" />
+            <translation>Sent</translation>
         </message>
         <message>
             <location line="-616" />
             <source>&amp;Peers</source>
-            <translation type="unfinished" />
+            <translation>&amp;Peers</translation>
         </message>
         <message>
             <location line="+76" />
             <source>Banned peers</source>
-            <translation type="unfinished" />
+            <translation>Banned peers</translation>
         </message>
         <message>
             <location line="+68" />
             <location filename="../rpcconsole.cpp" line="+165" />
             <source>Select a peer to view detailed information.</source>
-            <translation type="unfinished" />
+            <translation>Select a peer to view detailed information.</translation>
         </message>
         <message>
             <location line="+80" />
             <source>The transport layer version: %1</source>
-            <translation type="unfinished" />
+            <translation>The transport layer version: %1</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Transport</source>
-            <translation type="unfinished" />
+            <translation>Transport</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The BIP324 session ID string in hex, if any.</source>
-            <translation type="unfinished" />
+            <translation>The BIP324 session ID string in hex, if any.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Session ID</source>
-            <translation type="unfinished" />
+            <translation>Session ID</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Version</source>
-            <translation type="unfinished" />
+            <translation>Version</translation>
         </message>
         <message>
             <location line="+72" />
             <source>Whether we relay transactions to this peer.</source>
-            <translation type="unfinished" />
+            <translation>Whether we relay transactions to this peer.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Transaction Relay</source>
-            <translation type="unfinished" />
+            <translation>Transaction Relay</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Starting Block</source>
-            <translation type="unfinished" />
+            <translation>Starting Block</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Synced Headers</source>
-            <translation type="unfinished" />
+            <translation>Synced Headers</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Synced Blocks</source>
-            <translation type="unfinished" />
+            <translation>Synced Blocks</translation>
         </message>
         <message>
             <location line="+75" />
             <source>Last Transaction</source>
-            <translation type="unfinished" />
+            <translation>Last Transaction</translation>
         </message>
         <message>
             <location line="+210" />
             <source>The mapped Autonomous System used for diversifying peer selection.</source>
-            <translation type="unfinished" />
+            <translation>The mapped Autonomous System used for diversifying peer selection.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Mapped AS</source>
-            <translation type="unfinished" />
+            <translation>Mapped AS</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Whether we relay addresses to this peer.</source>
             <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
-            <translation type="unfinished" />
+            <translation>Whether we relay addresses to this peer.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Address Relay</source>
             <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
-            <translation type="unfinished" />
+            <translation>Address Relay</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
             <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
-            <translation type="unfinished" />
+            <translation>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</translation>
         </message>
         <message>
             <location line="+26" />
             <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
             <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
-            <translation type="unfinished" />
+            <translation>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</translation>
         </message>
         <message>
             <location line="-23" />
             <source>Addresses Processed</source>
             <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
-            <translation type="unfinished" />
+            <translation>Addresses Processed</translation>
         </message>
         <message>
             <location line="+26" />
             <source>Addresses Rate-Limited</source>
             <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
-            <translation type="unfinished" />
+            <translation>Addresses Rate-Limited</translation>
         </message>
         <message>
             <location line="-1616" />
             <location line="+1103" />
             <source>User Agent</source>
-            <translation type="unfinished" />
+            <translation>User Agent</translation>
         </message>
         <message>
             <location line="-1177" />
             <source>Node window</source>
-            <translation type="unfinished" />
+            <translation>Node window</translation>
         </message>
         <message>
             <location line="+253" />
             <source>Current block height</source>
-            <translation type="unfinished" />
+            <translation>Current block height</translation>
         </message>
         <message>
             <location line="+130" />
             <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
-            <translation type="unfinished" />
+            <translation>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</translation>
         </message>
         <message>
             <location line="+78" />
             <source>Decrease font size</source>
-            <translation type="unfinished" />
+            <translation>Decrease font size</translation>
         </message>
         <message>
             <location line="+20" />
             <source>Increase font size</source>
-            <translation type="unfinished" />
+            <translation>Increase font size</translation>
         </message>
         <message>
             <location line="+546" />
             <source>Permissions</source>
-            <translation type="unfinished" />
+            <translation>Permissions</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The direction and type of peer connection: %1</source>
-            <translation type="unfinished" />
+            <translation>The direction and type of peer connection: %1</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Direction/Type</source>
-            <translation type="unfinished" />
+            <translation>Direction/Type</translation>
         </message>
         <message>
             <location line="+75" />
             <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
-            <translation type="unfinished" />
+            <translation>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</translation>
         </message>
         <message>
             <location line="+72" />
             <source>Services</source>
-            <translation type="unfinished" />
+            <translation>Services</translation>
         </message>
         <message>
             <location line="+52" />
             <source>High bandwidth BIP152 compact block relay: %1</source>
-            <translation type="unfinished" />
+            <translation>High bandwidth BIP152 compact block relay: %1</translation>
         </message>
         <message>
             <location line="+3" />
             <source>High Bandwidth</source>
-            <translation type="unfinished" />
+            <translation>High Bandwidth</translation>
         </message>
         <message>
             <location line="+92" />
             <source>Connection Time</source>
-            <translation type="unfinished" />
+            <translation>Connection Time</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
-            <translation type="unfinished" />
+            <translation>Elapsed time since a novel block passing initial validity checks was received from this peer.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Last Block</source>
-            <translation type="unfinished" />
+            <translation>Last Block</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
             <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
-            <translation type="unfinished" />
+            <translation>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</translation>
         </message>
         <message>
             <location line="+26" />
             <source>Last Send</source>
-            <translation type="unfinished" />
+            <translation>Last Send</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Last Receive</source>
-            <translation type="unfinished" />
+            <translation>Last Receive</translation>
         </message>
         <message>
             <location line="+69" />
             <source>Ping Time</source>
-            <translation type="unfinished" />
+            <translation>Ping Time</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The duration of a currently outstanding ping.</source>
-            <translation type="unfinished" />
+            <translation>The duration of a currently outstanding ping.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Ping Wait</source>
-            <translation type="unfinished" />
+            <translation>Ping Wait</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Min Ping</source>
-            <translation type="unfinished" />
+            <translation>Min Ping</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Time Offset</source>
-            <translation type="unfinished" />
+            <translation>Time Offset</translation>
         </message>
         <message>
             <location line="-1310" />
@@ -3451,22 +3492,22 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+187" />
             <source>&amp;Network Traffic</source>
-            <translation type="unfinished" />
+            <translation>&amp;Network Traffic</translation>
         </message>
         <message>
             <location line="+68" />
             <source>Totals</source>
-            <translation type="unfinished" />
+            <translation>Totals</translation>
         </message>
         <message>
             <location filename="../rpcconsole.cpp" line="-203" />
             <source>In:</source>
-            <translation type="unfinished" />
+            <translation>In:</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Out:</source>
-            <translation type="unfinished" />
+            <translation>Out:</translation>
         </message>
         <message>
             <location filename="../forms/debugwindow.ui" line="-291" />
@@ -3491,197 +3532,197 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+0" />
             <source>To</source>
-            <translation type="unfinished" />
+            <translation>To</translation>
         </message>
         <message>
             <location line="+0" />
             <source>From</source>
-            <translation type="unfinished" />
+            <translation>From</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Ban for</source>
-            <translation type="unfinished" />
+            <translation>Ban for</translation>
         </message>
         <message>
             <location line="+42" />
             <source>Never</source>
-            <translation type="unfinished" />
+            <translation>Never</translation>
         </message>
         <message>
             <location filename="../rpcconsole.cpp" line="-475" />
             <source>Inbound: initiated by peer</source>
             <extracomment>Explanatory text for an inbound peer connection.</extracomment>
-            <translation type="unfinished" />
+            <translation>Inbound: initiated by peer</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Outbound Full Relay: default</source>
             <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
-            <translation type="unfinished" />
+            <translation>Outbound Full Relay: default</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Outbound Block Relay: does not relay transactions or addresses</source>
             <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
-            <translation type="unfinished" />
+            <translation>Outbound Block Relay: does not relay transactions or addresses</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
             <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
-            <translation type="unfinished" />
+            <translation>Outbound Manual: added using RPC %1 or %2/%3 configuration options</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Outbound Feeler: short-lived, for testing addresses</source>
             <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
-            <translation type="unfinished" />
+            <translation>Outbound Feeler: short-lived, for testing addresses</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
             <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Outbound Address Fetch: short-lived, for soliciting addresses</translation>
         </message>
         <message>
             <location line="+5" />
             <source>detecting: peer could be v1 or v2</source>
             <extracomment>Explanatory text for "detecting" transport type.</extracomment>
-            <translation type="unfinished" />
+            <translation>detecting: peer could be v1 or v2</translation>
         </message>
         <message>
             <location line="+2" />
             <source>v1: unencrypted, plaintext transport protocol</source>
             <extracomment>Explanatory text for v1 transport type.</extracomment>
-            <translation type="unfinished" />
+            <translation>v1: unencrypted, plaintext transport protocol</translation>
         </message>
         <message>
             <location line="+2" />
             <source>v2: BIP324 encrypted transport protocol</source>
             <extracomment>Explanatory text for v2 transport type.</extracomment>
-            <translation type="unfinished" />
+            <translation>v2: BIP324 encrypted transport protocol</translation>
         </message>
         <message>
             <location line="+4" />
             <source>we selected the peer for high bandwidth relay</source>
-            <translation type="unfinished" />
+            <translation>we selected the peer for high bandwidth relay</translation>
         </message>
         <message>
             <location line="+1" />
             <source>the peer selected us for high bandwidth relay</source>
-            <translation type="unfinished" />
+            <translation>the peer selected us for high bandwidth relay</translation>
         </message>
         <message>
             <location line="+1" />
             <source>no high bandwidth relay selected</source>
-            <translation type="unfinished" />
+            <translation>no high bandwidth relay selected</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Ctrl++</source>
             <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
-            <translation type="unfinished" />
+            <translation>Ctrl++</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Ctrl+=</source>
             <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
-            <translation type="unfinished" />
+            <translation>Ctrl+=</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Ctrl+-</source>
             <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
-            <translation type="unfinished" />
+            <translation>Ctrl+-</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Ctrl+_</source>
             <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
-            <translation type="unfinished" />
+            <translation>Ctrl+_</translation>
         </message>
         <message>
             <location line="+153" />
             <source>&amp;Copy address</source>
             <extracomment>Context menu action to copy the address of a peer.</extracomment>
-            <translation type="unfinished" />
+            <translation>&amp;Copy address</translation>
         </message>
         <message>
             <location line="+4" />
             <source>&amp;Disconnect</source>
-            <translation type="unfinished" />
+            <translation>&amp;Disconnect</translation>
         </message>
         <message>
             <location line="+1" />
             <source>1 &amp;hour</source>
-            <translation type="unfinished" />
+            <translation>1 &amp;hour</translation>
         </message>
         <message>
             <location line="+1" />
             <source>1 d&amp;ay</source>
-            <translation type="unfinished" />
+            <translation>1 d&amp;ay</translation>
         </message>
         <message>
             <location line="+1" />
             <source>1 &amp;week</source>
-            <translation type="unfinished" />
+            <translation>1 &amp;week</translation>
         </message>
         <message>
             <location line="+1" />
             <source>1 &amp;year</source>
-            <translation type="unfinished" />
+            <translation>1 &amp;year</translation>
         </message>
         <message>
             <location line="+26" />
             <source>&amp;Copy IP/Netmask</source>
             <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
-            <translation type="unfinished" />
+            <translation>&amp;Copy IP/Netmask</translation>
         </message>
         <message>
             <location line="+4" />
             <source>&amp;Unban</source>
-            <translation type="unfinished" />
+            <translation>&amp;Unban</translation>
         </message>
         <message>
             <location line="+230" />
             <source>Network activity disabled</source>
-            <translation type="unfinished" />
+            <translation>Network activity disabled</translation>
         </message>
         <message>
             <location line="+79" />
             <source>Executing command without any wallet</source>
-            <translation type="unfinished" />
+            <translation>Executing command without any wallet</translation>
         </message>
         <message>
             <location line="+325" />
             <source>Ctrl+I</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+I</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Ctrl+T</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+T</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Ctrl+N</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+N</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Ctrl+P</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+P</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Node window - [%1]</source>
-            <translation type="unfinished" />
+            <translation>Node window - [%1]</translation>
         </message>
         <message>
             <location line="-348" />
             <source>Executing command using "%1" wallet</source>
-            <translation type="unfinished" />
+            <translation>Executing command using "%1" wallet</translation>
         </message>
         <message>
             <location line="-147" />
@@ -3693,28 +3734,34 @@ For more information on using this console, type %6.
 
 %7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
             <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
-            <translation type="unfinished" />
+            <translation>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</translation>
         </message>
         <message>
             <location line="+157" />
             <source>Executing…</source>
             <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
-            <translation type="unfinished" />
+            <translation>Executing…</translation>
         </message>
         <message>
             <location line="+118" />
             <source>(peer: %1)</source>
-            <translation type="unfinished" />
+            <translation>(peer: %1)</translation>
         </message>
         <message>
             <location line="+2" />
             <source>via %1</source>
-            <translation type="unfinished" />
+            <translation>via %1</translation>
         </message>
         <message>
             <location filename="../rpcconsole.h" line="-42" />
             <source>Unknown</source>
-            <translation type="unfinished" />
+            <translation>Unknown</translation>
         </message>
     </context>
     <context>
@@ -3722,7 +3769,7 @@ For more information on using this console, type %6.
         <message>
             <location filename="../forms/receivecoinsdialog.ui" line="+37" />
             <source>&amp;Amount:</source>
-            <translation type="unfinished" />
+            <translation>&amp;Amount:</translation>
         </message>
         <message>
             <location line="+46" />
@@ -3732,103 +3779,103 @@ For more information on using this console, type %6.
         <message>
             <location line="-30" />
             <source>&amp;Message:</source>
-            <translation type="unfinished" />
+            <translation>&amp;Message:</translation>
         </message>
         <message>
             <location line="-3" />
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation type="unfinished" />
+            <translation>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</translation>
         </message>
         <message>
             <location line="+30" />
             <source>An optional label to associate with the new receiving address.</source>
-            <translation type="unfinished" />
+            <translation>An optional label to associate with the new receiving address.</translation>
         </message>
         <message>
             <location line="-7" />
             <source>Use this form to request payments. All fields are &lt;b&gt;optional&lt;/b&gt;.</source>
-            <translation type="unfinished" />
+            <translation>Use this form to request payments. All fields are &lt;b&gt;optional&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="-39" />
             <location line="+159" />
             <source>An optional amount to request. Leave this empty or zero to not request a specific amount.</source>
-            <translation type="unfinished" />
+            <translation>An optional amount to request. Leave this empty or zero to not request a specific amount.</translation>
         </message>
         <message>
             <location line="-127" />
             <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
-            <translation type="unfinished" />
+            <translation>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</translation>
         </message>
         <message>
             <location line="+30" />
             <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
-            <translation type="unfinished" />
+            <translation>An optional message that is attached to the payment request and may be displayed to the sender.</translation>
         </message>
         <message>
             <location line="+15" />
             <source>&amp;Create new receiving address</source>
-            <translation type="unfinished" />
+            <translation>&amp;Create new receiving address</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Clear all fields of the form.</source>
-            <translation type="unfinished" />
+            <translation>Clear all fields of the form.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Clear</source>
-            <translation type="unfinished" />
+            <translation>Clear</translation>
         </message>
         <message>
             <location line="+136" />
             <source>Requested payments history</source>
-            <translation type="unfinished" />
+            <translation>Requested payments history</translation>
         </message>
         <message>
             <location line="+25" />
             <source>Show the selected request (does the same as double clicking an entry)</source>
-            <translation type="unfinished" />
+            <translation>Show the selected request (does the same as double clicking an entry)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Show</source>
-            <translation type="unfinished" />
+            <translation>Show</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Remove the selected entries from the list</source>
-            <translation type="unfinished" />
+            <translation>Remove the selected entries from the list</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Remove</source>
-            <translation type="unfinished" />
+            <translation>Remove</translation>
         </message>
         <message>
             <location filename="../receivecoinsdialog.cpp" line="+46" />
             <source>Copy &amp;URI</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;URI</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&amp;Copy address</source>
-            <translation type="unfinished" />
+            <translation>&amp;Copy address</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;label</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;label</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;message</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;message</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;amount</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;amount</translation>
         </message>
         <message>
             <location line="+46" />
@@ -3853,7 +3900,7 @@ For more information on using this console, type %6.
         <message>
             <location line="+1" />
             <source>Bech32 (SegWit)</source>
-            <translation type="unfinished" />
+            <translation>Bech32 (SegWit)</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3863,12 +3910,12 @@ For more information on using this console, type %6.
         <message>
             <location line="+2" />
             <source>Bech32m (Taproot)</source>
-            <translation type="unfinished" />
+            <translation>Bech32m (Taproot)</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
-            <translation type="unfinished" />
+            <translation>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</translation>
         </message>
         <message>
             <source>Bech32x (Orchard)</source>
@@ -3885,12 +3932,12 @@ For more information on using this console, type %6.
         <message>
             <location line="+75" />
             <source>Could not unlock wallet.</source>
-            <translation type="unfinished" />
+            <translation>Could not unlock wallet.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Could not generate new %1 address</source>
-            <translation type="unfinished" />
+            <translation>Could not generate new %1 address</translation>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
@@ -3918,67 +3965,67 @@ For more information on using this console, type %6.
         <message>
             <location filename="../forms/receiverequestdialog.ui" line="+14" />
             <source>Request payment to …</source>
-            <translation type="unfinished" />
+            <translation>Request payment to …</translation>
         </message>
         <message>
             <location line="+76" />
             <source>Address:</source>
-            <translation type="unfinished" />
+            <translation>Address:</translation>
         </message>
         <message>
             <location line="+29" />
             <source>Amount:</source>
-            <translation type="unfinished" />
+            <translation>Amount:</translation>
         </message>
         <message>
             <location line="+29" />
             <source>Label:</source>
-            <translation type="unfinished" />
+            <translation>Label:</translation>
         </message>
         <message>
             <location line="+32" />
             <source>Message:</source>
-            <translation type="unfinished" />
+            <translation>Message:</translation>
         </message>
         <message>
             <location line="+32" />
             <source>Wallet:</source>
-            <translation type="unfinished" />
+            <translation>Wallet:</translation>
         </message>
         <message>
             <location line="+28" />
             <source>Copy &amp;URI</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;URI</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Copy &amp;Address</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;Address</translation>
         </message>
         <message>
             <location line="+10" />
             <source>&amp;Verify</source>
-            <translation type="unfinished" />
+            <translation>&amp;Verify</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Verify this address on e.g. a hardware wallet screen</source>
-            <translation type="unfinished" />
+            <translation>Verify this address on e.g. a hardware wallet screen</translation>
         </message>
         <message>
             <location line="+10" />
             <source>&amp;Save Image…</source>
-            <translation type="unfinished" />
+            <translation>&amp;Save Image…</translation>
         </message>
         <message>
             <location filename="../receiverequestdialog.cpp" line="+48" />
             <source>Request payment to %1</source>
-            <translation type="unfinished" />
+            <translation>Request payment to %1</translation>
         </message>
         <message>
             <location filename="../forms/receiverequestdialog.ui" line="-234" />
             <source>Payment information</source>
-            <translation type="unfinished" />
+            <translation>Payment information</translation>
         </message>
     </context>
     <context>
@@ -3991,32 +4038,32 @@ For more information on using this console, type %6.
         <message>
             <location line="+0" />
             <source>Label</source>
-            <translation type="unfinished" />
+            <translation>Label</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Message</source>
-            <translation type="unfinished" />
+            <translation>Message</translation>
         </message>
         <message>
             <location line="+38" />
             <source>(no label)</source>
-            <translation type="unfinished" />
+            <translation>(no label)</translation>
         </message>
         <message>
             <location line="+9" />
             <source>(no message)</source>
-            <translation type="unfinished" />
+            <translation>(no message)</translation>
         </message>
         <message>
             <location line="+8" />
             <source>(no amount requested)</source>
-            <translation type="unfinished" />
+            <translation>(no amount requested)</translation>
         </message>
         <message>
             <location line="+43" />
             <source>Requested</source>
-            <translation type="unfinished" />
+            <translation>Requested</translation>
         </message>
     </context>
     <context>
@@ -4071,47 +4118,47 @@ For more information on using this console, type %6.
         <message>
             <location line="+76" />
             <source>Coin Control Features</source>
-            <translation type="unfinished" />
+            <translation>Coin Control Features</translation>
         </message>
         <message>
             <location line="+30" />
             <source>automatically selected</source>
-            <translation type="unfinished" />
+            <translation>automatically selected</translation>
         </message>
         <message>
             <location line="+19" />
             <source>Insufficient funds!</source>
-            <translation type="unfinished" />
+            <translation>Insufficient funds!</translation>
         </message>
         <message>
             <location line="+92" />
             <source>Quantity:</source>
-            <translation type="unfinished" />
+            <translation>Quantity:</translation>
         </message>
         <message>
             <location line="+35" />
             <source>Bytes:</source>
-            <translation type="unfinished" />
+            <translation>Bytes:</translation>
         </message>
         <message>
             <location line="+48" />
             <source>Amount:</source>
-            <translation type="unfinished" />
+            <translation>Amount:</translation>
         </message>
         <message>
             <location line="+51" />
             <source>Fee:</source>
-            <translation type="unfinished" />
+            <translation>Fee:</translation>
         </message>
         <message>
             <location line="+54" />
             <source>After Fee:</source>
-            <translation type="unfinished" />
+            <translation>After Fee:</translation>
         </message>
         <message>
             <location line="+32" />
             <source>Change:</source>
-            <translation type="unfinished" />
+            <translation>Change:</translation>
         </message>
         <message>
             <location line="+44" />
@@ -4138,22 +4185,22 @@ For more information on using this console, type %6.
         <message>
             <location line="+206" />
             <source>Transaction Fee:</source>
-            <translation type="unfinished" />
+            <translation>Transaction Fee:</translation>
         </message>
         <message>
             <location line="+38" />
             <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
-            <translation type="unfinished" />
+            <translation>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Warning: Fee estimation is currently not possible.</source>
-            <translation type="unfinished" />
+            <translation>Warning: Fee estimation is currently not possible.</translation>
         </message>
         <message>
             <location line="+82" />
             <source>per kilobyte</source>
-            <translation type="unfinished" />
+            <translation>per kilobyte</translation>
         </message>
         <message>
             <location line="-53" />
@@ -4163,12 +4210,12 @@ For more information on using this console, type %6.
         <message>
             <location line="+112" />
             <source>Recommended:</source>
-            <translation type="unfinished" />
+            <translation>Recommended:</translation>
         </message>
         <message>
             <location line="+30" />
             <source>Custom:</source>
-            <translation type="unfinished" />
+            <translation>Custom:</translation>
         </message>
         <message>
             <location line="+215" />
@@ -4183,7 +4230,7 @@ For more information on using this console, type %6.
         <message>
             <location line="-20" />
             <source>Clear all fields of the form.</source>
-            <translation type="unfinished" />
+            <translation>Clear all fields of the form.</translation>
         </message>
         <message>
             <location line="-1010" />
@@ -4193,19 +4240,21 @@ For more information on using this console, type %6.
         <message>
             <location line="+608" />
             <source>Choose…</source>
-            <translation type="unfinished" />
+            <translation>Choose…</translation>
         </message>
         <message>
             <location line="+59" />
             <source>Hide transaction fee settings</source>
-            <translation type="unfinished" />
+            <translation>Hide transaction fee settings</translation>
         </message>
         <message>
             <location line="+51" />
             <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
 
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
-            <translation type="unfinished" />
+            <translation>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 nitoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 nitoshis.</translation>
         </message>
         <message>
             <location line="+35" />
@@ -4215,27 +4264,27 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+3" />
             <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
-            <translation type="unfinished" />
+            <translation>A too low fee might result in a never confirming transaction (read the tooltip)</translation>
         </message>
         <message>
             <location line="+105" />
             <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
-            <translation type="unfinished" />
+            <translation>(Smart fee not initialized yet. This usually takes a few blocks…)</translation>
         </message>
         <message>
             <location line="+26" />
             <source>Confirmation time target:</source>
-            <translation type="unfinished" />
+            <translation>Confirmation time target:</translation>
         </message>
         <message>
             <location line="+58" />
             <source>Enable Replace-By-Fee</source>
-            <translation type="unfinished" />
+            <translation>Enable Replace-By-Fee</translation>
         </message>
         <message>
             <location line="+3" />
             <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
-            <translation type="unfinished" />
+            <translation>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</translation>
         </message>
         <message>
             <location line="+65" />
@@ -4272,32 +4321,32 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location filename="../sendcoinsdialog.cpp" line="-667" />
             <source>Copy quantity</source>
-            <translation type="unfinished" />
+            <translation>Copy quantity</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy amount</source>
-            <translation type="unfinished" />
+            <translation>Copy amount</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy fee</source>
-            <translation type="unfinished" />
+            <translation>Copy fee</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy after fee</source>
-            <translation type="unfinished" />
+            <translation>Copy after fee</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy bytes</source>
-            <translation type="unfinished" />
+            <translation>Copy bytes</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy change</source>
-            <translation type="unfinished" />
+            <translation>Copy change</translation>
         </message>
         <message>
             <source>Private balance</source>
@@ -4310,44 +4359,44 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+72" />
             <source>%1 (%2 blocks)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 blocks)</translation>
         </message>
         <message>
             <location line="+30" />
             <source>Sign on device</source>
             <extracomment>"device" usually means a hardware wallet.</extracomment>
-            <translation type="unfinished" />
+            <translation>Sign on device</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Connect your hardware wallet first.</source>
-            <translation type="unfinished" />
+            <translation>Connect your hardware wallet first.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Set external signer script path in Options -&gt; Wallet</source>
             <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
-            <translation type="unfinished" />
+            <translation>Set external signer script path in Options -&gt; Wallet</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Cr&amp;eate Unsigned</source>
-            <translation type="unfinished" />
+            <translation>Cr&amp;eate Unsigned</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation type="unfinished" />
+            <translation>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</translation>
         </message>
         <message>
             <location line="+103" />
             <source>%1 to '%2'</source>
-            <translation type="unfinished" />
+            <translation>%1 to '%2'</translation>
         </message>
         <message>
             <location line="+5" />
             <source>%1 to %2</source>
-            <translation type="unfinished" />
+            <translation>%1 to %2</translation>
         </message>
         <message>
             <location line="+67" />
@@ -4357,19 +4406,19 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+62" />
             <source>Sign failed</source>
-            <translation type="unfinished" />
+            <translation>Sign failed</translation>
         </message>
         <message>
             <location line="+5" />
             <source>External signer not found</source>
             <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
-            <translation type="unfinished" />
+            <translation>External signer not found</translation>
         </message>
         <message>
             <location line="+6" />
             <source>External signer failure</source>
             <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
-            <translation type="unfinished" />
+            <translation>External signer failure</translation>
         </message>
         <message>
             <location line="-36" />
@@ -4391,68 +4440,68 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+273" />
             <source>External balance:</source>
-            <translation type="unfinished" />
+            <translation>External balance:</translation>
         </message>
         <message>
             <location line="-324" />
             <source>or</source>
-            <translation type="unfinished" />
+            <translation>or</translation>
         </message>
         <message>
             <location line="-18" />
             <source>You can increase the fee later (signals Replace-By-Fee, BIP-125).</source>
-            <translation type="unfinished" />
+            <translation>You can increase the fee later (signals Replace-By-Fee, BIP-125).</translation>
         </message>
         <message>
             <location line="-31" />
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation type="unfinished" />
+            <translation>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</translation>
         </message>
         <message>
             <location line="-30" />
             <source>%1 from wallet '%2'</source>
-            <translation type="unfinished" />
+            <translation>%1 from wallet '%2'</translation>
         </message>
         <message>
             <location line="+24" />
             <source>Do you want to create this transaction?</source>
             <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
-            <translation type="unfinished" />
+            <translation>Do you want to create this transaction?</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation type="unfinished" />
+            <translation>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Please, review your transaction.</source>
             <extracomment>Text to prompt a user to review the details of the transaction they are attempting to send.</extracomment>
-            <translation type="unfinished" />
+            <translation>Please, review your transaction.</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Transaction fee</source>
-            <translation type="unfinished" />
+            <translation>Transaction fee</translation>
         </message>
         <message>
             <location line="+5" />
             <source>%1 kvB</source>
             <comment>PSBT transaction creation</comment>
             <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
-            <translation type="unfinished" />
+            <translation>%1 kvB</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Not signalling Replace-By-Fee, BIP-125.</source>
-            <translation type="unfinished" />
+            <translation>Not signalling Replace-By-Fee, BIP-125.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Total Amount</source>
-            <translation type="unfinished" />
+            <translation>Total Amount</translation>
         </message>
         <message>
             <location line="+24" />
@@ -4474,32 +4523,32 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+49" />
             <source>Confirm send coins</source>
-            <translation type="unfinished" />
+            <translation>Confirm send coins</translation>
         </message>
         <message>
             <location line="+227" />
             <source>Watch-only balance:</source>
-            <translation type="unfinished" />
+            <translation>Watch-only balance:</translation>
         </message>
         <message>
             <location line="+24" />
             <source>The recipient address is not valid. Please recheck.</source>
-            <translation type="unfinished" />
+            <translation>The recipient address is not valid. Please recheck.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The amount to pay must be larger than 0.</source>
-            <translation type="unfinished" />
+            <translation>The amount to pay must be larger than 0.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The amount exceeds your balance.</source>
-            <translation type="unfinished" />
+            <translation>The amount exceeds your balance.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The total exceeds your balance when the %1 transaction fee is included.</source>
-            <translation type="unfinished" />
+            <translation>The total exceeds your balance when the %1 transaction fee is included.</translation>
         </message>
         <message>
             <location line="+3" />
@@ -4514,13 +4563,13 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+4" />
             <source>A fee higher than %1 is considered an absurdly high fee.</source>
-            <translation type="unfinished" />
+            <translation>A fee higher than %1 is considered an absurdly high fee.</translation>
         </message>
         <message>
             <location line="+79" />
             <location line="+35" />
             <source>%1/kvB</source>
-            <translation type="unfinished" />
+            <translation>%1/kvB</translation>
         </message>
         <message numerus="yes">
             <location line="+14" />
@@ -4683,6 +4732,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>Immediate maximum unavailable</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -4704,12 +4757,12 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="-68" />
             <source>Choose previously used address</source>
-            <translation type="unfinished" />
+            <translation>Choose previously used address</translation>
         </message>
         <message>
             <location line="-7" />
             <source>The Nito address to send the payment to</source>
-            <translation type="unfinished" />
+            <translation>The Nito address to send the payment to</translation>
         </message>
         <message>
             <location line="+23" />
@@ -4729,43 +4782,47 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+7" />
             <source>Remove this entry</source>
-            <translation type="unfinished" />
+            <translation>Remove this entry</translation>
         </message>
         <message>
             <location line="+60" />
             <source>The amount to send in the selected unit</source>
-            <translation type="unfinished" />
+            <translation>The amount to send in the selected unit</translation>
         </message>
         <message>
             <location line="+7" />
             <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-            <translation type="unfinished" />
+            <translation>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>S&amp;ubtract fee from amount</source>
-            <translation type="unfinished" />
+            <translation>S&amp;ubtract fee from amount</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Use available balance</source>
-            <translation type="unfinished" />
+            <translation>Use available balance</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Message:</source>
-            <translation type="unfinished" />
+            <translation>Message:</translation>
         </message>
         <message>
             <location line="-51" />
             <location line="+3" />
             <source>Enter a label for this address to add it to the list of used addresses</source>
-            <translation type="unfinished" />
+            <translation>Enter a label for this address to add it to the list of used addresses</translation>
         </message>
         <message>
             <location line="+58" />
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</translation>
         </message>
     </context>
     <context>
@@ -4798,12 +4855,12 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location filename="../utilitydialog.cpp" line="+86" />
             <source>%1 is shutting down…</source>
-            <translation type="unfinished" />
+            <translation>%1 is shutting down…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Do not shut down the computer until this window disappears.</source>
-            <translation type="unfinished" />
+            <translation>Do not shut down the computer until this window disappears.</translation>
         </message>
     </context>
     <context>
@@ -4821,18 +4878,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+6" />
             <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
-            <translation type="unfinished" />
+            <translation>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</translation>
         </message>
         <message>
             <location line="+18" />
             <source>The Nito address to sign the message with</source>
-            <translation type="unfinished" />
+            <translation>The Nito address to sign the message with</translation>
         </message>
         <message>
             <location line="+7" />
             <location line="+216" />
             <source>Choose previously used address</source>
-            <translation type="unfinished" />
+            <translation>Choose previously used address</translation>
         </message>
         <message>
             <location line="-206" />
@@ -4895,24 +4952,24 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+6" />
             <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
-            <translation type="unfinished" />
+            <translation>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</translation>
         </message>
         <message>
             <location line="+21" />
             <source>The Nito address the message was signed with</source>
-            <translation type="unfinished" />
+            <translation>The Nito address the message was signed with</translation>
         </message>
         <message>
             <location line="+29" />
             <location line="+3" />
             <source>The signed message to verify</source>
-            <translation type="unfinished" />
+            <translation>The signed message to verify</translation>
         </message>
         <message>
             <location line="+7" />
             <location line="+3" />
             <source>The signature given when the message was signed</source>
-            <translation type="unfinished" />
+            <translation>The signature given when the message was signed</translation>
         </message>
         <message>
             <location line="+9" />
@@ -4932,13 +4989,13 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="-210" />
             <source>Click "Sign Message" to generate signature</source>
-            <translation type="unfinished" />
+            <translation>Click "Sign Message" to generate signature</translation>
         </message>
         <message>
             <location filename="../signverifymessagedialog.cpp" line="+119" />
             <location line="+99" />
             <source>The entered address is invalid.</source>
-            <translation type="unfinished" />
+            <translation>The entered address is invalid.</translation>
         </message>
         <message>
             <location line="-99" />
@@ -4946,64 +5003,64 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <location line="+93" />
             <location line="+7" />
             <source>Please check the address and try again.</source>
-            <translation type="unfinished" />
+            <translation>Please check the address and try again.</translation>
         </message>
         <message>
             <location line="-100" />
             <location line="+99" />
             <source>The entered address does not refer to a key.</source>
-            <translation type="unfinished" />
+            <translation>The entered address does not refer to a key.</translation>
         </message>
         <message>
             <location line="-91" />
             <source>Wallet unlock was cancelled.</source>
-            <translation type="unfinished" />
+            <translation>Wallet unlock was cancelled.</translation>
         </message>
         <message>
             <location line="+11" />
             <source>No error</source>
-            <translation type="unfinished" />
+            <translation>No error</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Private key for the entered address is not available.</source>
-            <translation type="unfinished" />
+            <translation>Private key for the entered address is not available.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Message signing failed.</source>
-            <translation type="unfinished" />
+            <translation>Message signing failed.</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Message signed.</source>
-            <translation type="unfinished" />
+            <translation>Message signed.</translation>
         </message>
         <message>
             <location line="+69" />
             <source>The signature could not be decoded.</source>
-            <translation type="unfinished" />
+            <translation>The signature could not be decoded.</translation>
         </message>
         <message>
             <location line="+1" />
             <location line="+7" />
             <source>Please check the signature and try again.</source>
-            <translation type="unfinished" />
+            <translation>Please check the signature and try again.</translation>
         </message>
         <message>
             <location line="-1" />
             <source>The signature did not match the message digest.</source>
-            <translation type="unfinished" />
+            <translation>The signature did not match the message digest.</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Message verification failed.</source>
-            <translation type="unfinished" />
+            <translation>Message verification failed.</translation>
         </message>
         <message>
             <location line="-32" />
             <source>Message verified.</source>
-            <translation type="unfinished" />
+            <translation>Message verified.</translation>
         </message>
     </context>
     <context>
@@ -5011,12 +5068,12 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location filename="../splashscreen.cpp" line="+177" />
             <source>(press q to shutdown and continue later)</source>
-            <translation type="unfinished" />
+            <translation>(press q to shutdown and continue later)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>press q to shutdown</source>
-            <translation type="unfinished" />
+            <translation>press q to shutdown</translation>
         </message>
     </context>
     <context>
@@ -5024,7 +5081,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location filename="../trafficgraphwidget.cpp" line="+74" />
             <source>kB/s</source>
-            <translation type="unfinished" />
+            <translation>kB/s</translation>
         </message>
     </context>
     <context>
@@ -5033,42 +5090,42 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <location filename="../transactiondesc.cpp" line="+44" />
             <source>conflicted with a transaction with %1 confirmations</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
-            <translation type="unfinished" />
+            <translation>conflicted with a transaction with %1 confirmations</translation>
         </message>
         <message>
             <location line="+7" />
             <source>0/unconfirmed, in memory pool</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
-            <translation type="unfinished" />
+            <translation>0/unconfirmed, in memory pool</translation>
         </message>
         <message>
             <location line="+5" />
             <source>0/unconfirmed, not in memory pool</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
-            <translation type="unfinished" />
+            <translation>0/unconfirmed, not in memory pool</translation>
         </message>
         <message>
             <location line="+6" />
             <source>abandoned</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an abandoned transaction.</extracomment>
-            <translation type="unfinished" />
+            <translation>abandoned</translation>
         </message>
         <message>
             <location line="+8" />
             <source>%1/unconfirmed</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in at least one block, but less than 6 blocks.</extracomment>
-            <translation type="unfinished" />
+            <translation>%1/unconfirmed</translation>
         </message>
         <message>
             <location line="+5" />
             <source>%1 confirmations</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in 6 or more blocks.</extracomment>
-            <translation type="unfinished" />
+            <translation>%1 confirmations</translation>
         </message>
         <message>
             <location line="+50" />
             <source>Status</source>
-            <translation type="unfinished" />
+            <translation>Status</translation>
         </message>
         <message>
             <location line="+3" />
@@ -5078,49 +5135,49 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+7" />
             <source>Source</source>
-            <translation type="unfinished" />
+            <translation>Source</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Generated</source>
-            <translation type="unfinished" />
+            <translation>Generated</translation>
         </message>
         <message>
             <location line="+5" />
             <location line="+14" />
             <location line="+72" />
             <source>From</source>
-            <translation type="unfinished" />
+            <translation>From</translation>
         </message>
         <message>
             <location line="-72" />
             <source>unknown</source>
-            <translation type="unfinished" />
+            <translation>unknown</translation>
         </message>
         <message>
             <location line="+1" />
             <location line="+20" />
             <location line="+70" />
             <source>To</source>
-            <translation type="unfinished" />
+            <translation>To</translation>
         </message>
         <message>
             <location line="-88" />
             <location line="+95" />
             <source>own address</source>
-            <translation type="unfinished" />
+            <translation>own address</translation>
         </message>
         <message>
             <location line="-95" />
             <location line="+69" />
             <location line="+28" />
             <source>watch-only</source>
-            <translation type="unfinished" />
+            <translation>watch-only</translation>
         </message>
         <message>
             <location line="-95" />
             <source>label</source>
-            <translation type="unfinished" />
+            <translation>label</translation>
         </message>
         <message>
             <location line="+36" />
@@ -5129,7 +5186,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <location line="+30" />
             <location line="+60" />
             <source>Credit</source>
-            <translation type="unfinished" />
+            <translation>Credit</translation>
         </message>
         <message numerus="yes">
             <location line="-154" />
@@ -5142,14 +5199,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+2" />
             <source>not accepted</source>
-            <translation type="unfinished" />
+            <translation>not accepted</translation>
         </message>
         <message>
             <location line="+60" />
             <location line="+26" />
             <location line="+63" />
             <source>Debit</source>
-            <translation type="unfinished" />
+            <translation>Debit</translation>
         </message>
         <message>
             <location line="-79" />
@@ -5164,38 +5221,38 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+5" />
             <source>Transaction fee</source>
-            <translation type="unfinished" />
+            <translation>Transaction fee</translation>
         </message>
         <message>
             <location line="+22" />
             <source>Net amount</source>
-            <translation type="unfinished" />
+            <translation>Net amount</translation>
         </message>
         <message>
             <location line="+6" />
             <location line="+12" />
             <source>Message</source>
-            <translation type="unfinished" />
+            <translation>Message</translation>
         </message>
         <message>
             <location line="-10" />
             <source>Comment</source>
-            <translation type="unfinished" />
+            <translation>Comment</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Transaction ID</source>
-            <translation type="unfinished" />
+            <translation>Transaction ID</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Transaction total size</source>
-            <translation type="unfinished" />
+            <translation>Transaction total size</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Transaction virtual size</source>
-            <translation type="unfinished" />
+            <translation>Transaction virtual size</translation>
         </message>
         <message>
             <location line="+1" />
@@ -5205,32 +5262,32 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+16" />
             <source>%1 (Certificate was not verified)</source>
-            <translation type="unfinished" />
+            <translation>%1 (Certificate was not verified)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Merchant</source>
-            <translation type="unfinished" />
+            <translation>Merchant</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
-            <translation type="unfinished" />
+            <translation>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Debug information</source>
-            <translation type="unfinished" />
+            <translation>Debug information</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Transaction</source>
-            <translation type="unfinished" />
+            <translation>Transaction</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Inputs</source>
-            <translation type="unfinished" />
+            <translation>Inputs</translation>
         </message>
         <message>
             <location line="+19" />
@@ -5241,13 +5298,13 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <location line="+1" />
             <location line="+1" />
             <source>true</source>
-            <translation type="unfinished" />
+            <translation>true</translation>
         </message>
         <message>
             <location line="-1" />
             <location line="+1" />
             <source>false</source>
-            <translation type="unfinished" />
+            <translation>false</translation>
         </message>
         <message>
             <source>multiple recipients</source>
@@ -5304,7 +5361,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location filename="../transactiondescdialog.cpp" line="+18" />
             <source>Details for %1</source>
-            <translation type="unfinished" />
+            <translation>Details for %1</translation>
         </message>
     </context>
     <context>
@@ -5317,62 +5374,62 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+0" />
             <source>Type</source>
-            <translation type="unfinished" />
+            <translation>Type</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Label</source>
-            <translation type="unfinished" />
+            <translation>Label</translation>
         </message>
         <message>
             <location line="+60" />
             <source>Unconfirmed</source>
-            <translation type="unfinished" />
+            <translation>Unconfirmed</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Abandoned</source>
-            <translation type="unfinished" />
+            <translation>Abandoned</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Confirming (%1 of %2 recommended confirmations)</source>
-            <translation type="unfinished" />
+            <translation>Confirming (%1 of %2 recommended confirmations)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Confirmed (%1 confirmations)</source>
-            <translation type="unfinished" />
+            <translation>Confirmed (%1 confirmations)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Conflicted</source>
-            <translation type="unfinished" />
+            <translation>Conflicted</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Immature (%1 confirmations, will be available after %2)</source>
-            <translation type="unfinished" />
+            <translation>Immature (%1 confirmations, will be available after %2)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Generated but not accepted</source>
-            <translation type="unfinished" />
+            <translation>Generated but not accepted</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Received with</source>
-            <translation type="unfinished" />
+            <translation>Received with</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Received from</source>
-            <translation type="unfinished" />
+            <translation>Received from</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sent to</source>
-            <translation type="unfinished" />
+            <translation>Sent to</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -5397,52 +5454,52 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+2" />
             <source>Mined</source>
-            <translation type="unfinished" />
+            <translation>Mined</translation>
         </message>
         <message>
             <location line="+28" />
             <source>watch-only</source>
-            <translation type="unfinished" />
+            <translation>watch-only</translation>
         </message>
         <message>
             <location line="+14" />
             <source>(n/a)</source>
-            <translation type="unfinished" />
+            <translation>(n/a)</translation>
         </message>
         <message>
             <location line="+205" />
             <source>(no label)</source>
-            <translation type="unfinished" />
+            <translation>(no label)</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Transaction status. Hover over this field to show number of confirmations.</source>
-            <translation type="unfinished" />
+            <translation>Transaction status. Hover over this field to show number of confirmations.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Date and time that the transaction was received.</source>
-            <translation type="unfinished" />
+            <translation>Date and time that the transaction was received.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Type of transaction.</source>
-            <translation type="unfinished" />
+            <translation>Type of transaction.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Whether or not a watch-only address is involved in this transaction.</source>
-            <translation type="unfinished" />
+            <translation>Whether or not a watch-only address is involved in this transaction.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>User-defined intent/purpose of the transaction.</source>
-            <translation type="unfinished" />
+            <translation>User-defined intent/purpose of the transaction.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Amount removed from or added to balance.</source>
-            <translation type="unfinished" />
+            <translation>Amount removed from or added to balance.</translation>
         </message>
         <message>
             <source>Internal transfer</source>
@@ -5463,134 +5520,134 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <location filename="../transactionview.cpp" line="+73" />
             <location line="+16" />
             <source>All</source>
-            <translation type="unfinished" />
+            <translation>All</translation>
         </message>
         <message>
             <location line="-15" />
             <source>Today</source>
-            <translation type="unfinished" />
+            <translation>Today</translation>
         </message>
         <message>
             <location line="+1" />
             <source>This week</source>
-            <translation type="unfinished" />
+            <translation>This week</translation>
         </message>
         <message>
             <location line="+1" />
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>This month</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Last month</source>
-            <translation type="unfinished" />
+            <translation>Last month</translation>
         </message>
         <message>
             <location line="+1" />
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>This year</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Received with</source>
-            <translation type="unfinished" />
+            <translation>Received with</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Sent to</source>
-            <translation type="unfinished" />
+            <translation>Sent to</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Mined</source>
-            <translation type="unfinished" />
+            <translation>Mined</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Other</source>
-            <translation type="unfinished" />
+            <translation>Other</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Enter address, transaction id, or label to search</source>
-            <translation type="unfinished" />
+            <translation>Enter address, transaction id, or label to search</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Min amount</source>
-            <translation type="unfinished" />
+            <translation>Min amount</translation>
         </message>
         <message>
             <location line="-25" />
             <source>Range…</source>
-            <translation type="unfinished" />
+            <translation>Range…</translation>
         </message>
         <message>
             <location line="+89" />
             <source>&amp;Copy address</source>
-            <translation type="unfinished" />
+            <translation>&amp;Copy address</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;label</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;label</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;amount</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;amount</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy transaction &amp;ID</source>
-            <translation type="unfinished" />
+            <translation>Copy transaction &amp;ID</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy &amp;raw transaction</source>
-            <translation type="unfinished" />
+            <translation>Copy &amp;raw transaction</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Copy full transaction &amp;details</source>
-            <translation type="unfinished" />
+            <translation>Copy full transaction &amp;details</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&amp;Show transaction details</source>
-            <translation type="unfinished" />
+            <translation>&amp;Show transaction details</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Increase transaction &amp;fee</source>
-            <translation type="unfinished" />
+            <translation>Increase transaction &amp;fee</translation>
         </message>
         <message>
             <location line="+3" />
             <source>A&amp;bandon transaction</source>
-            <translation type="unfinished" />
+            <translation>A&amp;bandon transaction</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&amp;Edit address label</source>
-            <translation type="unfinished" />
+            <translation>&amp;Edit address label</translation>
         </message>
         <message>
             <location line="+59" />
             <source>Show in %1</source>
             <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
-            <translation type="unfinished" />
+            <translation>Show in %1</translation>
         </message>
         <message>
             <location line="+119" />
             <source>Export Transaction History</source>
-            <translation type="unfinished" />
+            <translation>Export Transaction History</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Comma separated file</source>
             <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
-            <translation type="unfinished" />
+            <translation>Comma separated file</translation>
         </message>
         <message>
             <location line="+9" />
@@ -5600,7 +5657,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+2" />
             <source>Watch-only</source>
-            <translation type="unfinished" />
+            <translation>Watch-only</translation>
         </message>
         <message>
             <location line="+1" />
@@ -5610,52 +5667,52 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location line="+1" />
             <source>Type</source>
-            <translation type="unfinished" />
+            <translation>Type</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Label</source>
-            <translation type="unfinished" />
+            <translation>Label</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Address</source>
-            <translation type="unfinished" />
+            <translation>Address</translation>
         </message>
         <message>
             <location line="+2" />
             <source>ID</source>
-            <translation type="unfinished" />
+            <translation>ID</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Exporting Failed</source>
-            <translation type="unfinished" />
+            <translation>Exporting Failed</translation>
         </message>
         <message>
             <location line="+0" />
             <source>There was an error trying to save the transaction history to %1.</source>
-            <translation type="unfinished" />
+            <translation>There was an error trying to save the transaction history to %1.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Exporting Successful</source>
-            <translation type="unfinished" />
+            <translation>Exporting Successful</translation>
         </message>
         <message>
             <location line="+0" />
             <source>The transaction history was successfully saved to %1.</source>
-            <translation type="unfinished" />
+            <translation>The transaction history was successfully saved to %1.</translation>
         </message>
         <message>
             <location line="+173" />
             <source>Range:</source>
-            <translation type="unfinished" />
+            <translation>Range:</translation>
         </message>
         <message>
             <location line="+8" />
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>to</translation>
         </message>
     </context>
     <context>
@@ -5663,7 +5720,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location filename="../nitogui.cpp" line="+39" />
             <source>Unit to show amounts in. Click to select another unit.</source>
-            <translation type="unfinished" />
+            <translation>Unit to show amounts in. Click to select another unit.</translation>
         </message>
     </context>
     <context>
@@ -5701,7 +5758,9 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>No wallet has been loaded.
 Go to File &gt; Open Wallet to load a wallet.
 - OR -</source>
-            <translation type="unfinished" />
+            <translation>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</translation>
         </message>
         <message>
             <location line="+5" />
@@ -5718,27 +5777,27 @@ Go to File &gt; Open Wallet to load a wallet.
         <message>
             <location line="-28" />
             <source>Unable to decode PSBT from clipboard (invalid base64)</source>
-            <translation type="unfinished" />
+            <translation>Unable to decode PSBT from clipboard (invalid base64)</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Load Transaction Data</source>
-            <translation type="unfinished" />
+            <translation>Load Transaction Data</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Partially Signed Transaction (*.psbt)</source>
-            <translation type="unfinished" />
+            <translation>Partially Signed Transaction (*.psbt)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>PSBT file must be smaller than 100 MiB</source>
-            <translation type="unfinished" />
+            <translation>PSBT file must be smaller than 100 MiB</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Unable to decode PSBT</source>
-            <translation type="unfinished" />
+            <translation>Unable to decode PSBT</translation>
         </message>
         <message>
             <source>Import or create a wallet</source>
@@ -5767,48 +5826,48 @@ Go to File &gt; Open Wallet to load a wallet.
             <location line="+15" />
             <location line="+5" />
             <source>Fee bump error</source>
-            <translation type="unfinished" />
+            <translation>Fee bump error</translation>
         </message>
         <message>
             <location line="-75" />
             <source>Increasing transaction fee failed</source>
-            <translation type="unfinished" />
+            <translation>Increasing transaction fee failed</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Do you want to increase the fee?</source>
             <extracomment>Asks a user if they would like to manually increase the fee of a transaction that has already been created.</extracomment>
-            <translation type="unfinished" />
+            <translation>Do you want to increase the fee?</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Current fee:</source>
-            <translation type="unfinished" />
+            <translation>Current fee:</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Increase:</source>
-            <translation type="unfinished" />
+            <translation>Increase:</translation>
         </message>
         <message>
             <location line="+4" />
             <source>New fee:</source>
-            <translation type="unfinished" />
+            <translation>New fee:</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
-            <translation type="unfinished" />
+            <translation>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Confirm fee bump</source>
-            <translation type="unfinished" />
+            <translation>Confirm fee bump</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Can't draft transaction.</source>
-            <translation type="unfinished" />
+            <translation>Can't draft transaction.</translation>
         </message>
         <message>
             <location line="+7" />
@@ -5824,22 +5883,22 @@ Go to File &gt; Open Wallet to load a wallet.
         <message>
             <location line="+8" />
             <source>Can't sign transaction.</source>
-            <translation type="unfinished" />
+            <translation>Can't sign transaction.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Could not commit transaction</source>
-            <translation type="unfinished" />
+            <translation>Could not commit transaction</translation>
         </message>
         <message>
             <location line="+14" />
             <source>Can't display address</source>
-            <translation type="unfinished" />
+            <translation>Can't display address</translation>
         </message>
         <message>
             <location line="+18" />
             <source>default wallet</source>
-            <translation type="unfinished" />
+            <translation>default wallet</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
@@ -5889,33 +5948,33 @@ Continue?</translation>
         <message>
             <location line="+163" />
             <source>Backup Wallet</source>
-            <translation type="unfinished" />
+            <translation>Backup Wallet</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Wallet Data</source>
             <extracomment>Name of the wallet data file format.</extracomment>
-            <translation type="unfinished" />
+            <translation>Wallet Data</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Backup Failed</source>
-            <translation type="unfinished" />
+            <translation>Backup Failed</translation>
         </message>
         <message>
             <location line="+0" />
             <source>There was an error trying to save the wallet data to %1.</source>
-            <translation type="unfinished" />
+            <translation>There was an error trying to save the wallet data to %1.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Backup Successful</source>
-            <translation type="unfinished" />
+            <translation>Backup Successful</translation>
         </message>
         <message>
             <location line="+0" />
             <source>The wallet data was successfully saved to %1.</source>
-            <translation type="unfinished" />
+            <translation>The wallet data was successfully saved to %1.</translation>
         </message>
         <message>
             <location line="+37" />
@@ -6987,7 +7046,7 @@ Unable to restore backup of wallet.</source>
         <message>
             <location line="+1" />
             <source>The transaction amount is too small to pay the fee</source>
-            <translation type="unfinished" />
+            <translation>The transaction amount is too small to pay the fee</translation>
         </message>
         <message>
             <location line="+1" />
@@ -7381,6 +7440,19 @@ Unable to restore backup of wallet.</source>
         <message>
             <source>Hide Details...</source>
             <translation>Hide Details...</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

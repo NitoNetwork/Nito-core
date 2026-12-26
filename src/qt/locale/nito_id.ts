@@ -31,8 +31,7 @@
         </message>
         <message>
             <source>&amp;Export</source>
-            <translation>&amp;Ekspor
-wallet</translation>
+            <translation>&amp;Ekspor wallet</translation>
         </message>
         <message>
             <source>&amp;Delete</source>
@@ -53,8 +52,8 @@ wallet</translation>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Berikut ini adalah alamat-alamat nitomu untuk menerima pembayaran. Gunakan tombol 'Buat alamat penerima baru' di tab menerima untuk membuat alamat baru.
-Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
+            <translation>Ini adalah alamat Nito Anda untuk menerima pembayaran. Gunakan tombol 'Create new receiving address' pada tab penerima untuk membuat alamat baru.
+Penandatanganan hanya mungkin dengan alamat dari jenis 'legacy'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -82,6 +81,30 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
             <source>Exporting Failed</source>
             <translation>Gagal Mengekspor</translation>
         </message>
+        <message>
+            <source>&amp;New</source>
+            <translation>&amp;Baru</translation>
+        </message>
+        <message>
+            <source>&amp;Copy</source>
+            <translation>&amp;Salin</translation>
+        </message>
+        <message>
+            <source>Choose the address to receive coins with</source>
+            <translation>Pilih alamat untuk menerima koin dengan</translation>
+        </message>
+        <message>
+            <source>&amp;Edit</source>
+            <translation>&amp;Ubah</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Alamat pengirim - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Penerima alamat - %1</translation>
+        </message>
     </context>
     <context>
         <name>AddressTableModel</name>
@@ -92,6 +115,10 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         <message>
             <source>(no label)</source>
             <translation>(tidak ada label)</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
         </message>
     </context>
     <context>
@@ -223,6 +250,10 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
             <source>Banned Until</source>
             <translation>Di banned sampai</translation>
         </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP / Netmask</translation>
+        </message>
     </context>
     <context>
         <name>NitoApplication</name>
@@ -262,38 +293,191 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         <message numerus="yes">
             <source>%n second(s)</source>
             <translation>
-                <numerusform>%n second(s)</numerusform>
+                <numerusform>%ndetik</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
             <translation>
-                <numerusform>%n minute(s)</numerusform>
+                <numerusform>%n menit</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
             <translation>
-                <numerusform>%n hour(s)</numerusform>
+                <numerusform>%njam</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
             <translation>
-                <numerusform>%n day(s)</numerusform>
+                <numerusform>%n hari</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
             <translation>
-                <numerusform>%n week(s)</numerusform>
+                <numerusform>%nminggu</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
             <translation>
-                <numerusform>%n year(s)</numerusform>
+                <numerusform>%n tahun</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Enter a Nito address (e.g. %1)</source>
+            <translation>Masukkan alamat Nito (contoh %1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Tidak dapat dirutekan</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Inbound</source>
+            <extracomment>An inbound connection from a peer. An inbound connection is a connection initiated by a peer.</extracomment>
+            <translation>masuk</translation>
+        </message>
+        <message>
+            <source>Outbound</source>
+            <extracomment>An outbound connection to a peer. An outbound connection is a connection initiated by us.</extracomment>
+            <translation>keluar</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Relay Penuh</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Blok Relay</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Manual</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Pengintai</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Ambil Alamat</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Tidak ada</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 and %2</source>
+            <translation>%1 dan %2</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>unknown</source>
+            <translation>tidak diketahui</translation>
+        </message>
+        <message>
+            <source>Error: %1</source>
+            <translation>Kesalahan: %1</translation>
+        </message>
+        <message>
+            <source>%1 didn't yet exit safely…</source>
+            <translation>%1 masih belum keluar secara aman...</translation>
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation>Jumlah</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Di embed "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Font bawaan sistem "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Pilihan...</translation>
         </message>
     </context>
     <context>
@@ -326,7 +510,7 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform>Processed %n block(s) of transaction history.</numerusform>
+                <numerusform>%n blok riwayat transaksi diproses.</numerusform>
             </translation>
         </message>
         <message>
@@ -484,15 +668,15 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Tampilkan Frasa Pemulihan…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Tampilkan frasa pemulihan BIP39 dompet</translation>
         </message>
         <message>
             <source>Open Wallet</source>
-            <translation>Open Wallet</translation>
+            <translation>Buka Wallet</translation>
         </message>
         <message>
             <source>&amp;Overview</source>
@@ -513,6 +697,287 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         <message>
             <source>Close wallet</source>
             <translation>Tutup dompet</translation>
+        </message>
+        <message>
+            <source>Show general overview of wallet</source>
+            <translation>Tampilkan gambaran umum dompet</translation>
+        </message>
+        <message>
+            <source>&amp;Send</source>
+            <translation>&amp;Kirim</translation>
+        </message>
+        <message>
+            <source>Send coins to a Nito address</source>
+            <translation>Kirim koin ke alamat Nito</translation>
+        </message>
+        <message>
+            <source>&amp;Receive</source>
+            <translation>&amp;Menerima</translation>
+        </message>
+        <message>
+            <source>&amp;Transactions</source>
+            <translation>&amp;Transaksi</translation>
+        </message>
+        <message>
+            <source>Browse transaction history</source>
+            <translation>Periksa riwayat transaksi</translation>
+        </message>
+        <message>
+            <source>E&amp;xit</source>
+            <translation>K&amp;eluar</translation>
+        </message>
+        <message>
+            <source>Quit application</source>
+            <translation>Keluar dari aplikasi</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>&amp;About %1</source>
+            <translation>&amp;Tentang%1</translation>
+        </message>
+        <message>
+            <source>Show information about %1</source>
+            <translation>Tampilkan informasi perihal %1</translation>
+        </message>
+        <message>
+            <source>About &amp;Qt</source>
+            <translation>Mengenai &amp;Qt</translation>
+        </message>
+        <message>
+            <source>Show information about Qt</source>
+            <translation>Tampilkan informasi mengenai Qt</translation>
+        </message>
+        <message>
+            <source>&amp;Options…</source>
+            <translation>&amp;Pilihan...</translation>
+        </message>
+        <message>
+            <source>Modify configuration options for %1</source>
+            <translation>Pengubahan opsi konfigurasi untuk %1</translation>
+        </message>
+        <message>
+            <source>&amp;Encrypt Wallet…</source>
+            <translation>&amp;Enkripsi wallet...</translation>
+        </message>
+        <message>
+            <source>Encrypt the private keys that belong to your wallet</source>
+            <translation>Enkripsi private key yang dimiliki dompet Anda</translation>
+        </message>
+        <message>
+            <source>&amp;Backup Wallet…</source>
+            <translation>&amp;Cadangkan Dompet...</translation>
+        </message>
+        <message>
+            <source>Backup wallet to another location</source>
+            <translation>Cadangkan dompet ke lokasi lain</translation>
+        </message>
+        <message>
+            <source>&amp;Change Passphrase…</source>
+            <translation>&amp;Ganti kata sandi...</translation>
+        </message>
+        <message>
+            <source>Change the passphrase used for wallet encryption</source>
+            <translation>Ubah kata kunci yang digunakan untuk enkripsi dompet</translation>
+        </message>
+        <message>
+            <source>Sign &amp;message…</source>
+            <translation>Tanda tangani dan kiri&amp;m pessan...</translation>
+        </message>
+        <message>
+            <source>Sign messages with your Nito addresses to prove you own them</source>
+            <translation>Tanda tangani sebuah pesan menggunakan alamat Nito Anda untuk membuktikan bahwa Anda adalah pemiliknya</translation>
+        </message>
+        <message>
+            <source>&amp;Verify message…</source>
+            <translation>&amp;Verifikasi pesan...</translation>
+        </message>
+        <message>
+            <source>Verify messages to ensure they were signed with specified Nito addresses</source>
+            <translation>Verifikasi pesan untuk memastikan bahwa pesan tersebut ditanda tangani oleh suatu alamat Nito tertentu</translation>
+        </message>
+        <message>
+            <source>&amp;Load PSBT from file…</source>
+            <translation>&amp;Muat PSBT dari file...</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction</source>
+            <translation>Muat transaksi Nito yang ditandatangani seperapat</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Masukkan PSBT dari &amp;clipboard</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction from clipboard</source>
+            <translation>Muat transaksi Nito yang ditandatangani seperapat dari clipboard</translation>
+        </message>
+        <message>
+            <source>Node window</source>
+            <translation>Jendela Node</translation>
+        </message>
+        <message>
+            <source>Open node debugging and diagnostic console</source>
+            <translation>Buka konsol debug dan diagnosa node</translation>
+        </message>
+        <message>
+            <source>&amp;Sending addresses</source>
+            <translation>Address &amp;Pengirim</translation>
+        </message>
+        <message>
+            <source>&amp;Receiving addresses</source>
+            <translation>Address &amp;Penerima</translation>
+        </message>
+        <message>
+            <source>Open &amp;URI…</source>
+            <translation>Buka &amp;URI...</translation>
+        </message>
+        <message>
+            <source>Open a nito: URI</source>
+            <translation>Buka URI nito:</translation>
+        </message>
+        <message>
+            <source>Open a wallet</source>
+            <translation>Buka sebuah wallet</translation>
+        </message>
+        <message>
+            <source>Create Wallet…</source>
+            <translation>Bikin dompet...</translation>
+        </message>
+        <message>
+            <source>Create a new wallet</source>
+            <translation>Bikin dompet baru</translation>
+        </message>
+        <message>
+            <source>&amp;File</source>
+            <translation>&amp;Berkas</translation>
+        </message>
+        <message>
+            <source>&amp;Minimize</source>
+            <translation>&amp;Minimalkan</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Zoom</source>
+            <translation>Zoom</translation>
+        </message>
+        <message>
+            <source>&amp;Help</source>
+            <translation>&amp;Bantuan</translation>
+        </message>
+        <message>
+            <source>Tabs toolbar</source>
+            <translation>Baris tab</translation>
+        </message>
+        <message>
+            <source>Wallet:</source>
+            <translation>Dompet:</translation>
+        </message>
+        <message>
+            <source>Network activity disabled.</source>
+            <extracomment>A substring of the tooltip.</extracomment>
+            <translation>Aktivitas jaringan dinonaktifkan.</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>Singkronisasi Header (%1%)...</translation>
+        </message>
+        <message>
+            <source>Synchronizing with network…</source>
+            <translation>Mensinkronisasi dengan jaringan</translation>
+        </message>
+        <message>
+            <source>Indexing blocks on disk…</source>
+            <translation>Mengindeks blok pada disk...</translation>
+        </message>
+        <message>
+            <source>Processing blocks on disk…</source>
+            <translation>Memproses blok pada disk ...</translation>
+        </message>
+        <message>
+            <source>Error: %1</source>
+            <translation>Kesalahan: %1</translation>
+        </message>
+        <message>
+            <source>Warning: %1</source>
+            <translation>Peringatan: %1</translation>
+        </message>
+        <message>
+            <source>Date: %1
+</source>
+            <translation>Tanggal: %1
+</translation>
+        </message>
+        <message>
+            <source>Amount: %1
+</source>
+            <translation>Jumlah: %1
+</translation>
+        </message>
+        <message>
+            <source>Wallet: %1
+</source>
+            <translation>Dompet:%1
+</translation>
+        </message>
+        <message>
+            <source>Type: %1
+</source>
+            <translation>Tipe: %1
+</translation>
+        </message>
+        <message>
+            <source>Label: %1
+</source>
+            <translation>Label:%1
+</translation>
+        </message>
+        <message>
+            <source>Address: %1
+</source>
+            <translation>Alamat: %1
+</translation>
+        </message>
+        <message>
+            <source>Sent transaction</source>
+            <translation>Transaksi terkirim</translation>
+        </message>
+        <message>
+            <source>Incoming transaction</source>
+            <translation>Transaksi diterima</translation>
+        </message>
+        <message>
+            <source>Private key &lt;b&gt;disabled&lt;/b&gt;</source>
+            <translation>Private key &lt;b&gt;non aktif&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>HD key generation is &lt;b&gt;enabled&lt;/b&gt;</source>
+            <translation>Pembuatan kunci HD &lt;b&gt;diaktifkan&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>HD key generation is &lt;b&gt;disabled&lt;/b&gt;</source>
+            <translation>Pembuatan kunci HD &lt;b&gt;dinonaktifkan&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;unlocked&lt;/b&gt;</source>
+            <translation>Dompet saat ini &lt;b&gt;terenkripsi&lt;/b&gt; dan &lt;b&gt;terbuka&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;locked&lt;/b&gt;</source>
+            <translation>Dompet saat ini &lt;b&gt;terenkripsi&lt;/b&gt; dan &lt;b&gt;terkunci&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</source>
+            <translation>Proxy di &lt;b&gt;aktifkan&lt;/b&gt;: %1</translation>
+        </message>
+        <message>
+            <source>Original message:</source>
+            <translation>Pesan original:</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -548,6 +1013,130 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         <message>
             <source>(no label)</source>
             <translation>(tidak ada label)</translation>
+        </message>
+        <message>
+            <source>Coin Selection</source>
+            <translation>Pemilihan Koin</translation>
+        </message>
+        <message>
+            <source>Quantity:</source>
+            <translation>Kuantitas:</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>Amount:</source>
+            <translation>Jumlah:</translation>
+        </message>
+        <message>
+            <source>Fee:</source>
+            <translation>Biaya:</translation>
+        </message>
+        <message>
+            <source>After Fee:</source>
+            <translation>Dengan Biaya:</translation>
+        </message>
+        <message>
+            <source>Change:</source>
+            <translation>Kembalian:</translation>
+        </message>
+        <message>
+            <source>(un)select all</source>
+            <translation>(Tidak)memilih semua</translation>
+        </message>
+        <message>
+            <source>Tree mode</source>
+            <translation>Mode pohon</translation>
+        </message>
+        <message>
+            <source>List mode</source>
+            <translation>Mode daftar</translation>
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation>Jumlah</translation>
+        </message>
+        <message>
+            <source>Received with label</source>
+            <translation>Diterima dengan label</translation>
+        </message>
+        <message>
+            <source>Received with address</source>
+            <translation>Diterima dengan alamat</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tanggal</translation>
+        </message>
+        <message>
+            <source>Confirmations</source>
+            <translation>Konfirmasi</translation>
+        </message>
+        <message>
+            <source>Confirmed</source>
+            <translation>Terkonfirmasi</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Salin alamat</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>Salin &amp;label</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>Salin &amp;jumlah</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Copy &amp;ID transaksi dan index keluaran</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>K&amp;unci yang belum digunakan</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>&amp;Buka kunci yang belum digunakan</translation>
+        </message>
+        <message>
+            <source>Copy quantity</source>
+            <translation>Salin Kuantitas</translation>
+        </message>
+        <message>
+            <source>Copy amount</source>
+            <translation>Salin Jumlah</translation>
+        </message>
+        <message>
+            <source>Copy fee</source>
+            <translation>Salin biaya</translation>
+        </message>
+        <message>
+            <source>Copy after fee</source>
+            <translation>Salin Setelah Upah</translation>
+        </message>
+        <message>
+            <source>Copy bytes</source>
+            <translation>Salin bytes</translation>
+        </message>
+        <message>
+            <source>Can vary +/- %1 satoshi(s) per input.</source>
+            <translation>Bisa bervariasi +/- %1 nitoshis per input.</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
+        <message>
+            <source>change from %1 (%2)</source>
+            <translation>kembalian dari %1 (%2)</translation>
+        </message>
+        <message>
+            <source>(change)</source>
+            <translation>(kembalian)</translation>
         </message>
     </context>
     <context>
@@ -588,6 +1177,23 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Terdeteksi beberapa perangkat penandatangan eksternal. Hubungkan hanya satu perangkat pada satu waktu.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>Membuat Dompet &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
+        <message>
+            <source>Create wallet failed</source>
+            <translation>Pembuatan dompet gagal</translation>
+        </message>
+        <message>
+            <source>Create wallet warning</source>
+            <translation>Peringatan membuat dompet</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>Tidak dapat mencantumkan penandatangan</translation>
         </message>
     </context>
     <context>
@@ -667,6 +1273,11 @@ Sebelum migrasi dimulai, cadangan dompet akan dibuat. Berkas cadangan bernama &l
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
             <translation>Membuka dompet &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
+        <message>
+            <source>Open Wallet</source>
+            <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
+            <translation>Buka Wallet</translation>
         </message>
     </context>
     <context>
@@ -797,11 +1408,11 @@ Sebelum migrasi dimulai, cadangan dompet akan dibuat. Berkas cadangan bernama &l
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Frasa pemulihan</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Pulihkan</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -809,27 +1420,27 @@ Sebelum migrasi dimulai, cadangan dompet akan dibuat. Berkas cadangan bernama &l
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>kata1 kata2 ... kata12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Membuat atau Mengembalikan Dompet</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Buat dompet baru atau kembalikan dompet yang sudah ada.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Memberikan nama dompet, lalu pilih bagaimana untuk melanjutkan.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Mengembalikan dompet ini dari file cadangan wallet.dat yang ada. Ini akan menjaga sejarah dompet disimpan dalam file tersebut.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Pulihkan dari berkas wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -881,6 +1492,14 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>Konfirmasikan bahwa Anda telah menyimpan frasa sandi BIP39 secara persis dan terpisah.</translation>
         </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Buat dompet ini dari frasa pemulihan BIP39. Sebelum dompet dibuka, seluruh riwayat transaksi dari rantai blok dan saldo yang dapat digunakan akan dipulihkan secara otomatis.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Masukkan 12 atau 24 kata bahasa Inggris dari daftar BIP39, dipisahkan dengan spasi. Sebelum dompet dibuka, seluruh riwayat transaksi dari rantai blok dan saldo yang dapat digunakan akan dipulihkan secara otomatis. Rantai yang sudah ada memerlukan indeks riwayat dompet dan data blok yang belum dipangkas.</translation>
+        </message>
     </context>
     <context>
         <name>EditAddressDialog</name>
@@ -931,6 +1550,10 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>New key generation failed.</source>
             <translation>Pembuatan kunci baru gagal.</translation>
+        </message>
+        <message>
+            <source>&amp;Label</source>
+            <translation>&amp;Label</translation>
         </message>
     </context>
     <context>
@@ -992,7 +1615,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
             <translation>
-                <numerusform>(sufficient to restore backups %n day(s) old)</numerusform>
+                <numerusform>(cukup untuk memulihkan cadangan %n hari)</numerusform>
             </translation>
         </message>
         <message>
@@ -1041,7 +1664,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>Ketika Anda mengklik OK, %1 akan mulai mengunduh dan memproses %4 block chain penuh (%2 GB) dimulai dari transaksi-transaksi awal di %3 saat %4 diluncurkan pertama kali.</translation>
+            <translation>Ketika Anda klik OK,%1 akan mulai mengunduh dan memproses rantai blok penuh (%2 GB) .</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1054,6 +1677,10 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>Use a custom data directory:</source>
             <translation>Gunakan direktori pilihan Anda:</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
         </message>
     </context>
     <context>
@@ -1076,6 +1703,10 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>Do not shut down the computer until this window disappears.</source>
             <translation>Kamu tidak dapat mematikan komputer sebelum jendela ini tertutup sendiri.</translation>
+        </message>
+        <message>
+            <source>%1 is shutting down…</source>
+            <translation>%1 sedang dimatikan…</translation>
         </message>
     </context>
     <context>
@@ -1142,7 +1773,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Tidak diketahui...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
@@ -1291,7 +1922,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Aktifkan alamat penerima Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -1299,7 +1930,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Tampilkan Legacy (P2PKH) dan P2SH-SegWit dalam pemilih tipe alamat penerima.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -1338,6 +1969,204 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <translation>O&amp;K</translation>
         </message>
         <message>
+            <source>Options</source>
+            <translation>Pilihan</translation>
+        </message>
+        <message>
+            <source>&amp;Main</source>
+            <translation>&amp;Utama</translation>
+        </message>
+        <message>
+            <source>Automatically start %1 after logging in to the system.</source>
+            <translation>Mulai %1 secara otomatis setelah masuk ke dalam sistem.</translation>
+        </message>
+        <message>
+            <source>&amp;Start %1 on system login</source>
+            <translation>Mulai %1 ketika masuk ke &amp;sistem</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>Mengaktifkan pemangkasan secara signifikan mengurangi ruang disk yang diperlukan untuk menyimpan transaksi. Semua blok masih sepenuhnya divalidasi. Mengembalikan pengaturan ini membutuhkan pengunduhan ulang seluruh blockchain.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Size of &amp;database cache</source>
+            <translation>Ukuran cache &amp;database</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Number of script &amp;verification threads</source>
+            <translation>Jumlah script &amp;verification threads</translation>
+        </message>
+        <message>
+            <source>(0 = auto, &lt;0 = leave that many cores free)</source>
+            <translation>(0 = auto, &lt;0 = biarkan banyak inti bebas)</translation>
+        </message>
+        <message>
+            <source>Whether to show coin control features or not.</source>
+            <translation>Ingin menunjukkan cara pengaturan koin atau tidak.</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
+            <translation>Otomatis membuka port client Nito di router. Hanya berjalan apabila router anda mendukung UPnP dan di-enable.</translation>
+        </message>
+        <message>
+            <source>Map port using &amp;UPnP</source>
+            <translation>Petakan port dengan &amp;UPnP</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Otomatis membuka port client Nito di router. Hanya berjalan apabila router anda mendukung NAT-PMP dan di-enable. Port eksternal bisa jadi acak.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Petakan port dengan NA&amp;T-PMP</translation>
+        </message>
+        <message>
+            <source>Accept connections from outside.</source>
+            <translation>Terima koneksi-koneksi dari luar.</translation>
+        </message>
+        <message>
+            <source>Allow incomin&amp;g connections</source>
+            <translation>&amp;Terima koneksi-koneksi masuk</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a SOCKS5 proxy.</source>
+            <translation>Hubungkan ke jaringan Nito melalui SOCKS5 proxy.</translation>
+        </message>
+        <message>
+            <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
+            <translation>&amp;Hubungkan melalui proxy SOCKS5 (proxy default):</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>&amp;IP Proxy:</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Pelabuhan :</translation>
+        </message>
+        <message>
+            <source>Port of the proxy (e.g. 9050)</source>
+            <translation>Port proxy (cth. 9050)</translation>
+        </message>
+        <message>
+            <source>Used for reaching peers via:</source>
+            <translation>Digunakan untuk berhubungan dengan peers melalui:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>Hubungkan kepada Nito network menggunakan proxy SOCKS5 yang terpisah untuk servis Tor onion</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>Gunakan proxy SOCKS&amp;5 terpisah untuk mencapai peers menggunakan servis Tor onion:</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Tampilkan ikon pada tray sistem.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;Tampilkan ikon tray</translation>
+        </message>
+        <message>
+            <source>Show only a tray icon after minimizing the window.</source>
+            <translation>Hanya tampilkan ikon tray setelah meminilisasi jendela</translation>
+        </message>
+        <message>
+            <source>&amp;Minimize to the tray instead of the taskbar</source>
+            <translation>&amp;Meminilisasi ke tray daripada taskbar</translation>
+        </message>
+        <message>
+            <source>M&amp;inimize on close</source>
+            <translation>M&amp;eminilisasi saat tutup</translation>
+        </message>
+        <message>
+            <source>&amp;Display</source>
+            <translation>&amp;Tampilan</translation>
+        </message>
+        <message>
+            <source>User Interface &amp;language:</source>
+            <translation>&amp;Bahasa Antarmuka Pengguna:</translation>
+        </message>
+        <message>
+            <source>The user interface language can be set here. This setting will take effect after restarting %1.</source>
+            <translation>Bahasa tampilan dapat diatur di sini. Pengaturan ini akan berpengaruh setelah memulai ulang %1.</translation>
+        </message>
+        <message>
+            <source>&amp;Unit to show amounts in:</source>
+            <translation>&amp;Unit untuk menunjukkan nilai:</translation>
+        </message>
+        <message>
+            <source>Choose the default subdivision unit to show in the interface and when sending coins.</source>
+            <translation>Pilihan standar unit yang ingin ditampilkan pada layar aplikasi dan saat mengirim koin.</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>URL pihak ketiga (misalnya penjelajah blok) yang muncul pada tab transaksi sebagai item menu konteks. %s dalam URL digantikan oleh hash transaksi. Beberapa URL dipisahkan oleh garis vertikal |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>URL &amp;transaksi pihak ketiga</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Font pada tab Overview: </translation>
+        </message>
+        <message>
+            <source>default</source>
+            <translation>standar</translation>
+        </message>
+        <message>
+            <source>none</source>
+            <translation>tidak satupun</translation>
+        </message>
+        <message>
+            <source>Configuration options</source>
+            <extracomment>Window title text of pop-up box that allows opening up of configuration file.</extracomment>
+            <translation>Konfigurasi pengaturan</translation>
+        </message>
+        <message>
+            <source>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</source>
+            <extracomment>Explanatory text about the priority order of instructions considered by client. The order from high to low being: command-line, configuration file, GUI settings.</extracomment>
+            <translation>File konfigurasi digunakan untuk menspesifikkan pilihan khusus pengguna yang akan menimpa pengaturan GUI. Sebagai tambahan, pengaturan command-line apapun akan menimpa file konfigurasi itu.</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Lanjutkan</translation>
+        </message>
+        <message>
+            <source>The configuration file could not be opened.</source>
+            <translation>Berkas konfigurasi tidak dapat dibuka.</translation>
+        </message>
+        <message>
+            <source>This change would require a client restart.</source>
+            <translation>Perubahan ini akan memerlukan restart klien</translation>
+        </message>
+        <message>
+            <source>The supplied proxy address is invalid.</source>
+            <translation>Alamat proxy yang diisi tidak valid.</translation>
+        </message>
+        <message>
             <source>Check GitHub for updates at startup</source>
             <translation>Periksa pembaruan di GitHub saat aplikasi dimulai</translation>
         </message>
@@ -1373,15 +2202,91 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparan:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Pribadi:</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>Pemindaian dompet sedang berlangsung. Saldo transparan dan privat mungkin masih dimuat.</translation>
+        </message>
+        <message>
+            <source>Balances</source>
+            <translation>Saldo:</translation>
+        </message>
+        <message>
+            <source>Unconfirmed transactions to watch-only addresses</source>
+            <translation>Transaksi yang belum terkonfirmasi ke alamat hanya lihat</translation>
+        </message>
+        <message>
+            <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
+            <translation>Jumlah keseluruhan transaksi yang belum dikonfirmasi, dan belum saatnya dihitung sebagai pengeluaran saldo yang telah dibelanjakan.</translation>
+        </message>
+        <message>
+            <source>Mined balance in watch-only addresses that has not yet matured</source>
+            <translation>Saldo hasil mining di alamat hanya lihat yang belum bisa digunakan</translation>
+        </message>
+        <message>
+            <source>Total:</source>
+            <translation>Jumlah:</translation>
+        </message>
+        <message>
+            <source>Mined balance that has not yet matured</source>
+            <translation>Saldo ditambang yang masih terlalu muda</translation>
+        </message>
+        <message>
+            <source>Immature:</source>
+            <translation>Terlalu Muda:</translation>
+        </message>
+        <message>
+            <source>Your current total balance</source>
+            <translation>Jumlah saldo Anda sekarang</translation>
+        </message>
+        <message>
+            <source>Current total balance in watch-only addresses</source>
+            <translation>Jumlah saldo di alamat hanya lihat</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Saldo yang dapat dibelanjakan dalam UTXO transparan</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Saldo yang dapat dibelanjakan dalam catatan privat</translation>
+        </message>
+        <message>
+            <source>Watch-only:</source>
+            <translation>Hanya lihat:</translation>
+        </message>
+        <message>
+            <source>Available:</source>
+            <translation>Tersedia:</translation>
+        </message>
+        <message>
+            <source>Your current spendable balance</source>
+            <translation>Jumlah yang Anda bisa keluarkan sekarang</translation>
+        </message>
+        <message>
+            <source>Your current balance in watch-only addresses</source>
+            <translation>Saldomu di alamat hanya lihat</translation>
+        </message>
+        <message>
+            <source>Pending:</source>
+            <translation>Ditunda</translation>
+        </message>
+        <message>
+            <source>Spendable:</source>
+            <translation>Bisa digunakan:</translation>
+        </message>
+        <message>
+            <source>Recent transactions</source>
+            <translation>Transaksi-transaksi terkini</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>Mode privasi diaktivasi untuk tab Overview. Untuk mengunmask nilai-nilai, hapus centang yang ada di Settings&gt;Mask values.</translation>
         </message>
     </context>
     <context>
@@ -1393,6 +2298,147 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>Close</source>
             <translation>Tutup</translation>
+        </message>
+        <message>
+            <source>Sign Tx</source>
+            <translation>Tanda tangan Tx</translation>
+        </message>
+        <message>
+            <source>Broadcast Tx</source>
+            <translation>Transmisi TX</translation>
+        </message>
+        <message>
+            <source>Copy to Clipboard</source>
+            <translation>Copy ke Clipboard</translation>
+        </message>
+        <message>
+            <source>Save…</source>
+            <translation>Simpan...</translation>
+        </message>
+        <message>
+            <source>Failed to load transaction: %1</source>
+            <translation>Gagal untuk memuat transaksi: %1</translation>
+        </message>
+        <message>
+            <source>Failed to sign transaction: %1</source>
+            <translation>Gagal untuk menandatangani transaksi: %1</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Tidak dapat menandatangani input saat dompet terkunci.</translation>
+        </message>
+        <message>
+            <source>Could not sign any more inputs.</source>
+            <translation>Tidak bisa menandatangani lagi input apapun.</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>Menandatangankan %1 input, tetapi tanda tangan lebih banyak masih dibutuhkan.</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>Berhasil menandatangani transaksi. Transaksi sudah siap untuk di broadcast</translation>
+        </message>
+        <message>
+            <source>Unknown error processing transaction.</source>
+            <translation>Kesalahan yang tidak diketahui ketika memproses transaksi</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>Transaksi berhasil di broadcast! ID Transaksi: %1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>Broadcast transaksi gagal: %1</translation>
+        </message>
+        <message>
+            <source>PSBT copied to clipboard.</source>
+            <translation>PSBT disalin ke clipboard</translation>
+        </message>
+        <message>
+            <source>Save Transaction Data</source>
+            <translation>Simpan data Transaksi</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Transaksi yang Ditandatangani Sebagian (Biner)</translation>
+        </message>
+        <message>
+            <source>PSBT saved to disk.</source>
+            <translation>PSBT disimpan ke disk.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Peringatan! PSBT privat ini berisi detail transaksi yang sensitif. Salin atau simpan hanya ke tujuan tepercaya.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Mengirim %1 ke %2</translation>
+        </message>
+        <message>
+            <source>own address</source>
+            <translation>alamat milik sendiri</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Mengirim %1 secara privat ke %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>kembalian privat</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Format niat penandatanganan transaksi privat tidak valid.</translation>
+        </message>
+        <message>
+            <source>Unable to calculate transaction fee or total transaction amount.</source>
+            <translation>Tidak dapat menghitung biaya transaksi atau jumlah total transaksi.</translation>
+        </message>
+        <message>
+            <source>Pays transaction fee: </source>
+            <translation>Membayar biaya transaksi: </translation>
+        </message>
+        <message>
+            <source>Total Amount</source>
+            <translation>Jumlah Keseluruhan</translation>
+        </message>
+        <message>
+            <source>or</source>
+            <translation>atau</translation>
+        </message>
+        <message>
+            <source>Transaction has %1 unsigned inputs.</source>
+            <translation>Transaksi memiliki%1 masukan yang tidak ditandatangani.</translation>
+        </message>
+        <message>
+            <source>Transaction is missing some information about inputs.</source>
+            <translation>Transaksi kehilangan beberapa informasi seputar input.</translation>
+        </message>
+        <message>
+            <source>Transaction still needs signature(s).</source>
+            <translation>Transaksi masih membutuhkan tanda tangan(s).</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Tetapi tidak ada dompet yang dimuat.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet cannot sign transactions.)</source>
+            <translation>(Tetapi dompet ini tidak dapat menandatangani transaksi.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(Tapi dompet ini tidak memiliki kunci yang tepat.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>Transaksi telah ditandatangani sepenuhnya dan siap untuk broadcast.</translation>
+        </message>
+        <message>
+            <source>Transaction status is unknown.</source>
+            <translation>Status transaksi tidak diketahui.</translation>
         </message>
     </context>
     <context>
@@ -1411,6 +2457,51 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Address</source>
             <extracomment>Title of Peers Table column which contains the IP/Onion/I2P address of the connected peer.</extracomment>
             <translation>Alamat</translation>
+        </message>
+        <message>
+            <source>Inbound</source>
+            <extracomment>An Inbound Connection from a Peer.</extracomment>
+            <translation>masuk</translation>
+        </message>
+        <message>
+            <source>Outbound</source>
+            <extracomment>An Outbound Connection to a Peer.</extracomment>
+            <translation>keluar</translation>
+        </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Rekan</translation>
+        </message>
+        <message>
+            <source>Direction</source>
+            <extracomment>Title of Peers Table column which indicates the direction the peer connection was initiated from.</extracomment>
+            <translation>Panduan</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <extracomment>Title of Peers Table column which describes the type of peer connection. The "type" describes why the connection exists.</extracomment>
+            <translation>Tipe</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <extracomment>Title of Peers Table column which states the network the peer connected through.</extracomment>
+            <translation>Jaringan</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
+        </message>
+        <message>
+            <source>Sent</source>
+            <extracomment>Title of Peers Table column which indicates the total amount of network information we have sent to the peer.</extracomment>
+            <translation>Terkirim</translation>
+        </message>
+        <message>
+            <source>User Agent</source>
+            <extracomment>Title of Peers Table column which contains the peer's User Agent string.</extracomment>
+            <translation>Agen Pengguna</translation>
         </message>
     </context>
     <context>
@@ -1496,6 +2587,437 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>No</source>
             <translation>Tidak</translation>
         </message>
+        <message>
+            <source>Node window</source>
+            <translation>Jendela Node</translation>
+        </message>
+        <message>
+            <source>&amp;Information</source>
+            <translation>&amp;Informasi</translation>
+        </message>
+        <message>
+            <source>General</source>
+            <translation>Umum</translation>
+        </message>
+        <message>
+            <source>Client version</source>
+            <translation>Versi Klien</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>User Agent</source>
+            <translation>Agen Pengguna</translation>
+        </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Datar</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>Untuk menentukan lokasi direktori data yang tidak standar gunakan opsi '%1'.</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Blokdir</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>Untuk menentukan lokasi direktori block non-default, gunakan opsi '%1'.</translation>
+        </message>
+        <message>
+            <source>Startup time</source>
+            <translation>Waktu nyala</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Jaringan</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nama</translation>
+        </message>
+        <message>
+            <source>Number of connections</source>
+            <translation>Jumlah hubungan</translation>
+        </message>
+        <message>
+            <source>Block chain</source>
+            <translation>Rantai blok</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>Tinggi blok saat ini</translation>
+        </message>
+        <message>
+            <source>Memory Pool</source>
+            <translation>Memori Pool</translation>
+        </message>
+        <message>
+            <source>Debug log file</source>
+            <translation>Berkas catatan debug</translation>
+        </message>
+        <message>
+            <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
+            <translation>Buka file log debug %1 dari direktori data saat ini. Dapat memakan waktu beberapa detik untuk file log besar.</translation>
+        </message>
+        <message>
+            <source>&amp;Open</source>
+            <translation>&amp;Buka</translation>
+        </message>
+        <message>
+            <source>&amp;Console</source>
+            <translation>&amp;Konsol</translation>
+        </message>
+        <message>
+            <source>Wallet: </source>
+            <translation>Wallet: </translation>
+        </message>
+        <message>
+            <source>(none)</source>
+            <translation>(tidak ada)</translation>
+        </message>
+        <message>
+            <source>Decrease font size</source>
+            <translation>Mengurangi ukuran font</translation>
+        </message>
+        <message>
+            <source>Increase font size</source>
+            <translation>Menambah ukuran font</translation>
+        </message>
+        <message>
+            <source>Clear console</source>
+            <translation>Bersihkan konsol</translation>
+        </message>
+        <message>
+            <source>&amp;Network Traffic</source>
+            <translation>Kemacetan &amp;Jaringan</translation>
+        </message>
+        <message>
+            <source>Totals</source>
+            <translation>Total</translation>
+        </message>
+        <message>
+            <source>Sent</source>
+            <translation>Terkirim</translation>
+        </message>
+        <message>
+            <source>&amp;Peers</source>
+            <translation>&amp;Peer</translation>
+        </message>
+        <message>
+            <source>Banned peers</source>
+            <translation>Peer yang telah dilarang</translation>
+        </message>
+        <message>
+            <source>Select a peer to view detailed information.</source>
+            <translation>Pilih satu peer untuk melihat informasi detail.</translation>
+        </message>
+        <message>
+            <source>Permissions</source>
+            <translation>Izin</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Arah dan jenis koneksi peer: %1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>Arah / Jenis</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Peer ini terhubung melalui protokol jaringan: IPv4, IPv6, Onion, I2P, atau CJDNS.</translation>
+        </message>
+        <message>
+            <source>Services</source>
+            <translation>Layanan</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Relay blok kompak lebar pita tinggi BIP152:%1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Bandwidth Tinggi</translation>
+        </message>
+        <message>
+            <source>Starting Block</source>
+            <translation>Mulai Block</translation>
+        </message>
+        <message>
+            <source>Synced Headers</source>
+            <translation>Header Yang Telah Sinkron</translation>
+        </message>
+        <message>
+            <source>Synced Blocks</source>
+            <translation>Block Yang Telah Sinkron</translation>
+        </message>
+        <message>
+            <source>Connection Time</source>
+            <translation>Waktu Koneksi</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Waktu yang berlalu sejak blok baru yang lolos pemeriksaan validitas awal diterima dari peer ini.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Blok Terakhir</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Waktu yang telah berlalu sejak transaksi baru yang diterima di mempool kami sudah diterima dari peer ini.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Transaksi Terakhir</translation>
+        </message>
+        <message>
+            <source>Last Send</source>
+            <translation>Pengiriman Terakhir</translation>
+        </message>
+        <message>
+            <source>Last Receive</source>
+            <translation>Kiriman Terakhir</translation>
+        </message>
+        <message>
+            <source>Ping Time</source>
+            <translation>Waktu Ping</translation>
+        </message>
+        <message>
+            <source>The duration of a currently outstanding ping.</source>
+            <translation>Durasi ping saat ini.</translation>
+        </message>
+        <message>
+            <source>Ping Wait</source>
+            <translation>Ping Tunggu</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Ping Min</translation>
+        </message>
+        <message>
+            <source>Time Offset</source>
+            <translation>Waktu Offset</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>Sistem Otonom yang dipetakan digunakan untuk mendiversifikasi pilihan peer</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>AS yang Dipetakan</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Apakah kita akan mengirimkan alamat ke peer ini.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Alamat Relay</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Alamat Diproses</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Alamat Bertahap Terbatas</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Masuk: dimulai oleh peer</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Relai Penuh Keluar: default</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: tidak menyampaikan transaksi atau alamat</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Manual Keluar: ditambahkan menggunakan opsi konfigurasi RPC %1 atau %2/%3</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: berumur pendek, untuk menguji alamat</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Outbound Address Fetch: berumur pendek, untuk meminta alamat</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>kami memilih peer untuk relai bandwidth tinggi</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>peer memilih kami untuk relai bandwidth tinggi</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>tidak ada relai bandwidth tinggi yang dipilih</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <extracomment>Context menu action to copy the address of a peer.</extracomment>
+            <translation>&amp;Salin alamat</translation>
+        </message>
+        <message>
+            <source>&amp;Disconnect</source>
+            <translation>&amp;Memutuskan</translation>
+        </message>
+        <message>
+            <source>1 &amp;hour</source>
+            <translation>1 &amp;jam</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 h&amp;ari</translation>
+        </message>
+        <message>
+            <source>1 &amp;week</source>
+            <translation>1 &amp;minggu</translation>
+        </message>
+        <message>
+            <source>1 &amp;year</source>
+            <translation>1 &amp;tahun</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Salin IP/Netmask</translation>
+        </message>
+        <message>
+            <source>&amp;Unban</source>
+            <translation>&amp;Lepas ban</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Selamat datang di konsol %1 RPC.
+Gunakan panah atas dan bawah untuk menavigasi riwayat, dan %2 menghapus layar.
+Gunakan %3 dan %4 untuk menambah atau mengurangi ukuran huruf.
+Ketik %5 untuk tinjauan perintah yang tersedia.
+Untuk informasi lebih lanjut tentang menggunakan konsol ini, ketik %6.
+
+%7PERINGATAN: Scammers telah aktif, memberitahu pengguna untuk mengetik perintah di sini, mencuri isi dompet mereka. Jangan gunakan konsol ini tanpa sepenuhnya memahami konsekuensi dari suatu perintah.%8</translation>
+        </message>
+        <message>
+            <source>In:</source>
+            <translation>Masuk:</translation>
+        </message>
+        <message>
+            <source>Out:</source>
+            <translation>Keluar:</translation>
+        </message>
+        <message>
+            <source>Network activity disabled</source>
+            <translation>Aktivitas jaringan nonaktif</translation>
+        </message>
+        <message>
+            <source>Executing command using "%1" wallet</source>
+            <translation>Melakukan perintah menggunakan dompet "%1"</translation>
+        </message>
+        <message>
+            <source>Executing command without any wallet</source>
+            <translation>Menjalankan perintah tanpa dompet apa pun</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Melaksanakan…</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(peer:%1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>melalui%1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Jendela Node - [%1]</translation>
+        </message>
+        <message>
+            <source>To</source>
+            <translation>Untuk</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Dari</translation>
+        </message>
+        <message>
+            <source>Ban for</source>
+            <translation>Ban untuk</translation>
+        </message>
+        <message>
+            <source>Unknown</source>
+            <translation>Tidak diketahui</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Tidak pernah</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -1529,27 +3051,127 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Menghasilkan alamat SegWit yang dikemas dengan P2SH dimulai dengan 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Membuat alamat legasi yang dimulai dengan 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Menghasilkan alamat segwit asli.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Format lama (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Transaksi privat Nito.network aktif pada blok %1. Blok saat ini: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional amount to request. Leave this empty or zero to not request a specific amount.</source>
+            <translation>Nilai permintaan opsional. Biarkan ini kosong atau nol bila tidak meminta nilai tertentu.</translation>
+        </message>
+        <message>
+            <source>&amp;Amount:</source>
+            <translation>&amp;Nilai:</translation>
+        </message>
+        <message>
+            <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
+            <translation>Pesan opsional untuk dilampirkan ke permintaan pembayaran, yang akan ditampilkan ketika permintaan dibuka. Catatan: Pesan tidak akan dikirim dengan pembayaran melalui jaringan Nito.</translation>
+        </message>
+        <message>
+            <source>&amp;Message:</source>
+            <translation>&amp;Pesan:</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>Label fakultatif untuk menghubungkan dengan alamat penerima baru (anda menggunakannya untuk mengindetifikasi faktur). Itu juga dilampirkan pada permintaan pembayaran.</translation>
+        </message>
+        <message>
+            <source>Use this form to request payments. All fields are &lt;b&gt;optional&lt;/b&gt;.</source>
+            <translation>Gunakan form ini untuk meminta pembayaran. Semua bidang adalah &lt;b&gt;opsional&lt;/b&gt;.</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address.</source>
+            <translation>Label opsional untuk mengasosiasikan dengan alamat penerima baru.</translation>
+        </message>
+        <message>
+            <source>&amp;Label:</source>
+            <translation>&amp;Label yang :</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>Pesan opsional yang dilampirkan di permintaan pembayaran dan dapat ditampilkan ke pengirim.</translation>
+        </message>
+        <message>
+            <source>&amp;Create new receiving address</source>
+            <translation>&amp;Create alamat penerima baru</translation>
+        </message>
+        <message>
+            <source>Clear all fields of the form.</source>
+            <translation>Hapus informasi dari form.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Hapus</translation>
+        </message>
+        <message>
+            <source>Requested payments history</source>
+            <translation>Riwayat pembayaran yang diminta Anda</translation>
+        </message>
+        <message>
+            <source>Show the selected request (does the same as double clicking an entry)</source>
+            <translation>Menunjukkan permintaan yang dipilih (sama dengan tekan pilihan dua kali)</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Menunjukkan</translation>
+        </message>
+        <message>
+            <source>Remove the selected entries from the list</source>
+            <translation>Menghapus informasi terpilih dari daftar</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Menghapus</translation>
+        </message>
+        <message>
+            <source>Copy &amp;URI</source>
+            <translation>Salin &amp;URI</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Salin alamat</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>Salin &amp;label</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>salin &amp;pesan</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>Salin &amp;jumlah</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>Tidak dapat membuat alamat %1 baru</translation>
         </message>
     </context>
     <context>
@@ -1557,6 +3179,30 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>(no label)</source>
             <translation>(tidak ada label)</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tanggal</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
+        </message>
+        <message>
+            <source>Message</source>
+            <translation>Pesan</translation>
+        </message>
+        <message>
+            <source>(no message)</source>
+            <translation>(tidak ada pesan)</translation>
+        </message>
+        <message>
+            <source>(no amount requested)</source>
+            <translation>(tidak ada jumlah yang diminta)</translation>
+        </message>
+        <message>
+            <source>Requested</source>
+            <translation>Diminta</translation>
         </message>
     </context>
     <context>
@@ -1594,7 +3240,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
             <translation>
-                <numerusform>Estimated to begin confirmation within %n block(s).</numerusform>
+                <numerusform>Diperkirakan akan memulai konfirmasi dalam %n blok.</numerusform>
             </translation>
         </message>
         <message>
@@ -1611,11 +3257,11 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparan:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Pribadi:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -1761,6 +3407,296 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Immediate maximum unavailable</source>
             <translation>Jumlah maksimum yang dapat langsung dikirim tidak tersedia</translation>
         </message>
+        <message>
+            <source>Send Coins</source>
+            <translation>Kirim Koin</translation>
+        </message>
+        <message>
+            <source>Coin Control Features</source>
+            <translation>Cara Pengaturan Koin</translation>
+        </message>
+        <message>
+            <source>automatically selected</source>
+            <translation>Pemilihan otomatis</translation>
+        </message>
+        <message>
+            <source>Insufficient funds!</source>
+            <translation>Saldo tidak mencukupi!</translation>
+        </message>
+        <message>
+            <source>Quantity:</source>
+            <translation>Kuantitas:</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>Amount:</source>
+            <translation>Jumlah:</translation>
+        </message>
+        <message>
+            <source>Fee:</source>
+            <translation>Biaya:</translation>
+        </message>
+        <message>
+            <source>After Fee:</source>
+            <translation>Dengan Biaya:</translation>
+        </message>
+        <message>
+            <source>Change:</source>
+            <translation>Kembalian:</translation>
+        </message>
+        <message>
+            <source>Transaction Fee:</source>
+            <translation>Biaya Transaksi:</translation>
+        </message>
+        <message>
+            <source>Choose…</source>
+            <translation>Pilih...</translation>
+        </message>
+        <message>
+            <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
+            <translation>Menggunakan fallbackfee dapat mengakibatkan pengiriman transaksi yang akan memakan waktu beberapa jam atau hari (atau tidak pernah) untuk dikonfirmasi. Pertimbangkan untuk memilih biaya anda secara manual atau tunggu hingga anda telah megesahkan rantai yang lengkap.</translation>
+        </message>
+        <message>
+            <source>Warning: Fee estimation is currently not possible.</source>
+            <translation>Peringatan: Perkiraan biaya saat ini tidak memungkinkan.</translation>
+        </message>
+        <message>
+            <source>Hide transaction fee settings</source>
+            <translation>Sembunyikan pengaturan biaya transaksi</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Tentukan biaya custom per kB (1,000 byte) dari ukuran virtual transaksi.
+
+Catatan: Karena biaya dihitung berdasarkan per-byte, tingkat biaya "100 nitoshi per kvB" untuk ukuran transaksi 500 byte virtual (setengah dari 1 kvB) pada akhirnya akan menghasilkan biaya hanya 50 nitoshi.</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>per kilobytes</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Ketika ada volume transaksi yang lebih sedikit daripada ruang di blok, penambang serta node relaying dapat memberlakukan biaya minimum. Membayar hanya biaya minimum ini hanya baik-baik saja, tetapi waspada bahwa ini dapat menyebabkan tidak pernah mengkonfirmasi transaksi ketika ada lebih banyak permintaan untuk transaksi Nito daripada jaringan dapat memproses.</translation>
+        </message>
+        <message>
+            <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
+            <translation>Biaya yang terlalu rendah dapat menyebabkan transaksi tidak terkonfirmasi (baca tooltip)</translation>
+        </message>
+        <message>
+            <source>Recommended:</source>
+            <translation>Disarankan</translation>
+        </message>
+        <message>
+            <source>Custom:</source>
+            <translation>Khusus</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Biaya pintar belum dimulai. Ini biasanya membutuhkan beberapa blok…)</translation>
+        </message>
+        <message>
+            <source>Confirmation time target:</source>
+            <translation>Target waktu konfirmasi:</translation>
+        </message>
+        <message>
+            <source>Enable Replace-By-Fee</source>
+            <translation>Izinkan Replace-By-Fee</translation>
+        </message>
+        <message>
+            <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
+            <translation>Dengan Replace-By-Fee (BIP-125) Anda dapat menambah biaya transaksi setelah dikirim. Tanpa ini, biaya yang lebih tinggi dapat direkomendasikan untuk mengkompensasi peningkatan risiko keterlambatan transaksi.</translation>
+        </message>
+        <message>
+            <source>Confirm the send action</source>
+            <translation>Konfirmasi aksi pengiriman</translation>
+        </message>
+        <message>
+            <source>S&amp;end</source>
+            <translation>K&amp;irim</translation>
+        </message>
+        <message>
+            <source>Clear all fields of the form.</source>
+            <translation>Hapus informasi dari form.</translation>
+        </message>
+        <message>
+            <source>Clear &amp;All</source>
+            <translation>Hapus &amp;Semua</translation>
+        </message>
+        <message>
+            <source>Send to multiple recipients at once</source>
+            <translation>Kirim ke beberapa penerima sekaligus</translation>
+        </message>
+        <message>
+            <source>Add &amp;Recipient</source>
+            <translation>Tambahlah &amp;Penerima</translation>
+        </message>
+        <message>
+            <source>Balance:</source>
+            <translation>Saldo:</translation>
+        </message>
+        <message>
+            <source>Copy quantity</source>
+            <translation>Salin Kuantitas</translation>
+        </message>
+        <message>
+            <source>Copy amount</source>
+            <translation>Salin Jumlah</translation>
+        </message>
+        <message>
+            <source>Copy fee</source>
+            <translation>Salin biaya</translation>
+        </message>
+        <message>
+            <source>Copy after fee</source>
+            <translation>Salin Setelah Upah</translation>
+        </message>
+        <message>
+            <source>Copy bytes</source>
+            <translation>Salin bytes</translation>
+        </message>
+        <message>
+            <source>%1 (%2 blocks)</source>
+            <translation>%1 (%2 blok)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Masuk ke perangkat</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Hubungkan dompet perangkat keras Anda terlebih dahulu.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Setel jalur skrip penanda tangan eksternal di Opsi -&gt; Dompet</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>bu&amp;at Tidak ditandai</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Membuat Transaksi Nito yang Ditandatangani Sebagian (PSBT) untuk digunakan dengan misalnya dompet%1 offline, atau dompet perangkat keras yang kompatibel dengan PSBT.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 dari dompet '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 ke '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to %2</source>
+            <translation>%1 ke %2</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Apakah Anda ingin membuat transaksi ini?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>Tolong, periksa proposal transaksimu. Ini akan menghasilkan Transaksi Nito Terdaftar Sebagian (PSBT) yang dapat Anda simpan atau salin dan kemudian menandatangani dengan, misalnya, dompet %1 offline, atau dompet perangkat keras yang kompatibel dengan PSBT.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Tolong, periksa transaksimu. Anda dapat membuat dan mengirim transaksi ini atau membuat Transaksi Nito Terdaftar Sebagian (PSBT), yang dapat Anda simpan atau salin dan kemudian mendaftar dengan, misalnya, dompet %1 offline, atau dompet perangkat keras yang kompatibel dengan PSBT.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction.</source>
+            <extracomment>Text to prompt a user to review the details of the transaction they are attempting to send.</extracomment>
+            <translation>Mohon periksa kembali transaksi anda.</translation>
+        </message>
+        <message>
+            <source>Transaction fee</source>
+            <translation>Biaya Transaksi</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>You can increase the fee later (signals Replace-By-Fee, BIP-125).</source>
+            <translation>Anda dapat menambah biaya kemudian (sinyal Replace-By-Fee, BIP-125).</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>Tidak memberi sinyal Replace-By-Fee, BIP-125.</translation>
+        </message>
+        <message>
+            <source>Total Amount</source>
+            <translation>Jumlah Keseluruhan</translation>
+        </message>
+        <message>
+            <source>or</source>
+            <translation>atau</translation>
+        </message>
+        <message>
+            <source>The amount exceeds your balance.</source>
+            <translation>Jumlah melebihi saldo anda.</translation>
+        </message>
+        <message>
+            <source>The total exceeds your balance when the %1 transaction fee is included.</source>
+            <translation>Total melebihi saldo Anda ketika biaya transaksi%1 termasuk.</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>Tanda tangan gagal</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>penandatangan eksternal tidak ditemukan</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>penandatangan eksternal gagal</translation>
+        </message>
+        <message>
+            <source>Confirm send coins</source>
+            <translation>Konfirmasi pengiriman koin</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Saldo eksternal</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>Saldo (hanya lihat):</translation>
+        </message>
+        <message>
+            <source>The recipient address is not valid. Please recheck.</source>
+            <translation>Alamat penerima tidak sesuai. Mohon periksa kembali.</translation>
+        </message>
+        <message>
+            <source>The amount to pay must be larger than 0.</source>
+            <translation>Jumlah pembayaran harus lebih besar daripada 0.</translation>
+        </message>
+        <message>
+            <source>A fee higher than %1 is considered an absurdly high fee.</source>
+            <translation>Biaya yang lebih tinggi dari %1 dianggap sebagai biaya yang sangat tinggi.</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Dompetnya memiliki banyak UTXOs kecil. Jumlahnya dikurangi menjadi nilai terbesar yang cocok dalam satu transaksi standar. Kirim lagi setelah konfirmasi untuk melanjutkan konsolidasi.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDesc</name>
@@ -1777,7 +3713,7 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
             <translation>
-                <numerusform>matures in %n more block(s)</numerusform>
+                <numerusform>matang dalam %n blok lagi</numerusform>
             </translation>
         </message>
         <message>
@@ -1828,6 +3764,142 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Some input addresses are unavailable.</source>
             <translation>Beberapa alamat input tidak tersedia.</translation>
         </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>Konflik dengan sebuah transaksi dengan %1 konfirmasi</translation>
+        </message>
+        <message>
+            <source>abandoned</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an abandoned transaction.</extracomment>
+            <translation>ditinggalkan</translation>
+        </message>
+        <message>
+            <source>%1/unconfirmed</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in at least one block, but less than 6 blocks.</extracomment>
+            <translation>%1/belum dikonfirmasi</translation>
+        </message>
+        <message>
+            <source>%1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in 6 or more blocks.</extracomment>
+            <translation>%1 konfirmasi</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Dari</translation>
+        </message>
+        <message>
+            <source>Status</source>
+            <translation>Status</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tanggal</translation>
+        </message>
+        <message>
+            <source>Net amount</source>
+            <translation>Jumlah bersih</translation>
+        </message>
+        <message>
+            <source>Transaction ID</source>
+            <translation>ID Transaksi</translation>
+        </message>
+        <message>
+            <source>To</source>
+            <translation>Untuk</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>hanya-melihat</translation>
+        </message>
+        <message>
+            <source>own address</source>
+            <translation>alamat milik sendiri</translation>
+        </message>
+        <message>
+            <source>unknown</source>
+            <translation>tidak diketahui</translation>
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation>Jumlah</translation>
+        </message>
+        <message>
+            <source>Transaction fee</source>
+            <translation>Biaya Transaksi</translation>
+        </message>
+        <message>
+            <source>Transaction total size</source>
+            <translation>Ukuran transaksi total</translation>
+        </message>
+        <message>
+            <source>Transaction virtual size</source>
+            <translation>Ukuran transaksi virtual</translation>
+        </message>
+        <message>
+            <source>Debit</source>
+            <translation>hutang</translation>
+        </message>
+        <message>
+            <source>Credit</source>
+            <translation>Kredit</translation>
+        </message>
+        <message>
+            <source>Source</source>
+            <translation>Sumber</translation>
+        </message>
+        <message>
+            <source>Generated</source>
+            <translation>Dihasilkan</translation>
+        </message>
+        <message>
+            <source>label</source>
+            <translation>Labelnya</translation>
+        </message>
+        <message>
+            <source>not accepted</source>
+            <translation>tidak diterima</translation>
+        </message>
+        <message>
+            <source>Message</source>
+            <translation>Pesan</translation>
+        </message>
+        <message>
+            <source>Comment</source>
+            <translation>Komentar</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Sertifikat tidak terverifikasi)</translation>
+        </message>
+        <message>
+            <source>Merchant</source>
+            <translation>Penjual</translation>
+        </message>
+        <message>
+            <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
+            <translation>Koin yang dihasilkan harus berusia%1 blok sebelum dapat dihabiskan. Ketika Anda menghasilkan blok ini, itu disiarkan ke jaringan untuk ditambahkan ke rantai blok. Jika tidak berhasil masuk ke dalam rantai, keadaannya akan berubah menjadi "tidak diterima" dan tidak akan dapat dihabiskan. Ini kadang-kadang bisa terjadi jika node lain menghasilkan blok dalam beberapa detik dari Anda.</translation>
+        </message>
+        <message>
+            <source>Debug information</source>
+            <translation>Informasi debug</translation>
+        </message>
+        <message>
+            <source>Transaction</source>
+            <translation>Transaksi</translation>
+        </message>
+        <message>
+            <source>Inputs</source>
+            <translation>Input</translation>
+        </message>
+        <message>
+            <source>true</source>
+            <translation>benar</translation>
+        </message>
+        <message>
+            <source>false</source>
+            <translation>salah</translation>
+        </message>
     </context>
     <context>
         <name>TransactionTableModel</name>
@@ -1867,6 +3939,94 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Multiple recipients</source>
             <translation>Beberapa penerima</translation>
         </message>
+        <message>
+            <source>Date</source>
+            <translation>Tanggal</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tipe</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
+        </message>
+        <message>
+            <source>Unconfirmed</source>
+            <translation>Belum dikonfirmasi</translation>
+        </message>
+        <message>
+            <source>Abandoned</source>
+            <translation>yang ditelantarkan</translation>
+        </message>
+        <message>
+            <source>Confirming (%1 of %2 recommended confirmations)</source>
+            <translation>Konfirmasi (%1 dari %2 konfirmasi yang direkomendasikan)</translation>
+        </message>
+        <message>
+            <source>Confirmed (%1 confirmations)</source>
+            <translation>Dikonfirmasi (%1 konfirmasi)</translation>
+        </message>
+        <message>
+            <source>Conflicted</source>
+            <translation>Bertentangan</translation>
+        </message>
+        <message>
+            <source>Immature (%1 confirmations, will be available after %2)</source>
+            <translation>Belum matang (%1 konfirmasi, akan tersedia setelah %2)</translation>
+        </message>
+        <message>
+            <source>Generated but not accepted</source>
+            <translation>Dihasilkan tapi tidak diterima</translation>
+        </message>
+        <message>
+            <source>Received with</source>
+            <translation>Diterima dengan</translation>
+        </message>
+        <message>
+            <source>Received from</source>
+            <translation>Diterima dari</translation>
+        </message>
+        <message>
+            <source>Sent to</source>
+            <translation>Dikirim ke</translation>
+        </message>
+        <message>
+            <source>Mined</source>
+            <translation>Ditambang</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>hanya-melihat</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
+        </message>
+        <message>
+            <source>Transaction status. Hover over this field to show number of confirmations.</source>
+            <translation>Status transaksi. Arahkan kursor ke bidang ini untuk menampilkan jumlah konfirmasi.</translation>
+        </message>
+        <message>
+            <source>Date and time that the transaction was received.</source>
+            <translation>Tanggal dan waktu transaksi telah diterima.</translation>
+        </message>
+        <message>
+            <source>Type of transaction.</source>
+            <translation>Tipe transaksi.</translation>
+        </message>
+        <message>
+            <source>Whether or not a watch-only address is involved in this transaction.</source>
+            <translation>Apakah alamat hanya-melihat terlibat dalam transaksi ini atau tidak.</translation>
+        </message>
+        <message>
+            <source>User-defined intent/purpose of the transaction.</source>
+            <translation>maksud/tujuan transaksi yang ditentukan pengguna.</translation>
+        </message>
+        <message>
+            <source>Amount removed from or added to balance.</source>
+            <translation>Jumlah dihapus dari atau ditambahkan ke saldo.</translation>
+        </message>
     </context>
     <context>
         <name>TransactionView</name>
@@ -1883,6 +4043,151 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Exporting Failed</source>
             <translation>Gagal Mengekspor</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Semua</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hari ini</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Minggu ini</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Bulan ini</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Bulan lalu</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Tahun ini</translation>
+        </message>
+        <message>
+            <source>Range…</source>
+            <translation>Jarak...</translation>
+        </message>
+        <message>
+            <source>Received with</source>
+            <translation>Diterima dengan</translation>
+        </message>
+        <message>
+            <source>Sent to</source>
+            <translation>Dikirim ke</translation>
+        </message>
+        <message>
+            <source>Mined</source>
+            <translation>Ditambang</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Lainnya</translation>
+        </message>
+        <message>
+            <source>Enter address, transaction id, or label to search</source>
+            <translation>Ketik alamat, id transaksi, atau label untuk menelusuri</translation>
+        </message>
+        <message>
+            <source>Min amount</source>
+            <translation>Jumlah min</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Salin alamat</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>Salin &amp;label</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>Salin &amp;jumlah</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>salin transaksi &amp;ID</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>salin &amp;transaksi mentah</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>salin seluruh transaksi &amp;detail</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>&amp;Tampilkan detail transaski</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>&amp;Naikkan biaya transaksi</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>A&amp;batalkan transaksi</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Ubah label alamat</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Tampilkan dalam%1</translation>
+        </message>
+        <message>
+            <source>Export Transaction History</source>
+            <translation>Ekspor Riwayat Transaksi</translation>
+        </message>
+        <message>
+            <source>Confirmed</source>
+            <translation>Terkonfirmasi</translation>
+        </message>
+        <message>
+            <source>Watch-only</source>
+            <translation>Hanya-melihat</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tanggal</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tipe</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Label</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the transaction history to %1.</source>
+            <translation>Terjadi kesalahan saat mencoba menyimpan riwayat transaksi ke %1.</translation>
+        </message>
+        <message>
+            <source>Exporting Successful</source>
+            <translation>Ekspor Berhasil</translation>
+        </message>
+        <message>
+            <source>The transaction history was successfully saved to %1.</source>
+            <translation>Riwayat transaksi berhasil disimpan ke %1.</translation>
+        </message>
+        <message>
+            <source>Range:</source>
+            <translation>Jarak:</translation>
+        </message>
+        <message>
+            <source>to</source>
+            <translation>untuk</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -1892,7 +4197,35 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Mengimpor atau membuat dompet</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Tidak ada dompet yang dimuat.
+Pergi ke File &gt; Open Wallet untuk memuat dompet.
+- ATAU -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>Tidak dapat membaca kode PSBT dari papan klip (base64 tidak valid)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>Memuat Data Transaksi</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>Transaksi yang Ditandatangani Sebagian (* .psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>File PSBT harus lebih kecil dari 100 MB</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>Tidak dapat membaca kode PSBT</translation>
         </message>
     </context>
     <context>
@@ -1918,13 +4251,65 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Transaction creation failed!</source>
             <translation>Transaksi tidak dapat dibuat.</translation>
         </message>
+        <message>
+            <source>Send Coins</source>
+            <translation>Kirim Koin</translation>
+        </message>
+        <message>
+            <source>Fee bump error</source>
+            <translation>Kesalahan biaya tagihan</translation>
+        </message>
+        <message>
+            <source>Increasing transaction fee failed</source>
+            <translation>Gagal meningkatkan biaya transaksi</translation>
+        </message>
+        <message>
+            <source>Do you want to increase the fee?</source>
+            <extracomment>Asks a user if they would like to manually increase the fee of a transaction that has already been created.</extracomment>
+            <translation>Apa Anda ingin meningkatkan biayanya?</translation>
+        </message>
+        <message>
+            <source>Current fee:</source>
+            <translation>Biaya saat ini:</translation>
+        </message>
+        <message>
+            <source>Increase:</source>
+            <translation>Tingkatkan:</translation>
+        </message>
+        <message>
+            <source>New fee:</source>
+            <translation>Biaya baru:</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Peringatan: Bila diperlukan, dimungkinkan membayar biaya tambahan dengan mengurangi perubahan output atau menambahkan input. Ini dapat menambahkan perubahan keluaran baru jika belum ada. Perubahan ini berpotensi membocorkan privasi.</translation>
+        </message>
+        <message>
+            <source>Confirm fee bump</source>
+            <translation>Konfirmasi biaya tambahan</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>Tidak dapat membuat konsep transaksi.</translation>
+        </message>
+        <message>
+            <source>Can't sign transaction.</source>
+            <translation>Tidak dapat menandatangani transaksi.</translation>
+        </message>
+        <message>
+            <source>Could not commit transaction</source>
+            <translation>Tidak dapat melakukan transaksi</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Tidak dapat menampilkan alamat</translation>
+        </message>
     </context>
     <context>
         <name>WalletView</name>
         <message>
             <source>&amp;Export</source>
-            <translation>&amp;Ekspor
-wallet</translation>
+            <translation>&amp;Ekspor wallet</translation>
         </message>
         <message>
             <source>Export the data in the current tab to a file</source>
@@ -1990,6 +4375,26 @@ Lanjutkan?</translation>
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Backup Wallet</source>
+            <translation>Cadangkan Dompet</translation>
+        </message>
+        <message>
+            <source>Backup Failed</source>
+            <translation>Pencadangan Gagal</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the wallet data to %1.</source>
+            <translation>Terjadi kesalahan saat mencoba menyimpan data dompet ke %1.</translation>
+        </message>
+        <message>
+            <source>Backup Successful</source>
+            <translation>Pencadangan Berhasil</translation>
+        </message>
+        <message>
+            <source>The wallet data was successfully saved to %1.</source>
+            <translation>Data dompet berhasil disimpan ke %1.</translation>
         </message>
     </context>
     <context>
@@ -2436,6 +4841,14 @@ Tidak dapat memulihkan cadangan dompet..</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Nilai -orchardthreads tidak valid. Gunakan 0 untuk pemilihan otomatis atau 1 hingga 16 untuk batas tetap.</translation>
         </message>
+        <message>
+            <source>The transaction amount is too small to pay the fee</source>
+            <translation>Jumlah transaksi terlalu kecil untuk membayar biaya ongkos</translation>
+        </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Dompetnya sudah terkunci.</translation>
+        </message>
     </context>
     <context>
         <name>SendConfirmationDialog</name>
@@ -2500,6 +4913,411 @@ Tidak dapat memulihkan cadangan dompet..</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Sembunyikan Detail...</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenURIDialog</name>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Buka URI Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
+        </message>
+        <message>
+            <source>Paste address from clipboard</source>
+            <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
+            <translation>Tempel alamat dari salinan</translation>
+        </message>
+    </context>
+    <context>
+        <name>PaymentServer</name>
+        <message>
+            <source>Payment request error</source>
+            <translation>Terjadi kesalahan pada permintaan pembayaran</translation>
+        </message>
+        <message>
+            <source>Cannot start nito: click-to-pay handler</source>
+            <translation>Tidak bisa memulai nito: handler click-to-pay</translation>
+        </message>
+        <message>
+            <source>URI handling</source>
+            <translation>Pengelolaan URI</translation>
+        </message>
+        <message>
+            <source>'nito://' is not a valid URI. Use 'nito:' instead.</source>
+            <translation>'nito://' bukanlah alamat URI yang valid. Silakan gunakan 'nito:'.</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Tidak dapat memproses permintaan pembayaran disebabkan BIP70 tidak didukung.
+Akibat celah keamanan yang meluas di BIP70, sangat disarankan agar mengabaikan petunjuk pedagang apa pun untuk beralih dompet.
+Jika Anda menerima kesalahan ini, Anda harus meminta pedagang untuk memberikan URI yang kompatibel dengan BIP21.</translation>
+        </message>
+        <message>
+            <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
+            <translation>URI tidak bisa dimengerti! Hal ini bisa disebabkan karena alamat Nito yang tidak sah atau parameter URI yang tidak tepat.</translation>
+        </message>
+        <message>
+            <source>Payment request file handling</source>
+            <translation>Pengelolaan file permintaan pembayaran</translation>
+        </message>
+    </context>
+    <context>
+        <name>QRImageWidget</name>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>&amp;Simpan Gambar...</translation>
+        </message>
+        <message>
+            <source>&amp;Copy Image</source>
+            <translation>&amp;Salin Gambar</translation>
+        </message>
+        <message>
+            <source>Resulting URI too long, try to reduce the text for label / message.</source>
+            <translation>Pembuatan tautan terlalu lama, coba kurangi teks untuk label / pesan.</translation>
+        </message>
+        <message>
+            <source>Error encoding URI into QR Code.</source>
+            <translation>Error saat menyandikan tautan ke dalam kode QR.</translation>
+        </message>
+        <message>
+            <source>QR code support not available.</source>
+            <translation>Dukungan kode QR tidak tersedia.</translation>
+        </message>
+        <message>
+            <source>Save QR Code</source>
+            <translation>Simpan Kode QR</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>Gambar PNG</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReceiveRequestDialog</name>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Minta pembayaran ke ...</translation>
+        </message>
+        <message>
+            <source>Payment information</source>
+            <translation>Informasi pembayaran</translation>
+        </message>
+        <message>
+            <source>Address:</source>
+            <translation>Alamat:</translation>
+        </message>
+        <message>
+            <source>Amount:</source>
+            <translation>Jumlah:</translation>
+        </message>
+        <message>
+            <source>Label:</source>
+            <translation>Label yang :</translation>
+        </message>
+        <message>
+            <source>Message:</source>
+            <translation>Pesan:</translation>
+        </message>
+        <message>
+            <source>Wallet:</source>
+            <translation>Dompet:</translation>
+        </message>
+        <message>
+            <source>Copy &amp;URI</source>
+            <translation>Salin &amp;URI</translation>
+        </message>
+        <message>
+            <source>Copy &amp;Address</source>
+            <translation>Salin &amp;Alamat</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;periksa</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Periksa alamat ini misalnya pada layar dompet perangkat keras</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>&amp;Simpan Gambar...</translation>
+        </message>
+        <message>
+            <source>Request payment to %1</source>
+            <translation>Minta pembayaran ke %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendCoinsEntry</name>
+        <message>
+            <source>Pay &amp;To:</source>
+            <translation>Kirim &amp;Ke:</translation>
+        </message>
+        <message>
+            <source>The Nito address to send the payment to</source>
+            <translation>Alamat Nito untuk mengirim pembayaran</translation>
+        </message>
+        <message>
+            <source>Choose previously used address</source>
+            <translation>Pilih alamat yang telah digunakan sebelumnya</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Paste address from clipboard</source>
+            <translation>Tempel alamat dari salinan</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Remove this entry</source>
+            <translation>Hapus masukan ini</translation>
+        </message>
+        <message>
+            <source>&amp;Label:</source>
+            <translation>&amp;Label yang :</translation>
+        </message>
+        <message>
+            <source>Enter a label for this address to add it to the list of used addresses</source>
+            <translation>Masukkan label untuk alamat ini untuk dimasukan dalam daftar alamat yang pernah digunakan</translation>
+        </message>
+        <message>
+            <source>A&amp;mount:</source>
+            <translation>J&amp;umlah:</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>Jumlah yang ingin dikirim dalam unit yang dipilih</translation>
+        </message>
+        <message>
+            <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+            <translation>Biaya akan dikurangi dari jumlah yang dikirim. Penerima akan menerima NITO kurang dari yang Anda masukkan di bidang jumlah. Jika beberapa penerima dipilih, biaya dibagi secara merata.</translation>
+        </message>
+        <message>
+            <source>S&amp;ubtract fee from amount</source>
+            <translation>K&amp;urangi biaya dari jumlah</translation>
+        </message>
+        <message>
+            <source>Use available balance</source>
+            <translation>Gunakan saldo yang tersedia</translation>
+        </message>
+        <message>
+            <source>Message:</source>
+            <translation>Pesan:</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Sebuah pesan yang dilampirkan pada Nito: URI yang akan disimpan bersama dengan transaksi untuk referensi Anda. Catatan: Pesan ini tidak akan dikirim melalui jaringan Nito.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignVerifyMessageDialog</name>
+        <message>
+            <source>Signatures - Sign / Verify a Message</source>
+            <translation>Tanda Tangan / Verifikasi sebuah Pesan</translation>
+        </message>
+        <message>
+            <source>&amp;Sign Message</source>
+            <translation>&amp;Tandakan Pesan</translation>
+        </message>
+        <message>
+            <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
+            <translation>Anda dapat menandatangani pesan / perjanjian dengan alamat Anda untuk membuktikan Anda dapat menerima NITO dikirim ke mereka. Hati-hati untuk tidak menandatangani sesuatu yang tidak jelas atau acak, karena serangan phishing dapat mencoba untuk menipu Anda untuk menandatangannya identitas Anda kepada mereka. Hanya menandatangani pernyataan yang lengkap dan rinci yang kau setujui.</translation>
+        </message>
+        <message>
+            <source>The Nito address to sign the message with</source>
+            <translation>Alamat Nito untuk menandatangani pesan</translation>
+        </message>
+        <message>
+            <source>Choose previously used address</source>
+            <translation>Pilih alamat yang telah digunakan sebelumnya</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Paste address from clipboard</source>
+            <translation>Tempel alamat dari salinan</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter the message you want to sign here</source>
+            <translation>Masukan pesan yang ingin ditandai disini</translation>
+        </message>
+        <message>
+            <source>Signature</source>
+            <translation>Tanda Tangan</translation>
+        </message>
+        <message>
+            <source>Click "Sign Message" to generate signature</source>
+            <translation>Klik "Sign Message" untuk menghasilkan tanda tangan</translation>
+        </message>
+        <message>
+            <source>Copy the current signature to the system clipboard</source>
+            <translation>Salin tanda tangan terpilih ke sistem klipboard</translation>
+        </message>
+        <message>
+            <source>Sign the message to prove you own this Nito address</source>
+            <translation>Tandai pesan untuk menyetujui kamu pemiliki alamat Nito ini</translation>
+        </message>
+        <message>
+            <source>Sign &amp;Message</source>
+            <translation>Tandakan &amp;Pesan</translation>
+        </message>
+        <message>
+            <source>Reset all sign message fields</source>
+            <translation>Hapus semua bidang penanda pesan</translation>
+        </message>
+        <message>
+            <source>Clear &amp;All</source>
+            <translation>Hapus &amp;Semua</translation>
+        </message>
+        <message>
+            <source>&amp;Verify Message</source>
+            <translation>&amp;Verifikasi Pesan</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>Masukkan alamat penerima, pesan (pastikan Anda menyalin persis jeda baris, spasi, tab, dll) dan tanda tangan di bawah untuk memverifikasi pesan. Berhati-hatilah untuk tidak memberi informasi lebih ke tanda tangan daripada apa yang ada dalam pesan yang ditandatangani itu sendiri, untuk menghindari dikelabui oleh serangan man-in-the-middle. Perhatikan bahwa ini hanya membuktikan pihak penandatangan menerima dengan alamat, tapi tidak dapat membuktikan pengiriman dari transaksi apa pun!</translation>
+        </message>
+        <message>
+            <source>The Nito address the message was signed with</source>
+            <translation>Alamat Nito yang menandatangani pesan</translation>
+        </message>
+        <message>
+            <source>The signed message to verify</source>
+            <translation>Pesan yang ditandatangani untuk diverifikasi</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>Tanda tangan diberikan saat pesan telah ditandatangani</translation>
+        </message>
+        <message>
+            <source>Verify the message to ensure it was signed with the specified Nito address</source>
+            <translation>Verifikasi pesan untuk memastikannya ditandatangani dengan alamat Nito tersebut</translation>
+        </message>
+        <message>
+            <source>Verify &amp;Message</source>
+            <translation>Verifikasi &amp;Pesan</translation>
+        </message>
+        <message>
+            <source>Reset all verify message fields</source>
+            <translation>Hapus semua bidang verifikasi pesan</translation>
+        </message>
+        <message>
+            <source>The entered address is invalid.</source>
+            <translation>Alamat yang dimasukkan tidak valid.</translation>
+        </message>
+        <message>
+            <source>Please check the address and try again.</source>
+            <translation>Mohon periksa alamat dan coba lagi.</translation>
+        </message>
+        <message>
+            <source>The entered address does not refer to a key.</source>
+            <translation>Alamat yang dimasukkan tidak merujuk pada kunci.</translation>
+        </message>
+        <message>
+            <source>Wallet unlock was cancelled.</source>
+            <translation>Pembukaan kunci dompet dibatalkan.</translation>
+        </message>
+        <message>
+            <source>No error</source>
+            <translation>Tidak ada kesalahan</translation>
+        </message>
+        <message>
+            <source>Private key for the entered address is not available.</source>
+            <translation>Private key untuk alamat yang dimasukkan tidak tersedia.</translation>
+        </message>
+        <message>
+            <source>Message signing failed.</source>
+            <translation>Penandatanganan pesan gagal.</translation>
+        </message>
+        <message>
+            <source>Message signed.</source>
+            <translation>Pesan sudah ditandatangani.</translation>
+        </message>
+        <message>
+            <source>Message verified.</source>
+            <translation>Pesan diverifikasi.</translation>
+        </message>
+        <message>
+            <source>The signature could not be decoded.</source>
+            <translation>Tanda tangan tidak dapat disandikan.</translation>
+        </message>
+        <message>
+            <source>Please check the signature and try again.</source>
+            <translation>Mohon periksa tanda tangan dan coba lagi.</translation>
+        </message>
+        <message>
+            <source>The signature did not match the message digest.</source>
+            <translation>Tanda tangan tidak cocok dengan intisari pesan.</translation>
+        </message>
+        <message>
+            <source>Message verification failed.</source>
+            <translation>Verifikasi pesan gagal.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(tekan q untuk mematikan dan melanjutkan kemudian)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>tekan q untuk mematikan</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransactionDescDialog</name>
+        <message>
+            <source>This pane shows a detailed description of the transaction</source>
+            <translation>Jendela ini menampilkan deskripsi rinci dari transaksi tersebut</translation>
+        </message>
+        <message>
+            <source>Details for %1</source>
+            <translation>Detail untuk %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>UnitDisplayStatusBarControl</name>
+        <message>
+            <source>Unit to show amounts in. Click to select another unit.</source>
+            <translation>Unit untuk menunjukkan jumlah. Klik untuk memilih unit lain.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

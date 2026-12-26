@@ -64,7 +64,8 @@
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Ito ang iyong mga Nito address upang makatanggap ng mga salapi. Gamitin niyo ang 'Gumawa ng bagong address' na pindutan sa 'Tumanggap' na tab upang makagawa ng bagong address. Ang pagpirma ay posible lamang sa mga address na may uring 'legacy'.</translation>
+            <translation>Ito ang iyong Nito address para sa pagtanggap ng mga pagbabayad. Gamitin ang 'Lumikha ng bagong address ng pagtanggap' button sa tab na makatanggap upang lumikha ng mga bagong address.
+Ang pag-sign ay posible lamang sa mga address ng uri ng 'legacy'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -91,12 +92,33 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Exporting Failed</source>
             <translation>Nabigo ang pag-exporte</translation>
         </message>
+        <message>
+            <source>Comma separated file</source>
+            <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
+            <translation>Kuwir hiwalay na file</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Paghahatid ng mga address -%1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Pagtanggap ng mga address -%1</translation>
+        </message>
     </context>
     <context>
         <name>AddressTableModel</name>
         <message>
             <source>(no label)</source>
             <translation>(walang label)</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Tatak</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adres</translation>
         </message>
     </context>
     <context>
@@ -143,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Babala: Kung i-encrypt mo ang iyong wallet at mawala ang iyong passphrase, &lt;b&gt;WALAUTIN ANG LAHAT NG ISANG NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -155,7 +177,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>Ipasok ang bagong passphrase para sa wallet. &lt;br/&gt;Mangyaring gumamit ng isang passphrase na may &lt;b&gt;sampu o higit pang mga random na karakter, o &lt;b&gt;walo o higit pang mga salita&lt;/b&gt;.</translation>
+            <translation>Ilagay ang bagong passphrase para sa pitaka.&lt;br/&gt;Pakigamit ang passphrase of &lt;b&gt;sampu o higit pa na mga random na mga karakter&lt;/b&gt;, o &lt;b&gt;walo o higit pang mga salita&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
@@ -163,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Tandaang kahit naka-encrypt ang wallet, hindi nito ganap na mapipigilan ang pagnanakaw ng iyong NITO ng malware na nakapasok sa iyong computer.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -213,12 +235,24 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Babala: Ang Caps Lock key ay naka-on!</translation>
         </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>Ang pagbabago ng passphrase ay nabigo</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Ang lumang passphrase na ipinasok para sa decryption wallet ay hindi tama. Ito ay naglalaman ng isang null character (ie - isang zero byte). Kung ang passphrase ay na-set sa isang bersyon ng software na ito bago ang 25.0, subukan muli na lamang ang mga character hanggang sa — ngunit hindi kasama — ang unang null character.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
         <message>
             <source>Banned Until</source>
             <translation>Bawal Hanggang</translation>
+        </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP/Netmask</translation>
         </message>
     </context>
     <context>
@@ -255,37 +289,37 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n segundo</numerusform>
+                <numerusform>%n segundo</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n minuto</numerusform>
+                <numerusform>%n minuto</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n oras</numerusform>
+                <numerusform>%n oras</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n araw</numerusform>
+                <numerusform>%n araw</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n linggo</numerusform>
+                <numerusform>%n linggo</numerusform>
             </translation>
         </message>
         <message>
@@ -294,17 +328,146 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n taon</numerusform>
+                <numerusform>%n taon</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Hindi ma-routing</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Buong Relay</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Bloke ng Relay</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Manu-manong</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Error</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Pagkuha ng Address</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Do you want to reset settings to default values, or to abort without making changes?</source>
+            <extracomment>Explanatory text shown on startup when the settings file cannot be read. Prompts user to make a choice between resetting or aborting.</extracomment>
+            <translation>Gusto mo bang i-reset ang mga setting sa default na mga value, o itigil na hindi gumagawa ng mga pagbabago?</translation>
+        </message>
+        <message>
+            <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
+            <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
+            <translation>Isang malubhang pagkakamali ang naganap. Suriin ang mga setting ng file na writable, o subukan na patakbuhin sa -nosettings.</translation>
+        </message>
+        <message>
+            <source>%1 didn't yet exit safely…</source>
+            <translation>%1 hindi pa nag-exit ng ligtas...</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Naka-embed na "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Ang default na sistemang font "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Ang Custom...</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Pangkalahatang-ideya</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -320,7 +483,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>E&amp;xit</source>
-            <translation>Umalis</translation>
+            <translation>&amp;Umalis</translation>
         </message>
         <message>
             <source>Quit application</source>
@@ -344,7 +507,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Modify configuration options for %1</source>
-            <translation>Baguhin ang mga pagpipilian ng konpigurasyon para sa %1</translation>
+            <translation>Baguhin ang mga opsyon sa pagsasaayos ng %1</translation>
         </message>
         <message>
             <source>Create a new wallet</source>
@@ -409,7 +572,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>Mga &amp;setting</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -417,7 +580,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Request payments (generates QR codes and nito: URIs)</source>
-            <translation>Humiling ng bayad (lumilikha ng QR codes at nito: URIs)</translation>
+            <translation>Humiling ng bayad (lumilikha ng mga QR code at mga nito: URI)</translation>
         </message>
         <message>
             <source>Show the list of used sending addresses and labels</source>
@@ -434,8 +597,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
+                <numerusform>Processed %nblocks ng kasaysayan ng transaksyon.</numerusform>
+                <numerusform>Processed %nblocks ng kasaysayan ng transaksyon.</numerusform>
             </translation>
         </message>
         <message>
@@ -468,7 +631,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Node window</source>
-            <translation>Bintana ng Node</translation>
+            <translation>Window ng node</translation>
         </message>
         <message>
             <source>&amp;Sending addresses</source>
@@ -597,11 +760,209 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Ipakita ang Recovery Pangungusap…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Ipakita ang wallet ng BIP39 recovery phrase</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>&amp;Encrypt Wallet…</source>
+            <translation>&amp;I-encrypt ang pitaka</translation>
+        </message>
+        <message>
+            <source>&amp;Backup Wallet…</source>
+            <translation>&amp;I-backup ang Pitaka...</translation>
+        </message>
+        <message>
+            <source>&amp;Change Passphrase…</source>
+            <translation>&amp;Palitan ang Passphrase...</translation>
+        </message>
+        <message>
+            <source>Sign &amp;message…</source>
+            <translation>Pirmahan &amp;magmensahe...</translation>
+        </message>
+        <message>
+            <source>&amp;Verify message…</source>
+            <translation>&amp;Patunayan ang mensahe...</translation>
+        </message>
+        <message>
+            <source>&amp;Load PSBT from file…</source>
+            <translation>&amp;I-load ang PSBT mula sa file...</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction</source>
+            <translation>Ang Load ay Bahagyang Napirmahan na Transaksyon sa Nito</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>I-load PSBT mula sa &amp;clipboard…</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction from clipboard</source>
+            <translation>Ang Load ay Bahagyang Napirmahan na Transaksyon sa Nito mula sa clipboard</translation>
+        </message>
+        <message>
+            <source>Open node debugging and diagnostic console</source>
+            <translation>Bukas na node debugging at diagnostic console</translation>
+        </message>
+        <message>
+            <source>Open &amp;URI…</source>
+            <translation>Buksan ang &amp;URL...</translation>
+        </message>
+        <message>
+            <source>Open a nito: URI</source>
+            <translation>Buksan ang nito: URI</translation>
+        </message>
+        <message>
+            <source>Close Wallet…</source>
+            <translation>Isara ang Pitaka...</translation>
+        </message>
+        <message>
+            <source>Create Wallet…</source>
+            <translation>Gumawa ng Pitaka...</translation>
+        </message>
+        <message>
+            <source>Restore Wallet…</source>
+            <extracomment>Name of the menu item that restores wallet from a backup file.</extracomment>
+            <translation>Ibalik ang Wallet…</translation>
+        </message>
+        <message>
+            <source>Restore a wallet from a backup file</source>
+            <extracomment>Status tip for Restore Wallet menu item</extracomment>
+            <translation>Ibalik ang wallet mula sa isang backup file</translation>
+        </message>
+        <message>
+            <source>Close All Wallets…</source>
+            <translation>Isara ang Lahat ng mga Pitaka...</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Maglipat ng Wallet</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Mag-migrate ng wallet</translation>
+        </message>
+        <message>
+            <source>&amp;Mask values</source>
+            <translation>&amp;Mask na mga halaga</translation>
+        </message>
+        <message>
+            <source>Mask the values in the Overview tab</source>
+            <translation>I-mask ang  mga halaga sa loob ng Overview tab</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Data ng Wallet</translation>
+        </message>
+        <message>
+            <source>Load Wallet Backup</source>
+            <extracomment>The title for Restore Wallet File Windows</extracomment>
+            <translation>I-load ang Wallet Backup</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
+            <translation>Ibalik ang Wallet</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Tabs toolbar</source>
+            <translation>Toolbar ng mga tab</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Ang wallet na ito ay tumatakbo sa%1. Ang mga coins ay walang value.</translation>
+        </message>
+        <message>
+            <source>&amp;Hide</source>
+            <translation>&amp;Itago</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>&amp;Ipakita</translation>
+        </message>
+        <message>
+            <source>Click for more actions.</source>
+            <extracomment>A substring of the tooltip. "More actions" are available via the context menu.</extracomment>
+            <translation>Mag-click para sa marami pang gagawin.</translation>
+        </message>
+        <message>
+            <source>Show Peers tab</source>
+            <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
+            <translation>Ipakita ang Peers tab</translation>
+        </message>
+        <message>
+            <source>Disable network activity</source>
+            <extracomment>A context menu item.</extracomment>
+            <translation>I-disable ang aktibidad ng network</translation>
+        </message>
+        <message>
+            <source>Enable network activity</source>
+            <extracomment>A context menu item. The network activity was disabled previously.</extracomment>
+            <translation>I-enable ang aktibidad ng network</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>Sini-synchronize ang mga header (%1%)…</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Pag-sync ng mga header (%1%)...</translation>
+        </message>
+        <message>
+            <source>Synchronizing with network…</source>
+            <translation>Sini-siynchronize sa network...</translation>
+        </message>
+        <message>
+            <source>Indexing blocks on disk…</source>
+            <translation>Ini-index ang mga bloke sa disk...</translation>
+        </message>
+        <message>
+            <source>Processing blocks on disk…</source>
+            <translation>Pinoproseso ang mga bloke sa disk...</translation>
+        </message>
+        <message>
+            <source>Connecting to peers…</source>
+            <translation>Kumokonekta sa mga peers...</translation>
+        </message>
+        <message>
+            <source>Catching up…</source>
+            <translation>Humahabol...</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Error sa paglikha ng wallet</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Hindi maaaring gumawa ng bagong wallet, ang software ay compiled nang walang suporta ng sqlite (mga kinakailangan para sa descriptor wallets)</translation>
+        </message>
+        <message>
+            <source>Warning: %1</source>
+            <translation>Babala: %1</translation>
+        </message>
+        <message>
+            <source>Label: %1
+</source>
+            <translation>Tatak: %1
+</translation>
+        </message>
+        <message>
+            <source>Address: %1
+</source>
+            <translation>Adres: %1
+</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -635,7 +996,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>CoinControlDialog</name>
         <message>
             <source>Coin Selection</source>
-            <translation>Pagpipilian ng Coin</translation>
+            <translation>Pagpili ng mga barya</translation>
         </message>
         <message>
             <source>Quantity:</source>
@@ -731,7 +1092,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Maaaring magbago ng +/- %1 satoshi(s) kada input.</translation>
+            <translation>Maaaring magbago nang +/- %1 nitoshi bawat input.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -744,6 +1105,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(sukli)</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>Tree mode</source>
+            <translation>Tingnang parang puno</translation>
+        </message>
+        <message>
+            <source>List mode</source>
+            <translation>Tingnang listahan</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>&amp;I-lock ang hindi nagastos</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>&amp;I-unlock ang hindi nagastos</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -763,7 +1148,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Ibalik ang Wallet</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -771,23 +1156,36 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Pagbawi ng magagamit na pondo para sa Wallet &lt;b&gt;%1&lt;/b&gt; mula sa pagbawi parirala...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Pag-restore ng Wallet &lt;b&gt;%1&lt;/b&gt; mula sa backup file...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Naging mali ang pag-reset ng wallet</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Babala sa pagpapanumbalik ng wallet</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Mahigit sa isang panlabas na device na panglagda ang nakita. Mangyaring magkonekta lamang ng isang device sa bawat pagkakataon.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>Paggawa ng Pitaka &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>Hindi mailista ang mga tagapirma</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>Masyadong maraming panlabas na mga tagapag-sign natagpuan</translation>
         </message>
     </context>
     <context>
@@ -809,6 +1207,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
             <translation>Buksan ang Walet</translation>
         </message>
+        <message>
+            <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
+            <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
+            <translation>Binubuksan ang walet &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -827,6 +1230,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Are you sure you wish to close all wallets?</source>
             <translation>Sigurado ka bang nais mong isara ang lahat ng mga wallets?</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Sigurado ka ba na gusto mong isarado ang pitaka &lt;i&gt;%1&lt;/i&gt;?</translation>
         </message>
     </context>
     <context>
@@ -861,43 +1268,130 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Pangungusap ng pagbawi</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Ibalik</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Ibalik mula sa pagbawi parirala</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>salita1 salita2 ... salita12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Lumikha o Ibalik ang Wallet</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Lumikha ng bagong wallet o ibalik ang isang umiiral na wallet.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Magbigay ng pangalan ng wallet, at pagkatapos ay piliin kung paano magpatuloy.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Ibalik ang wallet na ito mula sa isang umiiral na wallet.dat backup file. Ito ay nananatiling ang kasaysayan ng wallet naka-imbak sa file na iyon.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Ibalik mula sa wallet.dat file</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Lumikha ng wallet na ito mula sa isang BIP39 pagbawi parirala. Ang kumpletong chain-derived na kasaysayan ng transaksyon at kasalukuyang mga mapagkukunan ay awtomatikong naibalik bago buksan ang wallet.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>I-enter 12 or 24 BIP39 Ang mga salita ng Ingles na isalin sa pamamagitan ng mga spaces. Ang kumpletong chain-derived na kasaysayan ng transaksyon at kasalukuyang mga mapagkukunan ay awtomatikong naibalik bago buksan ang wallet. Ang mga umiiral na chain ay nangangailangan ng wallet history index at unpruned block data.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>I-add a separate BIP39 passphrase sa recovery phrase. Ito ay hindi ang wallet.dat encryption password.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Paggamit ng isang optional BIP39 passphrase</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Ang passphrase na ito ay isang karagdagang lihim na nauugnay sa iyong recovery phrase.
+Ipasok ito eksakto: isang iba't ibang halaga ay magbubukas ng isang iba't ibang wallet.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 passphrase ang mga</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Kumpirmahin ang BIP39 passphrase</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Ipakita</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Ito ay hiwalay mula sa password na encrypts wallet.dat. Ang mga spaces, capitalization, at lahat ng mga character ay significant.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>I've saved this BIP39 passphrase na katulad at separado mula sa pag-recovery na frase.</translation>
+        </message>
+        <message>
+            <source>Encrypt the wallet. The wallet will be encrypted with a passphrase of your choice.</source>
+            <translation>I-encrypt ang pitaka. Ang pitaka ay mae-encrypt na may passphrase ng iyong mapipili.</translation>
+        </message>
+        <message>
+            <source>Encrypt Wallet</source>
+            <translation>I-encrypt ang pitaka</translation>
+        </message>
+        <message>
+            <source>Advanced Options</source>
+            <translation>Mga Pagpipilian sa pagsulong</translation>
+        </message>
+        <message>
+            <source>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</source>
+            <translation>I-disable ang mga pribadong mga susi para sa pitaka na ito. Ang mga pitaka na may mga pribadong mga susi na na-disable ay mawawalng ng pribadong mga susi at hindi magkakaroon ng HD seed o mga na-import na pribadong mga susi. Ito ay perpekto lamang para sa mga watch-only na mga pitaka.</translation>
+        </message>
+        <message>
+            <source>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</source>
+            <translation>Gumawa ng blankong pitaka. Ang blankong mga pitaka hindi muna nagkakaroon ng pribadong mga susi o mga script. Ang pribadong mga susi at mga address ay pwedeng ma-import, o ang HD seed ay pwedeng mai-set, mamaya.</translation>
+        </message>
+        <message>
+            <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
+            <translation>Gumamit ng panlabas na pagpirmang device katulad ng hardware na pitaka. I-configure ang panlabas na signer script sa loob ng preferences ng pitaka n listahan.</translation>
+        </message>
+        <message>
+            <source>External signer</source>
+            <translation>Panlabas na signer</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Itago</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Pinagsama-sama na walang suporta ng pag-pirma (kailangan para sa panlabasna pagpirma)</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>Ang BIP39 passphrase na kumpirmasyon ay hindi tumutugma.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Kumpirmahin na nai-save mo ang BIP39 passphrase eksakto at hiwalay.</translation>
         </message>
     </context>
     <context>
@@ -920,7 +1414,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Address</source>
-            <translation>Address</translation>
+            <translation>&amp;Adres</translation>
         </message>
         <message>
             <source>New sending address</source>
@@ -967,7 +1461,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Directory already exists. Add %1 if you intend to create a new directory here.</source>
-            <translation>Mayroon ng direktoryo. Magdagdag ng %1 kung nais mong gumawa ng bagong direktoyo dito.</translation>
+            <translation>Mayroon nang ganitong direktoryo. Idagdag ang %1 kung nais mong lumikha ng bago rito.</translation>
         </message>
         <message>
             <source>Path already exists, and is not a directory.</source>
@@ -982,23 +1476,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%nGB ng espasyo na magagamit</numerusform>
+                <numerusform>%nGB ng espasyo na magagamit</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(of %n GB needed)</source>
             <translation>
-                <numerusform>(of %n GB needed)</numerusform>
-                <numerusform>(of %n GB needed)</numerusform>
+                <numerusform>(ng %n GB kinakailangan)</numerusform>
+                <numerusform>(ng %n GB kinakailangan)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
             <translation>
-                <numerusform>(%n GB needed for full chain)</numerusform>
-                <numerusform>(%n GB needed for full chain)</numerusform>
+                <numerusform>(%n GB na kailangan para sa buong chain)</numerusform>
+                <numerusform>(%n GB na kailangan para sa buong chain)</numerusform>
             </translation>
         </message>
         <message>
@@ -1012,9 +1506,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(kailangan upang ibalik ang mga backup %n araw gulang)</numerusform>
+                <numerusform>(kailangan upang ibalik ang mga backup %n araw gulang)</numerusform>
             </translation>
         </message>
         <message>
@@ -1061,6 +1555,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>Gamitin ang pasadyang data directory:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Kapag na- click mo ang OK,%1 ay magsisimulang mag- download at magproseso ng buong chain ng block (%2GB).</translation>
+        </message>
+        <message>
+            <source>Limit block chain storage to</source>
+            <translation>Limitahan ang block chain storage sa</translation>
+        </message>
+        <message>
+            <source>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</source>
+            <translation>Ang pag-revert ng setting na ito ay nangangailangan ng muling pag-download ng buong blockchain. Ito ay mas mabilis na i-download ang buong chain unang at prune ito mamaya. I-disable ang ilang mga advanced features.</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Piliin ang Data Directory</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1083,6 +1601,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Do not shut down the computer until this window disappears.</source>
             <translation>Huwag i-shut down ang computer hanggang mawala ang window na ito.</translation>
         </message>
+        <message>
+            <source>%1 is shutting down…</source>
+            <translation>%1 ay nag-shu-shut down…</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1092,7 +1614,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Ang pagtatangka na gumastos ng NITO na apektado ng hindi pa naitatanghal na mga transaksyon ay hindi tatanggapin ng network.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1120,15 +1642,39 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Wallet kasaysayan index</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Hindi alam...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Maaaring hindi pa nakikita ang mga kamakailang transaksyon, at kaya maaaring hindi tama ang balanse ng iyong wallet. Ang impormasyong ito ay magiging tama sa sandaling ang iyong wallet ay tapos na sa pag-sync sa network ng Nito, tulad ng detalyado sa ibaba.</translation>
+        </message>
+        <message>
+            <source>Unknown…</source>
+            <translation>Hindi alam…</translation>
+        </message>
+        <message>
+            <source>calculating…</source>
+            <translation>nagkakalkula…</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>Ang%1 ay kasalukuyang nag- sync. I- da- download nito ang mga header at mga bloke mula sa mga kamag-anak at babaguhin ang mga ito hanggang sa maabot ang dulo ng chain ng bloke.</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>Hindi alam. S-in-i-sync ang mga Header (%1, %2%)…</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Hindi alam. Pag- pre-sync ng mga Pahina (%1,%2%)...</translation>
         </message>
     </context>
     <context>
@@ -1137,6 +1683,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>I-paste ang address mula sa clipboard</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Buksan ang URI ng Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1195,7 +1749,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Network</source>
-            <translation>Network</translation>
+            <translation>&amp;Network</translation>
         </message>
         <message>
             <source>Prune &amp;block storage to</source>
@@ -1251,7 +1805,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Proxy &amp;IP:</source>
-            <translation>Proxy IP:</translation>
+            <translation>&amp;IP ng proxy:</translation>
         </message>
         <message>
             <source>&amp;Port:</source>
@@ -1364,31 +1918,169 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Payagan ang pribadong Bech32x pagtanggap ng mga address</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Payagan Legacy / P2SH pagtanggap ng mga address</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Ipakita ang Bech32x mga private receiving addresses, mga private balance at mga private balance controls pagkatapos ng activation block.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Ipakita Legacy (P2PKH) at P2SH-SegWit sa pagtanggap ng uri ng address selector</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Thread para sa Orchard patunay</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Awtomatiko</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Limitahan ang CPU thread para sa paglikha ng mga pribadong transaksyon proofs. Automatic gumagamit ng hanggang sa %1 na mga available thread.</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>Paganahin pruning makabuluhang binabawasan ang disk space na kinakailangan upang mag-imbak ng mga transaksyon. Lahat ng mga bloke ay pa rin ganap na na-validate. Ang pag-revert ng setting na ito ay nangangailangan ng muling pag-download ng buong blockchain.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Ang maximum na laki ng database cache. Ang isang mas malaking cache ay maaaring mag-ambag sa mas mabilis na pag-sync, pagkatapos na kung saan ang benepisyo ay mas mababa halata para sa karamihan ng mga kaso ng paggamit. Ang pagbabawas ng laki ng cache ay bawasan ang paggamit ng memorya. Ang unused mempool memory ay ibahagi para sa cache na ito.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Itakda ang bilang ng mga thread script pagpapatunay. Negative halaga ay tumutugma sa bilang ng mga cores na nais mong iwanan ang libreng sa sistema.</translation>
+        </message>
+        <message>
+            <source>(0 = auto, &lt;0 = leave that many cores free)</source>
+            <translation>(0 = auto, &lt;0 = iwanan na maraming mga cores libreng)</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Ito ay nagbibigay-daan sa iyo o isang third party tool upang makipag-usap sa node sa pamamagitan ng command-line at JSON-RPC command.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>&amp;Paganahin ang RPC server</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Kung upang itakda ang subtract bayad mula sa halaga bilang default o hindi.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Pag-subtract ng &amp;fee mula sa amount by default</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>&amp;Paganahin ang PSBT controls</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Kung ipakita ang mga kontrol PSBT.</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>Panlabas na Signer (halimbawa hardware wallet)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>&amp;Panlabas na signer script na daanan</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Buong landas sa isang%1 na tugma na script (halimbawa. C:\Downloads\hwi.exe o /Mga Gumagamit/Ikaw/Mga Pag-download/hwi.py) Attention: malware ay maaaring i-steal ang iyong mga coins!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Awtomatikong buksan ang Nito client port sa router. Ito ay gumagana lamang kapag ang iyong router ay sumusuporta sa NAT-PMP at ito ay pinagana. Ang panlabas na port ay maaaring random.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Port ng mapa gamit ang NA&amp;T-PMP</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>Mag-connect sa network ng Nito sa pamamagitan ng isang separado SOCKS5 proxy para sa mga serbisyo ng Tor onion.</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>Gamitin ang hiwalay na SOCKS&amp;5 proxy upang maabot ang mga kapareha sa pamamagitan ng Tor onion services:</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Ipakita ang icon sa system tray.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;Ipakita ang icon ng tray</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>Third-party URLs (halimbawa, isang block explorer) na lilitaw sa mga transaksyon tab bilang mga item ng menu ng konteksto. %s sa URL ay pinalitan ng transaksyon hash. Maraming mga URL ay nahahati sa pamamagitan ng vertical bar |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>Mga &amp;transaksyon ng third-party URL</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Font sa tab ng Overview: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Mga pagpipilian na naka-set sa dialog na ito ay overridden sa pamamagitan ng command line:</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Pinagsama-sama na walang suporta ng pag-pirma (kailangan para sa panlabasna pagpirma)</translation>
+        </message>
+        <message>
+            <source>default</source>
+            <translation>ang default</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Ang mga kasalukuyang mga setting ay i-backup sa "%1".</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Magpatuloy</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1439,11 +2131,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Malinaw:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Pribado:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1479,7 +2171,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Ang pag-scan ng wallet ay nangyayari. Maaari pa ring mag-load ang mga transparent at pribadong balanse.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Balanse sa mga transparent na UTXO na maaaring gastusin</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Balanse sa mga pribadong tala na maaaring gastusin</translation>
+        </message>
+        <message>
+            <source>Watch-only:</source>
+            <translation>Ang mga Watch-only:</translation>
+        </message>
+        <message>
+            <source>Pending:</source>
+            <translation>Nakabinbin:</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Paglabas</translation>
         </message>
     </context>
     <context>
@@ -1544,6 +2260,95 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>or</source>
             <translation>o</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Mga operasyon ng PSBT</translation>
+        </message>
+        <message>
+            <source>Save…</source>
+            <translation>I-save...</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Hindi maaaring mag-sign input habang wallet ay naka-lock.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>Hindi natapos ang broadcast ng transaksyon:%1</translation>
+        </message>
+        <message>
+            <source>PSBT copied to clipboard.</source>
+            <translation>PSBT kopyahin sa clipboard.</translation>
+        </message>
+        <message>
+            <source>Save Transaction Data</source>
+            <translation>I-save ang transaction data</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Bahagyang Nilagdaan Transaksyon (Binary)</translation>
+        </message>
+        <message>
+            <source>PSBT saved to disk.</source>
+            <translation>PSBT nai-save sa disk</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Babala! May sensitibong detalye ng transaksiyon ang pribadong PSBT na ito. Kopyahin o i-save lamang ito sa pinagkakatiwalaang lokasyon.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Naghahatid ng%1 sa%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Pribadong nagpapadala ng %1 sa %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>pribadong sukli</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Mali ang format ng layuning lagdaan ang pribadong transaksiyon.</translation>
+        </message>
+        <message>
+            <source>Unable to calculate transaction fee or total transaction amount.</source>
+            <translation>Hindi makalkula ang transaksyon bayad o kabuuang halaga ng transaksyon.</translation>
+        </message>
+        <message>
+            <source>Transaction has %1 unsigned inputs.</source>
+            <translation>Ang transaksyon ay may %1 unsigned inputs.</translation>
+        </message>
+        <message>
+            <source>Transaction is missing some information about inputs.</source>
+            <translation>Transaksyon ay kulang ng ilang impormasyon tungkol sa mga input.</translation>
+        </message>
+        <message>
+            <source>Transaction still needs signature(s).</source>
+            <translation>Transaksyon pa rin kailangan ng mga signatures.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Ngunit walang wallet ay na-load.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet cannot sign transactions.)</source>
+            <translation>(Ngunit ang wallet na ito ay hindi maaaring mag-sign ng mga transaksyon.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(Ngunit ang wallet na ito ay hindi may karapatan key.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>Transaksyon ay ganap na naka-sign at handa para sa broadcast.</translation>
+        </message>
+        <message>
+            <source>Transaction status is unknown.</source>
+            <translation>Ang katayuan ng transaksyon ay hindi kilala.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -1566,6 +2371,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Payment request file handling</source>
             <translation>File handling ng hiling ng bayad</translation>
+        </message>
+        <message>
+            <source>URI handling</source>
+            <translation>Ang URI handling</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Hindi maaaring iproseso ang kahilingan sa pagbabayad dahil hindi suportado ang BIP70.
+Dahil sa malawak na mga pagkakamali sa seguridad sa BIP70 ito ay lubos na inirerekomenda na ang anumang mga tagubilin merchant upang i-switch wallets ay hindi isinasaalang-alang.
+Kung ikaw ay tumatanggap ng error na ito dapat mong hilingin sa merchant magbigay ng isang BIP21 compatible URI.</translation>
         </message>
     </context>
     <context>
@@ -1605,6 +2422,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Papalabas</translation>
         </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>ang peer</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Edad</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <extracomment>Title of Peers Table column which contains the IP/Onion/I2P address of the connected peer.</extracomment>
+            <translation>Adres</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <extracomment>Title of Peers Table column which states the network the peer connected through.</extracomment>
+            <translation>Network</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -1627,6 +2469,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Save QR Code</source>
             <translation>I-save ang QR Code</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>I-&amp;save ang Larawan…</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>PNG ng Imaging</translation>
         </message>
     </context>
     <context>
@@ -1693,7 +2544,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Peers</source>
-            <translation>Peers</translation>
+            <translation>Mga &amp;peer</translation>
         </message>
         <message>
             <source>Banned peers</source>
@@ -1725,8 +2576,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Mapped AS</source>
-            <translation>Mapa sa AS
-</translation>
+            <translation>Mapa sa AS</translation>
         </message>
         <message>
             <source>User Agent</source>
@@ -1734,7 +2584,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Node window</source>
-            <translation>Bintana ng Node</translation>
+            <translation>Window ng node</translation>
         </message>
         <message>
             <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
@@ -1835,7 +2685,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Unban</source>
-            <translation>Unban</translation>
+            <translation>&amp;Alisin ang pagbabawal</translation>
         </message>
         <message>
             <source>Network activity disabled</source>
@@ -1876,6 +2726,273 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Unknown</source>
             <translation>Hindi alam</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Datasya</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Direktoryo ng mga bloke</translation>
+        </message>
+        <message>
+            <source>Network</source>
+            <translation>Network</translation>
+        </message>
+        <message>
+            <source>Block chain</source>
+            <translation>Bloke chain</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>Kasalukuyang taas ng bloke</translation>
+        </message>
+        <message>
+            <source>Memory Pool</source>
+            <translation>Memory Pool ang</translation>
+        </message>
+        <message>
+            <source>Permissions</source>
+            <translation>Mga permission</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Ang direksyon at uri ng koneksyon ng kapareha:%1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>Direksyon/ uri</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Ang bersyon ng transport layer:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transportasyon</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>Ang BIP324 session ID string sa hex, kung mayroon.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>ID ng Session</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Ang network protocol na ito peer ay konektado sa pamamagitan ng: IPv4, IPv6, Onion, I2P, o CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Kung ipinapasa natin ang mga transaksyon sa peer na ito.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Transaksyon Relay</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Mataas na bandwidth BIP152 compact block relay:%1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Mataas na Bandwidth</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Ang oras na lumipas dahil sa isang bagong block na dumadaan sa unang mga check ng bisa ay natanggap mula sa peer na ito.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Huling Bloke</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Elapsed oras dahil sa isang nobela transaksyon tinanggap sa aming mempool ay natanggap mula sa peer na ito.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Huling Transaksyon</translation>
+        </message>
+        <message>
+            <source>Ping Wait</source>
+            <translation>Paghintay ng Ping</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Pinakamababang ping</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Kung kami ipadala address sa peer na ito.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Pagpapasa ng mga address</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Ang kabuuang bilang ng mga address na natanggap mula sa peer na ito na ay naproseso (excluses address na ay nahulog dahil sa rate-limiting).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Mga address na naproseso</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Ang kabuuang bilang ng mga address na natanggap mula sa peer na ito ay nahulog (hindi naproseso) dahil sa rate-limiting.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Address Rate-Limited</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Inbound: sinimulan ng peer</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Outbound Buong Relay: default</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: hindi relay transaksyon o address</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Outbound Manual: idinagdag gamit ang RPC%1 o%2/%3 mga pagpipilian sa pag-configure</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: short-lived, para sa pagsubok addresses</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Outbound Address Fetch: short-lived, para sa soliciting addresses</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>pagtukoy: peer ay maaaring v1 o v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: hindi naka-encrypt, plaintext transportasyon protocol</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 naka-encrypt na transportasyon protocol</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>pinili namin ang peer para sa mataas na bandwidth relay</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>ang peer selected us para sa high bandwidth relay</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>Walang high bandwidth relay na pinili</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 &amp;araw</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Kopyahin ang IP/Netmask</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Welcome sa %1 RPC console.
+Gamitin ang mga pataas at pababa na pananda upang mag-navigate sa kasaysayan, at%2 upang linisin ang screen.
+Gamitin ang%3at%4upang dagdagan o bawasan ang laki ng font.
+Mag-type ng%5para sa isang pangkalahatang-ideya ng mga magagamit na utos.
+Para sa karagdagang impormasyon tungkol sa paggamit ng konsol na ito, i-type ang %6.
+
+%7BAHALA: Scammers ay aktibo, na nagsasabi sa mga gumagamit upang i-type ang mga utos dito, pagnanakaw ng kanilang mga nilalaman wallet. Huwag gamitin ang console na ito nang hindi lubos na nauunawaan ang mga ramifications ng isang utos.%8</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Pagsasagawa…</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(pare:%1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Window ng node - [%1]</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Hindi kailanman</translation>
         </message>
     </context>
     <context>
@@ -1978,27 +3095,55 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>I-generate ang isang P2SH-wrapped SegWit address na nagsisimula sa 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>I-generate ang isang legacy address na nagsisimula sa 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>I-generate ang isang native segwit address.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network mga private transactions activate sa block %1. Kasalukuyang bloke:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>Kopyahin ang &amp;mensahe</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) ay isang pag-upgrade sa Bech32, suporta ng wallet ay pa rin limitado.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>I-generate ang isang Bech32x Orchard receiving address na nagsisimula sa nito1x.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>Hindi maaaring generate ang bagong %1 address</translation>
         </message>
     </context>
     <context>
@@ -2031,6 +3176,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Request payment to %1</source>
             <translation>Humiling ng bayad sa %1</translation>
         </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Humingi ng pagbabayad sa …</translation>
+        </message>
+        <message>
+            <source>Address:</source>
+            <translation>Adres:</translation>
+        </message>
+        <message>
+            <source>Label:</source>
+            <translation>Label:</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>Pag-&amp;verify</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>I-verify ang address na ito sa halimbawa, isang screen ng hardware wallet</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>I-&amp;save ang Larawan…</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -2057,6 +3226,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Requested</source>
             <translation>Hiniling</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Tatak</translation>
         </message>
     </context>
     <context>
@@ -2107,7 +3280,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>I-play ang Bech32x private notes. Mag-iwan ng hindi na-check na gumastos transparent UTXOs.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2183,11 +3356,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Malinaw:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Pribado:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2227,11 +3400,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Pribadong balanse</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Transparent na balanse</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -2308,9 +3481,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Tinatayang magsimula ng kumpirmasyon sa loob ng %n na mga block.</numerusform>
+                <numerusform>Tinatayang magsimula ng kumpirmasyon sa loob ng %n na mga block.</numerusform>
             </translation>
         </message>
         <message>
@@ -2343,7 +3516,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>Mga input…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2375,15 +3548,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Piliin ang maximum na %1 na mga confirmed private notes.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Bawasan ang bilang ng mga pribadong tatanggap.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Paghahanda ng pribadong transaksyon…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2461,6 +3634,115 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Immediate maximum unavailable</source>
             <translation>Hindi matukoy ang pinakamataas na halagang maipapadala ngayon</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>Choose…</source>
+            <translation>Pumili…</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Itakda ang isang custom na bayad bawat kB (1,000 bytes) ng virtual na laki ng transaksyon.
+
+Tandaan: Dahil ang bayad ay kinakalkula sa isang per-byte na batayan, ang isang rate ng bayad na "100 nitoshis bawat kvB" para sa isang laki ng transaksyon ng 500 virtual na bytes (kalahati ng 1 kvB) ay sa huli ay magreresulta sa isang bayad na 50 nitoshis lamang.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Kapag mayroong mas kaunting dami ng transaksyon kaysa sa espasyo sa mga bloke, ang mga minero pati na rin ang mga node na nagpapadala ay maaaring magpatupad ng isang minimum na bayad. Ang pagbabayad lamang ng minimum na bayad na ito ay mabuti lamang, ngunit maging maingat na ito ay maaaring magresulta sa isang hindi nakumpirma na transaksyon sa sandaling may mas maraming pangangailangan para sa mga transaksyon Nito kaysa sa network ay maaaring proseso.</translation>
+        </message>
+        <message>
+            <source>Custom:</source>
+            <translation>ang mga custom:</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Smart bayad ay hindi pa inisyal. Ito ay karaniwang tumatagal ng ilang mga bloke…)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Sign sa device</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Ikonekta ang iyong hardware wallet una.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Itakda ang panlabas na signer script path sa Mga pagpipilian -&gt; Wallet</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Lumilikha ng isang Bahagyang Signed Nito Transaction (PSBT) para magamit sa hal. isang offline na%1 wallet, o isang wallet na hardware na katugma sa PSBT.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 mula sa wallet '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 hanggang %2</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Gusto mo bang lumikha ng transaksyong ito?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>Mangyaring, suriin ang iyong transaksyon panukala. Ito ay magdudulot ng isang Partially Signed Nito Transaction (PSBT) na maaari mong i-save o kopyahin at pagkatapos ay mag-sign gamit ang halimbawa ng isang offline na%1 wallet, o isang PSBT-compatible na hardware wallet.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Mangyaring suriin ang iyong transaksyon. Maaari mong bumuo at i-send ang transaksyon na ito o bumuo ng isang Partly Signed Nito Transaction (PSBT), na maaari mong i-save o i-copy at pagkatapos ay i-sign sa, halimbawa, isang offline %1 wallet, o isang PSBT-compatible hardware wallet.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Pinagmulan ng pondo</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Upang suriin ang listahan ng tatanggap i-click ang "Ipakita ang Mga Detalye ..."</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>Hindi nakapirma</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Panlabas na taga-signer ay hindi natagpuan</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Panlabas na signer pagkabigo</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Panlabas na balanse:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Ang wallet ay may maraming maliit na UTXOs. Ang halaga ay nabawasan sa pinakamalaking halaga na angkop sa isang standard na transaksyon. Magpadala muli pagkatapos ng kumpirmasyon upang magpatuloy consolidating.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2515,6 +3797,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Mensahe na nakalakip sa nito: URI na kung saan maiimbak kasama ang transaksyon para sa iyong sanggunian. Tandaan: Ang mensaheng ito ay hindi ipapadala sa network ng Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>Ang halaga na ipadala sa napili unit</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Ang isang mensahe na ay naka-attach sa Nito: URI na kung saan ay naka-imbak sa transaksyon para sa iyong reference. Note: Ang mensahe na ito ay hindi na ipinadala sa pamamagitan ng network ng Nito.</translation>
         </message>
     </context>
     <context>
@@ -2674,6 +3972,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Message verified.</source>
             <translation>Napatunayan ang mensahe.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The signed message to verify</source>
+            <translation>Ang naka-sign na mensahe upang kumpirmahin</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>Ang signature na ibinigay kapag ang mensahe ay sinira</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDesc</name>
@@ -2735,9 +4049,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>siguradong maaaring gastusin pagkalikha ng %n pang mga block</numerusform>
+                <numerusform>siguradong maaaring gastusin pagkalikha ng %n pang mga blocks</numerusform>
             </translation>
         </message>
         <message>
@@ -2814,23 +4128,77 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Source address hindi na-access</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 sa mga input address</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Ipakita ang mga address ng input</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Mag-sign ng mga input address</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Ang ilang mga input address ay hindi magagamit.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/non-confirmed, sa memory pool</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/non-confirmed, hindi sa memory pool</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privacy sa</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x pribadong transaksyon</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Pribadong kredito</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Ang mga resulta ng index (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Pribadong debit</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Pribadong halaga balanse</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>watch-lamang</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>maramihang mga tatanggap</translation>
+        </message>
+        <message>
+            <source>Debit</source>
+            <translation>Pag-debit</translation>
+        </message>
+        <message>
+            <source>label</source>
+            <translation>ang label</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Ang sertipiko ay hindi na verified)</translation>
         </message>
     </context>
     <context>
@@ -2928,7 +4296,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x ang mga personal na note</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -2936,23 +4304,39 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x sa transparent</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Private na nakuha</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Pribadong ipinadala</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Panloob na paglipat</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>sariling wallet</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Tatak</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>watch-lamang</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Mga Multiple Recipients</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
@@ -3057,6 +4441,64 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>to</source>
             <translation>sa</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>Saklaw…</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>Kopyahin ang transaksyon  ng &amp;ID</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Kopyahin ang &amp;raw na transaksyon</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Kopyahin ang buong &amp;detalye ng transaksyon</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>Ipakita ang mga detalye ng tran&amp;saksyon</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>&amp;Dagdagan ang bayad sa transaksyon</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>&amp;Iwanan ang transaksyon</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>I-&amp;edit ang label ng address</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Ipakita sa%1</translation>
+        </message>
+        <message>
+            <source>Comma separated file</source>
+            <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
+            <translation>Kuwir hiwalay na file</translation>
+        </message>
+        <message>
+            <source>Watch-only</source>
+            <translation>Ang mga Watch-only</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>Tatak</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Address</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3070,7 +4512,35 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Mag-import o lumikha ng wallet</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Walang wallet na nai-load.
+I-go sa File &gt; Open Wallet upang i-load ang isang wallet.
+- O -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>Hindi maaaring i-decode ang PSBT mula sa clipboard (invalid base64)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>I-load ang Transaksyon Data</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>Bahagyang Nilagdaan Transaksyon (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>PSBT file ay dapat na mas maliit kaysa sa 100 MiB</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>Hindi ma-decode ang PSBT</translation>
         </message>
     </context>
     <context>
@@ -3130,15 +4600,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network mga private transactions activate sa block %1. Kasalukuyang bloke:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Ang mga private transactions ng Nito.network ay hindi aktibo sa network na ito.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Nabigo ang paggawa ng transaksyon!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Babala: Ito ay maaaring magbayad ng karagdagang bayad sa pamamagitan ng pagbabawas ng pagbabago output o pagdaragdag ng mga input, kapag kinakailangan. Maaari itong magdagdag ng isang bagong pagbabago output kung ang isa ay hindi na umiiral. Ang mga pagbabagong ito ay maaaring potensyal na mag-leak privacy.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Hindi maaaring ipakita ang address</translation>
         </message>
     </context>
     <context>
@@ -3177,11 +4655,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Pangungusap sa Pagbawi</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Ipakita ang Pangungusap sa Pagbawi</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3218,6 +4696,27 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>Wallet Data</source>
+            <extracomment>Name of the wallet data file format.</extracomment>
+            <translation>Data ng Wallet</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Ang mga salitang pagbawi control ang mga pondo na nagmula sa dokumentado saklaw nito. Panatilihin wallet.dat backup para sa V3 o nai-import transparent mga susi. Ipakita lamang ang parirala sa isang pribadong lugar at i-imbak ito offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Ang wallet na ito ay nangangailangan ng BIP39 passphrase na nai-save mo nang hiwalay. Ang passphrase ay hindi ipinapakita dito. Ang pag-restore sa pamamagitan ng recovery phrase lamang ay magbukas ng isang iba pang wallet.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Isulat ang mga salitang ito sa pagkakasunod-sunod. Ang sinumang may pariralang ito ay maaaring gumastos ng mga pondo na sakop nito. Ang isang wallet na na-upgrade mula sa V3 ay nangangailangan pa rin ng wallet.dat backup para sa mas lumang transparent na mga susi.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 passphrase kinakailangan: ang passphrase ay hindi ipinapakita o naka-imbak sa mga salitang ito. Kailangan mo ang eksaktong passphrase na nai-save nang hiwalay; ang recovery phrase lamang ang magbubukas ng iba't ibang wallet.</translation>
         </message>
     </context>
     <context>
@@ -3690,6 +5189,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Naka-lock ang wallet.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -3741,6 +5244,143 @@ Continue?</translation>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Matagumpay na naibalik ang wallet.</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
+            <translation>Ibalik ang Wallet</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Pag-restore ng Wallet &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Naging mali ang pag-reset ng wallet</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Babala sa pagpapanumbalik ng wallet</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Ibalik ang mensahe ng wallet</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Maglipat ng wallet</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Tiyak ka bang nais mong ilipat ang wallet &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Ang pag-migrate ng wallet ay mag-convert ang wallet na ito sa isa o higit pang mga descriptor wallets. Ang isang bagong wallet backup ay kailangang gawin.
+Kung ang wallet na ito ay naglalaman ng anumang watchonly script, isang bagong wallet ay lumikha na naglalaman ang mga watchonly scripts.
+Kung ang wallet na ito ay naglalaman ng anumang solvable ngunit hindi nakikita script, isang iba't ibang at bagong wallet ay binuo na may mga script na ito.
+
+Ang proseso ng paglipat ay lumikha ng isang backup ng wallet bago mag-migrate. Ang backup file na ito ay pinangalanan &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak at maaaring matagpuan sa direktoryo para sa wallet na ito. Sa kaso ng isang hindi katangian na migration, ang backup ay maaaring i-restore sa pamamagitan ng functionality "Restore Wallet".</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Maglipat ng Wallet</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Paglipat ng Wallet &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Ang wallet na '%1' ay matagumpay na inilipat.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Ang mga script na Watchonly ay inilipat sa isang bagong wallet na may pangalan na '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Ang mga malulutas ngunit hindi na- watch na script ay inilipat sa isang bagong wallet na may pangalan na '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Hindi nailipat ang wallet</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Matagumpay na nailipat ang wallet</translation>
+        </message>
+    </context>
+    <context>
+        <name>NitoApplication</name>
+        <message>
+            <source>Settings file %1 might be corrupt or invalid.</source>
+            <translation>Ang file ng mga setting%1 ay maaaring nasira o hindi wasto.</translation>
+        </message>
+        <message>
+            <source>Runaway exception</source>
+            <translation>Pagbubukod sa pagtakbo papalayo</translation>
+        </message>
+        <message>
+            <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
+            <translation>Malubhang pagkakamali ay naganap. %1 hindi na pwedeng magpatuloy ng ligtas at ihihinto na.</translation>
+        </message>
+        <message>
+            <source>Internal error</source>
+            <translation>Panloob na pagkakamali</translation>
+        </message>
+        <message>
+            <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
+            <translation>May panloob na pagkakamali ang naganap. %1 ay magtatangkang ituloy na ligtas. Ito ay hindi inaasahan na problema na maaaring i-ulat katulad ng pagkalarawan sa ibaba.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Hindi mababasa ang setting "%1",%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(i-press q upang i-shutdown at magpatuloy mamaya)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>pindutin q upang i-shutdown</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

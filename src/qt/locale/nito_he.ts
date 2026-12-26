@@ -59,13 +59,13 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>אלה כתובות הביטקוין שלך לשליחת תשלומים. חשוב לבדוק את הסכום ואת הכתובת המקבלת לפני שליחת מטבעות.</translation>
+            <translation>אלה הם כתובות Nito שלך לשלוח תשלומים. תמיד בדוק את הסכום ואת כתובת קבלה לפני שליחת מטבעות.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>אלה כתובת הביטקוין שלך לקבלת תשלומים. ניתן להשתמש בכפתור „יצירת כתובת קבלה חדשה” בלשונית הקבלה ליצירת כתובות חדשות.
-חתימה אפשרית רק עבור כתובות מסוג „legacy”.</translation>
+            <translation>אלה הם כתובות Nito שלך לקבלת תשלומים. השתמש בלחצן 'ליצור כתובת קבלה חדשה' בכרטיסיה קבלה כדי ליצור כתובות חדשות.
+חתימה אפשרית רק עם כתובות מסוג 'הורשת'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -165,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>אזהרה! אם תצפינו את הארנק ותאבדו את ביטוי הסיסמה, &lt;b&gt;תאבדו את כל מטבעות ה־NITO שלכם&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -185,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>זכור כי הצפנת הארנק שלך לא יכול להגן לחלוטין על NITO שלך מפני גניבת תוכנות זדוניות להדביק את המחשב שלך.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -235,12 +235,24 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>אזהרה: מקש Caps Lock פעיל!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>הסיסמה שנרשמה לפענוח הארנק אינה נכונה. הוא מכיל תווים null (כלומר - אובט אפס). אם הביטוי הוגדר עם גרסה של תוכנה זו לפני 25.0, נסה שוב עם רק את התווים עד - אבל לא כולל - את התווים הראשון null. אם זה הצליח, בבקשה הגדירו ביטוי סיסמה חדש כדי למנוע את הבעיה הזו בעתיד.</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>הסיסמה הישנה שנרשמה לפענוח הארנק אינה נכונה. הוא מכיל תווים null (כלומר - אובט אפס). אם הביטוי הוגדר עם גרסה של תוכנה זו לפני 25.0, נסה שוב עם רק את התווים עד - אבל לא כולל - את התווים הראשון null.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
         <message>
             <source>Banned Until</source>
             <translation>חסום עד</translation>
+        </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP/מסכת רשת</translation>
         </message>
     </context>
     <context>
@@ -296,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>נא לספק כתובת ביטקוין (למשל: %1)</translation>
+            <translation>הזן כתובת Nito (למשל %1)</translation>
         </message>
         <message>
             <source>Inbound</source>
@@ -338,37 +350,37 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n שנייה</numerusform>
+                <numerusform>%n שניות</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n דקות</numerusform>
+                <numerusform>%n דקות</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n שעה</numerusform>
+                <numerusform>%n שעות</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n יום</numerusform>
+                <numerusform>%n ימים</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n שבוע</numerusform>
+                <numerusform>%n שבועות</numerusform>
             </translation>
         </message>
         <message>
@@ -377,9 +389,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n שנה</numerusform>
+                <numerusform>%n שנים</numerusform>
             </translation>
         </message>
         <message>
@@ -398,12 +410,87 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%1 GB</source>
             <translation>%1 ג״ב</translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>לא ניתן להנחיה</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>העברה מלאה</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>העברת בלוקים</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>ידנית</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>שגיאה</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>כתובת Fetch</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>מוטמע "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>פונט המערכת ברירת המחדל "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>מותאם אישית…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;סקירה</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -468,7 +555,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>שליחת מטבעות לכתובת ביטקוין</translation>
+            <translation>שלח מטבעות לכתובת Nito</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -512,7 +599,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>חתום על הודעות עם כתובות הביטקוין שלך כדי להוכיח שהן בבעלותך</translation>
+            <translation>חותמים הודעות עם כתובות Nito שלך כדי להוכיח שאתם מחזיקים בהם</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -520,7 +607,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>אמת הודעות כדי להבטיח שהן נחתמו עם כתובת ביטקוין מסוימות</translation>
+            <translation>בדוק הודעות כדי לוודא שהן נחתמו עם כתובות Nito ספציפיות</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
@@ -548,7 +635,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;הגדרות</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -597,8 +684,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
+                <numerusform>%n מקטע של היסטוריית העברות עבר עיבוד</numerusform>
+                <numerusform>%n מקטעים של היסטוריית העברות עברו עיבוד</numerusform>
             </translation>
         </message>
         <message>
@@ -635,7 +722,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>העלה עיסקת ביטקוין חתומה חלקית</translation>
+            <translation>טעינת עסקת Nito חתומה חלקית</translation>
         </message>
         <message>
             <source>Load PSBT from &amp;clipboard…</source>
@@ -643,7 +730,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>טעינת עסקת ביטקוין חתומה חלקית מלוח הגזירים</translation>
+            <translation>Load Partly Signed Nito Transaction from clipboard (הורדת עסקה של ניטו חתומה חלקית)</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -693,7 +780,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>יש להציג את הודעת העזרה של %1 כדי להציג רשימה עם אפשרויות שורת פקודה לביטקוין</translation>
+            <translation>הצג הודעת עזרה %1 כדי לקבל רשימה של אפשרויות שורת הפקודה אפשריות של Nito</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -701,8 +788,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Mask the values in the Overview tab</source>
-            <translation>הסווה את הערכים בלשונית התיאור הכללי
-</translation>
+            <translation>הסווה את הערכים בלשונית התיאור הכללי</translation>
         </message>
         <message>
             <source>default wallet</source>
@@ -759,9 +845,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n חיבורים פעילים לרשת Nito.</numerusform>
+                <numerusform>%n חיבורים פעילים לרשת Nito.</numerusform>
             </translation>
         </message>
         <message>
@@ -862,11 +948,44 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>הראה ביטוי שיקום...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>הראה את ביטוי השיקום BIP39 של הארנק</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>הסבת ארנק</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>הסבת ארנק לביטקוין</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>ארנק זה רץ על%1. למטבעות שלה אין ערך.</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>שגיאה בעת יצירת ארנק</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>לא ניתן ליצור ארנק חדש, התוכנה הוקמה ללא תמיכה ב- sqlite (נדרש עבור ארנקי תיאור)</translation>
+        </message>
+        <message>
+            <source>Warning: %1</source>
+            <translation>אזהרה: %1</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1018,6 +1137,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>(change)</source>
             <translation>(עודף)</translation>
         </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>העתק את &amp;ID העסקה ואת מדד היציאה</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>נעילת יתרה (&amp;O)</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>פתיחת יתרה (&amp;U)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -1036,7 +1171,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>שחזור ארנק</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1044,23 +1179,36 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>החזרת כספים זמינים עבור ארנק &lt;b&gt;%1&lt;/b&gt; מתוך המילה חזרה...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>שחזור הארנק &lt;b&gt;%1&lt;/b&gt; מתוך קובץ גיבוי...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>חזר ארנק נכשל</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>אזהרה על שיחזור ארנק</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>זוהו כמה התקני חתימה חיצוניים. יש לחבר התקן אחד בלבד בכל פעם.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>יצירת הארנק &lt;b&gt;%1&lt;/b&gt; מתבצעת…</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>לא ניתן לרשום חתימות</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>יותר מדי חתימות חיצוניות נמצאו</translation>
         </message>
     </context>
     <context>
@@ -1085,7 +1233,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>פותח ארנק&lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1098,6 +1246,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>הארנק שוחזר בהצלחה.</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>שחזור הארנק &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>חזר ארנק נכשל</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>אזהרה על שיחזור ארנק</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>שחזר את ההודעה של הארנק</translation>
         </message>
     </context>
     <context>
@@ -1175,43 +1343,110 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>ביטוי שחזור</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>שיקום</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>שחזור באמצעות ביטוי השחזור</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>מילה1 מילה2 ... מילה12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>יצירת או שחזור ארנק</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>יצור ארנק חדש או ישיב ארנק קיים.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>הצג שם ארנק, ולאחר מכן בחר כיצד להמשיך.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>לשחזר את הארנק הזה מתוך קובץ גיבוי wallet.dat קיים. זה שומר את ההיסטוריה של הארנק מאוחסן בקובץ זה.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>לשחזר את קובץ wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>יצור את הארנק הזה ממשפט השיקום של BIP39. היסטוריית העסקאות המלאה הנגזרת משרשרת והכספים הניתנים להוצאה הנוכחיים משוחזרים אוטומטית לפני פתיחת הארנק.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>הזן 12 או 24 BIP39 מילים באנגלית המופרדות על ידי מרחקים. היסטוריית העסקאות המלאה הנגזרת משרשרת והכספים הניתנים להוצאה הנוכחיים משוחזרים אוטומטית לפני פתיחת הארנק. שרשראות קיימות דורשות את האינדקסים של היסטוריה ארנק ונתוני בלוקים לא מכוסים.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>הוספת ביטוי סיסמה BIP39 נפרד למשפט ההחזר. זו לא הסיסמה להצפנת ה-wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>השתמש בסיסמה BIP39 אופציונלית</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>ביטוי הסיסמה הזה הוא סוד נוסף הקשור לביטויי ההחזר שלך.
+הזן אותו בדיוק: ערך שונה פותח ארנק שונה.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>ביטוי הסיסמה BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>אישור ביטוי הסיסמה BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>הצגה</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>זה נפרד מהסיסמה שמצפית את wallet.dat. חללים, הכתיבה בראשי תיבות, וכל האותיות משמעותיות.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>שמרתי את הביטוי הזה BIP39 בדיוק ובהפרדה מהביטוי התאוששות.</translation>
+        </message>
+        <message>
+            <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
+            <translation>השתמשו במכשיר חתימה חיצוני כמו ארנק חומרה. הגדר את הסקריפט החוץ בחוברת העדפות תחילה.</translation>
+        </message>
+        <message>
+            <source>External signer</source>
+            <translation>חתום חיצוני</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>הסתרה</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>הוקמה ללא תמיכה בחתימה חיצונית (נדרש לחתימה חיצונית)</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>אישור הפספראזה של BIP39 אינו תואם.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>אישר כי שמרת את ביטוי הסיסמה BIP39 באופן מדויק ופרט.</translation>
         </message>
     </context>
     <context>
@@ -1250,7 +1485,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>הכתובת שסיפקת "%1" אינה כתובת ביטקוין תקנית.</translation>
+            <translation>הכתובת שנרשמה "%1" אינה כתובת Nito תקינה.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1296,13 +1531,13 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>ביטקוין</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ג'יגה- בייט של מקום פנוי</numerusform>
+                <numerusform>%n ג'יגה- בייט של מקום פנוי</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1330,14 +1565,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(מספיק לשחזר גיבוי בן%n ימים)</numerusform>
+                <numerusform>(מספיק לשחזר גיבוי בן%n ימים)</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1 תוריד ותאחסן עותק של שרשרת הבלוקים של ביטקוין.</translation>
+            <translation>%1 הורד ומאחסן עותק של שרשרת הבלוק של Nito.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1391,6 +1626,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>שימוש בתיקיית נתונים מותאמת אישית:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>כאשר תבחר OK, %1 יתחיל להוריד ולהעבד את שרשרת הבלוק המלאה (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>בחר תיקיית נתונים</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1413,6 +1656,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Do not shut down the computer until this window disappears.</source>
             <translation>אין לכבות את המחשב עד שחלון זה נעלם.</translation>
         </message>
+        <message>
+            <source>%1 is shutting down…</source>
+            <translation>%1 בתהליך כיבוי…</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1422,7 +1669,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>ניסיונות לבלות ב-NITO המשפיעים על ידי עסקאות שלא הוצגו עדיין לא יתקבלו על ידי הרשת.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1458,15 +1705,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>אינדקס היסטוריה של ארנקים</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>לא ידוע...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>ייתכן שעסקאות שנערכו לאחרונה עדיין לא נראים, ולכן יתכן ששווי הארנק שלך אינו נכון. המידע הזה יהיה נכון ברגע שהארנק שלך יסיים את הסנכרון עם רשת Nito, כפי שמופיע בפירוט למטה.</translation>
+        </message>
+        <message>
+            <source>Unknown…</source>
+            <translation>לא ידוע…</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>לא ידוע. סינכרון כותרות (%1, %2%)…</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>לא ידוע. סנכרון מראש של כותרות (%1,%2%)...</translation>
         </message>
     </context>
     <context>
@@ -1483,6 +1746,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>הדבקת כתובת מלוח הגזירים</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>פתיחת URI של Nito</translation>
         </message>
     </context>
     <context>
@@ -1581,7 +1848,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>פתיחת הפתחה של ביטקוין בנתב באופן אוטומטי. עובד רק אם UPnP מופעל ונתמך בנתב.</translation>
+            <translation>פתיחת שער הלקוח של Nito באופן אוטומטי בנתב זה עובד רק כאשר הנתב שלך תומך ב- UPnP והוא מופעל.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1597,7 +1864,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>התחבר לרשת הביטקוין דרך פרוקסי SOCKS5.</translation>
+            <translation>חיבור לרשת Nito באמצעות פרוקסי SOCKS5.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1661,7 +1928,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
-            <translation>התחבר לרשת ביטקוין דרך פרוקסי נפרד SOCKS5 proxy לשרותי שכבות בצל (onion services).</translation>
+            <translation>התחבר לרשת Nito דרך פרוקסי SOCKS5 נפרד עבור שירותים של Tor Onion.</translation>
         </message>
         <message>
             <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
@@ -1730,31 +1997,149 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>הפעל כתובות קבלת Bech32x פרטיות</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>הפעל כתובות קבלת Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>הצג Bech32x כתובת קבלה פרטית, סכומי סכום פרטיים ופיקוח סכום פרטי לאחר הבלוק של הפעלת.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>הצג Legacy (P2PKH) ו- P2SH-SegWit בסוחר סוג הכתובת המקבלת.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>תהליכונים ליצירת הוכחות Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>אוטומטי</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>הגבלת תאי CPU ליצירת הוכחות לעסקאות פרטיות. אוטומטי משתמש עד%1 נושאים זמינים.</translation>
+        </message>
+        <message>
+            <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>הפעלת קטיעה מקטינה באופן משמעותי את שטח הדיסק הנדרש לאחסון העסקאות. כל הבלוקים עדיין מאושרים לחלוטין. החזרת ההגדרה הזו דורשת הורדה מחדש של כל בלוקצ'יין.</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>גודל המטמון המקסימלי של בסיס הנתונים. קח גדול יותר יכול לתרום לסינכרון מהיר יותר, ולאחר מכן היתרון הוא פחות מובהק עבור רוב המקרים של שימוש. הפחתת גודל הקאש יפחית את השימוש בזיכרון. זיכרון mempool בלתי משתמש הוא משותף עבור המטמון הזה.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>הגדר את מספר תווים אימות התסריט. ערכים שליליים מתאימים למספר הליבות שאתה רוצה להשאיר חופשי למערכת.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>זה מאפשר לך או כלי של צד שלישי לתקשר עם הצומת באמצעות שורת פקודות ופקודות JSON-RPC.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>הפעל שרת R&amp;PC</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>האם להגדיר את התשלום המופחת מהסכום כברירת מחדל או לא.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>ניכוי ה&amp;עמלה מהסכום כברירת מחדל</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>הפעל את הבקרות של &amp;PSBT</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>האם להראות את פקדי ה- PSBT.</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>חתום חיצוני (לדוגמה ארנק חומרה)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>נתיב לתסריט של &amp;חותם חיצוני</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>מסלול מלא ל- %1 תואם תסריט (למשל, C:\Downloads\hwi.exe או /Users/you/Downloads/hwi.py) זהירות: תוכנות זדוניות יכולות לגנוב את המטבעות שלכם!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>פתיחת שער הלקוח של Nito באופן אוטומטי בנתב זה עובד רק כאשר הנתב שלך תומך ב- NAT- PMP והוא מופעל. הנמל החיצוני יכול להיות אקראי.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>מפת יציאה באמצעות NA&amp;T-PMP</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>הראה את האייקון בתיבה המערכת.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;הצגת סמל במגש המערכת</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>כתובת URL של צד שלישי (למשל, מבקר בלוקים) המופיעה בטבלה "עסקאות" כרכיב בתפריט הקשר. %s בכתובת URL מוחלף ב-hash של העסקה. URLs רבים מופרדים על ידי פס אנכית |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>כתובות URL של &amp;שירותים חיצוניים להצגת עסקאות</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>מכתבים ב- Overview Tab: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>אפשרויות שהוקצו בדו- שיח זה יתגברו על ידי שורת הפקודה:</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>הוקמה ללא תמיכה בחתימה חיצונית (נדרש לחתימה חיצונית)</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>ההגדרות הנוכחיות יגברו ל"%1 ".</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>המשך</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1773,7 +2158,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>המידע המוצג עשוי להיות מיושן. הארנק שלך מסתנכרן באופן אוטומטי עם רשת הביטקוין לאחר יצירת החיבור, אך התהליך טרם הסתיים.</translation>
+            <translation>המידע המוצג עלול להיות מיושן. הארנק שלך מסנכרן אוטומטית עם רשת Nito לאחר שהתקשרות נבנתה, אבל התהליך הזה לא הושלם עדיין.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -1813,11 +2198,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>שקוף:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>פרטיות :</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1853,7 +2238,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>סריקת הארנק בעיצומה. ייתכן שטעינת היתרות השקופות והפרטיות טרם הסתיימה.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>יתרה זמינה להוצאה בפלטי UTXO שקופים</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>יתרה זמינה להוצאה בשטרות פרטיים</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>שחרור</translation>
         </message>
     </context>
     <context>
@@ -1970,6 +2371,43 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Transaction status is unknown.</source>
             <translation>סטטוס העיסקה אינו ידוע.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>פעילות PSBT</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>לא ניתן לחתום על קלט בזמן שהארנק נעול.</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>עסקה חתומה חלקית (ביינארית)</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>אזהרה! ה־PSBT הפרטי הזה מכיל פרטי עסקה רגישים. יש להעתיק או לשמור אותו רק ביעד מהימן.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>שולח%1 ל%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>שולח %1 באופן פרטי אל %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>עודף פרטי</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>המבנה של כוונת החתימה על העסקה הפרטית אינו תקין.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(אבל לא ארנק טעון.)</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -1991,11 +2429,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>לא ניתן לנתח את כתובת המשאב! מצב זה יכול לקרות עקב כתובת ביטקוין שגויה או פרמטרים שגויים בכתובת המשאב.</translation>
+            <translation>לא ניתן לנתח את ה- URI! זה יכול להיגרם על ידי כתובת Nito לא תקינה או פרמטרים URI לא מתאימים.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
             <translation>טיפול בקובצי בקשות תשלום</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>לא ניתן לעבד את בקשה לתשלום משום ש- BIP70 לא נתמך.
+בגלל פגמים באבטחה נפוצים ב-BIP70 מומלץ מאוד להתעלם מכל הוראות של סוחרים להחלפת ארנקים.
+אם אתה מקבל שגיאה זו, עליך לבקש מהסוחר לספק URI תואם BIP21.</translation>
         </message>
     </context>
     <context>
@@ -2050,6 +2496,16 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>תעבורה יוצאת</translation>
         </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>שותף</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>גיל</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -2072,6 +2528,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Save QR Code</source>
             <translation>שמירת קוד QR</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>שמירת תמונה… (&amp;S)</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>תמונה PNG</translation>
         </message>
     </context>
     <context>
@@ -2353,6 +2818,241 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Unknown</source>
             <translation>לא ידוע</translation>
         </message>
+        <message>
+            <source>Datadir</source>
+            <translation>תיקיית נתונים</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>תיקיית בלוקים</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>כיוון וסוג של חיבור עמיתים:%1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>כיוון/סוג</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>גרסה של שכבת התחבורה: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>תחבורה</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>מחרוזת זיהוי ההתכנסות של BIP324 בשש- עשרה, אם יש.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>ID ישיבה</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>פרוטוקול הרשת זה הוא מחובר דרך: IPv4, IPv6, Onion, I2P, או CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>האם אנחנו מעבירים עסקאות לשותף זה.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Transaction Relay תשלום</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>רוחב פס גבוה BIP152 מעבר בלוקים קטן:%1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Bandwidth גבוה</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>זמן שחלף מאז שבלוקים חדשים שעברו את בדיקות השוויון הראשוניות, התקבלו מהשותף הזה.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>הבלוק האחרון</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>הזמן שחלף מאז שהתקבלה מעמית זה עסקה חדשה שאושרה להוספה למאגר העסקאות הממתינות שלנו.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>העסקה האחרונה</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>אם אנחנו מעבירים כתובות ל- peer זה.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>העברת כתובות</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>המספר הכולל של כתובות שקיבלנו מהעמית הזה שנערכו (לא כולל כתובות שנפלו בגלל הגבלת קצב).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>כתובות עברו עיבוד</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>המספר הכולל של כתובות שקיבלנו מהעמית הזה שנשברו (לא עברו עיבוד) בגלל הגבלת קצב.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>כתובות שנדחו עקב הגבלת קצב</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>כניסה: הושקה על ידי בן זוג</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Outbound Full Relay: כפוף</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: אינו מעביר עסקאות או כתובות</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>מדריך יציאה: הוסף באמצעות אפשרויות הגדרת %1 או %2/%3 של RPC</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: קצר-חיים, עבור בדיקות כתובות</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>פטפולי כתובת יוצאת: קצר, עבור חיפוש כתובות</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>זיהוי: השותף יכול להיות v1 או v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: פרוטוקול העברת טקסט פשוט, לא מוצפן</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: פרוטוקול תעבורה מוצפן לפי BIP324</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>בחרנו את ה-peer עבור רלוונטים של רוחב פס גבוה</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>השותף בחר בנו לרשת רוחב פס גבוהה.</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>לא בוחר מעבר רוחב פס גבוה</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>יום אחד (&amp;A)</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>העתק מסיכה IP/Net (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>ברוכים הבאים למסוף ה־RPC של %1.
+אפשר לנווט בהיסטוריה באמצעות החצים למעלה ולמטה ולנקות את המסך באמצעות %2.
+אפשר להגדיל או להקטין את הגופן באמצעות %3 ו־%4.
+להצגת סקירה של הפקודות הזמינות יש להקליד %5.
+למידע נוסף על השימוש במסוף יש להקליד %6.
+
+%7אזהרה! נוכלים משכנעים משתמשים להקליד כאן פקודות וכך גונבים את הכספים שבארנקיהם. אין להשתמש במסוף בלי להבין היטב את כל ההשלכות של הפעלת הפקודה.%8</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>מבצעים</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(עמית:%1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>חלון צומת - [%1]</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>אף פעם</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2370,7 +3070,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>הודעת רשות לצירוף לבקשת התשלום שתוצג בעת פתיחת הבקשה. לתשומת לבך: ההודעה לא תישלח עם התשלום ברשת ביטקוין.</translation>
+            <translation>הודעה אופציונלית לצורכת בקשת התשלום, שתופיע כאשר תפתח את הבקשה. הערה: ההודעה לא תשלח עם התשלום דרך רשת Nito.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
@@ -2458,27 +3158,51 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>יוצר כתובת SegWit עטופה P2SH שמתחילה ב-3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>יוצר כתובת מורשת שמתחילה ב- 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>יצירת כתובת segwit מקורית.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>עסקאות פרטיות של Nito.network מופעלות בבלוק %1. בלוק הנוכחי:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>העתקת הודעה (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) הוא שיפור של Bech32, תמיכה בארנק עדיין מוגבלת.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>יוצר כתובת קבלת Bech32x Orchard שמתחילה ב- nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2518,6 +3242,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Request payment to %1</source>
             <translation>בקשת תשלום אל %1</translation>
+        </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>בקשת תשלום לטובת…</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;אימות</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>לוודא את הכתובת הזו לדוגמה על מסך ארנק חומרה</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>שמירת תמונה… (&amp;S)</translation>
         </message>
     </context>
     <context>
@@ -2603,7 +3343,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>שימוש בשטרות פרטיים מסוג Bech32x. כדי להשתמש בפלטים שקופים שטרם נוצלו (UTXO), יש להשאיר את התיבה לא מסומנת.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2683,11 +3423,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>שקוף:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>פרטיות :</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2727,11 +3467,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>יתרה פרטית</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>איזון שקוף</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -2743,7 +3483,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>יוצר עסקת ביטקוין חתומה חלקית (PSBT) לשימוש עם ארנק %1 לא מחובר למשל, או עם PSBT ארנק חומרה תואם.</translation>
+            <translation>יוצר עסקאות Nito חתומות חלקית (PSBT) לשימוש עם, לדוגמה, ארנק מחוץ לרשת%1, או ארנק חומרה תומך ב- PSBT.</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -2777,7 +3517,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>בבקשה לסקור את העיסקה המוצעת. הדבר יצור עיסקת ביטקוין חתומה חלקית (PSBT) אשר ניתן לשמור או להעתיק ואז לחתום עם למשל ארנק לא מקוון %1, או עם ארנק חומרה תואם-PSBT.</translation>
+            <translation>אנא בדקו את הצעת העסקה שלכם. זה יפיק עסקה חלקית חתומה Nito (PSBT) אשר אתה יכול לשמור או להעתיק ולאחר מכן לחתום עם, למשל, ארנק %1 מחוץ ל-offline, או ארנק חומרה תואם PSBT.</translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -2834,9 +3574,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>ההערכה היא להתחיל אישור בתוך %n בלוקים.</numerusform>
+                <numerusform>ההערכה היא להתחיל אישור בתוך %n בלוקים.</numerusform>
             </translation>
         </message>
         <message>
@@ -2869,7 +3609,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>אמצעי קלט…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2901,15 +3641,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>בחר לכל היותר%1 פתקים פרטיים מאושרים.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>להפחית את מספר המקבלים הפרטיים.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>מכין עסקאות פרטיות...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2987,6 +3727,90 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Immediate maximum unavailable</source>
             <translation>הסכום המרבי לשליחה מיידית אינו זמין</translation>
         </message>
+        <message>
+            <source>Choose…</source>
+            <translation>בחירה…</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>הגדרת תשלום מותאם אישית עבור כל קילו- בייט (1,000 בתים) של הגודל הוירטואלי של העסקה.
+
+הערה: מכיוון שהמחיקה מתבצעת על בסיס per-byte, שיעור התשלום של "100 nitoshis per kvB" עבור גודל עסקה של 500 bytes וירטואליים (חצי של 1 kvB) יביא בסופו של דבר לתשלום של רק 50 nitoshis.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>כאשר יש פחות נפח עסקה מאשר מקום בבלוק, כורים כמו גם צמתים הממשיכים יכולים לאכוף תשלום מינימום. תשלום רק עלות מינימלית זו היא בסדר, אבל להיות מודעים לכך זה יכול להוביל עסקה לא אישור כאשר יש יותר ביקוש עבור עסקאות Nito מאשר הרשת יכולה לעבד.</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(התשלום החכם לא התחיל עדיין. זה בדרך כלל לוקח כמה בלוקים...)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>חתום על המכשיר</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>התחברו תחילה לכספת ה-Hardware שלכם.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>הגדרת נתיב התסריט של החתום החיצוני באפשרויות -&gt; ארנק</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 מתוך ארנק '%2'</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>האם אתה רוצה ליצור את העסקה הזו?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>אנא בדקו את העסקה שלכם. באפשרותך ליצור ולשלוח עסקה זו או ליצור עסקה Nito חתימה חלקית (PSBT), אשר ניתן לשמור או להעתיק ולאחר מכן לחתום עם, למשל, ארנק %1 מחוץ ל-offline, או ארנק חומרה תואם PSBT.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>מקור מימון</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>כדי לסקור את רשימת המקבלים יש להקיש "הצגת פרטים..."</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>לא נמצא חתום חיצוני</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>כשל חתימה חיצונית</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>איזון חיצוני :</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>לארנק יש הרבה UTXOs קטנים. הסכום הוריד לערך הגדול ביותר המתאים לעסקה סטנדרטית אחת. שלח שוב לאחר אישור כדי להמשיך במיזוג.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3008,7 +3832,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>כתובת הביטקוין של המוטב</translation>
+            <translation>כתובת Nito כדי לשלוח את התשלום ל</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3045,6 +3869,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>הודעה שצורפה לביטקוין: כתובת שתאוחסן בהעברה לצורך מעקב מצדך. לתשומת לבך: הודעה זו לא תישלח ברשת הביטקוין.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>הודעה שהוקמה עם Nito: URI, אשר תישמר עם העסקה לצורך הפניה שלך. הערה: הודעה זו לא תועבר דרך רשת Nito.</translation>
         </message>
     </context>
     <context>
@@ -3086,7 +3922,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>כתובת הביטקוין איתה לחתום את ההודעה</translation>
+            <translation>כתובת Nito כדי לחתום על המסר עם</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -3110,7 +3946,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>ניתן לחתום על ההודעה כדי להוכיח שכתובת ביטקוין זו בבעלותך</translation>
+            <translation>חותם את ההודעה כדי להוכיח שאתה בעל כתובת זו Nito</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3134,7 +3970,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>כתובת הביטקוין שאיתה נחתמה ההודעה</translation>
+            <translation>כתובת ה-Nito שהודעה נחתמה עם</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
@@ -3146,7 +3982,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>ניתן לאמת את ההודעה כדי להבטיח שהיא נחתמה עם כתובת הביטקוין הנתונה</translation>
+            <translation>בדוק את ההודעה כדי לוודא שהיא נחתמה עם כתובת Nito המפורטת</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -3211,6 +4047,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Message verified.</source>
             <translation>ההודעה עברה וידוא.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -3281,9 +4125,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>הבשלה בעוד בלוק %n</numerusform>
+                <numerusform>הבשלה בעוד %n בלוקים</numerusform>
             </translation>
         </message>
         <message>
@@ -3368,23 +4212,65 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>כתובת המקור אינה זמינה</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 כתובות כניסה</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>הראה כתובות קלט</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>הסתרת כתובות קלט</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>כמה כתובות קלט אינן זמינות.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/לא מאושר, בזיכרון</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/לא מאושר, לא במאגר הזיכרון</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>פרטיות</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x עסקה פרטית</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>הלוואות פרטיות</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>אינדקס הפלט (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>חוב פרטי</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>איזון ערך פרטי</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>מקבלים מרובים</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (התעודה לא אושרה)</translation>
         </message>
     </context>
     <context>
@@ -3494,7 +4380,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>הודעה פרטית Bech32x</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3502,23 +4388,27 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x ל Transparent</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>קבלה פרטית</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>נשלח באופן פרטי</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>העברה פנימית</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>ארנק משלו</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>מקבלים מרובים</translation>
         </message>
     </context>
     <context>
@@ -3644,6 +4534,43 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>to</source>
             <translation>עד</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>טווח…</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>העתקת מזהה העסקה (&amp;I)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>העתקת העברה גולמית (&amp;R)</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>העתקת פרטי ההעברה המלאים (&amp;D)</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>הצגת פרטי העברה (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>הגדל עמלת העברה (&amp;F)</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>נטישת העברה (&amp;B)</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;עריכת תווית הכתובת</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>הראה ב%1</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3685,7 +4612,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>ייבוא או יצירת ארנק</translation>
         </message>
     </context>
     <context>
@@ -3745,15 +4672,23 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>עסקאות פרטיות של Nito.network מופעלות בבלוק %1. בלוק הנוכחי:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>עסקאות פרטיות ברשת Nito.network אינן פעילות ברשת זו.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>יצירת ההעברה נכשלה!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>אזהרה: זה עשוי לשלם את התשלום הנוסף על ידי הפחתת שינויים היציאות או הוספת כניסות, כאשר יש צורך. הוא יכול להוסיף שינוי פלט חדש אם אחד לא קיים כבר. שינויים אלה עלולים לדלוף פרטיות.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>לא ניתן להציג את הכתובת</translation>
         </message>
     </context>
     <context>
@@ -3797,11 +4732,11 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>ביטוי שחזור</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>הראה ביטוי שיקום</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3838,6 +4773,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>ביטוי ההחזר שולט בכספים הנובעים מהשדה המסומנים שלו. שמור גיבוי של wallet.dat עבור V3 או מפתחות שקופים ייבוא. רק לגלות את הביטוי במקום פרטי ואחסן אותו מחוץ לרשת.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>ארנק זה דורש את ביטוי הסיסמה BIP39 ששמרת בנפרד. ביטוי הסיסמה לא מופיע כאן. שחזור עם ביטוי ההחזרה לבד פותח ארנק אחר.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>כתבו את המילים האלה לפי סדר. כל אחד עם הביטוי הזה יכול להוציא את הכסף שהוא מכסה. ארנק ששודרג מ-V3 עדיין דורש גיבוי של wallet.dat עבור מפתחות שקפים ישנים יותר.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 Passphrase נדרש: Passphrases אינו מוצג או מאוחסן עם מילים אלה. אתה צריך את הסיסמה המדויקת שנשמר בנפרד; ביטוי ההחזר לבד פותח ארנק אחר.</translation>
         </message>
     </context>
     <context>
@@ -4378,6 +5329,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>הארנק נעול.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -4422,6 +5377,95 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>הסתרת פרטים...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>העבר ארנק</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>האם אתה בטוח שאתה רוצה להעביר את הארנק &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>העברת הארנק תמיר אותו לארנק אחד או יותר המבוססים על מתארים. לאחר ההעברה יש ליצור גיבוי חדש של הארנק.
+אם בארנק יש תסריטים לצפייה בלבד, ייווצר ארנק חדש שיכיל אותם.
+אם בארנק יש תסריטים שידוע כיצד למלא את תנאיהם אך הם אינם במעקב, ייווצר עבורם ארנק חדש ונפרד.
+
+לפני ההעברה ייווצר גיבוי של הארנק. קובץ הגיבוי ייקרא &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak ויימצא בתיקיית הארנק. אם ההעברה תשתבש, ניתן לשחזר את הגיבוי באמצעות האפשרות ״שחזור ארנק״.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>הסבת ארנק</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>מעבר ארנק &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>ארנק '%1' הועבר בהצלחה.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>תסריטים של watchonly הועברו לארנק חדש בשם '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>תסריטים ניתנים לפתרון אך לא נצפו הועברו לארנק חדש בשם '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>ההגירה נכשלה</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>ההגירה הצליחה</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>לא ניתן לקרוא את ההגדרה "%1",%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(לחץ על q כדי לכבות ולהמשיך מאוחר יותר)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>לחץ על q כדי לסגור</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

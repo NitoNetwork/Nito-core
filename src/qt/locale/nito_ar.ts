@@ -59,13 +59,13 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>‫هذه عناوين البتكوين الخاصة بك لإرسال المدفوعات. تأكد دائما من القيم المدخلة ومن العنوان المستلم قبل الارسال.‬</translation>
+            <translation>هذه هي عناوين Nito التابعة لك من أجل إرسال الدفعات. تحقق دائما من المبلغ و عنوان المرسل المستقبل قبل إرسال العملات</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>هذه عناوين البتكوين الخاصة بك لاستلام المدفوعات. قم بالنقر على زر انشاء عنوان استلام جديد لإنشاء عناوين جديدة.
-التوقيع ممكن باستخدام العناوين القديمة "Legacy" فقط.</translation>
+            <translation>هذه هي عنوان Nito الخاص بك للحصول على الدفع. استخدم زر 'إنشاء عنوان استقبال جديد' في علامة الاستقبال لإنشاء عناوين جديدة.
+التوقيع ممكن فقط مع عناوين من النوع ' Legacy '.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -96,6 +96,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Exporting Failed</source>
             <translation>فشل التصدير</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>عناوين المرسلين -%1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>عناوين الاستقبال -%1</translation>
         </message>
     </context>
     <context>
@@ -223,6 +231,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>‫تحذير: مفتاح الحروف الكبيرة مفعل!‬</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>العبارة المدخلة لفك تشفير المحفظة غير صحيحة: تحتوي على خانة فارغة. إذا تم تعيين هذه العبارة في نسخة سابقة لـ 25.0، يرجى المحاولة مجددا بإدخال جميع الخانات السابقة للخانة الفارغة والتوقف عند الخانة الفارغة دون إدخال الفراغ. إذا نجحت المحاولة، يرجى تغيير العبارة لتفادي هذه المشكلة مستقبلا.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>فشل تغيير العبارة</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>العبارة السابقة المدخلة لفك تشفير المحفظة غير صحيحة: تحتوي على خانة فارغة. إذا تم تعيين هذه العبارة في نسخة سابقة لـ 25.0، يرجى المحاولة مجددا بإدخال جميع الخانات السابقة للخانة الفارغة والتوقف عند الخانة الفارغة دون إدخال الفراغ.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -268,7 +288,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
             <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
-            <translation>‫حدث خطأ فادح. تأكد أن أذونات ملف الاعدادات تسمح بالكتابة، جرب الاستمرار بتفعيل خيار -دون اعدادات.‬</translation>
+            <translation>حدث خطأ فادح. تأكد من إمكانية الكتابة في ملف الإعدادات، أو جرّب التشغيل باستخدام ‎-nosettings‎.</translation>
         </message>
         <message>
             <source>Error: %1</source>
@@ -288,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>ادخل عنوان محفطة البتكوين (مثال %1)</translation>
+            <translation>أدخل عنوان Nito (على سبيل المثال %1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -360,56 +380,56 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>%n second(s)</source>
             <translation>
-                <numerusform>%n second(s)</numerusform>
-                <numerusform>%n second(s)</numerusform>
-                <numerusform>%n second(s)</numerusform>
-                <numerusform>%n second(s)</numerusform>
-                <numerusform>%n second(s)</numerusform>
-                <numerusform>%n‫‫ ثواني‬</numerusform>
+                <numerusform>%n ثانية</numerusform>
+                <numerusform>%n ثانية</numerusform>
+                <numerusform>ثانيتان (%n)</numerusform>
+                <numerusform>%n ثوانٍ</numerusform>
+                <numerusform>%n ثانية</numerusform>
+                <numerusform>%n ثانية</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
             <translation>
-                <numerusform>%n minute(s)</numerusform>
-                <numerusform>%n minute(s)</numerusform>
-                <numerusform>%n minute(s)</numerusform>
-                <numerusform>%n minute(s)</numerusform>
-                <numerusform>%n minute(s)</numerusform>
-                <numerusform>%n ‫دقائق‬</numerusform>
+                <numerusform>%n دقيقة</numerusform>
+                <numerusform>%n دقيقة</numerusform>
+                <numerusform>دقيقتان (%n)</numerusform>
+                <numerusform>%n دقائق</numerusform>
+                <numerusform>%n دقيقة</numerusform>
+                <numerusform>%n دقيقة</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
             <translation>
-                <numerusform>%n hour(s)</numerusform>
-                <numerusform>%n hour(s)</numerusform>
-                <numerusform>%n hour(s)</numerusform>
-                <numerusform>%n hour(s)</numerusform>
-                <numerusform>%n hour(s)</numerusform>
-                <numerusform>%n‫ساعات‬</numerusform>
+                <numerusform>%n ساعة</numerusform>
+                <numerusform>%n ساعة</numerusform>
+                <numerusform>ساعتان (%n)</numerusform>
+                <numerusform>%n ساعات</numerusform>
+                <numerusform>%n ساعة</numerusform>
+                <numerusform>%n ساعة</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
             <translation>
-                <numerusform>%n day(s)</numerusform>
-                <numerusform>%n day(s)</numerusform>
-                <numerusform>%n day(s)</numerusform>
-                <numerusform>%n day(s)</numerusform>
-                <numerusform>%n day(s)</numerusform>
-                <numerusform>%n ‫أيام‬</numerusform>
+                <numerusform>%n يوم</numerusform>
+                <numerusform>%n يوم</numerusform>
+                <numerusform>يومان (%n)</numerusform>
+                <numerusform>%n أيام</numerusform>
+                <numerusform>%n يومًا</numerusform>
+                <numerusform>%n يوم</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
             <translation>
-                <numerusform>%n week(s)</numerusform>
-                <numerusform>%n week(s)</numerusform>
-                <numerusform>%n week(s)</numerusform>
-                <numerusform>%n week(s)</numerusform>
-                <numerusform>%n week(s)</numerusform>
-                <numerusform>%n ‫أسابيع‬</numerusform>
+                <numerusform>%n أسبوع</numerusform>
+                <numerusform>%n أسبوع</numerusform>
+                <numerusform>أسبوعان (%n)</numerusform>
+                <numerusform>%n أسابيع</numerusform>
+                <numerusform>%n أسبوعًا</numerusform>
+                <numerusform>%n أسبوع</numerusform>
             </translation>
         </message>
         <message>
@@ -419,12 +439,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>%n year(s)</source>
             <translation>
-                <numerusform>%n year(s)</numerusform>
-                <numerusform>%n year(s)</numerusform>
-                <numerusform>%n year(s)</numerusform>
-                <numerusform>%n year(s)</numerusform>
-                <numerusform>%n year(s)</numerusform>
-                <numerusform>%n ‫سنوات‬</numerusform>
+                <numerusform>%n سنة</numerusform>
+                <numerusform>%n سنة</numerusform>
+                <numerusform>سنتان (%n)</numerusform>
+                <numerusform>%n سنوات</numerusform>
+                <numerusform>%n سنة</numerusform>
+                <numerusform>%n سنة</numerusform>
             </translation>
         </message>
         <message>
@@ -442,6 +462,52 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>%1 GB</source>
             <translation>%1 ‫جيجابايت‬</translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>"%1" مدمجة</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>خط النظام الافتراضي "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>تخصيص…</translation>
         </message>
     </context>
     <context>
@@ -505,11 +571,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</source>
-            <translation>%1 اتصال نشط بشبكة البيتكوين</translation>
+            <translation>Proxy هو &lt;b&gt;تمكين&lt;/b&gt;: %1</translation>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>ارسل عملات الى عنوان بيتكوين</translation>
+            <translation>إرسال العملات إلى عنوان Nito</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -634,12 +700,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform>Processed %n block(s) of transaction history.</numerusform>
-                <numerusform>Processed %n block(s) of transaction history.</numerusform>
-                <numerusform>Processed %n block(s) of transaction history.</numerusform>
-                <numerusform>Processed %n block(s) of transaction history.</numerusform>
-                <numerusform>Processed %n block(s) of transaction history.</numerusform>
-                <numerusform>‫تمت معالجة %n طوابق من العمليات التاريخية.‬</numerusform>
+                <numerusform>عدد الكتل التي عولجت من سجل المعاملات هو %n.</numerusform>
+                <numerusform>عدد الكتل التي عولجت من سجل المعاملات هو %n.</numerusform>
+                <numerusform>عدد الكتل التي عولجت من سجل المعاملات هو %n.</numerusform>
+                <numerusform>عدد الكتل التي عولجت من سجل المعاملات هو %n.</numerusform>
+                <numerusform>عدد الكتل التي عولجت من سجل المعاملات هو %n.</numerusform>
+                <numerusform>عدد الكتل التي عولجت من سجل المعاملات هو %n.</numerusform>
             </translation>
         </message>
         <message>
@@ -676,11 +742,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>تحميل معاملة بتكوين الموقعة جزئيًا</translation>
+            <translation>تحميل معاملة Nito الموقعة جزئيا</translation>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>تحميل معاملة بتكوين الموقعة جزئيًا من الحافظة</translation>
+            <translation>تحميل معاملة Nito موقّعة جزئيًا من الحافظة</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -730,7 +796,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>‫اعرض %1 رسالة المساعدة للحصول على قائمة من خيارات سطر أوامر البتكوين المحتملة‬</translation>
+            <translation>أظهر رسالة المساعدة%1 للحصول على قائمة بخيارات خط الأوامر المحتملة لـ Nito</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -796,12 +862,12 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>%n active connection(s) to Nito network.</numerusform>
-                <numerusform>%n active connection(s) to Nito network.</numerusform>
-                <numerusform>%n active connection(s) to Nito network.</numerusform>
-                <numerusform>%n active connection(s) to Nito network.</numerusform>
-                <numerusform>%n active connection(s) to Nito network.</numerusform>
-                <numerusform>%n اتصال نشط بشبكة البتكوين.</numerusform>
+                <numerusform>عدد الاتصالات النشطة بشبكة Nito هو %n.</numerusform>
+                <numerusform>عدد الاتصالات النشطة بشبكة Nito هو %n.</numerusform>
+                <numerusform>عدد الاتصالات النشطة بشبكة Nito هو %n.</numerusform>
+                <numerusform>عدد الاتصالات النشطة بشبكة Nito هو %n.</numerusform>
+                <numerusform>عدد الاتصالات النشطة بشبكة Nito هو %n.</numerusform>
+                <numerusform>عدد الاتصالات النشطة بشبكة Nito هو %n.</numerusform>
             </translation>
         </message>
         <message>
@@ -906,11 +972,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>إظهار عبارة الاسترداد…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>أظهر عبارة استرداد BIP39 للمحفظة</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
@@ -919,6 +985,39 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Migrate a wallet</source>
             <translation>ترحيل محفظة</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>‫تحميل معاملة بتكوين موقعة جزئيا (‫PSBT) من &amp;الحافظة…‬</translation>
+        </message>
+        <message>
+            <source>&amp;Minimize</source>
+            <translation>تصغير (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>هذه المحفظة تعمل على%1. عملاتها المعدنية لا قيمة لها.</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>مزامنة الرؤوس (%1%)…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>خطأ في إنشاء محفظة</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>لا يمكن إنشاء محفظة جديدة، البرمجيات تم تجميعها بدون دعم sqlite (مطلوبة لوصف المحافظ)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1081,6 +1180,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>‫(غيّر)‬</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1285,11 +1388,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>عبارة استعادة</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>إرجاع</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1297,31 +1400,85 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>كلمة1 كلمة2 ... كلمة12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>إنشاء أو استعادة المحفظة</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>إنشاء محفظة جديدة أو استعادة محفظة قائمة.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>حدد اسم المحفظة، ثم اختر طريقة الاستمرار.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>استعادة هذه المحفظة من ملف احتياطي wallet.dat موجود. هذا يحفظ تاريخ المحفظة المخزنة في ذلك الملف.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>استعادة من ملف wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>إنشاء هذه المحفظة من BIP39 تعبير استعادة. ويعاد تلقائيا تاريخ المعاملات المستمدة من السلسلة والأموال الحالية القابلة للإنفاق قبل فتح المحفظة.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>أدخل 12 أو 24 BIP39 الكلمات الإنجليزية التي تختلف عن بعضها البعض. ويعاد تلقائيا تاريخ المعاملات المستمدة من السلسلة والأموال الحالية القابلة للإنفاق قبل فتح المحفظة. وتحتاج السلاسل القائمة إلى مؤشرات تاريخ المحفظة وبيانات الكتل غير المقطوعة.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>إضافة كلمة BIP39 منفصلة إلى كلمة الاسترداد. هذا ليس كلمة السر لتمثيل wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>استخدام عبارة مرور اختيارية BIP39</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>هذه العبارة السرّة هي سرّ إضافي مرتبط بعبارتك الاسترجاع.
+أدخلها بالضبط: قيمة مختلفة تفتح محفظة مختلفة.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>كلمة المرور BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>أكد كلمة المرور BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>عرض</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>وهذا منفصل عن كلمة المرور التي تشفر wallet.dat. الفراغات، وأسماء الحروف الكبيرة، وجميع الحروف مهمة.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>لقد حفظت كلمة المرور هذه من BIP39 بدقة ومنفصلة عن كلمة المرور للإسترجاع</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>إخفاء</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>تأكيد عبارة المرور BIP39 لا يتطابق.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>أكد أنك حفظت كلمة المرور BIP39 بدقة ومنفصلة.</translation>
         </message>
     </context>
     <context>
@@ -1360,7 +1517,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>العنوان المدخل "%1" ليس عنوان بيت كوين صحيح.</translation>
+            <translation>العنوان المدخل "%1" ليس عنوان Nito صحيح.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1406,39 +1563,39 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>بتكوين</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
             <translation>
-                <numerusform>%n GB of space available</numerusform>
-                <numerusform>%n GB of space available</numerusform>
-                <numerusform>%n GB of space available</numerusform>
-                <numerusform>%n GB of space available</numerusform>
-                <numerusform>%n GB of space available</numerusform>
-                <numerusform>‫‫%n جيجابايت من المساحة متوفرة</numerusform>
+                <numerusform>المساحة المتاحة: %n جيجابايت</numerusform>
+                <numerusform>المساحة المتاحة: %n جيجابايت</numerusform>
+                <numerusform>المساحة المتاحة: %n جيجابايت</numerusform>
+                <numerusform>المساحة المتاحة: %n جيجابايت</numerusform>
+                <numerusform>المساحة المتاحة: %n جيجابايت</numerusform>
+                <numerusform>المساحة المتاحة: %n جيجابايت</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(of %n GB needed)</source>
             <translation>
-                <numerusform>(of %n GB needed)</numerusform>
-                <numerusform>(of %n GB needed)</numerusform>
-                <numerusform>(of %n GB needed)</numerusform>
-                <numerusform>(of %n GB needed)</numerusform>
-                <numerusform>(of %n GB needed)</numerusform>
-                <numerusform>‫(مطلوب %n جيجابايت)‬</numerusform>
+                <numerusform>(من أصل %n جيجابايت مطلوبة)</numerusform>
+                <numerusform>(من أصل %n جيجابايت مطلوبة)</numerusform>
+                <numerusform>(من أصل %n جيجابايت مطلوبة)</numerusform>
+                <numerusform>(من أصل %n جيجابايت مطلوبة)</numerusform>
+                <numerusform>(من أصل %n جيجابايت مطلوبة)</numerusform>
+                <numerusform>(من أصل %n جيجابايت مطلوبة)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
             <translation>
-                <numerusform>(%n GB needed for full chain)</numerusform>
-                <numerusform>(%n GB needed for full chain)</numerusform>
-                <numerusform>(%n GB needed for full chain)</numerusform>
-                <numerusform>(%n GB needed for full chain)</numerusform>
-                <numerusform>(%n GB needed for full chain)</numerusform>
-                <numerusform>‫( مطلوب %n جيجابايت لكامل المتتالية)‬</numerusform>
+                <numerusform>(المساحة المطلوبة للسلسلة الكاملة: %n جيجابايت)</numerusform>
+                <numerusform>(المساحة المطلوبة للسلسلة الكاملة: %n جيجابايت)</numerusform>
+                <numerusform>(المساحة المطلوبة للسلسلة الكاملة: %n جيجابايت)</numerusform>
+                <numerusform>(المساحة المطلوبة للسلسلة الكاملة: %n جيجابايت)</numerusform>
+                <numerusform>(المساحة المطلوبة للسلسلة الكاملة: %n جيجابايت)</numerusform>
+                <numerusform>(المساحة المطلوبة للسلسلة الكاملة: %n جيجابايت)</numerusform>
             </translation>
         </message>
         <message>
@@ -1453,17 +1610,17 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
             <translation>
-                <numerusform>(sufficient to restore backups %n day(s) old)</numerusform>
-                <numerusform>(sufficient to restore backups %n day(s) old)</numerusform>
-                <numerusform>(sufficient to restore backups %n day(s) old)</numerusform>
-                <numerusform>(sufficient to restore backups %n day(s) old)</numerusform>
-                <numerusform>(sufficient to restore backups %n day(s) old)</numerusform>
-                <numerusform>(sufficient to restore backups %n day(s) old)</numerusform>
+                <numerusform>(تكفي لاستعادة نسخ احتياطية عمرها %n يوم)</numerusform>
+                <numerusform>(تكفي لاستعادة نسخ احتياطية عمرها يوم واحد (%n))</numerusform>
+                <numerusform>(تكفي لاستعادة نسخ احتياطية عمرها يومان (%n))</numerusform>
+                <numerusform>(تكفي لاستعادة نسخ احتياطية عمرها %n أيام)</numerusform>
+                <numerusform>(تكفي لاستعادة نسخ احتياطية عمرها %n يومًا)</numerusform>
+                <numerusform>(تكفي لاستعادة نسخ احتياطية عمرها %n يوم)</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>سيقوم %1 بتنزيل نسخة من سلسلة كتل بتكوين وتخزينها.</translation>
+            <translation>%1 سوف تنزيل وتخزين نسخة من سلسلة كتل Nito.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1507,7 +1664,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>‫عندما تنقر موافق. %1 سنبدأ التحميل ومعالجة كامل %4 الطوابق المتتالية (%2 GB) بدأً من أوائل العمليات في %3 عندما %4 تم الاطلاق لأول مرة.‬</translation>
+            <translation>عندما تنقر على موافق ،%1 سيبدأ في تنزيل ومعالجة سلسلة الكتل الكاملة (%2 جيجا بايت) .</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1520,6 +1677,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Use a custom data directory:</source>
             <translation>استخدام دليل بيانات مخصص:</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>اختار دليل البيانات</translation>
         </message>
     </context>
     <context>
@@ -1608,11 +1769,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>غير معرف</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>قد لا تكون المعاملات الأخيرة ظاهرة بعد، لذلك قد يكون رصيد المحفظة غير صحيح. ستصبح هذه المعلومات صحيحة بعد انتهاء المحفظة من المزامنة مع شبكة Nito كما هو موضح أدناه.</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 يقوم حاليا بالمزامنة. وسيقوم بتنزيل العناوين والكتل من الأقران والتحقق منها حتى يصل إلى نهاية سلسلة الكتل.</translation>
         </message>
     </context>
     <context>
@@ -1629,6 +1794,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>‫ألصق العنوان من الحافظة‬</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>فتح معرّف URI الخاص بـ Nito</translation>
         </message>
     </context>
     <context>
@@ -1777,7 +1946,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>‫فتح منفذ عميل البتكوين تلقائيا على الموجه. يعمل فقط عندما يكون الموجه الخاص بك يدعم UPnP ومفعل ايضا.‬</translation>
+            <translation>افتح تلقائيا منفذ Nito العميل على الموزع هذا يعمل فقط عندما يدعم روتيرك UPnP ويسمح له.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1785,7 +1954,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>‫افتح منفذ عميل بتكوين تلقائيًا على جهاز التوجيه. يعمل هذا فقط عندما يدعم جهاز التوجيه الخاص بك NAT-PMP ويتم تمكينه. يمكن أن يكون المنفذ الخارجي عشوائيًا.‬</translation>
+            <translation>افتح منفذ عميل Nito تلقائيًا على جهاز التوجيه. يعمل هذا فقط عندما يدعم جهاز التوجيه الخاص بك NAT-PMP ويتم تمكينه. يمكن أن يكون المنفذ الخارجي عشوائيًا.</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
@@ -1801,7 +1970,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>الاتصال بشبكة البتكوين عبر وكيل SOCKS5.</translation>
+            <translation>اتصال بشبكة Nito من خلال SOCKS5 proxy.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1885,7 +2054,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
-            <translation>اتصل بشبكة بتكوين من خلال وكيل SOCKS5 منفصل لخدمات Tor onion.</translation>
+            <translation>اتصال بشبكة Nito من خلال وكالة SOCKS5 منفصلة لخدمات Tor onion.</translation>
         </message>
         <message>
             <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
@@ -1972,7 +2141,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>تمكين عناوين الاستقبال القديمة/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -1980,7 +2149,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>أظهر Legacy (P2PKH) و P2SH-SegWit في خيار نوع العنوان المتلقي.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -1993,6 +2162,32 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>حدّد عدد مسارات المعالج لإنشاء إثباتات المعاملات الخاصة. يستخدم الوضع التلقائي ما يصل إلى %1 من المسارات المتاحة.</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>حدد عدد خيوط التحقق من النص. القيم السلبية تقابل عدد النوى التي تريد تركها حرة للنظام.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>وهذا يسمح لك أو لأداة طرف ثالث بالاتصال بالعنصر من خلال أوامر خط الأوامر و JSON-RPC.</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>المسار الكامل إلى النص المتوافق مع%1 (مثل C:\Downloads\hwi.exe أو /Users/you/Downloades/hwi.py). كن حذراً: يمكن للبرامج الخبيثة سرقة عملاتك!</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>الخط في علامة التبويب نظرة عامة: </translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2018,7 +2213,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>قد تكون المعلومات المعروضة قديمة. تتزامن محفظتك تلقائيًا مع شبكة البتكوين بعد إنشاء الاتصال، ولكن هذه العملية لم تكتمل بعد.</translation>
+            <translation>قد تكون المعلومات المعروضة قديمة. تتزامن محفظتك تلقائيا مع شبكة Nito بعد إنشاء الاتصال، ولكن هذه العملية لم تنته بعد.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -2058,11 +2253,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>الشفافية:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>القطاع الخاص:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2099,6 +2294,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>جارٍ فحص المحفظة. قد لا تزال الأرصدة الشفافة والخاصة قيد التحميل.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>الرصيد المتاح للإنفاق في مخرجات UTXO الشفافة</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>الرصيد المتاح للإنفاق في الأوراق الخاصة</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>الإفراج</translation>
         </message>
     </context>
     <context>
@@ -2228,6 +2439,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Transaction status is unknown.</source>
             <translation>‫حالة العملية غير معروفة.‬</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>عمليات PSBT</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>تحذير! تحتوي معاملة PSBT الخاصة هذه على تفاصيل حساسة للمعاملة. لا تنسخها أو تحفظها إلا في وجهة موثوقة.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>يرسل%1 إلى%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>يرسل %1 إلى %2 بشكل خاص</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>الباقي المعاد بشكل خاص</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>تنسيق نيّة توقيع المعاملة الخاصة غير صحيح.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2257,7 +2492,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>‫لا يمكن تحليل العنوان (URI)! يمكن أن يحدث هذا بسبب عنوان بتكوين غير صالح أو محددات عنوان غير صحيحة.‬</translation>
+            <translation>لا يمكن تحليل URI! وقد يحدث هذا بسبب عنوان Nito غير صحيح أو بارامترات URI غير صحيحة.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
@@ -2778,6 +3013,101 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Unknown</source>
             <translation>غير معروف</translation>
         </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>نسخة طبقة النقل:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>نقل</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>سلة ID BIP324 من جلسة في الستة، إذا كان هناك.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>ID جلسة</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>ما إذا كنا ننقل المعاملات إلى هذا النظير.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>تمرير المعاملات</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>نطاق التردد العالية BIP152 المرحّل الكتلة المدمجة:%1</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>الكشف: يمكن أن يكون النظير v1 أو v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: بروتوكول نقل نص واضح غير مشفر</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: بروتوكول نقل BIP324 المشفى</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>نسخة IP / Netmask (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>مرحبًا بك في وحدة تحكم RPC الخاصة بـ %1.
+استخدم السهمين لأعلى ولأسفل لتصفح السجل، و%2 لمسح الشاشة.
+استخدم %3 و%4 لتكبير الخط أو تصغيره.
+اكتب %5 لعرض الأوامر المتاحة.
+لمزيد من المعلومات عن وحدة التحكم، اكتب %6.
+
+%7تحذير: يحاول المحتالون دفع المستخدمين إلى كتابة أوامر هنا لسرقة محتويات محافظهم. لا تستخدم وحدة التحكم هذه ما لم تفهم تمامًا عواقب تنفيذ كل أمر.%8</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>نافذة العقدة - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2795,7 +3125,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>‫رسالة اختيارية لإرفاقها بطلب الدفع، والتي سيتم عرضها عند فتح الطلب. ملاحظة: لن يتم إرسال الرسالة مع العملية عبر شبكة البتكوين.‬</translation>
+            <translation>رسالة اختيارية ترفق بطلب الدفع، وتُعرض عند فتح الطلب. ملاحظة: لن يتم إرسال الرسالة مع الدفع عبر شبكة Nito.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
@@ -2887,19 +3217,19 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>يولد عنوان P2SH مغلف SegWit يبدأ بـ 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>يولد عنوانا قديماً يبدأ بالرقم 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>يُنشئ عنوان SegWit أصليًا.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>التنسيق القديم (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
@@ -2907,7 +3237,19 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) هو تحديث لـ Bech32، ولا يزال دعم المحفظة محدودًا.</translation>
         </message>
     </context>
     <context>
@@ -3148,11 +3490,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>الشفافية:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>القطاع الخاص:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3200,7 +3542,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
-            <translation>%1 (%2 طوابق)</translation>
+            <translation>%1 (%2 كتل)</translation>
         </message>
         <message>
             <source>Sign on device</source>
@@ -3275,7 +3617,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>‫رجاء، راجع معاملتك. هذا ينشئ معاملة بتكوين موقعة جزئيا (PSBT) ويمكنك حفظها أو نسخها و التوقيع مع محفظة %1 غير متصلة بالشبكة، أو محفظة خارجية متوافقة مع الـPSBT.‬</translation>
+            <translation>يرجى مراجعة مشروع التداول الخاص بك. سينتج هذا معاملة Nito موقعة جزئياً (PSBT) التي يمكنك حفظها أو نسخها ثم التوقيع عليها مثلا بمحفظة خارجية%1 أو محفظة معدات متوافقة مع PSBT.</translation>
         </message>
         <message>
             <source>Do you want to create this transaction?</source>
@@ -3285,7 +3627,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation>‫رجاء، راجع معاملتك.تستطيع انشاء وارسال هذه العملية أو انشاء معاملة بتكوين موقعة جزئيا (PSBT) ويمكنك حفظها أو نسخها و التوقيع مع محفظة %1 غير متصلة بالشبكة، أو محفظة خارجية متوافقة مع الـPSBT.‬</translation>
+            <translation>يرجى مراجعة التداول الخاص بك. يمكنك إنشاء وإرسال هذه المعاملة أو إنشاء معاملة Nito موقعة جزئياً (PSBT)، والتي يمكنك حفظها أو نسخها ثم التوقيع عليها، مثل محفظة خارج الشبكة%1، أو محفظة معدات متوافقة مع PSBT.</translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -3343,12 +3685,12 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
             <translation>
-                <numerusform>Estimated to begin confirmation within %n block(s).</numerusform>
-                <numerusform>Estimated to begin confirmation within %n block(s).</numerusform>
-                <numerusform>Estimated to begin confirmation within %n block(s).</numerusform>
-                <numerusform>Estimated to begin confirmation within %n block(s).</numerusform>
-                <numerusform>Estimated to begin confirmation within %n block(s).</numerusform>
-                <numerusform>‫الوقت التقديري للنفاذ خلال %n طوابق.‬</numerusform>
+                <numerusform>يُتوقع أن يبدأ التأكيد خلال %n كتلة.</numerusform>
+                <numerusform>يُتوقع أن يبدأ التأكيد خلال كتلة واحدة (%n).</numerusform>
+                <numerusform>يُتوقع أن يبدأ التأكيد خلال كتلتين (%n).</numerusform>
+                <numerusform>يُتوقع أن يبدأ التأكيد خلال %n كتل.</numerusform>
+                <numerusform>يُتوقع أن يبدأ التأكيد خلال %n كتلة.</numerusform>
+                <numerusform>يُتوقع أن يبدأ التأكيد خلال %n كتلة.</numerusform>
             </translation>
         </message>
         <message>
@@ -3503,6 +3845,32 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>الحد الأقصى للإرسال الفوري غير متاح</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>عندما تتسع الكتل لمزيد من المعاملات، قد يفرض المعدّنون والعقد التي تمرر المعاملات حدًا أدنى للرسوم. يمكنك دفع هذا الحد فقط، لكن قد لا تُؤكَّد معاملتك أبدًا إذا تجاوز الطلب قدرة شبكة Nito على معالجة المعاملات.</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>يخلق معاملة Nito موقعة جزئياً (PSBT) للاستخدام مع محفظة خارجية%1، أو محفظة معدات متوافقة مع PSBT.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 من المحفظة '%2'</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>المحفظة لديها العديد من UTXOs الصغيرة. وخفض المبلغ إلى أكبر قيمة يمكن أن تدخل في معاملة قياسية واحدة. أرسل مرة أخرى بعد التأكيد لمواصلة التوحيد.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3524,7 +3892,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>‫عنوان البتكوين لارسال الدفعة له‬</translation>
+            <translation>عنوان Nito لإرسال الدفع إلى</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3561,6 +3929,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>‫الرسالة يتم إرفاقها مع البتكوين: الرابط سيتم تخزينه مع العملية لك للرجوع إليه. ملاحظة: لن يتم إرسال هذه الرسالة عبر شبكة البتكوين.‬</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>رسالة أُرفقت بـ Nito: URI التي ستُخزن مع المعاملة لكي ترجع إليها. ملاحظة: لن يتم إرسال هذه الرسالة عبر شبكة Nito.</translation>
         </message>
     </context>
     <context>
@@ -3602,7 +3982,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>عنوان البتكوين لتوقيع الرسالة منه</translation>
+            <translation>عنوان Nito لتسجيل الرسالة مع</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -3626,7 +4006,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>‫وقع الرسالة لتثبت انك تملك عنوان البتكوين هذا‬</translation>
+            <translation>اكتب رسالة لتثبيت أنك تملك هذا عنوان Nito</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3650,7 +4030,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>عنوان البتكوين الذي تم توقيع الرسالة منه</translation>
+            <translation>عنوان Nito الذي تم التوقيع عليه مع</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
@@ -3662,7 +4042,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>‫تحقق من الرسالة للتأكد أنه تم توقيعها من عنوان البتكوين المحدد‬</translation>
+            <translation>تحقق من الرسالة لتأكد من أنها تم تسجيلها مع عنوان Nito المحدد</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -3727,6 +4107,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Message verified.</source>
             <translation>تم تأكيد الرسالة.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -3822,12 +4210,12 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
             <translation>
-                <numerusform>matures in %n more block(s)</numerusform>
-                <numerusform>matures in %n more block(s)</numerusform>
-                <numerusform>matures in %n more block(s)</numerusform>
-                <numerusform>matures in %n more block(s)</numerusform>
-                <numerusform>matures in %n more block(s)</numerusform>
-                <numerusform>matures in %n more block(s)</numerusform>
+                <numerusform>عدد الكتل المتبقية حتى الاستحقاق هو %n</numerusform>
+                <numerusform>عدد الكتل المتبقية حتى الاستحقاق هو %n</numerusform>
+                <numerusform>عدد الكتل المتبقية حتى الاستحقاق هو %n</numerusform>
+                <numerusform>عدد الكتل المتبقية حتى الاستحقاق هو %n</numerusform>
+                <numerusform>عدد الكتل المتبقية حتى الاستحقاق هو %n</numerusform>
+                <numerusform>عدد الكتل المتبقية حتى الاستحقاق هو %n</numerusform>
             </translation>
         </message>
         <message>
@@ -3917,6 +4305,46 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Some input addresses are unavailable.</source>
             <translation>بعض عناوين المدخلات غير متاحة.</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>الخصوصية</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x تداول خاص</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>الائتمان الخاص</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>مؤشر الناتج المحلي (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>خصم من الرصيد الخاص</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>رصيد القيمة الخاصة</translation>
+        </message>
+        <message>
+            <source>Debit</source>
+            <translation>دين</translation>
+        </message>
+        <message>
+            <source>Credit</source>
+            <translation>رصيد</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (الشهادة لم يتم التحقق منها)</translation>
+        </message>
+        <message>
+            <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
+            <translation>النقود المولدة يجب أن تنضج %1 من الكتل قبل أن يكون بالإمكان إنفاقهم. عندما تولد أنت هذه الكتلة، تكون قد بثت الى الشبكة ليتم اضافتها لسلسلة الكتل. اذا فشلت في الدخول الى السلسلة، حالتها سوف تتغير الى "غير مقبولة" ولن تكون قابلة للإنفاق. هذا قد يحدث أحيانا اذا قامت عقدة أخرى بتوليد كتلة خلال ثوان معدودة من قيامك بنفس العملية.</translation>
         </message>
     </context>
     <context>
@@ -4258,7 +4686,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>استيراد أو إنشاء محفظة</translation>
         </message>
     </context>
     <context>
@@ -4331,6 +4759,10 @@ Go to File &gt; Open Wallet to load a wallet.
         <message>
             <source>Transaction creation failed!</source>
             <translation>تعذّر إنشاء المعاملة.</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>تحذير: قد يدفع هذا الرسم الإضافي عن طريق تخفيض نواتج التغيير أو إضافة مدخلات، عند الضرورة. وقد يضيف ناتج تغيير جديدا إذا لم يكن هناك ناتج من قبل. وقد تؤدي هذه التغييرات إلى تسرب الخصوصية.</translation>
         </message>
     </context>
     <context>
@@ -4415,6 +4847,14 @@ Continue?</source>
         <message>
             <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
             <translation>تتحكم عبارة الاسترداد في الأموال المشتقة ضمن نطاقها الموثق. احتفظ بنسخ wallet.dat الاحتياطية لمفاتيح V3 الشفافة أو المفاتيح المستوردة. لا تعرض العبارة إلا في مكان خاص واحفظها دون اتصال.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>هذه المحفظة تتطلب كلمة المرور BIP39 التي حفظتها بشكل منفصل. لا تظهر هنا عبارة المرور. الاستعادة مع عبارة الاسترداد وحدها تفتح محفظة مختلفة.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 كلمة المرور المطلوبة: لا يتم عرض كلمة المرور أو تخزينها مع هذه الكلمات. أنت بحاجة إلى كلمة المرور الصحيحة مخزنة بشكل منفصل؛ كلمة المرور وحدها تفتح محفظة مختلفة.</translation>
         </message>
     </context>
     <context>
@@ -5059,6 +5499,10 @@ Continue?</source>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>قيمة غير صالحة للخيار ‎-orchardthreads. استخدم 0 للاختيار التلقائي أو قيمة من 1 إلى 16 لتعيين حد ثابت.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>المحفظة مقفلة</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -5154,6 +5598,19 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Migration Successful</source>
             <translation>نجح الترحيل</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

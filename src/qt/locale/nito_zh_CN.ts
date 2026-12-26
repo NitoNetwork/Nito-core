@@ -59,12 +59,12 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>您可以给这些比特币地址付款。在付款之前，务必要检查金额和收款地址是否正确。</translation>
+            <translation>您可以给这些Nito地址付款。在付款之前，务必要检查金额和收款地址是否正确。</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>这是您用来收款的比特币地址。使用“接收”标签页中的“创建新收款地址”按钮来创建新的收款地址。
+            <translation>这是您用来收款的Nito地址。使用“接收”标签页中的“创建新收款地址”按钮来创建新的收款地址。
 只有“旧式（legacy）”类型的地址支持签名。</translation>
         </message>
         <message>
@@ -193,7 +193,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Your wallet is about to be encrypted. </source>
-            <translation>Your wallet is about to be encrypted. </translation>
+            <translation>您的钱包将要被加密。 </translation>
         </message>
         <message>
             <source>Your wallet is now encrypted. </source>
@@ -320,7 +320,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>请输入一个比特币地址 (例如 %1)</translation>
+            <translation>请输入一个Nito地址 (例如 %1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -433,6 +433,52 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%1 B</source>
             <translation>%1 字节</translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
@@ -508,7 +554,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>向一个比特币地址发币</translation>
+            <translation>向一个Nito地址发币</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -552,7 +598,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>用比特币地址关联的私钥为消息签名，以证明您拥有这个比特币地址</translation>
+            <translation>用Nito地址关联的私钥为消息签名，以证明您拥有这个Nito地址</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -560,11 +606,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>校验消息，确保该消息是由指定的比特币地址所有者签名的</translation>
+            <translation>校验消息，确保该消息是由指定的Nito地址所有者签名的</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
-            <translation>从文件加载PSBT(&amp;L)...</translation>
+            <translation>从文件加载 PSBT…(&amp;L)</translation>
         </message>
         <message>
             <source>Open &amp;URI…</source>
@@ -674,7 +720,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>加载部分签名比特币交易（PSBT）</translation>
+            <translation>加载部分签名Nito交易（PSBT）</translation>
         </message>
         <message>
             <source>Load PSBT from &amp;clipboard…</source>
@@ -682,7 +728,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>从剪贴板中加载部分签名比特币交易（PSBT）</translation>
+            <translation>从剪贴板中加载部分签名Nito交易（PSBT）</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -740,7 +786,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>显示 %1 帮助信息，获取可用命令行选项列表</translation>
+            <translation>显示%1帮助消息以获得可能包含Nito命令行选项的列表</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -806,7 +852,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>%n 条到比特币网络的活动连接</numerusform>
+                <numerusform>%n 条到Nito网络的活动连接</numerusform>
             </translation>
         </message>
         <message>
@@ -919,11 +965,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>显示恢复短语…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>显示钱包的 BIP39 助记词</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1073,7 +1127,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>每个输入可能有 +/- %1 聪 (satoshi) 的误差。</translation>
+            <translation>每个输入可能有 +/- %1 聪 (nitoshi) 的误差。</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1086,6 +1140,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(找零)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1357,11 +1415,11 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>助记词</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>还原</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1369,27 +1427,27 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>单词1 单词2 ... 单词12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>创建或恢复钱包</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>创建新钱包或恢复已有钱包。</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>输入钱包名称，然后选择后续操作。</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>从已有的 wallet.dat 备份文件恢复钱包。文件中的钱包历史记录将予以保留。</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>从 wallet.dat 文件恢复</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
@@ -1441,6 +1499,14 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
             <translation>请确认您已准确且单独保存 BIP39 密码短语。</translation>
         </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>使用 BIP39 助记词创建此钱包。钱包打开前会自动恢复链上完整交易记录和当前可用余额。</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>请输入 12 或 24 个 BIP39 英文单词，以空格分隔。钱包打开前会自动恢复链上完整交易记录和当前可用余额。使用现有区块链时，需要钱包历史记录索引和未经裁剪的区块数据。</translation>
+        </message>
     </context>
     <context>
         <name>EditAddressDialog</name>
@@ -1458,7 +1524,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>The address associated with this address list entry. This can only be modified for sending addresses.</source>
-            <translation>跟這個地址清單關聯的地址。只有發送地址能被修改。</translation>
+            <translation>跟这个地址清单关联的地址。只有发送地址能被修改。</translation>
         </message>
         <message>
             <source>&amp;Address</source>
@@ -1478,7 +1544,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>输入的地址 %1 并不是有效的比特币地址。</translation>
+            <translation>输入的地址 %1 并不是有效的Nito地址。</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1524,7 +1590,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>比特币</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
@@ -1565,7 +1631,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1 将会下载并存储比特币区块链。</translation>
+            <translation>%1 将会下载并存储Nito区块链。</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1605,7 +1671,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>当你单击确认后，%1 将会从%4在%3年创始时最早的交易开始，下载并处理完整的 %4 区块链 (%2 GB)。</translation>
+            <translation>当您点击OK时, %1 将开始下载和处理完整的区块链(%2 GB)。</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1618,6 +1684,10 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Use a custom data directory:</source>
             <translation>使用自定义的数据目录:</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
         </message>
     </context>
     <context>
@@ -1706,11 +1776,15 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>未知...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>最近的交易可能尚未显示，因此钱包余额可能不正确。钱包按下方说明完成与 Nito 网络同步后，这些信息会恢复准确。</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
         </message>
     </context>
     <context>
@@ -1723,6 +1797,14 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>从剪贴板粘贴地址</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>打开 Nito URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1745,7 +1827,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
-            <translation>启用区块修剪会显著减小存储交易对磁盘空间的需求。所有的区块仍然会被完整校验。取消这个设置需要重新下载整条区块链。</translation>
+            <translation>启用区块修剪会显着减小存储交易对磁盘空间的需求。所有的区块仍然会被完整校验。取消这个设置需要重新下载整条区块链。</translation>
         </message>
         <message>
             <source>Size of &amp;database cache</source>
@@ -1881,7 +1963,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>自动在路由器中为比特币客户端打开端口。只有当您的路由器开启了 UPnP 选项时此功能才会有用。</translation>
+            <translation>自动在路由器中为Nito客户端打开端口。只有当您的路由器开启了 UPnP 选项时此功能才会有用。</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1889,7 +1971,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>自动在路由器中为比特币客户端打开端口。只有当您的路由器支持 NAT-PMP 功能并开启它，这个功能才会正常工作。外边端口可以是随机的。</translation>
+            <translation>自动在路由器中为Nito客户端打开端口。只有当您的路由器支持 NAT-PMP 功能并开启它，这个功能才会正常工作。外边端口可以是随机的。</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
@@ -1905,7 +1987,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>通过 SOCKS5 代理连接比特币网络。</translation>
+            <translation>通过 SOCKS5 代理连接Nito网络。</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1965,11 +2047,11 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>&amp;Unit to show amounts in:</source>
-            <translation>比特币金额单位(&amp;U):</translation>
+            <translation>Nito金额单位(&amp;U):</translation>
         </message>
         <message>
             <source>Choose the default subdivision unit to show in the interface and when sending coins.</source>
-            <translation>选择显示及发送比特币时使用的最小单位。</translation>
+            <translation>选择显示及发送NITO时使用的最小单位。</translation>
         </message>
         <message>
             <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
@@ -1985,7 +2067,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
-            <translation>连接比特币网络时专门为Tor onion服务使用另一个 SOCKS5 代理。</translation>
+            <translation>连接Nito网络时专门为Tor onion服务使用另一个 SOCKS5 代理。</translation>
         </message>
         <message>
             <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
@@ -2072,7 +2154,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>启用 Legacy/P2SH 接收地址</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
@@ -2080,7 +2162,7 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>在接收地址类型列表中显示 Legacy (P2PKH) 和 P2SH-SegWit。</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -2093,6 +2175,26 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>限制生成隐私交易证明时使用的 CPU 线程数。自动模式最多使用 %1 个可用线程。</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -2166,11 +2268,11 @@ Enter it exactly: a different value opens a different wallet.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>透明余额：</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>私密余额：</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2207,6 +2309,14 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>正在扫描钱包。透明余额和私密余额可能仍在加载。</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>透明 UTXO 中的可用余额</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>私密票据中的可用余额</translation>
         </message>
     </context>
     <context>
@@ -2344,6 +2454,22 @@ Enter it exactly: a different value opens a different wallet.</source>
             <source>Transaction status is unknown.</source>
             <translation>交易状态未知。</translation>
         </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>警告！此私密 PSBT 包含敏感的交易详情。请仅将其复制或保存到可信的位置。</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>将 %1 私密发送至 %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>私密找零</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>私密交易的签名意图格式有误。</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2373,7 +2499,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>无法解析 URI 地址！可能是因为比特币地址无效，或是 URI 参数格式错误。</translation>
+            <translation>无法解析 URI 地址！可能是因为Nito地址无效，或是 URI 参数格式错误。</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
@@ -2436,6 +2562,11 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>传出</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2948,6 +3079,42 @@ For more information on using this console, type %6.
             <source>Unknown</source>
             <translation>未知</translation>
         </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2965,7 +3132,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>可在支付请求上备注一条信息，在打开支付请求时可以看到。注意:该消息不是通过比特币网络传送。</translation>
+            <translation>可在支付请求上备注一条信息，在打开支付请求时可以看到。注意:该消息不是通过Nito网络传送。</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
@@ -3077,27 +3244,35 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>生成 P2SH 包装的 SegWit 地址,从 3 开始。</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>生成一个继承地址,从 1 开始。</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>生成一个本地segwit地址.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>传统格式 (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network 私人交易在 %1 块中激活。 当前块:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
         </message>
     </context>
     <context>
@@ -3338,11 +3513,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>透明：</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>私人：</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3390,7 +3565,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
-            <translation>%1 (%2个块)</translation>
+            <translation>%1 (%2 个区块)</translation>
         </message>
         <message>
             <source>Sign on device</source>
@@ -3412,7 +3587,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>创建一个“部分签名比特币交易”（PSBT），以用于诸如离线%1钱包，或是兼容PSBT的硬件钱包这类用途。</translation>
+            <translation>创建一个“部分签名Nito交易”（PSBT），以用于诸如离线%1钱包，或是兼容PSBT的硬件钱包这类用途。</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -3420,7 +3595,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>%1 to %2</source>
-            <translation>%1 到 %2</translation>
+            <translation>向 %2 发送 %1</translation>
         </message>
         <message>
             <source>To review recipient list click "Show Details…"</source>
@@ -3469,7 +3644,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>请务必仔细检查您的交易请求。这会产生一个部分签名比特币交易(PSBT)，可以把保存下来或复制出去，然后就可以对它进行签名，比如用离线%1钱包，或是用兼容PSBT的硬件钱包。</translation>
+            <translation>请务必仔细检查您的交易请求。这会产生一个部分签名Nito交易(PSBT)，可以把保存下来或复制出去，然后就可以对它进行签名，比如用离线%1钱包，或是用兼容PSBT的硬件钱包。</translation>
         </message>
         <message>
             <source>%1 from wallet '%2'</source>
@@ -3483,7 +3658,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation>请务必仔细检查您的交易。你可以创建并发送这笔交易；也可以创建一个“部分签名比特币交易(PSBT)”，它可以被保存下来或被复制出去，然后就可以对它进行签名，比如用离线%1钱包，或是用兼容PSBT的硬件钱包。</translation>
+            <translation>请务必仔细检查您的交易。你可以创建并发送这笔交易；也可以创建一个“部分签名Nito交易(PSBT)”，它可以被保存下来或被复制出去，然后就可以对它进行签名，比如用离线%1钱包，或是用兼容PSBT的硬件钱包。</translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -3710,6 +3885,24 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>无法获取可立即发送的最大金额</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>当交易量小于块中的空间时,矿工和转移节点可能会执行最低费用。 只支付此最低费用是很好的,但要注意,一旦对Nito交易的需求超过网络处理的需求,这可能会导致交易永远不会得到确认。</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>钱包有很多小 UTXO。 该金额被缩减到一个标准交易中最多的值。 确认后再次发送以继续合并。</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3731,7 +3924,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>付款目的地址</translation>
+            <translation>支付到的Nito地址</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3747,7 +3940,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-            <translation>交易费将从发送金额中扣除。接收人收到的比特币将会比您在金额框中输入的更少。如果选中了多个收件人，交易费平分。</translation>
+            <translation>交易费将从发送金额中扣除。接收人收到的NITO将会比您在金额框中输入的更少。如果选中了多个收件人，交易费平分。</translation>
         </message>
         <message>
             <source>S&amp;ubtract fee from amount</source>
@@ -3768,6 +3961,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>nito: URI 附带的备注信息，将会和交易一起存储，备查。 注意：该消息不会通过比特币网络传输。</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>附带到 Nito: URI 的消息,将与交易一起存储,以便您参考。 注意:此消息不会通过 Nito 网络发送。</translation>
         </message>
     </context>
     <context>
@@ -3805,11 +4010,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
-            <translation>您可以用你的地址对消息/协议进行签名，以证明您可以接收发送到该地址的比特币。注意不要对任何模棱两可或者随机的消息进行签名，以免遭受钓鱼式攻击。请确保消息内容准确的表达了您的真实意愿。</translation>
+            <translation>您可以用你的地址对消息/协议进行签名，以证明您可以接收发送到该地址的NITO。注意不要对任何模棱两可或者随机的消息进行签名，以免遭受钓鱼式攻击。请确保消息内容准确的表达了您的真实意愿。</translation>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>用来对消息签名的地址</translation>
+            <translation>用于签署消息的 Nito 地址</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -3833,7 +4038,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>签名消息，以证明这个地址属于您</translation>
+            <translation>签署此消息以证明您拥有此 Nito 地址</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3857,7 +4062,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>用来签名消息的地址</translation>
+            <translation>该 Nito 地址 该消息被签署与</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
@@ -3869,7 +4074,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>验证消息，确保消息是由指定的比特币地址签名过的。</translation>
+            <translation>验证消息，确保消息是由指定的Nito地址签名过的。</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -3934,6 +4139,14 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Message verified.</source>
             <translation>消息验证成功。</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -4075,7 +4288,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Output index (vout)</source>
-            <translation>???? (vout)</translation>
+            <translation>输出索引 (vout)</translation>
         </message>
         <message>
             <source>%1 (Certificate was not verified)</source>
@@ -4087,7 +4300,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
-            <translation>新挖出的比特币在可以使用前必须经过 %1 个区块确认的成熟过程。当您挖出此区块后，它将被广播到网络中以加入区块链。如果它未成功进入区块链，其状态将变更为“不接受”并且不可使用。这可能偶尔会发生，在另一个节点比你早几秒钟成功挖出一个区块时就会这样。</translation>
+            <translation>新挖出的NITO在可以使用前必须经过 %1 个区块确认的成熟过程。当您挖出此区块后，它将被广播到网络中以加入区块链。如果它未成功进入区块链，其状态将变更为“不接受”并且不可使用。这可能偶尔会发生，在另一个节点比你早几秒钟成功挖出一个区块时就会这样。</translation>
         </message>
         <message>
             <source>Debug information</source>
@@ -4452,6 +4665,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>to</source>
             <translation>到</translation>
         </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4493,7 +4710,7 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>导入或创建钱包</translation>
         </message>
     </context>
     <context>
@@ -4566,11 +4783,11 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network 私人交易在 %1 块中激活。 当前块:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network 私有交易在此网络上不活动。</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
@@ -5765,6 +5982,10 @@ Unable to restore backup of wallet.</source>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>-orchardthreads 的值无效。请使用 0 自动选择，或输入 1 到 16 之间的整数设置固定上限。</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>钱包被锁定。</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5806,6 +6027,26 @@ Unable to restore backup of wallet.</source>
         <message>
             <source>Hide Details...</source>
             <translation>隐藏详情...</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

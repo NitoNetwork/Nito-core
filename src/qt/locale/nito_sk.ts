@@ -56,7 +56,8 @@
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Toto sú vaše Nito adresy pre prijímanie platieb. Pre vytvorenie nových adries kliknite na "Vytvoriť novú prijímaciu adresu" na karte "Prijať". Podpisovanie je možné iba s adresami typu "legacy".</translation>
+            <translation>Toto sú vaše Nito adresy na prijímanie platieb. Pomocou tlačidla "Vytvoriť novú prijímaciu adresu" na karte Prijímať vytvorte nové adresy.
+Podpisovanie je možné len s adresami typu 'legacy'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -87,6 +88,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Exporting Failed</source>
             <translation>Export zlyhal</translation>
+        </message>
+        <message>
+            <source>Right-click to edit address or label</source>
+            <translation>Kliknutím pravým tlačidlom upraviť adresu alebo popis</translation>
+        </message>
+        <message>
+            <source>Choose the address to receive coins with</source>
+            <translation>Zvoľte adresu na ktorú chcete prijať mince</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Odosielajúce adresy - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Prijímajúce adresy -%1</translation>
         </message>
     </context>
     <context>
@@ -148,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Upozornenie: Ak šifrujete peňaženku a stratíte heslo, &lt;b&gt;Stratiť všetky svoje NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -168,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Pamätajte, že šifrovanie vašej peňaženky nemôže plne chrániť vaše NITO pred odcudzením škodlivým softvérom, ktorý infikuje váš počítač.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -291,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>Zadajte nito adresu (napr. %1)</translation>
+            <translation>Zadajte adresu Nito (napr.%1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -387,12 +404,99 @@ Signing is only possible with addresses of the type 'legacy'.</source>
                 <numerusform>%n rokov</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Chyba</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Vstavaný "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Predvolené systémové písmo "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Vlastný...</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Prehľad</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -457,7 +561,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>Poslať NITO na adresu</translation>
+            <translation>Poslať mince na adresu Nito</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -537,7 +641,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Nastavenia</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -856,11 +960,40 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Recovery Phrase Zobraziť ...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Zobraziť frázu obnovenia peňaženky BIP39</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrovať peňaženku</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Migrovať peňaženku</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Táto peňaženka beží na%1. Jeho mince nemajú žiadnu hodnotu.</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Chyba pri vytváraní peňaženky</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Nemožno vytvoriť novú peňaženku, softvér bol skompilovaný bez podpory sqlite (vyžadované pre deskriptorové peňaženky)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1010,7 +1143,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Môže sa líšiť o +/- %1 satoshi(s) pre každý vstup.</translation>
+            <translation>Môže sa líšiť o +/- %1 nitoshi(s) pre každý vstup.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1023,6 +1156,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(zmena)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1055,7 +1192,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Obnoviť peňaženku</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1063,19 +1200,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Obnovenie dostupných finančných prostriedkov pre peňaženku &lt;b&gt;%1&lt;/b&gt; Z obnovy frázy...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Obnovenie peňaženky &lt;b&gt;%1&lt;/b&gt; Zo záložného súboru...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Obnovenie peňaženky zlyhalo</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Varovanie pri obnovovaní peňaženky</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1112,7 +1249,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Otvára sa peňaženka &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1140,6 +1277,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Peňaženka bola úspešne obnovená.</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Obnovovanie peňaženky &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
     </context>
     <context>
@@ -1230,43 +1372,97 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Recovery frázy</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Obnoviť</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Obnovenie z frázy obnovenia</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>slovo1 slovo2 ... slovo12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Vytvorenie alebo obnova peňaženky</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Vytvorte novú peňaženku alebo obnovte existujúcu peňaženku.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Zadajte názov peňaženky a potom vyberte, ako pokračovať.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Obnovte túto peňaženku z existujúceho súboru zálohy wallet.dat. To udržuje históriu peňaženky uloženú v tomto súbore.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Obnovenie zo súboru wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Vytvorte túto peňaženku z BIP39 obnovovacie frázy. Úplná história transakcií s derivátmi reťazca a aktuálne vynaložené prostriedky sa automaticky obnovia pred otvorením peňaženky.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Zadajte 12 alebo 24 BIP39 Anglické slová oddelené medzerami. Úplná história transakcií s derivátmi reťazca a aktuálne vynaložené prostriedky sa automaticky obnovia pred otvorením peňaženky. Existujúce reťazce vyžadujú indexy histórie peňaženky a neodstránené blokové dáta.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Pridajte samostatnú passphrase BIP39 k frázam na obnovenie. Toto nie je šifrovacie heslo pre wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Použite voliteľnú paszfrázu BIP39</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Táto prístupová fráza je ďalším tajným heslom spojeným s frázou obnovenia.
+Zadajte ju presne: iná hodnota otvorí inú peňaženku.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>Prístupová fráza BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Potvrďte heslo BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Zobraziť</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Toto je oddelené od hesla, ktoré šifruje wallet.dat. Medzery, veľké písmená a všetky znaky sú významné.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Túto prístupovú frázu BIP39 som uložil presne a oddelene od obnovovacej frázy.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Skryť</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>Potvrdenie paszfrázy BIP39 sa nezhoduje.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Potvrďte, že ste si uložili heslo BIP39 presne a samostatne.</translation>
         </message>
     </context>
     <context>
@@ -1351,10 +1547,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB voľného miesta</numerusform>
+                <numerusform>%n GB voľného miesta</numerusform>
+                <numerusform>%n GB voľného miesta</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1392,7 +1588,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1 bude sťahovať kopiu reťazca blokov.</translation>
+            <translation>%1 bude sťahovať a uloží kópiu reťazca blokov Nitou.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1442,6 +1638,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>Použiť vlastný dátový adresár:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Keď kliknete na tlačidlo OK, %1 začne sťahovať a spracovávať celý blokový reťazec (%2 GB).</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Vyberte si adresár s dátami</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1477,7 +1689,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Pokúsiť sa minúť NITO ovplyvnené transakcie, ktoré ešte nie sú zobrazené, nebude akceptované sieťou.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1525,15 +1737,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Index histórie peňaženky</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Neznáme...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Nedávne transakcie sa ešte nemusia zobrazovať, a preto môže byť zostatok v peňaženke nesprávny. Tieto informácie budú správne, akonáhle vaša peňaženka dokončí synchronizáciu s sieťou Nito, ako je podrobne uvedené nižšie.</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Neznámy. Synchronizujú sa hlavičky (%1, %2%)…</translation>
         </message>
     </context>
     <context>
@@ -1546,6 +1762,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Vložiť adresu zo schránky</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Otvoriť URI Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1858,35 +2082,84 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Povolenie súkromných Bech32x prijímacích adries</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Povolenie Legacy/P2SH prijímať adresy</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Zobraziť Bech32x súkromné prijímacie adresy, súkromné zostatky a súkromné ovládanie zostatku po aktivačnom bloku.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Zobraziť Legacy (P2PKH) a P2SH-SegWit v selektoroch typu prijímacej adresy.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Nite pre Orchard proofy</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automatické</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Obmedzenie CPU vlákien na vytváranie dôkazov súkromných transakcií. Automaticky sa použije až%1 dostupných vlákien.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Expert</source>
+            <translation>Expertná</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Plná cesta k skriptu kompatibilnému s %1 (napr. C:\Stiahnuté súbory\hwi.exe alebo /Users/Vy/Stiahnuté súbory/hwi.py). Pozor: škodlivé programy môžu ukradnúť vaše mince!</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>&amp;IP proxy:</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Prístav :</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Typ písma na karte Prehľad: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Možnosti nastavené v tomto dialógovom okne sú prepísané príkazovým riadkom:</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Aktuálne nastavenia budú zálohované na "%1".</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1945,11 +2218,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Priehľadné:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Súkromné:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1985,7 +2258,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Prebieha skenovanie peňaženky. Transparentné a súkromné súvahy môžu byť stále naložené.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Disponibilný zostatok v transparentných UTXO</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Disponibilný zostatok v súkromných bankovkách</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Uvoľnenie</translation>
         </message>
     </context>
     <context>
@@ -2114,6 +2403,30 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Transaction status is unknown.</source>
             <translation>Status transakcie je neznámy.</translation>
+        </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Operácie PSBT</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Upozornenie! Táto súkromná PSBT obsahuje citlivé údaje o transakcii. Kopírujte alebo ukladajte ju len do dôveryhodného umiestnenia.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Pošle %1 do %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Súkromne odosiela %1 na adresu %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>súkromne vrátený zvyšok</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Zámer podpísať súkromnú transakciu má nesprávny formát.</translation>
         </message>
     </context>
     <context>
@@ -2685,6 +2998,81 @@ Pre viac informácií o používaní tejto konzoly napíšte %6.
             <source>Unknown</source>
             <translation>neznámy</translation>
         </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Verzia transportnej vrstvy: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Doprava</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>Reťazec ID relácie BIP324 v hexadecimálnom formáte, ak existuje.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>ID relácie</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Prenos transakcií</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>detekcia: peer môže byť v1 alebo v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: protokol pre nešifrovaný prenos textu</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: protokol BIP324 pre šifrovaný prenos</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Okno uzlov - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2798,27 +3186,47 @@ Pre viac informácií o používaní tejto konzoly napíšte %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Vytvára P2SH-zabalenú adresu SegWit začínajúcu na 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Generuje starú adresu začínajúcu číslom 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Generuje natívnu adresu Segwit.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network súkromné transakcie aktivovať na blok %1. Aktuálny blok:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) je novšia verzia Bech32, ale podpora v peňaženkách je ešte obmedzená.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Vytvára Bech32x Orchard prijímaciu adresu začínajúcu na nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2959,7 +3367,7 @@ Pre viac informácií o používaní tejto konzoly napíšte %6.
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Stráviť Bech32x súkromné poznámky. Nechajte nezaškrtnuté, ak chcete minúť transparentné UTXO.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -3023,7 +3431,7 @@ Pre viac informácií o používaní tejto konzoly napíšte %6.
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Špecifikujte vlastný poplatok za kB (1000 bajtov) virtuálnej veľkosti transakcie.
 
-Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 satoshi za kB" pri veľkosti transakcie 500 bajtov (polovica z 1 kB) by stál len 50 satoshi.</translation>
+Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 nitoshi za kB" pri veľkosti transakcie 500 bajtov (polovica z 1 kB) by stál len 50 nitoshi.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -3059,11 +3467,11 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Priehľadné:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Súkromné:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3103,15 +3511,15 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Súkromná bilancia</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Transparentná rovnováha</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
-            <translation>%1 (%2 bloky(ov))</translation>
+            <translation>%1 (%2 blokov)</translation>
         </message>
         <message>
             <source>Sign on device</source>
@@ -3190,7 +3598,7 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>Prečítajte si prosím svoj návrh transakcie. Výsledkom bude čiastočne podpísaná nitoová transakcia (PSBT), ktorú môžete uložiť alebo skopírovať a potom podpísať napr. cez offline peňaženku %1 alebo hardvérovú peňaženku kompatibilnú s PSBT.</translation>
+            <translation>Prosím, prehodnoťte svoj návrh transakcie. Tým sa vytvorí čiastočne podpísaná transakcia Nito (PSBT), ktorú môžete uložiť alebo skopírovať a potom podpísať napríklad offline peňaženkou%1 alebo hardvérovou peňaženkou kompatibilnou s PSBT.</translation>
         </message>
         <message>
             <source>Do you want to create this transaction?</source>
@@ -3200,7 +3608,7 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         <message>
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation>Skontrolujte prosím svoj návrh transakcie. Môžete vytvoriť a odoslať túto transakciu alebo vytvoriť čiastočne podpísanú nitoovú transakciu (PSBT), ktorú môžete uložiť alebo skopírovať a potom podpísať napr. cez offline peňaženku %1 alebo hardvérovú peňaženku kompatibilnú s PSBT.</translation>
+            <translation>Prosím, prehodnoťte svoju transakciu. Túto transakciu môžete vytvoriť a odoslať alebo vytvoriť čiastočne podpísanú transakciu Nito (PSBT), ktorú môžete uložiť alebo skopírovať a potom podpísať, napr. offline peňaženkou%1 alebo hardvérovou peňaženkou kompatibilnou s PSBT.</translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -3321,15 +3729,15 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Vyberte maximálne%1 potvrdených súkromných poznámok.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Znížte počet súkromných príjemcov.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Pripravovanie súkromných transakcií...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3407,6 +3815,36 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
             <source>Immediate maximum unavailable</source>
             <translation>Maximálna suma na okamžité odoslanie nie je dostupná</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Keď je menej transakcií ako miesta v blokoch, baníci, ako aj relay uzly môžu vynútiť minimálny poplatok. Platiť len tento minimálny poplatok je v poriadku, ale majte na pamäti, že to môže mať za následok nikdy nepotvrdenú transakciu, keď je viac dopytu po transakciách Nito, ako sieť dokáže spracovať.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 z peňaženky '%2'</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Zdroj financovania</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Pre prezretie zoznamu príjemcov kliknite "Zobraziť detaily..."</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Peňaženka má veľa malých UTXO. Suma bola znížená na najväčšiu hodnotu, ktorá sa hodí do jednej štandardnej transakcie. Po potvrdení znova odoslať, aby ste pokračovali v konsolidácii.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3428,7 +3866,7 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>Zvoľte adresu kam poslať platbu</translation>
+            <translation>Nito adresa na odoslanie platby na</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3465,6 +3903,18 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Správa ktorá bola pripojená k nito: URI a ktorá bude uložená s transakcou pre Vaše potreby. Poznámka: Táto správa nebude poslaná cez sieť Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Správa, ktorá bola pripojená k Nito: URI, ktorý bude uložený s transakciou pre vašu referenciu. Poznámka: Táto správa nebude odoslaná cez sieť Nito.</translation>
         </message>
     </context>
     <context>
@@ -3530,7 +3980,7 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>Podpíšte správu aby ste dokázali že vlastníte túto adresu</translation>
+            <translation>Podpíšte správu, aby ste dokázali, že vlastníte túto adresu Nito</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3631,6 +4081,14 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         <message>
             <source>Message verified.</source>
             <translation>Správa overená.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -3800,23 +4258,65 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Zdrojová adresa nedostupná</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 vstupných adries</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Zobraziť vstupné adresy</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Skryť vstupné adresy</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Niektoré vstupné adresy nie sú k dispozícii.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/nepotvrdené, len v pamäti</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/nepotvrdené, nie je v pamäti</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Súkromie</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x súkromná transakcia</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Súkromný úver</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Výstupný index (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Súkromný dlh</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Súkromná hodnotová bilancia</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>viacerých príjemcov</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Certifikát nebol overený)</translation>
         </message>
     </context>
     <context>
@@ -3922,7 +4422,7 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x súkromná poznámka</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3930,23 +4430,31 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x na transparentný</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Súkromné prijaté</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Súkromne poslané</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Interný transfer</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>vlastná peňaženka</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>viacerých príjemcov</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
@@ -4105,6 +4613,10 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
             <source>to</source>
             <translation>do</translation>
         </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4146,7 +4658,7 @@ Choďte do Súbor &gt; Otvoriť Peňaženku, pre načítanie peňaženky.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importovanie alebo vytvorenie peňaženky</translation>
         </message>
     </context>
     <context>
@@ -4214,15 +4726,15 @@ Choďte do Súbor &gt; Otvoriť Peňaženku, pre načítanie peňaženky.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network súkromné transakcie aktivovať na blok %1. Aktuálny blok:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Súkromné transakcie Nito.network nie sú v tejto sieti aktívne.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Vytvorenie transakcie zlyhalo!</translation>
         </message>
     </context>
     <context>
@@ -4266,11 +4778,11 @@ Choďte do Súbor &gt; Otvoriť Peňaženku, pre načítanie peňaženky.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Recovery frázy</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Zobraziť frázu obnovenia</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4307,6 +4819,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Fráza na obnovu riadi finančné prostriedky, ktoré sú odvodené z jej zdokumentovaného rozsahu. Uchovávajte zálohy wallet.dat pre V3 alebo importované transparentné kľúče. Odhaľte len frázu na súkromnom mieste a uložte ju offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Táto peňaženka vyžaduje heslo BIP39, ktoré ste uložili samostatne. Paszfrázu tu nie je uvedená. Obnovenie s obnovovacou frázou sama otvára inú peňaženku.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Zapíšte si tieto slová v poradí. Každý s touto frázou môže minúť finančné prostriedky, ktoré pokrýva. Peňaženka aktualizovaná z V3 stále vyžaduje zálohu svojho wallet.dat pre staršie transparentné kľúče.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 passphrase vyžadované: passphrasy nie je zobrazený alebo uložený s týmito slovami. Potrebujete presnú heslo uložené samostatne; len obnovenie frázy otvára inú peňaženku.</translation>
         </message>
     </context>
     <context>
@@ -5141,6 +5669,10 @@ S peňaženkou mohlo byť manipulované alebo mohla byť vytvorená s úmyselne 
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Peňaženka je zamknutá.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -5182,6 +5714,84 @@ S peňaženkou mohlo byť manipulované alebo mohla byť vytvorená s úmyselne 
         <message>
             <source>Hide Details...</source>
             <translation>Skryť podrobnosti...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Migrovať peňaženku</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Ste si istí, že si želáte migrovať peňaženku &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Migráciou peňaženky sa táto peňaženka prevedie na jednu alebo viac peňaženiek s deskriptormi. Bude potrebné vytvoriť zálohu novej peňaženky.
+Ak táto peňaženka obsahuje nejaké skripty určené len na sledovanie, vytvorí sa nová peňaženka, ktorá tieto skripty obsahuje.
+Ak táto peňaženka obsahuje nejaké vyriešiteľné, ale nesledované skripty, vytvorí sa iná a nová peňaženka, obsahujúca tieto skripty.
+
+Proces migrácie vytvorí zálohu peňaženky pred samotnou migráciou. Tento záložný súbor bude mať názov &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak a nájdete ho v adresári danej peňaženky. V prípade nesprávnej migrácie je možné zálohu obnoviť pomocou funkcie „Obnoviť peňaženku“.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Migrovať peňaženku</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Migrovanie peňaženky &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Peňaženka '%1' bola úspešne zmigrovaná.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Skripty určené len na sledovanie boli migrované do novej peňaženky s názvom '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Vyriešiteľné, ale nesledované skripty boli presunuté do novej peňaženky s názvom '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Migrácia zlyhala</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Migrácia bola úspešná</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Nie je možné prečítať nastavenie "%1", %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

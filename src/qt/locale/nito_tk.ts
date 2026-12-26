@@ -59,13 +59,13 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>Tölegleri ibermek üçin siziň Bitkoin salgylaryňyz şulardyr. Teňňeleri ibermezden ozal hemişe möçberi we kabul edýän salgyny barlaň.</translation>
+            <translation>Bular tölegleri ibermek üçin Nito adresleriňizdir. Her wagt pul ibermeden öň mukdary we alyjy adresini barla</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Tölegleri kabul etmek üçin siziň Bitkoin salgylaryňyz şulardyr. Täze salgylary döretmek üçin kabul etmek bölüminde "Täze kabul ediji salgyny döret" düwmesini ulan.
-Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
+            <translation>Bular tölegleri kabul etmek üçin Nito adresleriňizdir. Täze adresleri bejermek üçin alyjy täbde 'Taze alyjy adresini bejer' batyndan peýdalanyp gidiň.
+Tanyşdyrmak diňe 'legacy' görnüşli adresler bilen mümkin.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -96,6 +96,14 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         <message>
             <source>Exporting Failed</source>
             <translation>Geçirip bolmady</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>Adresler iberilýär -%1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>Adresler kabul edilýär -%1</translation>
         </message>
     </context>
     <context>
@@ -157,7 +165,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Duýduryş! Gapjygyňyzy şifrleseňiz we parol sözlemiňizi ýitirseňiz, &lt;b&gt;ÄHLI NITO-YŇYZY ÝITIRERSIŇIZ&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -177,7 +185,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Hatyňyzy şifrelemek kompýuteriňizi ýokaşdyrýan zyýanly programmalar tarapyndan çalynmazdan NITO-nuz doly goramaz.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -242,6 +250,10 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>Banned Until</source>
             <translation>Gadagan edilen möhleti</translation>
         </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP/Tor maskasy</translation>
+        </message>
     </context>
     <context>
         <name>NitoApplication</name>
@@ -296,7 +308,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>(Bitkoin salgysyny giriziň (meselem, %1)</translation>
+            <translation>Bir Nito adresi giriz (m.g.%1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -399,12 +411,86 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
                 <numerusform>%n ýyl</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Içine ornaşdyrylan «%1»</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Ulgamyň deslapky şrifti «%1»</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Öz islegiňe görä…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Umumy syn</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -469,7 +555,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>Bitkoin salgysyna teňňeleri iber</translation>
+            <translation>Nito adresine pul iber</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -513,7 +599,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>Bitkoin salgylarynyň eýesidigini subut etmek üçin habarlara öz Bitkoin salgylaryň bilen gol çek</translation>
+            <translation>Nito salgylarynyň size degişlidigini subut etmek üçin şol salgylar bilen habarlara gol çekiň</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -521,7 +607,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>Habarlaryň görkezilen Bitkoin salgylary bilen gol çekilendigini kepillendirmek üçin habarlary tassykla</translation>
+            <translation>Habarlara görkezilen Nito salgylary bilen gol çekilendigini barlaň</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
@@ -549,7 +635,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Sazlamalar</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -636,7 +722,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>Bölekleýýin gol çekilen bitkoin amalyny (BGÇBA) ýükle</translation>
+            <translation>Bölekleýin gol çekilen Nito amalyny ýüklemek</translation>
         </message>
         <message>
             <source>Load PSBT from &amp;clipboard…</source>
@@ -644,7 +730,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>Bölekleýin gol çekilen bitkoin amalyny alyş-çalyş panelinden ýükle</translation>
+            <translation>Bölekleýin gol çekilen Nito amalyny alyş-çalyş buferinden ýüklemek</translation>
         </message>
         <message>
             <source>Node window</source>
@@ -694,7 +780,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>Mümkin bolan Bitkoin buýruk setiri opsiýalarynyň sanawyny görmek üçin %1 goldaw habaryny görkez</translation>
+            <translation>%1 ýardam islegini görkez, mümkin bolan Nito buýruk hat saýlawlary bilen bir list almak üçin</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -760,8 +846,8 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>Bitkoin toruna %n işjeň arabaglanyşyk.</numerusform>
-                <numerusform>Bitkoin ulgamyna %n işjeň arabaglanyşyk.</numerusform>
+                <numerusform>Nito toruna %n işjeň birikme bar.</numerusform>
+                <numerusform>Nito toruna %n işjeň birikme bar.</numerusform>
             </translation>
         </message>
         <message>
@@ -866,11 +952,40 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Dikeldiş sözlerini görkezmek…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Haltanyň BIP39 dogrylama frazsini görkez</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Gapjygy täze formata geçirmek</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Gapjygy täze formata geçirmek</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Bu halta%1 üstünde işleýär. Onuň pullarynyň hiç hili bahasy ýok.</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Halta bejermekde hata boldy</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Täze halta bejerlip bilmedi, programma SQLite goldawy bolmadyk ýagdaýda dikeldildi (descriptor halyflar üçin zerur)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1034,6 +1149,10 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>(change)</source>
             <translation>(gaýtargy)</translation>
         </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -1065,7 +1184,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Gapjygy dikeltmek</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1073,19 +1192,19 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; gapjygyndaky elýeterli serişdeler dikeldiş sözleriniň kömegi bilen dikeldilýär...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; gapjygy ätiýaçlyk nusgasynyň faýlyndan dikeldilýär...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Gapjygy dikeldip bolmady</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Gapjyk dikeltme duýduryşy</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1122,7 +1241,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; gapjyk açylýar...</translation>
         </message>
     </context>
     <context>
@@ -1245,43 +1364,97 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Dikeldiş sözleri</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Dikeltmek</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Dikeldiş sözlerini ulanyp dikeltmek</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>söz1 söz2 ... söz12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Gapjyk döretmek ýa-da dikeltmek</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Täze gapjyk dörediň ýa-da bar bolan gapjygy dikeldiň.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Bir halta adyny beriň, soňra dowamy saýlaň.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Bu haltany bar bolan wallet.dat zapas faýlyndan dikeltmek Bu halta geçmişini şol faýlda saklaýar.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>wallet.dat faýlyndan dikeltmek</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Bu gapjygy BIP39 dikeldiş sözleri bilen dörediň. Gapjyk açylmazdan öň blok zynjyryndan alnan amallaryň doly taryhy we häzirki sarp edip bolýan serişdeler awtomatik dikeldilýär.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>BIP39 sanawyndaky 12 ýa-da 24 iňlis sözüni arasyna boşluk goýup giriziň. Gapjyk açylmazdan öň blok zynjyryndan alnan amallaryň doly taryhy we häzirki sarp edip bolýan serişdeler awtomatik dikeldilýär. Bar bolan zynjyrlar üçin gapjygyň taryhynyň indeksleri we gysgaldylmadyk blok maglumatlary gerek.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>BIP39 bir başga geçiş frazsyny dikeldiş frazyna ekle. Bu wallet.dat şifreleme paroly däl.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Opsion BIP39 geçiş frazyndan ullan</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Bu parol sözlemi dikeldiş sözleriňiz bilen baglanyşykly goşmaça syrdyr.
+Ony üýtgetmän giriziň. Başga parol sözlemi başga gapjygy açar.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 geçelmäni</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>BIP39 geçelgesini tassykla</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Görkez</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Bu wallet.dat faýlyny şifrlemek üçin ulanylýan paroldan tapawutlanýar. Boşluklar, uly we kiçi harplar hem-de ähli nyşanlar ähmiýetlidir.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Men bu BIP39 geçelgesini dogry we gaýd etmek geçelgesinden tapawutly gaýd etdim.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Gizle</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 geçiş fraz takyklamasy deň gelmeýär.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>BIP39 sözbaşyny dogry we tapawutly gaýd edendigini tassykla</translation>
         </message>
     </context>
     <context>
@@ -1320,7 +1493,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>Ýazylan salgy %1 ýaly Bitkoin salgysy ýok.</translation>
+            <translation>"%1" adresi bir dogry Nito adresi däl.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1366,7 +1539,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>Bitkoin</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
@@ -1411,7 +1584,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1 Bitkoin blok zynjyrynyň nusgasyny ýükläp alar we göçürer.</translation>
+            <translation>%1 Nito blok zinciriniň nusgasyny ýükläp alar we saklaýar.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1455,7 +1628,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>OK basanyňyzda, %1%4 başda işledilende %3-däki iň irki amallardan başlap doly %4blok zynjyryny (%2 GB) ýükläp we işläp başlar.</translation>
+            <translation>OK düwmesine basanyňyzda, %1 tutuş blok zynjyryny (%2 GB) göçürip alyp, gaýtadan işläp başlar.</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
@@ -1504,7 +1677,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Tor entek görkezilmeýän amallara degişli NITO serişdelerini sarp etmek synanyşyklaryny kabul etmez.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1552,15 +1725,19 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Gapjygyň taryhynyň indeksi</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Näbelli...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Soňky amallar entek görünmeýän bolup biler. Şonuň üçin gapjygyňyzdaky galyndy nädogry görkezilip biler. Aşakda düşündirilişi ýaly, gapjygyňyz Nito tory bilen sinhronlaşyp bolandan soň maglumatlar dogry görkeziler.</translation>
+        </message>
+        <message>
+            <source>Progress</source>
+            <translation>Gidişi</translation>
         </message>
     </context>
     <context>
@@ -1573,6 +1750,14 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Salgyny alyş-çalyş tagtasyna giriz</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Nito URI salgysyny aç</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1731,7 +1916,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>Bitkoin müşderi portuny routerde awtomatik usulda aç. Bu diňe routeriňiz UPnP goldaýan bolsa we ol işjeň bolsa işleýär.</translation>
+            <translation>Otomatiklik bilen Nito kliýent portuny aç Bu diňe siziň roteriňiz UPnP goldaýan we ol işe girizilen bolsa işleýär.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1739,7 +1924,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>Bitkoin müşderi portuny routerde awtomatik usulda açýar. Bu diňe routeriňiz NAT-PMP goldaýan we ol işjeňleşdirilen bolsa işleýär. Daşarky router tötänleýin bolup biler.</translation>
+            <translation>Otomatiklik bilen Nito kliýent portuny aç Bu diňe siziň roteriňiz NAT-PMP goldaýan we ol işe girizilen bolsa işleýär. Daşarky port näsaz bolup biler.</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
@@ -1755,7 +1940,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>SOCKS5 proksi arkaly Bitkoin toruna baglan.</translation>
+            <translation>SOCKS5 proksy arkaly Nito çetinden baglanyň.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1831,7 +2016,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
-            <translation>Tor onion hyzmatlary üçin aýratyn SOCKS5 proksi arkaly Bitkoin toruna baglan.</translation>
+            <translation>Tor onion hyzmatlary üçin başga SOCKS5 proksi arkaly Nito çet bilen baglanyň.</translation>
         </message>
         <message>
             <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
@@ -1910,35 +2095,59 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Özel Bech32x adresleri kabul et</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy/P2SH adresleri kabul et</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Bech32x şahsy alyjy adresleri, şahsy balanslary we şahsy balans kontrollerini işleýiş blokundan soň görkez.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Alyjy adresiň görnüşi saýlajynda Legacy (P2PKH) we P2SH-SegWit görkez.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Orchard subutnamalary üçin iş akymlary</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Otomatik</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Gizlin amallaryň subutnamalaryny döretmek üçin CPU iş akymlarynyň sanyny çäklendiriň. Awtomatik tertipde elýeterli iş akymlarynyň iň köp %1 sanysy ulanylýar.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>Bo&amp;lýar</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Port:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>«Umumy syn» goýmasyndaky şrift: </translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1964,7 +2173,7 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>Görkezilýän maglumat könelen bolup biler. birikme ýerine ýetirilenden soň siziň gapjygyňyz awtomatiki usulda Bitkoin tory bilen sinhronlaşar, ýöne bu iş entäk gutarmady.</translation>
+            <translation>Görkezilen maglumat öçen bolup biler. Baglanyşyk gurlanda seniň haltaň Nito bilen otomatik gaýşyrylýar, emma bu iş henize tamamlanmady.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -2004,11 +2213,11 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Açyk:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Gizlin:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2044,7 +2253,23 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Gapjyk barlanýar. Açyk we gizlin galyndylar entek ýüklenýän bolup biler.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Açyk UTXO-lardaky harçlap bolýan galyndy</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Gizlin pul birliklerindäki harçlap bolýan galyndy</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Çykarylan wersiýalar</translation>
         </message>
     </context>
     <context>
@@ -2174,6 +2399,30 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>Transaction status is unknown.</source>
             <translation>Amalyň ýagdaýy näbelli.</translation>
         </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Duýduryş! Bu gizlin PSBT geleşik barada gizlin maglumatlary öz içine alýar. Ony diňe ygtybarly ýere göçüriň ýa-da ýazdyryň.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>%1 to %2</translation>
+        </message>
+        <message>
+            <source>own address</source>
+            <translation>öz adresi</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>%2 salgysyna %1 möçberini gizlin iberýär</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>gizlin gaýtarylýan pul galyndysy</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Gizlin geleşige gol çekmek niýetiniň formaty nädogry.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2203,7 +2452,7 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>URI-ni işläp bolmady! Munuň sebäbi nädogry Bitkoin salgysy ýa-da ýalňyş emele getirilen URI parametrleri bolup biler.</translation>
+            <translation>URI pars edilip bilmedi! Bu hataly Nito adres ya da hataly URI parametrler sebäpli bolup biler.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
@@ -2266,6 +2515,11 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Çykýan</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2493,6 +2747,327 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
             <source>No</source>
             <translation>Ýok</translation>
         </message>
+        <message>
+            <source>Debug log file</source>
+            <translation>Ýalňyşlyklary anyklamak üçin gündelik faýly</translation>
+        </message>
+        <message>
+            <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
+            <translation>%1 hadysa ýazgy faýlyny aç Bu uly log faýllary üçin bir näçe sekunt alyp biler</translation>
+        </message>
+        <message>
+            <source>&amp;Open</source>
+            <translation>&amp;Aç</translation>
+        </message>
+        <message>
+            <source>&amp;Console</source>
+            <translation>&amp;Konsol</translation>
+        </message>
+        <message>
+            <source>Decrease font size</source>
+            <translation>Şrifti kiçeltmek</translation>
+        </message>
+        <message>
+            <source>Increase font size</source>
+            <translation>Kalam ululygyny artdyr</translation>
+        </message>
+        <message>
+            <source>Clear console</source>
+            <translation>Konsoly arassalamak</translation>
+        </message>
+        <message>
+            <source>&amp;Network Traffic</source>
+            <translation>&amp;Tor traffigi</translation>
+        </message>
+        <message>
+            <source>Totals</source>
+            <translation>Toplamlar</translation>
+        </message>
+        <message>
+            <source>Permissions</source>
+            <translation>Rugsatlar</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Baglanyşyň ugry we görnüşi:%1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>Ugur/Görnüş</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Geçiriş gatlagynyň wersiýasy: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Geçiriş</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 sessiýa ID stringi on altylykda, eger bar bolsa.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Seansyň ID-si</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Bu deňleşikçiň baglanyşan baglanyşyk protokoly: IPv4, IPv6, Onion, I2P, ýa-da CJDNS.</translation>
+        </message>
+        <message>
+            <source>Services</source>
+            <translation>Hyzmatlar</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>BIP152 boýunça ykjam bloklaryň ýokary geçirijilik ukyby bilen geçirilmegi: %1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Beýik bandwidth</translation>
+        </message>
+        <message>
+            <source>Connection Time</source>
+            <translation>Baglanyşyk Zamany</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Bu düwünden alnan we ilkinji dogrulyk barlaglaryndan geçen iň soňky täze blok alnandan bäri geçen wagt.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Soňky blok</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Bu düwünden alnan we garaşýan amallar toplumymyza kabul edilen iň soňky täze amal alnandan bäri geçen wagt.</translation>
+        </message>
+        <message>
+            <source>Last Send</source>
+            <translation>Soñky Gönderilen</translation>
+        </message>
+        <message>
+            <source>Last Receive</source>
+            <translation>Soňky kabul ediş</translation>
+        </message>
+        <message>
+            <source>Ping Time</source>
+            <translation>Ping jogabynyň wagty</translation>
+        </message>
+        <message>
+            <source>The duration of a currently outstanding ping.</source>
+            <translation>Häzirki wagtda jogabyna garaşylýan ping soragynyň iberileninden bäri geçen wagt.</translation>
+        </message>
+        <message>
+            <source>Ping Wait</source>
+            <translation>Ping jogabyna garaşylan wagt</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Iň gysga ping wagty</translation>
+        </message>
+        <message>
+            <source>Time Offset</source>
+            <translation>Wagt tapawudy</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Gelýän birikme: beýleki düwün tarapyndan başlandy</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Daşyna doly geçiriş: deslapky tertip</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Çykýan Blok Releý: işiň ýa-da adresiň releýini etme</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Çykýan elyazma: RPC%1 ýa- da%2/%3 baglaýyş opsiýalary bilen goşuldy</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Çykýan Feýler: gysga ömrli, test adresleri üçin</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Çykýan Adresi Al: gysga ömrli, adresleri soramak üçin</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>tapylýar: meňzeş v1 ýa-da v2 bolup biler</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: şifrelenmedik, saplaň metin daşaýjy protokol</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 şifrelenen daşaýjy protokoly</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>biz ýokary bandwidth relay üçin peery saýladyk</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>peer bize ýokary bandwidth relay üçin saýlady</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>hiç bir ýokary bandbreýt reläsi saýlanmady</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Disconnect</source>
+            <translation>Birikmäni &amp;kesmek</translation>
+        </message>
+        <message>
+            <source>1 &amp;hour</source>
+            <translation>1 &amp;sagat</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 &amp;gün</translation>
+        </message>
+        <message>
+            <source>1 &amp;week</source>
+            <translation>1 &amp;hepde</translation>
+        </message>
+        <message>
+            <source>1 &amp;year</source>
+            <translation>1 ý&amp;yl</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;IP/Netmask nusgala</translation>
+        </message>
+        <message>
+            <source>&amp;Unban</source>
+            <translation>&amp;Gadaganlygy aýyrmak</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>%1 RPC konsolyna hoş geldiňiz.
+Buýruklaryň taryhyna göz aýlamak üçin ýokary we aşak ok düwmelerini, ekrany arassalamak üçin %2 düwmesini ulanyň.
+Şrifti ulaltmak ýa-da kiçeltmek üçin %3 we %4 düwmelerini ulanyň.
+Elýeterli buýruklaryň sanawyny görmek üçin %5 ýazyň.
+Bu konsoly ulanmak barada goşmaça maglumat almak üçin %6 ýazyň.
+
+%7DUÝDURYŞ! Kezzaplar ulanyjylary şu ýere buýruklary girizmäge yrýarlar we şeýlelikde gapjyklaryndaky serişdeleri ogurlaýarlar. Buýrugy ýerine ýetirmegiň ähli netijelerine doly düşünmeýän bolsaňyz, bu konsoly ulanmaň.%8</translation>
+        </message>
+        <message>
+            <source>In:</source>
+            <translation>Gelýän:</translation>
+        </message>
+        <message>
+            <source>Out:</source>
+            <translation>Çyk:</translation>
+        </message>
+        <message>
+            <source>Network activity disabled</source>
+            <translation>Tor işjeňligi öçürildi</translation>
+        </message>
+        <message>
+            <source>Executing command using "%1" wallet</source>
+            <translation>Buýruk «%1» gapjygy bilen ýerine ýetirilýär</translation>
+        </message>
+        <message>
+            <source>Executing command without any wallet</source>
+            <translation>Buýruk gapjyk ulanylmazdan ýerine ýetirilýär</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Ýerine ýetirilýär…</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(peer:%1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>%1 arkaly</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Düwüniň penjiresi - [%1]</translation>
+        </message>
+        <message>
+            <source>To</source>
+            <translation>Kime</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Kimden</translation>
+        </message>
+        <message>
+            <source>Ban for</source>
+            <translation>Gadaganlygyň möhleti</translation>
+        </message>
+        <message>
+            <source>Unknown</source>
+            <translation>Näbelli</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Hiç wagt</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2522,27 +3097,127 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>3 bilen başlanýan bir P2SH-wrapped SegWit adresi bejer</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>1 bilen başlaýan bir eser adresi döredýär.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Göni SegWit salgysyny döredýär.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network gizlin amallary %1 blokda işjeňleşýär. Häzirki blok: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional amount to request. Leave this empty or zero to not request a specific amount.</source>
+            <translation>Islege görä soraljak möçberi giriziň. Belli bir möçberi soramak islemeýän bolsaňyz, bu meýdançany boş goýuň ýa-da nol giriziň.</translation>
+        </message>
+        <message>
+            <source>&amp;Amount:</source>
+            <translation>&amp;Möçber:</translation>
+        </message>
+        <message>
+            <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
+            <translation>Töleg haýyşyna islege görä habar goşup bilersiňiz. Haýyş açylanda habar görkeziler. Bellik: bu habar töleg bilen bilelikde Nito tory arkaly iberilmez.</translation>
+        </message>
+        <message>
+            <source>&amp;Message:</source>
+            <translation>&amp;Habar:</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>Bir saýlaw etiketi täze kabul eden adres bilen baglanyşykly (siziň tarapyndan bir faýly aňlatmak üçin ulanylan). Ol töleg islegine hem baglanyşykly.</translation>
+        </message>
+        <message>
+            <source>Use this form to request payments. All fields are &lt;b&gt;optional&lt;/b&gt;.</source>
+            <translation>Töleg soramak üçin şu blankany ulanyň. Ähli meýdançalary doldurmak &lt;b&gt;meýletin&lt;/b&gt;.</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address.</source>
+            <translation>Täze alyjy adres bilen baglanyşyk etmek üçin bir saýlawly etiket.</translation>
+        </message>
+        <message>
+            <source>&amp;Label:</source>
+            <translation>Be&amp;llik:</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>Töleg haýyşyna islege görä goşulýan we iberijä görkezilip bilinýän habar.</translation>
+        </message>
+        <message>
+            <source>&amp;Create new receiving address</source>
+            <translation>&amp;Täze alyjy adresini bejer</translation>
+        </message>
+        <message>
+            <source>Clear all fields of the form.</source>
+            <translation>Formyň ähli meýdançalaryny poz</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Arassalamak</translation>
+        </message>
+        <message>
+            <source>Requested payments history</source>
+            <translation>Töleg haýyşlarynyň taryhy</translation>
+        </message>
+        <message>
+            <source>Show the selected request (does the same as double clicking an entry)</source>
+            <translation>Saýlanan soragy görkez (bir girdeji iki gezek basmak bilen deňdir)</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Görkez</translation>
+        </message>
+        <message>
+            <source>Remove the selected entries from the list</source>
+            <translation>Saýlanan ýazgylary sanawdan aýyrmak</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Aýyrmak</translation>
+        </message>
+        <message>
+            <source>Copy &amp;URI</source>
+            <translation>&amp;URI-ni nusgala</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>&amp;Habary nusgalamak</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) Bech32-niň bir täzelenişidir, halta goldawy henizem çäklidir.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Bir Bech32x Orchard kabul adresini ito1x bilen başlap bejerýär.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>%1 adresi açylyp başarmady</translation>
         </message>
     </context>
     <context>
@@ -2559,6 +3234,46 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
             <source>&amp;Save Image…</source>
             <translation>&amp;Suraty ýatda sakla…</translation>
         </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Şu salga töleg soramak …</translation>
+        </message>
+        <message>
+            <source>Payment information</source>
+            <translation>Ödemeler barada maglumat</translation>
+        </message>
+        <message>
+            <source>Address:</source>
+            <translation>Salgy:</translation>
+        </message>
+        <message>
+            <source>Label:</source>
+            <translation>Bellik:</translation>
+        </message>
+        <message>
+            <source>Message:</source>
+            <translation>Habar:</translation>
+        </message>
+        <message>
+            <source>Copy &amp;URI</source>
+            <translation>&amp;URI-ni nusgala</translation>
+        </message>
+        <message>
+            <source>Copy &amp;Address</source>
+            <translation>S&amp;algyny göçür</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;Barlamak</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Bu salgyny, mysal üçin, enjam gapjygynyň ekranynda barlaň</translation>
+        </message>
+        <message>
+            <source>Request payment to %1</source>
+            <translation>%1 üçin töleg sora</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -2573,6 +3288,22 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         <message>
             <source>(no label)</source>
             <translation>(bellik ýok)</translation>
+        </message>
+        <message>
+            <source>Message</source>
+            <translation>Habar</translation>
+        </message>
+        <message>
+            <source>(no message)</source>
+            <translation>(islenim ýok)</translation>
+        </message>
+        <message>
+            <source>(no amount requested)</source>
+            <translation>(hiç bir mukdar soralmady)</translation>
+        </message>
+        <message>
+            <source>Requested</source>
+            <translation>Soralan</translation>
         </message>
     </context>
     <context>
@@ -2631,11 +3362,11 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Gizlin galyndy</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Açyk galyndy</translation>
         </message>
         <message>
             <source>Save Transaction Data</source>
@@ -2656,9 +3387,9 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Tassyklamanyň indiki %n blokda başlanmagyna garaşylýar.</numerusform>
+                <numerusform>Tassyklamanyň indiki %n blokda başlanmagyna garaşylýar.</numerusform>
             </translation>
         </message>
         <message>
@@ -2667,7 +3398,7 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Bech32x gizlin notalaryny sarp etmek. Açyk UTXO serişdelerini sarp etmek üçin bu öýjügi bellemesiz goýuň.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2675,11 +3406,11 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Açyk:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Gizlin:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2695,7 +3426,7 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>Girişler…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2727,15 +3458,15 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Ençeme%1 tassyklanan şahsy ýazgylary saýla</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Gizlin alyjylaryň sanyny azaldyň.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Gizlin amal taýýarlanýar…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2817,12 +3548,318 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
             <source>Immediate maximum unavailable</source>
             <translation>Häzir iberip boljak iň ýokary möçber elýeterli däl</translation>
         </message>
+        <message>
+            <source>Send Coins</source>
+            <translation>Pul ibermek</translation>
+        </message>
+        <message>
+            <source>Coin Control Features</source>
+            <translation>Teňňeleri dolandyrmak mümkinçilikleri</translation>
+        </message>
+        <message>
+            <source>automatically selected</source>
+            <translation>otomatik saýlan</translation>
+        </message>
+        <message>
+            <source>Insufficient funds!</source>
+            <translation>Serişdeler ýeterlik däl!</translation>
+        </message>
+        <message>
+            <source>Transaction Fee:</source>
+            <translation>Amal üçin hyzmat haky:</translation>
+        </message>
+        <message>
+            <source>Choose…</source>
+            <translation>Saýla…</translation>
+        </message>
+        <message>
+            <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
+            <translation>Fallbackfee ulanmak bir näçe sagat ýa-da günler (ýa-da hiç) kabul etmek üçin gerek bolan bir iş geçirişini ibermek bilen netijelenip biler. Siziň tölegiňizi el bilen saýlamak ýa-da doly zinciri barlaýança garaşmak barada pikir edin.</translation>
+        </message>
+        <message>
+            <source>Warning: Fee estimation is currently not possible.</source>
+            <translation>Duýduryş! Häzir hyzmat hakyny takmynan hasaplap bolmaýar.</translation>
+        </message>
+        <message>
+            <source>Hide transaction fee settings</source>
+            <translation>Amalyň hyzmat hakynyň sazlamalaryny gizlemek</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Bir bejerişiň wirtual ululygy üçin her kB (1,000 baýt) üçin bir bejeriş tölegi belle.
+
+Not: Çek per-byte esasda hasaplanýan bolsa, 500 virtual byte (1 kvB'yň yary) bir işleme ululygy üçin "100 nitoshis per kvB" çek tölegi diňe 50 nitoshis tölegi getirer.</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>kilobaýtda</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Bloklardaky boş ýer amallaryň göwrüminden köp bolanda, maýnerler we amallary geçirýän düwünler hyzmat hakynyň iň pes çägini belläp bilerler. Diňe şu iň pes möçberi tölemek bolýar. Ýöne Nito amallaryna bolan isleg toruň işläp biljek möçberinden artsa, amalyňyzyň hiç haçan tassyklanmazlygy mümkin.</translation>
+        </message>
+        <message>
+            <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
+            <translation>Hyzmat haky juda pes bolsa, amalyň hiç haçan tassyklanmazlygy mümkin (açylyp çykýan düşündirişi okaň)</translation>
+        </message>
+        <message>
+            <source>Recommended:</source>
+            <translation>Maslahat berilýän:</translation>
+        </message>
+        <message>
+            <source>Custom:</source>
+            <translation>Öz islegiňe görä:</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Smart fee henizem başlanmady. Bu arada birnäçe bloklary alýar…)</translation>
+        </message>
+        <message>
+            <source>Confirmation time target:</source>
+            <translation>Tassyklama üçin göz öňünde tutulan wagt:</translation>
+        </message>
+        <message>
+            <source>Enable Replace-By-Fee</source>
+            <translation>Replace-By-Fee işjeňleşdirmek</translation>
+        </message>
+        <message>
+            <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
+            <translation>Replace-By-Fee (BIP-125) arkaly amal iberilenden soň hem onuň hyzmat hakyny artdyryp bilersiňiz. Bu mümkinçilik ulanylmasa, amalyň gijikmek töwekgelçiligini azaltmak üçin has ýokary hyzmat haky maslahat berlip bilner.</translation>
+        </message>
+        <message>
+            <source>Confirm the send action</source>
+            <translation>Ibermegi tassyklamak</translation>
+        </message>
+        <message>
+            <source>S&amp;end</source>
+            <translation>Ib&amp;er</translation>
+        </message>
+        <message>
+            <source>Clear all fields of the form.</source>
+            <translation>Formyň ähli meýdançalaryny poz</translation>
+        </message>
+        <message>
+            <source>Clear &amp;All</source>
+            <translation>&amp;Hemmesini arassalamak</translation>
+        </message>
+        <message>
+            <source>Send to multiple recipients at once</source>
+            <translation>Birden köp alyjylara iber</translation>
+        </message>
+        <message>
+            <source>Add &amp;Recipient</source>
+            <translation>&amp;Alyjy ekle</translation>
+        </message>
+        <message>
+            <source>Balance:</source>
+            <translation>Galyndy:</translation>
+        </message>
+        <message>
+            <source>%1 (%2 blocks)</source>
+            <translation>%1 (%2 blok)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Enjamda gol çekmek</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Ilki enjam gapjygyňyzy birikdiriň.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Daşarky gol çekiji enjamyň skriptiniň ýoluny Sazlamalar -&gt; Gapjyk bölüminde görkeziň</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>Gol ç&amp;ekmezden döret</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Mysal üçin, tora birikdirilmedik %1 gapjygy ýa-da PSBT bilen utgaşykly enjam gapjygy bilen ulanmak üçin bölekleýin gol çekilen Nito amalyny (PSBT) döredýär.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>'%1' haltadan '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>«%2» salgysyna %1</translation>
+        </message>
+        <message>
+            <source>%1 to %2</source>
+            <translation>%2 salgysyna %1</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Bu amaly döretmek isleýärsiňizmi?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>Lütfen, öz töleg teklipiňizi gözden geçiriň. Bu bir böleginçe imzalanan Nito geçirişi (PSBT) döreder, siz ony gaýd edip ýa-da nusgalap we soňra, mysal üçin, bir off- line hatyja%1 ýa- da PSBT- uýgunly hatyja bilen imzalap bilersiňiz.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Lütfen, öz geçirimiňi gözden geçir. Siz bu işiň bejerlip iberilip bilner ýa-da bir bölekleýin imzalanan Nito işiň (PSBT) bejerlip bilner, ony gaýd edip ýa-da nusgalap we soňra, mysal üçin, bir off- line hatyja%1 ýa- da PSBT- uýgunly hatyja bilen imzalap bilner.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction.</source>
+            <extracomment>Text to prompt a user to review the details of the transaction they are attempting to send.</extracomment>
+            <translation>Amalyňyzy gözden geçiriň.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Serişdeleriň çeşmesi</translation>
+        </message>
+        <message>
+            <source>Transaction fee</source>
+            <translation>Amal üçin hyzmat haky</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>You can increase the fee later (signals Replace-By-Fee, BIP-125).</source>
+            <translation>Siz tölegi soňrak artdyryp bilersiňiz (Replace-By-Fee, BIP-125 signals).</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>Replace-By-Fee signally däl, BIP-125.</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Alyjylar listini görmek üçin "Explanations..." basyp goý</translation>
+        </message>
+        <message>
+            <source>The amount exceeds your balance.</source>
+            <translation>Bu mukdar siziň balansyňyzdan geçdi.</translation>
+        </message>
+        <message>
+            <source>The total exceeds your balance when the %1 transaction fee is included.</source>
+            <translation>Amalyň %1 möçberindäki hyzmat haky goşulanda umumy möçber galyndyňyzdan geçýär.</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>Gol çekip bolmady</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Daşky imzaçy tapylmady</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Daşarky gol çekiji enjamda näsazlyk</translation>
+        </message>
+        <message>
+            <source>Confirm send coins</source>
+            <translation>Pul ibermegi tassyklamak</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Daşarky galyndy:</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>Diňe-gözleg balansy:</translation>
+        </message>
+        <message>
+            <source>The recipient address is not valid. Please recheck.</source>
+            <translation>Alyjynyň salgysy nädogry. Gaýtadan barlaň.</translation>
+        </message>
+        <message>
+            <source>The amount to pay must be larger than 0.</source>
+            <translation>Ödemeli mukdar 0'dan uly bolmaly.</translation>
+        </message>
+        <message>
+            <source>A fee higher than %1 is considered an absurdly high fee.</source>
+            <translation>%1'den ýokary bir töleg, aňsatsyz ýokary töleg hasaplanýar.</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Halta birnäçe kiçi UTXO'lar bar. Bu mukdar bir standart işiň içine girýän iň uly mukdara azaldyldy. Birikdirmegi dowam etdirmek üçin tassyklamakdan soň ýene iber.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
         <message>
             <source>Paste address from clipboard</source>
             <translation>Salgyny alyş-çalyş tagtasyna giriz</translation>
+        </message>
+        <message>
+            <source>Pay &amp;To:</source>
+            <translation>&amp;Kime tölemeli:</translation>
+        </message>
+        <message>
+            <source>The Nito address to send the payment to</source>
+            <translation>Ödejiň iberiljek Nito adresi</translation>
+        </message>
+        <message>
+            <source>Choose previously used address</source>
+            <translation>Öňden ulanylan adresi saýla</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Remove this entry</source>
+            <translation>Bu ýazgyny poz</translation>
+        </message>
+        <message>
+            <source>&amp;Label:</source>
+            <translation>Be&amp;llik:</translation>
+        </message>
+        <message>
+            <source>Enter a label for this address to add it to the list of used addresses</source>
+            <translation>Bu adres üçin bir etiket giriz, ony ulanylan adresler listine ekle</translation>
+        </message>
+        <message>
+            <source>A&amp;mount:</source>
+            <translation>&amp;Möçber:</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>Saýlanan birikme üçin iberiljek mukdar</translation>
+        </message>
+        <message>
+            <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+            <translation>Bu töleg iberilen mukdardan düşüriler. Alyjy siziň mukdar meýdança gireniňizden az NITO alar. Eger birnäçe alyjylar saýlansa, töleg deň bölner.</translation>
+        </message>
+        <message>
+            <source>S&amp;ubtract fee from amount</source>
+            <translation>Hyzmat hakyny möçberden &amp;aýyrmak</translation>
+        </message>
+        <message>
+            <source>Use available balance</source>
+            <translation>Elýeterli balansdan ullan</translation>
+        </message>
+        <message>
+            <source>Message:</source>
+            <translation>Habar:</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Nito: URI salgysyna goşulan bu habar soň görmegiňiz üçin amal bilen bilelikde saklanar. Bellik: habar Nito tory arkaly iberilmez.</translation>
         </message>
     </context>
     <context>
@@ -2839,6 +3876,142 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
             <source>Reset all verify message fields</source>
             <translation>Ähli tassyklaýyş habarly ýerleri başdaka geçir</translation>
         </message>
+        <message>
+            <source>Signatures - Sign / Verify a Message</source>
+            <translation>Gollar - Habara gol çekmek ýa-da ony barlamak</translation>
+        </message>
+        <message>
+            <source>&amp;Sign Message</source>
+            <translation>Habara &amp;gol çekmek</translation>
+        </message>
+        <message>
+            <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
+            <translation>Salgylaryňyza iberilen NITO serişdelerini alyp bilýändigiňizi subut etmek üçin şol salgylar bilen habarlara ýa-da ylalaşyklara gol çekip bilersiňiz. Düşnüksiz ýa-da tötänleýin bir zada gol çekmäň. Kezzaplar sizi aldap, adyňyzdan hereket etmäge mümkinçilik berýän resminama gol çekdirmäge synanyşyp bilerler. Diňe doly beýan edilen we özüňiziň razy bolan sözleriňize gol çekiň.</translation>
+        </message>
+        <message>
+            <source>The Nito address to sign the message with</source>
+            <translation>Habara gol çekmek üçin ulanyljak Nito salgysy</translation>
+        </message>
+        <message>
+            <source>Choose previously used address</source>
+            <translation>Öňden ulanylan adresi saýla</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter the message you want to sign here</source>
+            <translation>Bu ýerde imzalamak isleýän islegi giriz</translation>
+        </message>
+        <message>
+            <source>Signature</source>
+            <translation>Gol</translation>
+        </message>
+        <message>
+            <source>Click "Sign Message" to generate signature</source>
+            <translation>Gol döretmek üçin «Habara gol çekmek» düwmesine basyň</translation>
+        </message>
+        <message>
+            <source>Copy the current signature to the system clipboard</source>
+            <translation>Häzirki goly ulgamyň alyş-çalyş buferine nusgalamak</translation>
+        </message>
+        <message>
+            <source>Sign the message to prove you own this Nito address</source>
+            <translation>Bu Nito adresiň eýesi bolandygyňyzy subut etmek üçin islegi imzala</translation>
+        </message>
+        <message>
+            <source>Sign &amp;Message</source>
+            <translation>&amp;Habara gol çekmek</translation>
+        </message>
+        <message>
+            <source>Clear &amp;All</source>
+            <translation>&amp;Hemmesini arassalamak</translation>
+        </message>
+        <message>
+            <source>&amp;Verify Message</source>
+            <translation>Habary &amp;barlamak</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>Habary barlamak üçin aşakda alyjynyň salgysyny, habary (setir geçişlerini, boşluklary, tabulýasiýa nyşanlaryny we beýlekileri üýtgetmän nusgalaň) we goly giriziň. Ara giren hüjümçä aldanmazlyk üçin gol çekilen habaryň özünde aýdylýanlardan artyk netije çykarmaň. Gol diňe gol çeken tarapyň şol salgy bilen serişde alyp bilýändigini subut edýär. Ol haýsydyr bir amalyň şol tarapdan iberilendigini subut etmeýär!</translation>
+        </message>
+        <message>
+            <source>The Nito address the message was signed with</source>
+            <translation>Habara gol çekilende ulanylan Nito salgysy</translation>
+        </message>
+        <message>
+            <source>The signed message to verify</source>
+            <translation>Barlanjak gol çekilen habar</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>Habara gol çekilende berlen gol</translation>
+        </message>
+        <message>
+            <source>Verify the message to ensure it was signed with the specified Nito address</source>
+            <translation>Habara görkezilen Nito salgysy bilen gol çekilendigini barlaň</translation>
+        </message>
+        <message>
+            <source>Verify &amp;Message</source>
+            <translation>&amp;Habary barlamak</translation>
+        </message>
+        <message>
+            <source>The entered address is invalid.</source>
+            <translation>Girizilen salgy nädogry.</translation>
+        </message>
+        <message>
+            <source>Please check the address and try again.</source>
+            <translation>Lütfen adresi barlap ýene synlaň.</translation>
+        </message>
+        <message>
+            <source>The entered address does not refer to a key.</source>
+            <translation>Äpilen adres bir alyja salgylanmaýar.</translation>
+        </message>
+        <message>
+            <source>Wallet unlock was cancelled.</source>
+            <translation>Gapjygyň gulpuny açmak ýatyryldy.</translation>
+        </message>
+        <message>
+            <source>No error</source>
+            <translation>Hata ýok</translation>
+        </message>
+        <message>
+            <source>Private key for the entered address is not available.</source>
+            <translation>Äpilen adres üçin hususy açar elýeterli däl.</translation>
+        </message>
+        <message>
+            <source>Message signing failed.</source>
+            <translation>Habara gol çekip bolmady.</translation>
+        </message>
+        <message>
+            <source>Message signed.</source>
+            <translation>Habara gol çekildi.</translation>
+        </message>
+        <message>
+            <source>Message verified.</source>
+            <translation>Habar barlanyp tassyklandy.</translation>
+        </message>
+        <message>
+            <source>The signature could not be decoded.</source>
+            <translation>Goluň koduny açyp bolmady.</translation>
+        </message>
+        <message>
+            <source>Please check the signature and try again.</source>
+            <translation>Lütfen imzany barlap ýene synlaň.</translation>
+        </message>
+        <message>
+            <source>The signature did not match the message digest.</source>
+            <translation>Gol habaryň heş bahasyna gabat gelmedi.</translation>
+        </message>
+        <message>
+            <source>Message verification failed.</source>
+            <translation>Habary barlamak başartmady.</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDesc</name>
@@ -2852,9 +4025,9 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>ýene %n blokdan soň sarp edip bolar</numerusform>
+                <numerusform>ýene %n blokdan soň sarp edip bolar</numerusform>
             </translation>
         </message>
         <message>
@@ -2863,23 +4036,185 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Menba adresi elýeterli däl</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 girizmek adresleri</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Giriş salgylaryny görkezmek</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Giriş salgylaryny gizlemek</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Baýrak girýän adresler elýeterli däl.</translation>
+        </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>%1 tassyklamasy bolan amal bilen gapma-garşylyk ýüze çykdy</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/takyklanmadyk, ýatda</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/takyklanmady, ýatda ýok</translation>
+        </message>
+        <message>
+            <source>abandoned</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an abandoned transaction.</extracomment>
+            <translation>terk edildi</translation>
+        </message>
+        <message>
+            <source>%1/unconfirmed</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in at least one block, but less than 6 blocks.</extracomment>
+            <translation>%1/tanyşlanmady</translation>
+        </message>
+        <message>
+            <source>%1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in 6 or more blocks.</extracomment>
+            <translation>%1 tassyklamalar</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Kimden</translation>
+        </message>
+        <message>
+            <source>Status</source>
+            <translation>Ýagdaý</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Gizlilik</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x gizlin amaly</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Gizlin hasaba giren möçber</translation>
+        </message>
+        <message>
+            <source>Net amount</source>
+            <translation>Net mukdary</translation>
+        </message>
+        <message>
+            <source>Transaction ID</source>
+            <translation>Amalyň ID-si</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Çykyş indeksi (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Gizlin galyndydan aýrylan möçber</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Gizlin serişdeleriň galyndysy</translation>
+        </message>
+        <message>
+            <source>To</source>
+            <translation>Kime</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>diňe-görkez</translation>
+        </message>
+        <message>
+            <source>own address</source>
+            <translation>öz adresi</translation>
+        </message>
+        <message>
+            <source>Transaction fee</source>
+            <translation>Amal üçin hyzmat haky</translation>
+        </message>
+        <message>
+            <source>Transaction total size</source>
+            <translation>Amalyň umumy göwrümi</translation>
+        </message>
+        <message>
+            <source>Transaction virtual size</source>
+            <translation>Amalyň wirtual göwrümi</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Birnäçe alyjylar</translation>
+        </message>
+        <message>
+            <source>Debit</source>
+            <translation>Debet</translation>
+        </message>
+        <message>
+            <source>Credit</source>
+            <translation>Kredit</translation>
+        </message>
+        <message>
+            <source>Source</source>
+            <translation>Çeşme</translation>
+        </message>
+        <message>
+            <source>Generated</source>
+            <translation>Döredildi</translation>
+        </message>
+        <message>
+            <source>label</source>
+            <translation>etiket</translation>
+        </message>
+        <message>
+            <source>not accepted</source>
+            <translation>kabul edilmedi</translation>
+        </message>
+        <message>
+            <source>Message</source>
+            <translation>Habar</translation>
+        </message>
+        <message>
+            <source>Comment</source>
+            <translation>Düşündiriş</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Şahadatnama barlanmady)</translation>
+        </message>
+        <message>
+            <source>Merchant</source>
+            <translation>Satyjy</translation>
+        </message>
+        <message>
+            <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
+            <translation>Täze döredilen teňňeleri sarp etmek üçin %1 blok geçmeli. Bu blogy döredeniňizde, ol blok zynjyryna goşulmak üçin tora ýaýradyldy. Eger ol zynjyra girmese, ýagdaýy «kabul edilmedi» diýlip üýtgär we teňňeleri sarp edip bolmaz. Käwagt başga bir düwün siziň bloguňyzdan birnäçe sekunt öň ýa-da soň blok döredende şeýle ýagdaý bolup biler.</translation>
+        </message>
+        <message>
+            <source>Debug information</source>
+            <translation>Ýalňyşlyklary anyklamak üçin maglumat</translation>
+        </message>
+        <message>
+            <source>Transaction</source>
+            <translation>Amal</translation>
+        </message>
+        <message>
+            <source>Inputs</source>
+            <translation>Girişler</translation>
+        </message>
+        <message>
+            <source>true</source>
+            <translation>dogry</translation>
+        </message>
+        <message>
+            <source>false</source>
+            <translation>ýalan</translation>
         </message>
     </context>
     <context>
@@ -2902,31 +4237,111 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x şahsy not</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
-            <translation>Transparent to Bech32x</translation>
+            <translation>Açyk salgydan Bech32x salgysyna</translation>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x salgysyndan açyk salga</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Gizlin alyndy</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Gizlin iberildi</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Içerki geçirim</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>öz gapjygy</translation>
+        </message>
+        <message>
+            <source>Unconfirmed</source>
+            <translation>Tassyklanmadyk</translation>
+        </message>
+        <message>
+            <source>Abandoned</source>
+            <translation>El çekilen</translation>
+        </message>
+        <message>
+            <source>Confirming (%1 of %2 recommended confirmations)</source>
+            <translation>Tassyklanýar (maslahat berilýän %2 tassyklamadan %1 sany alyndy)</translation>
+        </message>
+        <message>
+            <source>Confirmed (%1 confirmations)</source>
+            <translation>Tassyklandy (%1 tassyklama)</translation>
+        </message>
+        <message>
+            <source>Conflicted</source>
+            <translation>Gapma-garşylyk bar</translation>
+        </message>
+        <message>
+            <source>Immature (%1 confirmations, will be available after %2)</source>
+            <translation>(%1 tassyklama,%2 soňra elýeterli bolar)</translation>
+        </message>
+        <message>
+            <source>Generated but not accepted</source>
+            <translation>Bejerildi emma kabul edilmedi</translation>
+        </message>
+        <message>
+            <source>Received with</source>
+            <translation>Kabul edilen salgy</translation>
+        </message>
+        <message>
+            <source>Received from</source>
+            <translation>Iberiji</translation>
+        </message>
+        <message>
+            <source>Sent to</source>
+            <translation>Gönderilen</translation>
+        </message>
+        <message>
+            <source>Mined</source>
+            <translation>Maýning arkaly alnan</translation>
+        </message>
+        <message>
+            <source>watch-only</source>
+            <translation>diňe-görkez</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Birnäçe alyjylar</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
+        </message>
+        <message>
+            <source>Transaction status. Hover over this field to show number of confirmations.</source>
+            <translation>Amalyň ýagdaýy. Tassyklamalaryň sanyny görmek üçin görkezijini bu meýdançanyň üstünde saklaň.</translation>
+        </message>
+        <message>
+            <source>Date and time that the transaction was received.</source>
+            <translation>Amalyň kabul edilen senesi we wagty.</translation>
+        </message>
+        <message>
+            <source>Type of transaction.</source>
+            <translation>Amalyň görnüşi.</translation>
+        </message>
+        <message>
+            <source>Whether or not a watch-only address is involved in this transaction.</source>
+            <translation>Bu amalda diňe gözegçilik etmek üçin niýetlenen salgynyň gatnaşýandygyny ýa-da gatnaşmaýandygyny görkezýär.</translation>
+        </message>
+        <message>
+            <source>User-defined intent/purpose of the transaction.</source>
+            <translation>Ulanyjy tarapyndan kesgitlenen işiň maksady/hyzmy.</translation>
+        </message>
+        <message>
+            <source>Amount removed from or added to balance.</source>
+            <translation>Galyndydan aýrylan ýa-da oňa goşulan möçber.</translation>
         </message>
     </context>
     <context>
@@ -2976,6 +4391,119 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
             <source>Exporting Failed</source>
             <translation>Geçirip bolmady</translation>
         </message>
+        <message>
+            <source>All</source>
+            <translation>Hemmesi</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Bugün</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Bu hepde</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Bu aý</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Geçen aý</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Bu ýyl</translation>
+        </message>
+        <message>
+            <source>Range…</source>
+            <translation>Sene aralygy…</translation>
+        </message>
+        <message>
+            <source>Received with</source>
+            <translation>Kabul edilen salgy</translation>
+        </message>
+        <message>
+            <source>Sent to</source>
+            <translation>Gönderilen</translation>
+        </message>
+        <message>
+            <source>Mined</source>
+            <translation>Maýning arkaly alnan</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Başga</translation>
+        </message>
+        <message>
+            <source>Enter address, transaction id, or label to search</source>
+            <translation>Gözlemek üçin salgyny, amalyň ID-sini ýa-da belligi giriziň</translation>
+        </message>
+        <message>
+            <source>Min amount</source>
+            <translation>En az mukdar</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>&amp;Raw transaction copy</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Amalyň ähli &amp;jikme-jikliklerini nusgalamak</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>Amalyň jikme-jikliklerini &amp;görkezmek</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>Amalyň &amp;hyzmat hakyny artdyrmak</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>Amaldan &amp;el çekmek</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>Adr&amp;es lebellini Editle</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>%1 içinde görkezmek</translation>
+        </message>
+        <message>
+            <source>Export Transaction History</source>
+            <translation>Amallaryň taryhyny eksport etmek</translation>
+        </message>
+        <message>
+            <source>Watch-only</source>
+            <translation>Diňe syn edip bolýar</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the transaction history to %1.</source>
+            <translation>%1 üçin işiň geçmişini gaýd etmekde hata boldy.</translation>
+        </message>
+        <message>
+            <source>Exporting Successful</source>
+            <translation>Eksport üstünlikli tamamlandy</translation>
+        </message>
+        <message>
+            <source>The transaction history was successfully saved to %1.</source>
+            <translation>Amallaryň taryhy %1 ýerinde üstünlikli saklandy.</translation>
+        </message>
+        <message>
+            <source>Range:</source>
+            <translation>Sene aralygy:</translation>
+        </message>
+        <message>
+            <source>to</source>
+            <translation>iki</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -2989,7 +4517,35 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Gapjyk import etmek ýa-da döretmek</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Hiç bir gapjyk ýüklenmedi.
+Gapjyk ýüklemek üçin Faýl &gt; Gapjygy açmak bölümine geçiň.
+- ÝA-DA -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>PSBT-ni siltaborda dekodirlip bilmedi (düzgün däl base64)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>Amalyň maglumatlaryny ýüklemek</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>Bölekleýin gol çekilen amal (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>PSBT faýly 100 MiB'den kiçi bolmaly</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>PSBT ködlemegi çözmek başarmady</translation>
         </message>
     </context>
     <context>
@@ -3000,15 +4556,68 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network gizlin amallary %1 blokda işjeňleşýär. Häzirki blok: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network hususy geçirimler şu çeperňäde hereketde däl.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Amaly döredip bolmady!</translation>
+        </message>
+        <message>
+            <source>Send Coins</source>
+            <translation>Pul ibermek</translation>
+        </message>
+        <message>
+            <source>Fee bump error</source>
+            <translation>Fee bump hatasy</translation>
+        </message>
+        <message>
+            <source>Increasing transaction fee failed</source>
+            <translation>Amalyň hyzmat hakyny artdyryp bolmady</translation>
+        </message>
+        <message>
+            <source>Do you want to increase the fee?</source>
+            <extracomment>Asks a user if they would like to manually increase the fee of a transaction that has already been created.</extracomment>
+            <translation>Sen tölegi artdyrmak isleýärsiňmi?</translation>
+        </message>
+        <message>
+            <source>Current fee:</source>
+            <translation>Häzirki hyzmat haky:</translation>
+        </message>
+        <message>
+            <source>Increase:</source>
+            <translation>Goşmaça möçber:</translation>
+        </message>
+        <message>
+            <source>New fee:</source>
+            <translation>Täze töleg:</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Duýduryş! Zerur bolsa, goşmaça hyzmat haky gaýtarylýan puluň möçberini azaltmak ýa-da täze girişleri goşmak arkaly tölenip bilner. Gaýtarylýan pul üçin çykyş entek ýok bolsa, täze çykyş goşulyp biler. Bu üýtgeşmeler gizlin maglumatlaryňyzyň äşgär bolmagyna sebäp bolup biler.</translation>
+        </message>
+        <message>
+            <source>Confirm fee bump</source>
+            <translation>Hyzmat hakynyň artdyrylmagyny tassyklamak</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>Amalyň taslamasyny taýýarlap bolmady.</translation>
+        </message>
+        <message>
+            <source>Can't sign transaction.</source>
+            <translation>Işleşik imzalanyp bilmedi.</translation>
+        </message>
+        <message>
+            <source>Could not commit transaction</source>
+            <translation>Amaly bellige alyp bolmady</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Adres görkezilip bilmedi</translation>
         </message>
     </context>
     <context>
@@ -3032,11 +4641,11 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Dikeldiş sözleri</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Dikeldiş sözlerini görkezmek</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3073,6 +4682,42 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>Backup Wallet</source>
+            <translation>Gapjygyň ätiýaçlyk nusgasyny sakla</translation>
+        </message>
+        <message>
+            <source>Backup Failed</source>
+            <translation>Ätiýaçlyk nusgasyny döredip bolmady</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the wallet data to %1.</source>
+            <translation>%1 üçin haty gaýd etmekde hata boldy</translation>
+        </message>
+        <message>
+            <source>Backup Successful</source>
+            <translation>Ätiýaçlyk nusgasy üstünlikli döredildi</translation>
+        </message>
+        <message>
+            <source>The wallet data was successfully saved to %1.</source>
+            <translation>Gapjyk maglumatlary %1 ýerinde üstünlikli saklandy.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Dikeldiş sözleri resminamada görkezilen çäkde şol sözlerden döredilen açarlara degişli serişdeleri dolandyrýar. V3 açarlary ýa-da import edilen açyk salgylaryň açarlary üçin wallet.dat faýlynyň ätiýaçlyk nusgalaryny saklaň. Bu sözleri diňe başgalar görmejek ýerde görkeziň we tora birikdirilmedik ýerde saklaň.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Bu gapjyk üçin aýratyn saklan BIP39 parol sözlemiňiz gerek. Ol bu ýerde görkezilmeýär. Diňe dikeldiş sözleri bilen dikeldilse, başga gapjyk açylar.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Bu sözleri tertibinde ýaz Bu frazasy bolan her kim onuň içindeki puly sarp edip biler. V3'den täzelenen halta hala öz wallet.dat zapasyny gerek görýär.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 geçiş fraz gerek: geçiş fraz bu sözler bilen görkezilmeýär ýa-da saklanmaýar. Siziň has dogry bir paş sözi gaýd etmek zerurlykyňyz bar; gaýd etmek sözi başga bir halta açýar.</translation>
         </message>
     </context>
     <context>
@@ -3253,6 +4898,14 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>The transaction amount is too small to pay the fee</source>
+            <translation>Transaksiýa mukdary töleg tölemek üçin gaty kiçi</translation>
+        </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Gapjyk gulplanan.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -3317,6 +4970,99 @@ Continue?</translation>
         <message>
             <source>Create Unsigned</source>
             <translation>Gol çekmezden döret</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Gapjygy täze formata geçirmek</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Siz hakykatda haltany göçürip almak isleýärsiňizmi? &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Geçirilende bu gapjyk deskriptorly bir ýa-da birnäçe gapjyga öwrüler. Gapjygyň täze ätiýaçlyk nusgasyny döretmeli bolar.
+Gapjykda diňe gözegçilik etmek üçin niýetlenen skriptler bar bolsa, olar üçin täze gapjyk dörediler.
+Gapjykda sarp etmek şertlerini nähili ýerine ýetirmelidigi belli bolan, ýöne gözegçilik edilmeýän skriptler bar bolsa, olar üçin aýratyn täze gapjyk dörediler.
+
+Geçirilmezden öň gapjygyň ätiýaçlyk nusgasy dörediler. Ätiýaçlyk nusgasynyň faýly &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak diýlip atlandyrylar we şu gapjygyň bukjasynda saklanar. Geçirilende ýalňyşlyk ýüze çyksa, «Gapjygy dikeltmek» funksiýasy arkaly ätiýaçlyk nusgasyndan dikeldip bilersiňiz.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Gapjygy täze formata geçirmek</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>&lt;b&gt;%1&lt;/b&gt; gapjygy täze formata geçirilýär…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>'%1' halta muwaffakiyyətlə göçürildi.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Diňe gözegçilik etmek üçin niýetlenen skriptler «%1» atly täze gapjyga geçirildi.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Sarp etmek şertlerini nähili ýerine ýetirmelidigi belli bolan, ýöne gözegçilik edilmeýän skriptler «%1» atly täze gapjyga geçirildi.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Täze formata geçirip bolmady</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Täze formata üstünlikli geçirildi</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(q basyp ýap we soň dowam et)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>ýapmak üçin q basyp dur</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransactionDescDialog</name>
+        <message>
+            <source>This pane shows a detailed description of the transaction</source>
+            <translation>Bu bölümde amalyň jikme-jik beýany görkezilýär</translation>
+        </message>
+        <message>
+            <source>Details for %1</source>
+            <translation>%1 üçin ayrıntı</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

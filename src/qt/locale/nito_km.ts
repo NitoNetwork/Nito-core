@@ -165,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>ព្រមាន   ៖ ប្រសិន​បើ​អ្នក​អ៊ិនគ្រីប​កាបូប​របស់​អ្នក ហើយ​បាត់​ឃ្លា​សម្ងាត់​របស់​អ្នក អ្នក​នឹង​ត្រូវ​បាន​បិទ &lt;b&gt;បាត់បង់ទាំងអស់នៃ NITO របស់អ្នក&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -185,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>ចងចាំ​ថា​ការ​អ៊ិនគ្រីប​កាបូប​របស់​អ្នក​មិន​អាច​ការពារ NITO របស់​អ្នក​ពី​ការ​លួច​ដោយ​មេរោគ​ដែល​ឆ្លង​កុំព្យូទ័រ​របស់​អ្នក​បាន​ទាំងស្រុង​ទេ   ។</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -249,6 +249,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Banned Until</source>
             <translation>បានហាមឃាត់រហូតដល់</translation>
+        </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP/ របាំង​បណ្ដាញ</translation>
         </message>
     </context>
     <context>
@@ -329,55 +333,164 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>%n second(s)</source>
             <translation>
-                <numerusform>%n(ច្រើន)វិនាទី</numerusform>
-                <numerusform />
+                <numerusform>%n វិនាទី</numerusform>
+                <numerusform>%n វិនាទី</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
             <translation>
-                <numerusform>%n(ច្រើន)នាទី</numerusform>
-                <numerusform />
+                <numerusform>%n នាទី</numerusform>
+                <numerusform>%n នាទី</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
             <translation>
-                <numerusform>%n(ច្រើន)ម៉ោង</numerusform>
-                <numerusform />
+                <numerusform>%n ម៉ោង</numerusform>
+                <numerusform>%n ម៉ោង</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
             <translation>
-                <numerusform>%n(ច្រើន)</numerusform>
-                <numerusform />
+                <numerusform>%n ថ្ងៃ</numerusform>
+                <numerusform>%n ថ្ងៃ</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
             <translation>
-                <numerusform>%n(ច្រើន)</numerusform>
-                <numerusform />
+                <numerusform>%n សប្ដាហ៍</numerusform>
+                <numerusform>%n សប្ដាហ៍</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
             <translation>
-                <numerusform>%n(ច្រើន)</numerusform>
-                <numerusform />
+                <numerusform>%n ឆ្នាំ</numerusform>
+                <numerusform>%n ​ឆ្នាំ</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 kB</source>
             <translation> %1 kB</translation>
         </message>
+        <message>
+            <source>Enter a Nito address (e.g. %1)</source>
+            <translation>បញ្ចូលអាសយដ្ឋាន Nito (ឧទាហរណ៏ %1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>មិនអាចបើកច្រក</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Inbound</source>
+            <extracomment>An inbound connection from a peer. An inbound connection is a connection initiated by a peer.</extracomment>
+            <translation>ការចូល</translation>
+        </message>
+        <message>
+            <source>Outbound</source>
+            <extracomment>An outbound connection to a peer. An outbound connection is a connection initiated by us.</extracomment>
+            <translation>ការ outbound</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>កំហុស   ។</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 and %2</source>
+            <translation>%1 និង%2</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>បាន​បង្កប់ "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>ពុម្ព​អក្សរ​ប្រព័ន្ធ​លំនាំដើម "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>ផ្ទាល់ខ្លួន...</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;ទិដ្ឋភាពទូទៅ</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -478,7 +591,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>ចុះហត្ថលេខាលើសារ អាសយដ្ឋានប៊ីតខញរបស់អ្នក ដើម្បីបញ្ចាក់ថាអ្នកជាម្ចាស់</translation>
+            <translation>ចុះហត្ថលេខា​សារ​ជាមួយ​អាសយដ្ឋាន Nito របស់​អ្នក ដើម្បី​បង្ហាញ​ថា​អ្នក​ជា​ម្ចាស់​ពួកវា</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -486,7 +599,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>ធ្វើការបញ្ចាក់សារ ដើម្បីធានាថាសារទាំំងនោះបានចុះហត្ថលេខា ជាមួយអាសយដ្ខានប៊ីតខញ</translation>
+            <translation>ផ្ទៀងផ្ទាត់​សារ​ដើម្បី​ធានា​ថា​ពួកវា​បាន​ចុះហត្ថលេខា​ជាមួយ​អាសយដ្ឋាន Nito ដែល​បាន​បញ្ជាក់</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
@@ -514,7 +627,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>ការកំណត់(&amp;S)</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -563,8 +676,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform>បានដំណើរការ %n ប្លុកនៃប្រវត្តិប្រត្តិបត្តិការ។</numerusform>
-                <numerusform />
+                <numerusform>បាន​ដំណើរការ​ប្លុក%nនៃ​ប្រវត្តិ​ប្រតិបត្តិការ   ។</numerusform>
+                <numerusform>បាន​ដំណើរការ​ប្លុក%nនៃ​ប្រវត្តិ​ប្រតិបត្តិការ   ។</numerusform>
             </translation>
         </message>
         <message>
@@ -593,7 +706,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>បង្ហាញប្រត្តិបត្តិការប៊ីតខញដែលបានចុះហត្ថលេខាដោយផ្នែក</translation>
+            <translation>ផ្ទុក​ប្រតិបត្តិការ Nito ដែល​បាន​ចុះហត្ថលេខា​ជា​ផ្នែក</translation>
         </message>
         <message>
             <source>Load PSBT from &amp;clipboard…</source>
@@ -601,7 +714,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>បង្ហាញប្រត្តិបត្តិការប៊ីតខញដែលបានចុះហត្ថលេខាដោយផ្នែកពីក្ដារតម្រៀប</translation>
+            <translation>ផ្ទុក​ប្រតិបត្តិការ Nito ដែល​បាន​ចុះហត្ថលេខា​ពី​ក្ដារតម្បៀតខ្ទាស់</translation>
         </message>
         <message>
             <source>&amp;Receiving addresses</source>
@@ -681,8 +794,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>%n ការតភ្ជាប់សកម្មទៅបណ្តាញ Nito ។</numerusform>
-                <numerusform />
+                <numerusform>%nការ​តភ្ជាប់​សកម្ម​ទៅ​បណ្ដាញ Nito   ។</numerusform>
+                <numerusform>%nការ​តភ្ជាប់​សកម្ម​ទៅ​បណ្ដាញ Nito   ។</numerusform>
             </translation>
         </message>
         <message>
@@ -779,11 +892,100 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>បង្ហាញ​ឃ្លា​ស្តារ​ឡើងវិញ...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>បង្ហាញ​ឃ្លា​ស្ដារ BIP39 របស់​កាបូប</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>&amp;About %1</source>
+            <translation>អំពី(&amp;A) %1</translation>
+        </message>
+        <message>
+            <source>Show information about %1</source>
+            <translation>បង្ហាញព័ត៍មានអំពី %1</translation>
+        </message>
+        <message>
+            <source>Node window</source>
+            <translation>បង្អួច​ថ្នាំង</translation>
+        </message>
+        <message>
+            <source>Open node debugging and diagnostic console</source>
+            <translation>បើក​ការ​បំបាត់​កំហុស​ថ្នាំង និង​កុងសូល​រោគវិនិច្ឆ័យ</translation>
+        </message>
+        <message>
+            <source>&amp;Sending addresses</source>
+            <translation>អាសយដ្ឋានសម្រាប់ផ្ញើ (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>ប្ដូរ​កាបូប​ទៅ​កាន់</translation>
+        </message>
+        <message>
+            <source>Show the %1 help message to get a list with possible Nito command-line options</source>
+            <translation>បង្ហាញសារជំនួយ%1ដើម្បីទទួលបានបញ្ជីជាមួយនឹងជម្រើសបន្ទាត់ពាក្យបញ្ជា Nito ដែលអាចធ្វើទៅបាន</translation>
+        </message>
+        <message>
+            <source>&amp;Mask values</source>
+            <translation>តម្លៃMask​(&amp;M)</translation>
+        </message>
+        <message>
+            <source>Mask the values in the Overview tab</source>
+            <translation>តម្លៃMaskនៅក្នុងថេបទិដ្ឋភាពទូទៅ</translation>
+        </message>
+        <message>
+            <source>default wallet</source>
+            <translation>កាបូបលំនាំដើម</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Zoom</source>
+            <translation>Zoom</translation>
+        </message>
+        <message>
+            <source>Main Window</source>
+            <translation>វិនដូចម្បង</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>កាបូប​នេះ​កំពុង​រត់​លើ%1   ។ រូបិយប័ណ្ណ​របស់​វា​គ្មាន​តម្លៃ​ទេ   ។</translation>
+        </message>
+        <message>
+            <source>%1 client</source>
+            <translation>%1 អតិថិជន</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>ធ្វើ​សមកាលកម្ម​បឋមកថា​ជាមុន (%1%)...</translation>
+        </message>
+        <message>
+            <source>%1 behind</source>
+            <translation>%1 នៅ​ពីក្រោយ</translation>
+        </message>
+        <message>
+            <source>Last received block was generated %1 ago.</source>
+            <translation>ប្លុក​ដែល​បាន​ទទួល​ចុងក្រោយ​ត្រូវ​បាន​បង្កើត%1 មុន   ។</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>កំហុស​ក្នុង​ការ​បង្កើត​កាបូប</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>មិន​អាច​បង្កើត​កាបូប​ថ្មី​បាន​ឡើយ កម្មវិធី​ត្រូវ​បាន​ចងក្រង​ដោយ​គ្មាន​ការ​គាំទ្រ sqlite (ចាំបាច់​សម្រាប់​កាបូប​អ្នក​ពិពណ៌នា)</translation>
+        </message>
+        <message>
+            <source>Error: %1</source>
+            <translation>កំហុស៖%1</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -917,7 +1119,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>អាច +/- %1 satoshi(s)ច្រើនក្នុងការបញ្ជូលមួយ។</translation>
+            <translation>អាច +/- %1 nitoshi(s)ច្រើនក្នុងការបញ្ជូលមួយ។</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -930,6 +1132,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(change)</source>
             <translation>(ផ្លាស់ប្តូរ)</translation>
+        </message>
+        <message>
+            <source>Copy after fee</source>
+            <translation>ចម្លង​បន្ទាប់​ពី​បង់​ថ្លៃ</translation>
+        </message>
+        <message>
+            <source>Copy bytes</source>
+            <translation>ចម្លង​បៃ</translation>
+        </message>
+        <message>
+            <source>Copy change</source>
+            <translation>ចម្លងការផ្លាស់ប្តូរ</translation>
+        </message>
+        <message>
+            <source>(%1 locked)</source>
+            <translation>(%1បានចាក់សោរ)</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -962,7 +1184,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>ស្តារកាបូប</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -970,19 +1192,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>ស្ដារ​ប្រាក់​ដែល​មាន​សម្រាប់​កាបូប &lt;b&gt;%1&lt;/b&gt; ពី​ឃ្លា​ស្តារ​ឡើងវិញ...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>កំពុង​ស្ដារ​កាបូប​ឡើងវិញ &lt;b&gt;%1&lt;/b&gt; ពី​ឯកសារ​បម្រុងទុក...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>ការស្តារកាបូបបានបរាជ័យ</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>ការព្រមានស្តារកាបូប</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1003,6 +1225,50 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Migrate Wallet</source>
             <translation>កាបូបMigrate</translation>
         </message>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>ប្ដូរ​កាបូប​ទៅ</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>តើ​អ្នក​ពិត​ជា​ចង់​ប្ដូរ​កាបូប​ឬ  ? &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>ការផ្ទេរនេះនឹងបម្លែងកាបូបទៅជាកាបូបប្រើកម្មវិធីពិពណ៌នាមួយ ឬច្រើន។ អ្នកត្រូវបង្កើតច្បាប់ចម្លងបម្រុងថ្មីនៃកាបូប។
+ប្រសិនបើកាបូបនេះមានស្គ្រីបសម្រាប់តាមដានតែប៉ុណ្ណោះ កាបូបថ្មីមួយនឹងត្រូវបានបង្កើតដើម្បីផ្ទុកស្គ្រីបទាំងនោះ។
+ប្រសិនបើមានស្គ្រីបដែលអាចដោះស្រាយបាន ប៉ុន្តែមិនបានតាមដាន កាបូបថ្មីមួយទៀតនឹងត្រូវបានបង្កើតសម្រាប់ស្គ្រីបទាំងនោះ។
+
+មុនពេលផ្ទេរ ប្រព័ន្ធនឹងបង្កើតច្បាប់ចម្លងបម្រុងនៃកាបូប។ ឯកសារនេះមានឈ្មោះ &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak នៅក្នុងថតកាបូបនេះ។ ប្រសិនបើការផ្ទេរមានកំហុស អ្នកអាចស្ដារច្បាប់ចម្លងបម្រុងតាមមុខងារ «ស្ដារកាបូប»។</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>អន្ដោប្រវេសន៍កាបូប&lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>កាបូប '%1' ត្រូវ​បាន​ប្ដូរ​ដោយ​ជោគជ័យ   ។</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>ស្គ្រីប​ Watchonly ត្រូវ​បាន​ប្ដូរ​ទៅ​កាបូប​ថ្មី​ដែល​មាន​ឈ្មោះ '%1'   ។</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>ស្គ្រីប​ដែល​អាច​ដោះស្រាយ​បាន ប៉ុន្តែ​មិន​បាន​មើល​បាន​ប្ដូរ​ទៅ​កាបូប​ថ្មី​ដែល​មាន​ឈ្មោះ '%1'   ។</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>អន្ដោប្រវេសន៍បរាជ័យ</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>អន្ដោប្រវេសន៍ជោគជ័យ</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -1022,7 +1288,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>កាបូបការបើកកាបូប&lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
+        <message>
+            <source>default wallet</source>
+            <translation>កាបូបលំនាំដើម</translation>
         </message>
     </context>
     <context>
@@ -1070,6 +1340,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Are you sure you wish to close all wallets?</source>
             <translation>តើអ្នកច្បាស់ថាអ្នកចង់បិទកាបូបអេឡិចត្រូនិចទាំងអស់?</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>អ្នកពិតជាប្រាកដថា អ្នក​ចង់បិទកាបូបអេឡិចត្រូនិច &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Closing the wallet for too long can result in having to resync the entire chain if pruning is enabled.</source>
+            <translation>បិទ​កាបូប​យូរ​ពេក​អាច​បណ្តាល​ឲ្យ​ត្រូវ​ធ្វើ​សមកាលកម្ម​ខ្សែ​ស្រឡាយ​ទាំងមូល​ម្ដង​ទៀត បើ​ការ​កាត់​ត្រូវ​បាន​អនុញ្ញាត   ។</translation>
         </message>
     </context>
     <context>
@@ -1125,43 +1403,109 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>ឃ្លាសង្គ្រោះ</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>ស្ដារ​ឡើង​វិញ</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>ស្ដារ​ពី​ឃ្លា​ស្ដារ​ឡើងវិញ</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>ពាក្យ1 ពាក្យ2 ... ពាក្យ12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>បង្កើត ឬ​ស្ដារ​កាបូប</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>បង្កើត​កាបូប​ថ្មី ឬ​ស្ដារ​កាបូប​ដែល​មាន​ស្រាប់​ឡើងវិញ   ។</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>ផ្ដល់​ឈ្មោះ​កាបូប បន្ទាប់​មក​ជ្រើស​របៀប​បន្ត   ។</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>ការធ្វើឱ្យប្រសើរឡើងកំណត់សម្គាល់នេះពីឯកសារ backup wallet.dat ដែលមាននៅពេលនេះ។ វា​រក្សា​ទុក​ប្រវត្តិ​កាបូប​នៅ​ក្នុង​ឯកសារ​នោះ   ។</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>ការធ្វើឱ្យប្រសើរឡើងពីឯកសារ wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>បង្កើត​កាបូប​នេះ​ពី​ឃ្លា​ស្តារ BIP39   ។ ប្រវត្តិ​ប្រតិបត្តិការ​ដែល​បាន​មក​ពី​ខ្សែ​ស្រឡាយ​ពេញលេញ និង​មូលនិធិ​ដែល​អាច​ចំណាយ​បច្ចុប្បន្ន​ត្រូវ​បាន​ស្ដារ​ដោយ​ស្វ័យ​ប្រវត្តិ​មុន​ពេល​កាបូប​បើក   ។</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>សូមបញ្ចូល 12 ឬ 24 BIP39 សៀវភៅអង់គ្លេសដោយការបែកចាយដោយការបំពាក់។ ប្រវត្តិ​ប្រតិបត្តិការ​ដែល​បាន​មក​ពី​ខ្សែ​ស្រឡាយ​ពេញលេញ និង​មូលនិធិ​ដែល​អាច​ចំណាយ​បច្ចុប្បន្ន​ត្រូវ​បាន​ស្ដារ​ដោយ​ស្វ័យ​ប្រវត្តិ​មុន​ពេល​កាបូប​បើក   ។ ខ្សែ​ស្រឡាយ​ដែល​មាន​ស្រាប់​ត្រូវការ​លិបិក្រម​ប្រវត្តិ​កាបូប និង​ទិន្នន័យ​ប្លុក​ដែល​មិន​បាន​កាត់   ។</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>បន្ថែម​ឃ្លា​សម្ងាត់ BIP39 ដាច់​ដោយ​ឡែក​ពី​គ្នា​ទៅ​ឃ្លា​ស្ដារ​ឡើងវិញ   ។ នេះមិនមែនជាកំណត់ហេតុបណ្ដាញ wallet.dat ។</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>ប្រើ​ឃ្លា​សម្ងាត់ BIP39 ជម្រើស</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>ឃ្លាសម្ងាត់នេះជាព័ត៌មានសម្ងាត់បន្ថែមដែលភ្ជាប់នឹងឃ្លាស្ដារកាបូបរបស់អ្នក។
+សូមបញ្ចូលឱ្យត្រឹមត្រូវទាំងស្រុង។ ប្រសិនបើបញ្ចូលខុស វានឹងបើកកាបូបមួយផ្សេងទៀត។</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>ឃ្លា​សម្ងាត់ BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>អះអាង​ឃ្លា​សម្ងាត់ BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>បង្ហាញ</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>ឃ្លានេះខុសពីពាក្យសម្ងាត់សម្រាប់អ៊ិនគ្រីប wallet.dat។ ដកឃ្លា អក្សរធំតូច និងតួអក្សរទាំងអស់សុទ្ធតែសំខាន់។</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>ខ្ញុំ​បាន​រក្សាទុក​ឃ្លា​សម្ងាត់ BIP39 នេះ​យ៉ាង​ត្រឹមត្រូវ និង​ដោយ​ឡែក​ពី​ឃ្លា​ស្តារ​ឡើងវិញ   ។</translation>
+        </message>
+        <message>
+            <source>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</source>
+            <translation>បិទ​កូនសោ​ឯកជន​សម្រាប់​កាបូប​នេះ   ។ កាបូប​ដែល​បាន​បិទ​កូនសោ​ឯកជន​នឹង​មិន​មាន​កូនសោ​ឯកជន​ទេ ហើយ​មិន​អាច​មាន​គ្រាប់ HD ឬ​កូនសោ​ឯកជន​ដែល​បាន​នាំចូល​បាន​ឡើយ   ។ នេះគឺជាការល្អឥតខ្ចោះសម្រាប់សុក្រតែមួយគត់ watch-only ។</translation>
+        </message>
+        <message>
+            <source>Disable Private Keys</source>
+            <translation>បិទ​កូនសោ​ឯកជន</translation>
+        </message>
+        <message>
+            <source>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</source>
+            <translation>បង្កើត​កាបូប​ទទេ   ។ កាបូប​ទទេ​មិន​មាន​កូនសោ​ឯកជន ឬ​ស្គ្រីប​នៅ​ដើម​ឡើយ   ។ កូនសោ​ឯកជន និង​អាសយដ្ឋាន​អាច​ត្រូវ​បាន​នាំចូល ឬ​អាច​កំណត់​គ្រាប់ HD នៅ​ពេល​ក្រោយ   ។</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>លាក់</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>ការ​អះអាង​ឃ្លា​សម្ងាត់ BIP39 មិន​ផ្គូផ្គង   ។</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>អះអាង​ថា អ្នក​បាន​រក្សាទុក​ឃ្លា​សម្ងាត់ BIP39 យ៉ាង​ត្រឹមត្រូវ និង​ដោយ​ឡែក   ។</translation>
         </message>
     </context>
     <context>
@@ -1202,6 +1546,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>New key generation failed.</source>
             <translation>បង្កើតលេខសំម្ងាត់ថ្មីមិនជោគជ័យ។</translation>
         </message>
+        <message>
+            <source>The address associated with this address list entry. This can only be modified for sending addresses.</source>
+            <translation>អាសយដ្ឋាន​ដែល​បាន​ភ្ជាប់​ជាមួយ​ធាតុ​បញ្ជី​អាសយដ្ឋាន​នេះ   ។ នេះអាចត្រូវបានផ្លាស់ប្តូរតែសម្រាប់ការផ្ញើអាសយដ្ឋាន។</translation>
+        </message>
+        <message>
+            <source>The entered address "%1" is not a valid Nito address.</source>
+            <translation>អាសយដ្ឋានដែលបានបង្ហាញ "%1" មិនមែនជាអាសយដ្ឋាន Nito ដែលមានសិទ្ធិ។</translation>
+        </message>
+        <message>
+            <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
+            <translation>អាសយដ្ឋាន "%1" មាន​រួច​ហើយ​ជា​អាសយដ្ឋាន​ទទួល​ជាមួយ​ស្លាក "%2" ដូច្នេះ​មិន​អាច​បន្ថែម​ជា​អាសយដ្ឋាន​ផ្ញើ​បាន​ឡើយ   ។</translation>
+        </message>
+        <message>
+            <source>The entered address "%1" is already in the address book with label "%2".</source>
+            <translation>អាសយដ្ឋាន​ដែល​បាន​បញ្ចូល "%1" មាន​រួច​ហើយ​ក្នុង​សៀវភៅ​អាសយដ្ឋាន​ដែល​មាន​ស្លាក "%2"   ។</translation>
+        </message>
     </context>
     <context>
         <name>FreespaceChecker</name>
@@ -1221,40 +1581,44 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Cannot create data directory here.</source>
             <translation>មិនអាចបង្កើតទីតាំងផ្ទុកទិន្នន័យនៅទីនេះ។</translation>
         </message>
+        <message>
+            <source>Directory already exists. Add %1 if you intend to create a new directory here.</source>
+            <translation>មាន​ថត​រួច​ហើយ   ។ បន្ថែម %1 ប្រសិនបើអ្នកចង់បង្កើតប្រព័ន្ធផ្សព្វផ្សាយថ្មីនៅទីនេះ។</translation>
+        </message>
     </context>
     <context>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>ប៊ីតខញ</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
             <translation>
-                <numerusform>%nGB នៃកន្លែងទំនេរ</numerusform>
-                <numerusform />
+                <numerusform>%nGB នៃ​ទំហំ​ដែល​មាន</numerusform>
+                <numerusform>%nGB នៃ​ទំហំ​ដែល​មាន</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(of %n GB needed)</source>
             <translation>
-                <numerusform>(នៃ%n GB ដែលត្រូវការ)</numerusform>
-                <numerusform />
+                <numerusform>(នៃ%nជីកាបៃ​ដែល​ត្រូវការ)</numerusform>
+                <numerusform>(នៃ%nជីកាបៃ​ដែល​ត្រូវការ)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
             <translation>
-                <numerusform>(%n GB ត្រូវការសម្រាប់ខ្សែសង្វាក់ពេញលេញ)</numerusform>
-                <numerusform />
+                <numerusform>(%nGB ត្រូវ​ការ​សម្រាប់​ខ្សែ​ស្រឡាយ​ពេញលេញ)</numerusform>
+                <numerusform>(%nGB ត្រូវ​ការ​សម្រាប់​ខ្សែ​ស្រឡាយ​ពេញលេញ)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
             <translation>
-                <numerusform>(គ្រប់គ្រាន់ដើម្បីស្ដារការបម្រុងទុក%nថ្ងៃចាស់)</numerusform>
-                <numerusform />
+                <numerusform>(គ្រប់គ្រាន់​ដើម្បី​ស្ដារ​បម្រុងទុក​ដែល​មាន​អាយុ%nថ្ងៃ)</numerusform>
+                <numerusform>(គ្រប់គ្រាន់​ដើម្បី​ស្ដារ​បម្រុងទុក​ដែល​មាន​អាយុ%nថ្ងៃ)</numerusform>
             </translation>
         </message>
         <message>
@@ -1275,7 +1639,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>នៅពេលអ្នកចុចយល់ព្រម %1វានឹងចាប់ផ្តើមទាញយក និងដំណើរការខ្សែសង្វាក់ប្លុក%4ពេញលេញ (%2GB) ដោយចាប់ផ្តើមជាមួយនឹងប្រតិបត្តិការដំបូងបំផុតនៅ%3ពេល%4ចាប់ផ្តើមដំបូង។</translation>
+            <translation>ពេល​អ្នក​ចុច យល់ព្រម%1 នឹង​ចាប់ផ្ដើម​ទាញយក និង​ដំណើរការ​ខ្សែ​ប្លុក​ពេញលេញ (%2GB)   ។</translation>
         </message>
         <message>
             <source>Use the default data directory</source>
@@ -1285,12 +1649,64 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>ប្រើទីតាំងផ្ទុកទិន្នន័យ ដែលមានការជ្រើសរើសមួយៈ</translation>
         </message>
+        <message>
+            <source>Welcome to %1.</source>
+            <translation>សូមស្វាគមន៍មកកាន់ %1</translation>
+        </message>
+        <message>
+            <source>As this is the first time the program is launched, you can choose where %1 will store its data.</source>
+            <translation>ដូច្នេះវាជាការដំបូងដែលកម្មវិធីនេះត្រូវបានបើកដំណើរការអ្នកអាចជ្រើសរើសទីដែល %1 នឹងរក្សាទិន្នន័យរបស់ខ្លួន។</translation>
+        </message>
+        <message>
+            <source>This initial synchronisation is very demanding, and may expose hardware problems with your computer that had previously gone unnoticed. Each time you run %1, it will continue downloading where it left off.</source>
+            <translation>ការ​ធ្វើ​សមកាលកម្ម​ដំបូង​នេះ​គឺ​ទាមទារ​ខ្លាំង​ណាស់ ហើយ​អាច​បង្ហាញ​បញ្ហា​ផ្នែក​រឹង​ជាមួយ​កុំព្យូទ័រ​របស់​អ្នក​ដែល​មិន​បាន​កត់សម្គាល់​ពី​មុន   ។ រាល់​ពេល​ដែល​អ្នក​រត់%1 វា​នឹង​បន្ត​ទាញយក​នៅ​កន្លែង​ដែល​វា​បាន​បញ្ចប់   ។</translation>
+        </message>
+        <message>
+            <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
+            <translation>បើ​អ្នក​បាន​ជ្រើស​ដើម្បី​កំណត់​ការ​ផ្ទុក​ខ្សែ​ប្លុក (ការ​កាត់) ទិន្នន័យ​ប្រវត្តិ​ត្រូវ​តែ​ត្រូវ​បាន​ទាញយក និង​ដំណើរការ ប៉ុន្តែ​នឹង​ត្រូវ​បាន​លុប​បន្ទាប់​ពី​រក្សា​ការ​ប្រើ​ថាស​របស់​អ្នក​ឲ្យ​ទាប   ។</translation>
+        </message>
+        <message>
+            <source>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</source>
+            <translation>ការ​ត្រឡប់​ការ​កំណត់​នេះ​ត្រូវការ​ការ​ទាញ​យក​ឡើងវិញ​ទាំង​មូល blockchain. វា​លឿន​ជាង​ដើម្បី​ទាញយក​ខ្សែ​ស្រឡាយ​ពេញលេញ​ជា​ដំបូង ហើយ​កាត់​វា​ពេល​ក្រោយ   ។ បិទ​លក្ខណៈ​ពិសេស​កម្រិត​ខ្ពស់​មួយ​ចំនួន   ។</translation>
+        </message>
+        <message>
+            <source>Error: Specified data directory "%1" cannot be created.</source>
+            <translation>កំហុស   ៖ មិន​អាច​បង្កើត​ថត​ទិន្នន័យ "%1" ដែល​បាន​បញ្ជាក់​បាន​ឡើយ   ។</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>ជ្រើសរើសថតទិន្នន័យ</translation>
+        </message>
+        <message>
+            <source>At least %1 GB of data will be stored in this directory, and it will grow over time.</source>
+            <translation>យ៉ាងហោចណាស់%1 ជីកាបៃ​នៃ​ទិន្នន័យ​នឹង​ត្រូវ​បាន​រក្សាទុក​ក្នុង​ថត​នេះ ហើយ​វា​នឹង​រីក​ធំ​ឡើង​តាម​ពេល​វេលា   ។</translation>
+        </message>
+        <message>
+            <source>Approximately %1 GB of data will be stored in this directory.</source>
+            <translation>ប្រហែល%1 ជីកាបៃ​នៃ​ទិន្នន័យ​នឹង​ត្រូវ​បាន​រក្សាទុក​ក្នុង​ថត​នេះ   ។</translation>
+        </message>
+        <message>
+            <source>%1 will download and store a copy of the Nito block chain.</source>
+            <translation>%1 នឹង​ទាញយក និង​រក្សាទុក​ច្បាប់​ចម្លង​នៃ​ខ្សែ​ប្លុក Nito   ។</translation>
+        </message>
+        <message>
+            <source>The wallet will also be stored in this directory.</source>
+            <translation>កាបូប​នឹង​ត្រូវ​បាន​រក្សាទុក​ក្នុង​ថត​នេះ​ផងដែរ   ។</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
         <message>
             <source>version</source>
             <translation>ជំនាន់</translation>
+        </message>
+        <message>
+            <source>About %1</source>
+            <translation>អំពី(A) %1</translation>
+        </message>
+        <message>
+            <source>Command-line options</source>
+            <translation>ជំរើសខំមែនឡាញ(C)</translation>
         </message>
     </context>
     <context>
@@ -1312,7 +1728,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>ការ​ប៉ុនប៉ង​ចំណាយ NITO ដែល​ប៉ះពាល់​ដោយ​ប្រតិបត្តិការ​ដែល​មិន​ទាន់​បង្ហាញ​នឹង​មិន​ត្រូវ​បាន​ទទួល​យក​ដោយ​បណ្ដាញ​ទេ   ។</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1360,15 +1776,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>ទិន្នន័យប្រវត្តិសាស្រ្ត Wallet</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>មិនស្គាល់...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>ប្រតិបត្តិការ​ថ្មីៗ​នេះ​ប្រហែល​ជា​មិន​អាច​មើល​ឃើញ​នៅ​ឡើយ​ទេ ដូច្នេះ​សល់​កាបូប​របស់​អ្នក​ប្រហែល​ជា​មិន​ត្រឹមត្រូវ   ។ ព័ត៌មាន​នេះ​នឹង​ត្រឹមត្រូវ​នៅពេល​កាបូប​របស់​អ្នក​បាន​បញ្ចប់​ការ​ធ្វើ​សមកាលកម្ម​ជាមួយ​បណ្ដាញ Nito ដូច​បាន​រៀបរាប់​លម្អិត​ខាង​ក្រោម   ។</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 បច្ចុប្បន្ន​កំពុង​ធ្វើ​សមកាលកម្ម   ។ វា​នឹង​ទាញយក​បឋមកថា និង​ប្លុក​ពី​គូ និង​ធ្វើ​ឲ្យ​ពួកវា​មាន​សុពលភាព​រហូត​ដល់​ដល់​ចុង​នៃ​ខ្សែ​ប្លុក   ។</translation>
         </message>
     </context>
     <context>
@@ -1385,6 +1805,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>ថតចម្លងអាសយដ្ឋាណពីក្ដារតម្រៀប</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>បើក Nito URI</translation>
         </message>
     </context>
     <context>
@@ -1503,7 +1927,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>ភ្ជាប់ទៅកាន់បណ្តាញប៊ឺតខញតាមរយៈ​ SOCKS5 proxy។</translation>
+            <translation>តភ្ជាប់​ទៅ​បណ្ដាញ Nito តាម​ប្រូកស៊ី SOCKS5   ។</translation>
         </message>
         <message>
             <source>&amp;Port:</source>
@@ -1568,31 +1992,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>អនុញ្ញាត​ឲ្យ​ទទួល​អាសយដ្ឋាន Bech32x ឯកជន</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>អនុញ្ញាត​អាសយដ្ឋាន​ទទួល​ចាស់/ P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>បង្ហាញ​អាសយដ្ឋាន​ទទួល​ឯកជន Bech32x សមតុល្យ​ឯកជន និង​វត្ថុ​បញ្ជា​សមតុល្យ​ឯកជន​បន្ទាប់​ពី​ប្លុក​ធ្វើ​ឲ្យ​សកម្ម   ។</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>បង្ហាញប្រភេទប្រភេទអាសយដ្ឋាន (P2PKH) និង P2SH-SegWit នៅក្នុងអ្នកជ្រើសប្រភេទអេក្រង់ទទួល។</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>ខ្សែស្រឡាយដំណើរការសម្រាប់ភស្តុតាង Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>ស្វ័យប្រវត្តិ</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>កំណត់​ខ្សែស្រឡាយ​ស៊ីភីយូ​សម្រាប់​បង្កើត​ភស្តុតាង​ប្រតិបត្តិការ​ឯកជន   ។ ប្រើ​ដោយ​ស្វ័យប្រវត្តិ​រហូត​ដល់%1 ខ្សែស្រឡាយ​ដែល​មាន   ។</translation>
         </message>
         <message>
             <source>&amp;Cancel</source>
@@ -1601,6 +2025,180 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;យល់ព្រម</translation>
+        </message>
+        <message>
+            <source>Prune &amp;block storage to</source>
+            <translation>Prune &amp;Block Storage បាន</translation>
+        </message>
+        <message>
+            <source>Reverting this setting requires re-downloading the entire blockchain.</source>
+            <translation>ការ​ត្រឡប់​ការ​កំណត់​នេះ​ត្រូវការ​ការ​ទាញ​យក​ឡើងវិញ​ទាំង​មូល blockchain.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>(0 = auto, &lt;0 = leave that many cores free)</source>
+            <translation>(0 = ស្វ័យប្រវត្តិ &lt;0= ទុក​ថា​ច្រើន​ថា​ខួរក្បាល​ឥតគិតថ្លៃ)</translation>
+        </message>
+        <message>
+            <source>Whether to show coin control features or not.</source>
+            <translation>ថា​តើ​ត្រូវ​បង្ហាញ​លក្ខណៈ​ពិសេស​វត្ថុ​បញ្ជា​រូបិយប័ណ្ណ​ឬ​អត់   ។</translation>
+        </message>
+        <message>
+            <source>Enable coin &amp;control features</source>
+            <translation>បើកមុខងារគ្រប់គ្រងកាក់ (&amp;C)</translation>
+        </message>
+        <message>
+            <source>If you disable the spending of unconfirmed change, the change from a transaction cannot be used until that transaction has at least one confirmation. This also affects how your balance is computed.</source>
+            <translation>បើ​អ្នក​បិទ​ការ​ចំណាយ​នៃ​ការ​ផ្លាស់ប្ដូរ​ដែល​មិន​បាន​អះអាង ការ​ផ្លាស់ប្ដូរ​ពី​ប្រតិបត្តិការ​មួយ​មិន​អាច​ត្រូវ​បាន​ប្រើ​រហូត​ដល់​ប្រតិបត្តិការ​នោះ​មាន​ការ​អះអាង​យ៉ាង​ហោច​ណាស់​មួយ   ។ នេះ​ក៏​មាន​ឥទ្ធិពល​លើ​របៀប​ដែល​សល់​របស់​អ្នក​ត្រូវ​បាន​គណនា​ដែរ   ។</translation>
+        </message>
+        <message>
+            <source>&amp;Spend unconfirmed change</source>
+            <translation>ចាយប្រាក់អាប់ដែលមិនទាន់បានបញ្ជាក់ (&amp;S)</translation>
+        </message>
+        <message>
+            <source>&amp;Network</source>
+            <translation>បណ្តាញ (&amp;N)</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
+            <translation>ដោយស្វ័យប្រវត្តិបើកទ្វារអតិថិជន Nito នៅលើ router ។ នេះធ្វើការតែនៅពេលដែល router របស់អ្នកគាំទ្រ UPnP ហើយវាអាចធ្វើបាន។</translation>
+        </message>
+        <message>
+            <source>Map port using &amp;UPnP</source>
+            <translation>ផែនទី​ច្រក​ដោយ​ប្រើ &amp;UPnP</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>ផែនទី​ច្រក​ដោយ​ប្រើ NA&amp;T-PMP</translation>
+        </message>
+        <message>
+            <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
+            <translation>តភ្ជាប់​តាម​ប្រូកស៊ី SO&amp;CKS5 (ប្រូកស៊ី​លំនាំដើម)   ៖</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>&amp;IP ប្រូកស៊ី   ៖</translation>
+        </message>
+        <message>
+            <source>IP address of the proxy (e.g. IPv4: 127.0.0.1 / IPv6: ::1)</source>
+            <translation>អាសយដ្ឋាន IP របស់​ប្រូកស៊ី (ឧ. IPv4: 127. 0. 0. 1 / IPv6: :: 1)</translation>
+        </message>
+        <message>
+            <source>Port of the proxy (e.g. 9050)</source>
+            <translation>ច្រក​របស់​ប្រូកស៊ី (ឧ. 9050)</translation>
+        </message>
+        <message>
+            <source>Used for reaching peers via:</source>
+            <translation>ការប្រើប្រាស់ដើម្បីទទួលបាន peers ដោយ:</translation>
+        </message>
+        <message>
+            <source>Shows if the supplied default SOCKS5 proxy is used to reach peers via this network type.</source>
+            <translation>បង្ហាញ ថា ប្រសិនបើ SOCKS5 proxy ដែលបានផ្គត់ផ្គង់ដោយផ្គត់បែន ត្រូវបានប្រើ ដើម្បីជួបប្រជុំគ្នាតាមរយៈប្រភេទបណ្តាញនេះ។</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>តភ្ជាប់​ទៅ​បណ្ដាញ Nito តាម​ប្រូកស៊ី SOCKS5 ដាច់​ដោយ​ឡែក​សម្រាប់​សេវា Tor onion   ។</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>ប្រើ​ប្រូកស៊ី SOCKS&amp;5 ដាច់​ដោយ​ឡែក​ដើម្បី​ទៅ​ដល់​អ្នក​ដូចគ្នា​តាម​រយៈ​សេវា Tor onion   ៖</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>បង្ហាញ​រូបតំណាង​នៅ​ក្នុង​ថាស​ប្រព័ន្ធ   ។</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>បង្ហាញរូបតំណាងនៅថាសប្រព័ន្ធ (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Show only a tray icon after minimizing the window.</source>
+            <translation>បង្ហាញ​តែ​រូបតំណាង​ថាស​ប៉ុណ្ណោះ បន្ទាប់​ពី​បង្រួម​បង្អួច​អប្បបរមា   ។</translation>
+        </message>
+        <message>
+            <source>&amp;Minimize to the tray instead of the taskbar</source>
+            <translation>បង្រួមទៅថាសប្រព័ន្ធជំនួសរបារភារកិច្ច (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Minimize instead of exit the application when the window is closed. When this option is enabled, the application will be closed only after selecting Exit in the menu.</source>
+            <translation>បង្រួម​អប្បបរមា​ជំនួស​ឲ្យ​ចេញ​ពី​កម្មវិធី ពេល​បង្អួច​ត្រូវ​បាន​បិទ   ។ ពេល​ជម្រើស​នេះ​ត្រូវ​បាន​បើក កម្មវិធី​នឹង​ត្រូវ​បាន​បិទ​តែ​បន្ទាប់​ពី​ជ្រើស ចេញ នៅ​ក្នុង​ម៉ឺនុយ   ។</translation>
+        </message>
+        <message>
+            <source>M&amp;inimize on close</source>
+            <translation>បង្រួមពេលបិទ (&amp;I)</translation>
+        </message>
+        <message>
+            <source>User Interface &amp;language:</source>
+            <translation>ភាសា​ចំណុច​ប្រទាក់​អ្នក​ប្រើ   ៖ (&amp;L)</translation>
+        </message>
+        <message>
+            <source>The user interface language can be set here. This setting will take effect after restarting %1.</source>
+            <translation>ភាសា​ចំណុច​ប្រទាក់​អ្នក​ប្រើ​អាច​ត្រូវ​បាន​កំណត់​នៅ​ទីនេះ   ។ ការ​កំណត់​នេះ​នឹង​មាន​ប្រសិទ្ធិភាព​បន្ទាប់​ពី​ចាប់ផ្ដើម%1 ឡើង​វិញ   ។</translation>
+        </message>
+        <message>
+            <source>&amp;Unit to show amounts in:</source>
+            <translation>ឯកតា​ត្រូវ​បង្ហាញ​ចំនួន​ក្នុង   ៖ (&amp;U)</translation>
+        </message>
+        <message>
+            <source>Choose the default subdivision unit to show in the interface and when sending coins.</source>
+            <translation>ជ្រើស​ឯកតា​ចែក​ជា​ផ្នែក​លំនាំដើម​ដែល​ត្រូវ​បង្ហាញ​នៅ​ក្នុង​ចំណុច​ប្រទាក់ និង​ពេល​ផ្ញើ​រូបិយប័ណ្ណ   ។</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>ពុម្ពអក្សរនៅក្នុងផ្ទាំងទិដ្ឋភាពទូទៅ៖ </translation>
+        </message>
+        <message>
+            <source>Open the %1 configuration file from the working directory.</source>
+            <translation>បើក​ឯកសារ​កំណត់​រចនា​សម្ព័ន្ធ%1 ពី​ថត​ការងារ   ។</translation>
+        </message>
+        <message>
+            <source>Open Configuration File</source>
+            <translation>បើក​ឯកសារ​កំណត់​រចនាសម្ព័ន្ធ</translation>
+        </message>
+        <message>
+            <source>Reset all client options to default.</source>
+            <translation>កំណត់​ជម្រើស​ម៉ាស៊ីន​ភ្ញៀវ​ទាំងអស់​ទៅ​លំនាំដើម​ឡើង​វិញ   ។</translation>
+        </message>
+        <message>
+            <source>default</source>
+            <translation>លំនាំដើម</translation>
+        </message>
+        <message>
+            <source>none</source>
+            <translation>គ្មាន</translation>
+        </message>
+        <message>
+            <source>Client restart required to activate changes.</source>
+            <extracomment>Text explaining that the settings changed will not come into effect until the client is restarted.</extracomment>
+            <translation>អ្នកប្រើប្រាស់តម្រូវការដើម្បីដំឡើងការផ្លាស់ប្តូរ។</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>ការ​កំណត់​បច្ចុប្បន្ន​នឹង​ត្រូវ​បាន​បម្រុង​ទុក​នៅ "%1"   ។</translation>
+        </message>
+        <message>
+            <source>The configuration file could not be opened.</source>
+            <translation>មិនអាច​បើក​ឯកសារ​កំណត់​រចនាសម្ព័ន្ធ​បានទេ   ។</translation>
+        </message>
+        <message>
+            <source>The supplied proxy address is invalid.</source>
+            <translation>អាសយដ្ឋាន proxy ដែលបានផ្តល់ជូនគឺមិនមានសិទ្ធិ។</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1619,7 +2217,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>ព័ត៏មានបានបង្ហាញអាចហួសសពុលភាព។ កាបូបអេឡិចត្រូនិចរបស់អ្នកធ្វើសមកាលកម្មជាមួយនឹងបណ្តាញប៊ីតខញដោយស្វ័យប្រវត្ត បន្ទាប់ពីមានការតភ្ជាប់ ប៉ុន្តែដំណើរការនេះមិនទាន់បានបញ្ចប់នៅឡើយ។</translation>
+            <translation>ព័ត៌មាន​ដែល​បាន​បង្ហាញ​អាច​មិន​ទាន់​ទាន់សម័យ​ទេ   ។ កាបូប​របស់​អ្នក​ធ្វើ​សមកាលកម្ម​ដោយ​ស្វ័យប្រវត្តិ​ជាមួយ​បណ្ដាញ Nito បន្ទាប់​ពី​ការ​តភ្ជាប់​ត្រូវ​បាន​បង្កើត ប៉ុន្តែ​ដំណើរការ​នេះ​មិន​ទាន់​បាន​បញ្ចប់​នៅ​ឡើយ​ទេ   ។</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -1659,11 +2257,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>ថ្លា   ៖</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>ឯកជន   ៖</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1687,7 +2285,35 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>កំពុង​វិភាគ​កាបូប   ។ ថ្លា និង​តុល្យភាព​ឯកជន​អាច​នៅ​តែ​ផ្ទុក​នៅ​ឡើយ​ទេ   ។</translation>
+        </message>
+        <message>
+            <source>Mined balance in watch-only addresses that has not yet matured</source>
+            <translation>សមតុល្យបានពីការជីកនៅអាសយដ្ឋានសម្រាប់តាមដានប៉ុណ្ណោះ ដែលមិនទាន់ដល់ពេលអាចចាយបាន</translation>
+        </message>
+        <message>
+            <source>Current total balance in watch-only addresses</source>
+            <translation>សមតុល្យ​សរុប​បច្ចុប្បន្ន​នៅ​ក្នុង​អាសយដ្ឋាន​តែ​មើល​ប៉ុណ្ណោះ</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>សមតុល្យដែលអាចចាយបានក្នុង UTXO ថ្លា</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>សមតុល្យដែលអាចចាយបានក្នុងក្រដាសប្រាក់ឯកជន</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>ចេញ​ផ្សាយ</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>បាន​ធ្វើ​ឲ្យ​របៀប​ឯកជន​សកម្ម​សម្រាប់​ផ្ទាំង​ទិដ្ឋភាព​ទូទៅ   ។ ដើម្បីបង្ហាញគុណភាពរបស់អ្នក, សូមចុច Settings-&gt;Mask values ។</translation>
         </message>
     </context>
     <context>
@@ -1793,6 +2419,54 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Transaction status is unknown.</source>
             <translation>ស្ថានភាពប្រត្តិបត្តិការមិនត្រូវបានស្គាល់។</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>ប្រតិបត្តិការ PSBT</translation>
+        </message>
+        <message>
+            <source>Sign Tx</source>
+            <translation>ចុះហត្ថលេខា Tx</translation>
+        </message>
+        <message>
+            <source>Broadcast Tx</source>
+            <translation>ផ្សាយ Tx</translation>
+        </message>
+        <message>
+            <source>Failed to load transaction: %1</source>
+            <translation>មិនជោគជ័យក្នុងការបង្ហាញប្រត្តិបត្តិការៈ %1</translation>
+        </message>
+        <message>
+            <source>Failed to sign transaction: %1</source>
+            <translation>មិនជោគជ័យក្នុងការចុះហត្ថលេខាលើប្រត្តិបត្តិការៈ %1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>បានផ្សាយប្រតិបត្តិការដោយជោគជ័យ! លេខសម្គាល់ប្រតិបត្តិការ៖ %1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>ផ្សព្វផ្សាយប្រត្តិបត្តិការមិនជោគជ័យៈ %1</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>ការព្រមាន! PSBT ឯកជននេះមានព័ត៌មានរសើបអំពីប្រតិបត្តិការ។ សូមចម្លង ឬរក្សាទុកវានៅទីតាំងដែលទុកចិត្តបានប៉ុណ្ណោះ។</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>ផ្ញើ%1ទៅ%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>ផ្ញើ %1 ជាឯកជនទៅ %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>ប្រាក់អាប់ដែលត្រឡប់មកវិញជាឯកជន</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>ទម្រង់នៃបំណងចុះហត្ថលេខាលើប្រតិបត្តិការឯកជនមិនត្រឹមត្រូវទេ។</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -1807,6 +2481,26 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <translation>មិនអាចដំណើរការសំណើបង់ប្រាក់បានទេព្រោះ BIP70 មិនត្រូវបានគាំទ្រ។
 ដោយសារបញ្ហាសុវត្ថិភាពរីករាលដាលនៅក្នុង BIP70 វាត្រូវបានណែនាំយ៉ាងខ្លាំងថាការណែនាំរបស់ពាណិជ្ជករណាមួយដើម្បីប្តូរកាបូបមិនត្រូវបានអើពើ។
 ប្រសិនបើអ្នកកំពុងទទួលបានកំហុសនេះ អ្នកគួរតែស្នើសុំពាណិជ្ជករផ្តល់ URI ដែលត្រូវគ្នា BIP21។</translation>
+        </message>
+        <message>
+            <source>Cannot start nito: click-to-pay handler</source>
+            <translation>មិនអាចចាប់ផ្តើម nito: Click-to-pay handler</translation>
+        </message>
+        <message>
+            <source>URI handling</source>
+            <translation>ប្រតិបត្តិការ URI</translation>
+        </message>
+        <message>
+            <source>'nito://' is not a valid URI. Use 'nito:' instead.</source>
+            <translation>'nito://' មិនជា URI ដែលមានសិទ្ធិ។ ប្រើ 'nito:' ជំនួស​វិញ   ។</translation>
+        </message>
+        <message>
+            <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
+            <translation>URI មិន​អាច​ញែក​បាន​ទេ  ! នេះ​អាច​បណ្ដាល​មក​ពី​អាសយដ្ឋាន Nito មិន​ត្រឹមត្រូវ ឬ​ប៉ារ៉ាម៉ែត្រ URI ដែល​មាន​លក្ខណៈ​មិន​ត្រឹមត្រូវ   ។</translation>
+        </message>
+        <message>
+            <source>Payment request file handling</source>
+            <translation>ការ​ដោះស្រាយ​ឯកសារ​សំណើ​ការ​ទូទាត់</translation>
         </message>
     </context>
     <context>
@@ -1845,6 +2539,31 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Network</source>
             <extracomment>Title of Peers Table column which states the network the peer connected through.</extracomment>
             <translation>បណ្តាញ</translation>
+        </message>
+        <message>
+            <source>Inbound</source>
+            <extracomment>An Inbound Connection from a Peer.</extracomment>
+            <translation>ការចូល</translation>
+        </message>
+        <message>
+            <source>Outbound</source>
+            <extracomment>An Outbound Connection to a Peer.</extracomment>
+            <translation>ការ outbound</translation>
+        </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>ថ្នាំងដៃគូ</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
+        </message>
+        <message>
+            <source>User Agent</source>
+            <extracomment>Title of Peers Table column which contains the peer's User Agent string.</extracomment>
+            <translation>ភ្នាក់ងារ​អ្នក​ប្រើ</translation>
         </message>
     </context>
     <context>
@@ -2095,6 +2814,304 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Never</source>
             <translation>មិនដែល</translation>
         </message>
+        <message>
+            <source>Node window</source>
+            <translation>បង្អួច​ថ្នាំង</translation>
+        </message>
+        <message>
+            <source>Client version</source>
+            <translation>កំណែកម្មវិធី</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>User Agent</source>
+            <translation>ភ្នាក់ងារ​អ្នក​ប្រើ</translation>
+        </message>
+        <message>
+            <source>Datadir</source>
+            <translation>ថតទិន្នន័យ</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>ដើម្បី​បញ្ជាក់​ទីតាំង​មិន​លំនាំដើម​របស់​ថត​ទិន្នន័យ ប្រើ​ជម្រើស '%1'   ។</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>ថតប្លុក</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>ដើម្បី​បញ្ជាក់​ទីតាំង​មិន​លំនាំដើម​របស់​ថត​ប្លុក​ប្រើ​ជម្រើស '%1'   ។</translation>
+        </message>
+        <message>
+            <source>Block chain</source>
+            <translation>ខ្សែ​ប្លុក</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>កម្ពស់​ប្លុក​បច្ចុប្បន្ន</translation>
+        </message>
+        <message>
+            <source>Memory Pool</source>
+            <translation>អាងចងចាំប្រតិបត្តិការ</translation>
+        </message>
+        <message>
+            <source>Debug log file</source>
+            <translation>ឯកសារ​កំណត់ហេតុ​បំបាត់​កំហុស</translation>
+        </message>
+        <message>
+            <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
+            <translation>បើក​ឯកសារ​កំណត់ហេតុ​បំបាត់​កំហុស%1 ពី​ថត​ទិន្នន័យ​បច្ចុប្បន្ន   ។ វា​អាច​ចំណាយ​ពេល​មួយ​ចំនួន​វិនាទី​សម្រាប់​ឯកសារ​កំណត់ហេតុ​ធំ   ។</translation>
+        </message>
+        <message>
+            <source>&amp;Open</source>
+            <translation>បើក (&amp;O)</translation>
+        </message>
+        <message>
+            <source>&amp;Console</source>
+            <translation>កុងសូល (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Clear console</source>
+            <translation>ជម្រះ​កុងសូល</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>ទិសដៅ និង​ប្រភេទ​នៃ​ការ​តភ្ជាប់​គូ   ៖%1</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>កំណែ​ស្រទាប់​ដឹកជញ្ជូន   ៖%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>ការដឹកជញ្ជូន</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 Session ID string ក្នុង hex, ប្រសិនបើមាន.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>លេខសម្គាល់សម័យ</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>ការប្រព័ន្ធប្រតិបត្តិការអ៊ីនធឺណិតនេះត្រូវបានបណ្តាញតាមរយៈ IPv4, IPv6, Onion, I2P ឬ CJDNS ។</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>ប្លុក​រ៉េឡេ​តូច​ទំហំ​បញ្ជូន​ខ្ពស់ BIP152   ៖%1</translation>
+        </message>
+        <message>
+            <source>Synced Headers</source>
+            <translation>ក្បាលប្លុកដែលបានធ្វើសមកាលកម្ម</translation>
+        </message>
+        <message>
+            <source>Synced Blocks</source>
+            <translation>ប្លុក​ដែល​បាន​ធ្វើ​សមកាលកម្ម</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>ពេលវេលា​កន្លង​ផុត​ចាប់​តាំង​ពី​ប្លុក​ថ្មី​ដែល​ឆ្លងកាត់​ការ​ពិនិត្យ​សុពលភាព​ដំបូង​ត្រូវ​បាន​ទទួល​ពី​គូ​នេះ   ។</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>ពេល​វេលា​កន្លង​ផុត​ចាប់​តាំង​ពី​ការ​ផ្ទេរ​ថ្មី​ដែល​បាន​ទទួល​យក​ទៅ​ក្នុង mempool របស់​យើង​ត្រូវ​បាន​ទទួល​ពី​គូ​នេះ   ។</translation>
+        </message>
+        <message>
+            <source>Ping Time</source>
+            <translation>ពេលវេលា Ping</translation>
+        </message>
+        <message>
+            <source>The duration of a currently outstanding ping.</source>
+            <translation>ថិរវេលា​នៃ​ការ​ពិន្ទុ​ដែល​នៅ​សល់​បច្ចុប្បន្ន</translation>
+        </message>
+        <message>
+            <source>Ping Wait</source>
+            <translation>រយៈពេលរង់ចាំ Ping</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>មីន ភីង</translation>
+        </message>
+        <message>
+            <source>Time Offset</source>
+            <translation>ពេលវេលា Offset</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>ប្រព័ន្ធ​ស្វ័យ​ប្រវត្តិ​ដែល​បាន​ផែនទី​ប្រើ​សម្រាប់​ជម្រើស​គូ​ដែល​មាន​លក្ខណៈ​ច្រើន   ។</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>ប្រព័ន្ធស្វយ័តដែលបានផ្គូផ្គង</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>ចំនួន​សរុប​នៃ​អាសយដ្ឋាន​ដែល​បាន​ទទួល​ពី​គូ​នេះ ដែល​បាន​ដំណើរការ (មិន​រាប់​បញ្ចូល​អាសយដ្ឋាន​ដែល​បាន​ទម្លាក់​ដោយ​សារ​តែ​ការ​កំណត់​អត្រា)   ។</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>ចំនួន​សរុប​នៃ​អាសយដ្ឋាន​ដែល​បាន​ទទួល​ពី​គូ​នេះ ដែល​ត្រូវ​បាន​ទម្លាក់ (មិន​ដំណើរការ) ដោយសារ​តែ​ការ​កំណត់​អត្រា   ។</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>អាសយដ្ឋាន Rate-limited</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Inbound: បានចាប់ផ្តើមដោយ peer</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>ការបញ្ជូនចេញពេញលេញ៖ លំនាំដើម</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: មិនធ្វើការឬការបង្ហាញអាសយដ្ឋាន</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>សៀវភៅ​ដៃ​ចេញ   ៖ បាន​បន្ថែម​ដោយ​ប្រើ​ជម្រើស​កំណត់​រចនា​សម្ព័ន្ធ RPC%1 ឬ%2/%3</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>ចេញ Feeler   ៖ ខ្លី​សម្រាប់​សាកល្បង​អាសយដ្ឋាន</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>ការទាញយកអាសយដ្ឋានតាមការតភ្ជាប់ចេញ៖ ភ្ជាប់រយៈពេលខ្លីដើម្បីស្នើសុំអាសយដ្ឋាន</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>ការរកឃើញ: peer អាចជា v1 ឬ v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1   ៖ មិន​បាន​អ៊ិនគ្រីប ពិធីការ​ដឹកជញ្ជូន​អត្ថបទ​ធម្មតា</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: ពិធីការ​ដឹកជញ្ជូន​ដែល​បាន​អ៊ិនគ្រីប BIP324</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>យើង​បាន​ជ្រើស​គូ​សម្រាប់​ការ​បន្ត​បញ្ជូន​បត់​បែន​ខ្ពស់</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>ដៃគូ​បាន​ជ្រើស​យើង​សម្រាប់​ការ​បន្ត​បញ្ជូន​បត់​បែន​ខ្ពស់</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Disconnect</source>
+            <translation>ផ្ដាច់ការតភ្ជាប់ (&amp;D)</translation>
+        </message>
+        <message>
+            <source>1 &amp;hour</source>
+            <translation>1 ម៉ោង (&amp;H)</translation>
+        </message>
+        <message>
+            <source>1 &amp;week</source>
+            <translation>1 សប្តាហ៍ (&amp;W)</translation>
+        </message>
+        <message>
+            <source>1 &amp;year</source>
+            <translation>1 ឆ្នាំ (&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;Unban</source>
+            <translation>ដកបម្រាម (&amp;U)</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>សូមស្វាគមន៍មកកាន់កុងសូល RPC របស់ %1។
+ប្រើគ្រាប់ចុចព្រួញឡើងចុះដើម្បីមើលប្រវត្តិ និង %2 ដើម្បីសម្អាតអេក្រង់។
+ប្រើ %3 និង %4 ដើម្បីបង្កើន ឬបន្ថយទំហំអក្សរ។
+វាយ %5 ដើម្បីមើលបញ្ជីពាក្យបញ្ជាដែលមាន។
+សម្រាប់ព័ត៌មានបន្ថែមអំពីការប្រើកុងសូលនេះ សូមវាយ %6។
+
+%7ព្រមាន៖ ជនបោកប្រាស់បានបញ្ឆោតអ្នកប្រើឱ្យវាយពាក្យបញ្ជានៅទីនេះ ដើម្បីលួចប្រាក់ពីកាបូបរបស់ពួកគេ។ កុំប្រើកុងសូលនេះ ប្រសិនបើអ្នកមិនយល់ច្បាស់អំពីផលវិបាកនៃពាក្យបញ្ជា។%8</translation>
+        </message>
+        <message>
+            <source>Executing command using "%1" wallet</source>
+            <translation>ប្រត្តិបត្តិបញ្ចារដោយប្រើ​  ៉​%1​​  ៉ កាបូបអេឡិចត្រូនិច</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(គូ   ៖%1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>ដោយ %1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>បង្អួច​ថ្នាំង - [%1]</translation>
+        </message>
+        <message>
+            <source>Ban for</source>
+            <translation>ហាមឃាត់​សម្រាប់</translation>
+        </message>
+        <message>
+            <source>Unknown</source>
+            <translation>មិនស្គាល់</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2112,7 +3129,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>សារជាជម្រើសមួយក្នុងការភ្ជាប់ទៅនឹងសំណើរទូរទាត់ប្រាក់ ដែលនឹងត្រូវបង្ហាញនៅពេលដែលសំណើរត្រូវបានបើក។ កំណត់ចំណាំៈ សារនេះនឹងមិនត្រូវបានបញ្ចូនជាមួយការទូរទាត់ប្រាក់នៅលើបណ្តាញប៊ីតខញ។</translation>
+            <translation>សារ​ស្រេចចិត្ត​ដែល​ត្រូវ​ភ្ជាប់​ទៅ​នឹង​សំណើ​ការ​ទូទាត់ ដែល​នឹង​ត្រូវ​បាន​បង្ហាញ​នៅពេល​ដែល​សំណើ​ត្រូវ​បាន​បើក   ។ ចំណាំ: សារនឹងមិនត្រូវបានផ្ញើជាមួយការទូទាត់លើបណ្តាញ Nito.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
@@ -2200,27 +3217,51 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>ការបង្កើតអាសយដ្ឋាន SegWit ដែលមាន P2SH ដែលចាប់ផ្តើមជាមួយ 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>បង្កើតអាសយដ្ឋានទម្រង់ចាស់ដែលផ្ដើមដោយលេខ 1។</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>បង្កើតអាសយដ្ឋាន SegWit ដើម។</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>ធ្វើ​ឲ្យ​ប្រតិបត្តិការ​ឯកជន​របស់ Nito.network សកម្ម​នៅ​លើ​ប្លុក%1   ។ ការបង្វិលឥឡូវនេះ: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) គឺជាការធ្វើឱ្យប្រសើរឡើងទៅ Bech32, ការគាំទ្រកាបូបនៅតែមានកម្រិត។</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>ការបង្កើតអាសយដ្ឋានទទួល Bech32x Orchard ដែលចាប់ផ្តើមជាមួយ nito1x ។</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>មិនអាចបង្កើតអាសយដ្ឋាន%1ថ្មី</translation>
         </message>
     </context>
     <context>
@@ -2273,6 +3314,10 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Payment information</source>
             <translation>ព័ត៏មានទូរទាត់ប្រាក់</translation>
         </message>
+        <message>
+            <source>Request payment to %1</source>
+            <translation>សំណើរសុំទូរទាត់ប្រាក់ដល់​ %1</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -2299,6 +3344,10 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <source>Requested</source>
             <translation>បានស្នើរសុំ</translation>
+        </message>
+        <message>
+            <source>Message</source>
+            <translation>សារ</translation>
         </message>
     </context>
     <context>
@@ -2349,7 +3398,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>ចំណាយ Bech32x ចំណាំឯកជន. ទុក​ឲ្យ​មិន​បាន​ធីក ដើម្បី​ចំណាយ UTXOs ថ្លា   ។</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2393,7 +3442,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>បញ្ជាក់ថ្លៃផ្ទាល់ខ្លួនក្នុងមួយkB (1,000 byte) នៃទំហំនិម្មិតរបស់ប្រតិបត្តិការ។
 
-ចំណាំ៖ ដោយសារតម្លៃត្រូវបានគណនាលើមូលដ្ឋានក្នុងមួយបៃ អត្រាថ្លៃសេវា "100 satoshis ក្នុងមួយ kvB" សម្រាប់ទំហំប្រតិបត្តិការ 500  byteនិម្មិត (ពាក់កណ្តាលនៃ 1 kvB) ទីបំផុតនឹងផ្តល់ថ្លៃសេវាត្រឹមតែ 50 satoshis ប៉ុណ្ណោះ។</translation>
+ចំណាំ៖ ដោយសារតម្លៃត្រូវបានគណនាលើមូលដ្ឋានក្នុងមួយបៃ អត្រាថ្លៃសេវា "100 nitoshis ក្នុងមួយ kvB" សម្រាប់ទំហំប្រតិបត្តិការ 500  byteនិម្មិត (ពាក់កណ្តាលនៃ 1 kvB) ទីបំផុតនឹងផ្តល់ថ្លៃសេវាត្រឹមតែ 50 nitoshis ប៉ុណ្ណោះ។</translation>
         </message>
         <message>
             <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
@@ -2417,11 +3466,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>ថ្លា   ៖</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>ឯកជន   ៖</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2559,8 +3608,8 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
             <translation>
-                <numerusform>ប៉ាន់ស្មានដើម្បីចាប់ផ្តើមការបញ្ជាក់នៅក្នុង%n(ច្រើន)ប្លុក។</numerusform>
-                <numerusform />
+                <numerusform>បាន​ប៉ាន់ប្រមាណ​ថា​នឹង​ចាប់ផ្ដើម​ការ​អះអាង​ក្នុង​ទំហំ%nប្លុក   ។</numerusform>
+                <numerusform>បាន​ប៉ាន់ប្រមាណ​ថា​នឹង​ចាប់ផ្ដើម​ការ​អះអាង​ក្នុង​ទំហំ%nប្លុក   ។</numerusform>
             </translation>
         </message>
         <message>
@@ -2569,11 +3618,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>សមតុល្យឯកជន</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>តុល្យភាព​ថ្លា</translation>
         </message>
         <message>
             <source>Creating private transaction proof...</source>
@@ -2613,15 +3662,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>ជ្រើស​ចំណាំ​ឯកជន​ដែល​បាន​អះអាង​យ៉ាង​ច្រើន%1   ។</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>បន្ថយ​ចំនួន​អ្នក​ទទួល​ឯកជន   ។</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>កំពុង​រៀបចំ​ប្រតិបត្តិការ​ឯកជន...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2699,6 +3748,113 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>មិនអាចកំណត់ចំនួនទឹកប្រាក់អតិបរមាដែលអាចផ្ញើភ្លាមៗបានទេ</translation>
         </message>
+        <message>
+            <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
+            <translation>ការ​ប្រើ​ការ​បង់​ប្រាក់​ជំនួស​អាច​នាំ​ឲ្យ​ការ​ផ្ញើ​ប្រតិបត្តិការ​ដែល​នឹង​ចំណាយ​ពេល​ច្រើន​ម៉ោង ឬ ថ្ងៃ (ឬ មិន​ដែល​) ដើម្បី​អះអាង   ។ ពិចារណា​ជ្រើស​ថ្លៃ​របស់​អ្នក​ដោយ​ដៃ ឬ​រង់ចាំ​រហូត​ដល់​អ្នក​បាន​ធ្វើ​ឲ្យ​ខ្សែ​ស្រឡាយ​ពេញលេញ​មាន​សុពលភាព   ។</translation>
+        </message>
+        <message>
+            <source>Warning: Fee estimation is currently not possible.</source>
+            <translation>ព្រមាន   ៖ ការ​ប៉ាន់ប្រមាណ​ថ្លៃ​បច្ចុប្បន្ន​មិន​អាច​ធ្វើ​បាន​ទេ   ។</translation>
+        </message>
+        <message>
+            <source>Hide transaction fee settings</source>
+            <translation>លាក់​ការ​កំណត់​ថ្លៃ​ប្រតិបត្តិការ</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>ក្នុង​មួយ​គីឡូបៃ</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>នៅពេលដែលមានទំហំប្រតិបត្តិការតិចជាងទំហំនៅក្នុងប្លុក, អ្នកដែករថយន្តនិងអ្នកដែករន្ធអាចអនុវត្តទូទាត់ទាប។ ការបង់តែថ្លៃអប្បបរមានេះគឺគ្រាន់តែល្អ, ប៉ុន្តែត្រូវដឹងថានេះអាចបណ្តាលឱ្យមានការផ្ទៀងផ្ទាត់ប្រតិបត្តិការមិនដែលម្តងទៀតមានតម្រូវការច្រើនសម្រាប់ប្រតិបត្តិការ Nito ជាងបណ្តាញអាចដំណើរការ.</translation>
+        </message>
+        <message>
+            <source>Custom:</source>
+            <translation>ផ្ទាល់ខ្លួន   ៖</translation>
+        </message>
+        <message>
+            <source>Enable Replace-By-Fee</source>
+            <translation>បើកមុខងារជំនួសដោយបង្កើនថ្លៃសេវា</translation>
+        </message>
+        <message>
+            <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
+            <translation>ជាមួយ Replace-By-Fee (BIP-125) អ្នក អាច បង្កើន ថ្លៃ ប្រតិបត្តិការ បន្ទាប់ពី វា ត្រូវ បាន ផ្ញើ ។ ដោយគ្មាននេះ, ថ្លៃខ្ពស់អាចត្រូវបានផ្ដល់អនុសាសន៍ដើម្បីសងការកើនឡើងហានិភ័យការពន្យារពេលប្រតិបត្តិការ.</translation>
+        </message>
+        <message>
+            <source>Copy after fee</source>
+            <translation>ចម្លង​បន្ទាប់​ពី​បង់​ថ្លៃ</translation>
+        </message>
+        <message>
+            <source>Copy bytes</source>
+            <translation>ចម្លង​បៃ</translation>
+        </message>
+        <message>
+            <source>Copy change</source>
+            <translation>ចម្លងការផ្លាស់ប្តូរ</translation>
+        </message>
+        <message>
+            <source>%1 (%2 blocks)</source>
+            <translation>%1 (%2 ប្លុក)</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>បង្កើតដោយមិនចុះហត្ថលេខា (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>បង្កើត​កា​រផ្ទេរ​ប្រាក់​ Nito ដែល​បាន​ចុះហត្ថលេខា​ជា​ផ្នែក (PSBT) សម្រាប់​ប្រើ​ជាមួយ​កាបូប​ក្រៅ​បណ្ដាញ%1 ឬ​កាបូប​ផ្នែក​រឹង​ដែល​ឆបគ្នា​ជាមួយ PSBT   ។</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 ពី​កាបូប '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 ទៅ '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to %2</source>
+            <translation>%1​ ទៅ %2</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>សូមពិនិត្យមើលការផ្តល់ជូនពាណិជ្ជកម្មរបស់អ្នក។ វា​នឹង​បង្កើត​កា​រផ្ទេរ​ប្រាក់​ Nito ដែល​បាន​ចុះហត្ថលេខា​ជា​ផ្នែក (PSBT) ដែល​អ្នក​អាច​រក្សាទុក ឬ​ចម្លង ហើយ​ចុះហត្ថលេខា​ជាមួយ ឧទាហរណ៍ កាបូប​ក្រៅ​បណ្ដាញ%1 ឬ​កាបូប​ផ្នែក​រឹង​ដែល​ឆបគ្នា​ជាមួយ PSBT   ។</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>ប្រភព​ថវិកា</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>មិន ផ្ដល់ សញ្ញា ជំនួស ដោយ ថ្លៃ, BIP-125.</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>ដើម្បី​ពិនិត្យ​មើល​បញ្ជី​អ្នក​ទទួល ចុច "បង្ហាញ​សេចក្ដី​លម្អិត..."</translation>
+        </message>
+        <message>
+            <source>The total exceeds your balance when the %1 transaction fee is included.</source>
+            <translation>ចំនួនសរុបលើសសមតុល្យរបស់អ្នកនៅពេលដែលកម្រៃប្រត្តិបត្តិការ%1ត្រូវបានបូកបញ្ចូល។</translation>
+        </message>
+        <message>
+            <source>A fee higher than %1 is considered an absurdly high fee.</source>
+            <translation>កម្រៃខ្ពស់ជាង %1 ចាត់ទុកថាតម្លៃមិនសមស្រប។​</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>កាបូប​មាន UTXOs តិច​ច្រើន   ។ ចំនួន​ត្រូវ​បាន​កាត់​បន្ថយ​ទៅ​តម្លៃ​ធំ​បំផុត​ដែល​សម​ក្នុង​ប្រតិបត្តិការ​ស្តង់ដារ​មួយ   ។ ផ្ញើ​ម្ដង​ទៀត​បន្ទាប់​ពី​ការ​អះអាង​ដើម្បី​បន្ត​ការ​បញ្ចូល​គ្នា   ។</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2720,7 +3876,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>អាសយដ្ឋានប៊ីតខញក្នុងការបញ្ចូនការទូរទាត់ប្រាក់ទៅកាន់</translation>
+            <translation>អាសយដ្ឋាន Nito ដើម្បី​ផ្ញើ​ការ​ទូទាត់​ទៅ</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -2741,6 +3897,30 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Enter a label for this address to add it to the list of used addresses</source>
             <translation>បញ្ចូលស្លាក​សញ្ញាមួយ សម្រាប់អាសយដ្ឋាននេះ ដើម្បីបញ្ចូលវាទៅក្នងបញ្ចីរអាសយដ្ឋានដែលបានប្រើប្រាស់</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>ចំនួន​ដែល​ត្រូវ​ផ្ញើ​ក្នុង​ឯកតា​ដែល​បាន​ជ្រើស</translation>
+        </message>
+        <message>
+            <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+            <translation>ថ្លៃ​នឹង​ត្រូវ​បាន​ដក​ចេញ​ពី​ចំនួន​ដែល​បាន​ផ្ញើ   ។ អ្នក​ទទួល​នឹង​ទទួល​បាន NITO តិច​ជាង​អ្នក​បញ្ចូល​ក្នុង​វាល​ចំនួន   ។ បើ​អ្នក​ទទួល​ច្រើន​ត្រូវ​បាន​ជ្រើស ថ្លៃ​ត្រូវ​បាន​ចែក​ជា​ពីរ​ស្មើ​គ្នា   ។</translation>
+        </message>
+        <message>
+            <source>S&amp;ubtract fee from amount</source>
+            <translation>ដកថ្លៃសេវាពីចំនួនប្រាក់ (&amp;U)</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>សារ​ដែល​បាន​ភ្ជាប់​ទៅ Nito: URI ដែល​នឹង​ត្រូវ​បាន​រក្សាទុក​ជាមួយ​នឹង​ប្រតិបត្តិការ​សម្រាប់​សេចក្ដី​យោង​របស់​អ្នក   ។ ចំណាំ   ៖ សារ​នេះ​នឹង​មិន​ត្រូវ​បាន​ផ្ញើ​តាម​បណ្ដាញ Nito ទេ   ។</translation>
         </message>
     </context>
     <context>
@@ -2778,7 +3958,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>អាសយដ្ឋានប៊ីតខញនេះ ចុះហត្ថលេខានៅលើសារ</translation>
+            <translation>អាសយដ្ឋាន Nito ដើម្បី​ចុះហត្ថលេខា​សារ​ជាមួយ</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -2802,7 +3982,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>ចុះហត្ថលេខាលើសារនេះដើម្បីបង្ហាញថាលោកអ្នកជាម្ចាស់អាសយដ្ឋានប៊ីតខញ</translation>
+            <translation>ចុះហត្ថលេខា​សារ​ដើម្បី​បញ្ជាក់​ថា​អ្នក​ជា​ម្ចាស់​អាសយដ្ឋាន Nito នេះ</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -2830,7 +4010,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>ផ្ទៀងផ្ទាត់សារដើម្បីធានាថាវាត្រូវបានចុះហត្ថលេខាជាមួយនឹងអាសយដ្ឋានប៊ីតខញជាក់លាក់។</translation>
+            <translation>ផ្ទៀងផ្ទាត់​សារ​ដើម្បី​ធានា​ថា​វា​បាន​ចុះហត្ថលេខា​ជាមួយ​អាសយដ្ឋាន Nito ដែល​បាន​បញ្ជាក់</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -2887,6 +4067,34 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Message verified.</source>
             <translation>សារត្រូវបានផ្ទៀងផ្ទាត់។</translation>
+        </message>
+        <message>
+            <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
+            <translation>អ្នក​អាច​ចុះ​ហត្ថលេខា​លើ​សារ/​កិច្ច​ព្រមព្រៀង​ជាមួយ​អាសយដ្ឋាន​របស់​អ្នក​ដើម្បី​បង្ហាញ​ថា​អ្នក​អាច​ទទួល​បាន NITO ដែល​បាន​ផ្ញើ​ទៅ​ពួកគេ ។ សូម​ប្រុងប្រយ័ត្ន​កុំ​ចុះហត្ថលេខា​អ្វី​ដែល​មិន​ច្បាស់លាស់ ឬ​ចៃដន្យ ព្រោះ​ការ​វាយប្រហារ​ក្លែងក្លាយ​អាច​ព្យាយាម​លួងលោម​អ្នក​ឲ្យ​ចុះហត្ថលេខា​អត្តសញ្ញាណ​របស់​អ្នក​ទៅ​ពួក​គេ   ។ ចុះហត្ថលេខា​តែ​លើ​សេចក្តីថ្លែងការណ៍​លម្អិត​ពេញលេញ​ដែល​អ្នក​យល់ព្រម​ប៉ុណ្ណោះ   ។</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>សូមបញ្ចូលអាសយដ្ឋានអ្នកទទួល សារ (ចម្លងការចុះបន្ទាត់ ដកឃ្លា ថេប ជាដើមឱ្យបានត្រឹមត្រូវទាំងស្រុង) និងហត្ថលេខាខាងក្រោម ដើម្បីផ្ទៀងផ្ទាត់សារ។ កុំបកស្រាយហត្ថលេខាលើសពីខ្លឹមសារនៃសារដែលបានចុះហត្ថលេខា ដើម្បីជៀសវាងការបោកបញ្ឆោតដោយភាគីកណ្ដាល។ នេះគ្រាន់តែបញ្ជាក់ថាអ្នកចុះហត្ថលេខាអាចទទួលប្រាក់តាមអាសយដ្ឋាននេះប៉ុណ្ណោះ។ វាមិនអាចបញ្ជាក់ថាអ្នកនោះជាអ្នកផ្ញើក្នុងប្រតិបត្តិការណាមួយបានទេ!</translation>
+        </message>
+        <message>
+            <source>The Nito address the message was signed with</source>
+            <translation>អាសយដ្ឋាន Nito ដែល​សារ​ត្រូវ​បាន​ចុះហត្ថលេខា​ជាមួយ</translation>
+        </message>
+        <message>
+            <source>The entered address does not refer to a key.</source>
+            <translation>អាសយដ្ឋាន​ដែល​បាន​បញ្ចូល​មិន​យោង​ទៅ​កូនសោ​ទេ   ។</translation>
+        </message>
+        <message>
+            <source>Private key for the entered address is not available.</source>
+            <translation>កូនសោ​ឯកជន​សម្រាប់​អាសយដ្ឋាន​ដែល​បាន​បញ្ចូល​មិន​អាច​ប្រើ​បាន​ទេ   ។</translation>
         </message>
     </context>
     <context>
@@ -2949,9 +4157,9 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>ការកើនឡើងនៅក្នុង %n ប្លុកបន្ថែមទៀត</numerusform>
+                <numerusform>ការកើនឡើងនៅក្នុង %n ប្លុកបន្ថែមទៀត</numerusform>
             </translation>
         </message>
         <message>
@@ -3000,23 +4208,108 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>អាសយដ្ឋាន​ប្រភព​មិន​អាច​ប្រើ​បាន</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>អាសយដ្ឋាន​បញ្ចូល%1</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>បង្ហាញ​អាសយដ្ឋាន​បញ្ចូល</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>លាក់​អាសយដ្ឋាន​បញ្ចូល</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>មួយចំនួននៃអាសយដ្ឋាន input មិនអាចរកបាន។</translation>
+        </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>ប៉ះទង្គិច​ជាមួយ​ប្រតិបត្តិការ​ដែល​មាន​ការ​អះអាង%1</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/ មិនបានបញ្ជាក់, នៅលើថ្មគំនិត</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/ មិនបានបញ្ជាក់, មិននៅក្នុងថ្នាំកូត</translation>
+        </message>
+        <message>
+            <source>%1/unconfirmed</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in at least one block, but less than 6 blocks.</extracomment>
+            <translation>%1 មិនទាន់បានបញ្ចាក់</translation>
+        </message>
+        <message>
+            <source>%1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in 6 or more blocks.</extracomment>
+            <translation>%1​ ការបញ្ចាក់</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>ភាព​ឯកជន</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>ប្រតិបត្តិការ​ឯកជន Bech32x</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>ឥណទាន​ឯកជន</translation>
+        </message>
+        <message>
+            <source>Net amount</source>
+            <translation>ទំហំ net</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>លិបិក្រមទិន្នផល (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>ប្រាក់ដកពីសមតុល្យឯកជន</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>សមតុល្យ​តម្លៃ​ឯកជន</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>អ្នក​ទទួល​ច្រើន</translation>
+        </message>
+        <message>
+            <source>Debit</source>
+            <translation>ប្រាក់ដក</translation>
+        </message>
+        <message>
+            <source>Credit</source>
+            <translation>ប្រាក់ចូល</translation>
+        </message>
+        <message>
+            <source>Message</source>
+            <translation>សារ</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (វិញ្ញាបនបត្រ​មិន​ត្រូវ​បាន​ផ្ទៀងផ្ទាត់​ទេ)</translation>
+        </message>
+        <message>
+            <source>Merchant</source>
+            <translation>អ្នកលក់</translation>
+        </message>
+        <message>
+            <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
+            <translation>កាក់ដែលបានបង្កើតត្រូវរង់ចាំ %1 ប្លុកទើបអាចចាយបាន។ នៅពេលអ្នកបង្កើតប្លុកនេះ វាត្រូវបានផ្សាយទៅបណ្ដាញដើម្បីបញ្ចូលក្នុងខ្សែប្លុក។ ប្រសិនបើវាមិនត្រូវបានបញ្ចូលទេ ស្ថានភាពនឹងប្ដូរទៅ «មិនទទួលយក» ហើយកាក់មិនអាចចាយបានទេ។ នេះអាចកើតឡើងម្ដងម្កាល ប្រសិនបើថ្នាំងផ្សេងបង្កើតប្លុកក្នុងពេលត្រឹមតែប៉ុន្មានវិនាទីពីអ្នក។</translation>
+        </message>
+        <message>
+            <source>Debug information</source>
+            <translation>ព័ត៌មាន​បំបាត់​កំហុស</translation>
         </message>
     </context>
     <context>
@@ -3095,31 +4388,55 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>ចំណាំ​ឯកជន Bech32x</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
-            <translation>Transparent to Bech32x</translation>
+            <translation>ថ្លា​ទៅ Bech32x</translation>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x ទៅ​ថ្លា</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>បាន​ទទួល​ឯកជន</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>បាន​ផ្ញើ​ជា​ឯកជន</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>ការ​ផ្ទេរ​ខាង​ក្នុង</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>កាបូប​ផ្ទាល់ខ្លួន</translation>
+        </message>
+        <message>
+            <source>Confirming (%1 of %2 recommended confirmations)</source>
+            <translation>កំពុងបញ្ចាក់(%1 នៃ %2 សេចក្តីបញ្ចាក់ដែលបានណែនាំ)</translation>
+        </message>
+        <message>
+            <source>Confirmed (%1 confirmations)</source>
+            <translation>បានបញ្ចាក់(%1 ការបញ្ចាក់)</translation>
+        </message>
+        <message>
+            <source>Immature (%1 confirmations, will be available after %2)</source>
+            <translation>មិន​ពេញវ័យ (%1 ការ​អះអាង នឹង​មាន​បន្ទាប់​ពី%2)</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>អ្នក​ទទួល​ច្រើន</translation>
+        </message>
+        <message>
+            <source>Whether or not a watch-only address is involved in this transaction.</source>
+            <translation>បង្ហាញថាតើប្រតិបត្តិការនេះពាក់ព័ន្ធនឹងអាសយដ្ឋានសម្រាប់តាមដានប៉ុណ្ណោះឬអត់។</translation>
+        </message>
+        <message>
+            <source>User-defined intent/purpose of the transaction.</source>
+            <translation>គោលបំណង / គោលបំណង​ដែល​បាន​កំណត់​ដោយ​អ្នក​ប្រើ​នៃ​ប្រតិបត្តិការ ។</translation>
         </message>
     </context>
     <context>
@@ -3237,6 +4554,51 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>to</source>
             <translation>ទៅកាន់</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>លំដាប់ពីៈ…</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>ចម្លងលេខសម្គាល់ប្រតិបត្តិការ (&amp;I)</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>ចម្លងទិន្នន័យដើមនៃប្រតិបត្តិការ (&amp;R)</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>ចម្លងព័ត៌មានលម្អិតទាំងអស់នៃប្រតិបត្តិការ (&amp;D)</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>បង្ហាញព័ត៌មានលម្អិតនៃប្រតិបត្តិការ (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>បង្កើនថ្លៃសេវាប្រតិបត្តិការ (&amp;F)</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>បោះបង់ប្រតិបត្តិការ (&amp;B)</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Edit Address ស្លាក</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>ការ បង្ហាញ ក្នុង %1</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the transaction history to %1.</source>
+            <translation>មានបញ្ហាមួយក្នុងការព្យាយាមរក្សាទុកប្រវត្តិប្រត្តិបត្តិការ %1។</translation>
+        </message>
+        <message>
+            <source>The transaction history was successfully saved to %1.</source>
+            <translation>ប្រវត្តប្រត្តិបត្តិការបានទទួលជោគជ័យ និង​បានរក្សាទុក %1។</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3270,7 +4632,15 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>នាំចូល ឬ​បង្កើត​កាបូប</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>ឯកសារ PSBT នឹងមានទំហំទាបជាង 100 MB</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>មិន​អាច​ឌិកូដ PSBT បាន​ឡើយ</translation>
         </message>
     </context>
     <context>
@@ -3306,15 +4676,43 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>ធ្វើ​ឲ្យ​ប្រតិបត្តិការ​ឯកជន​របស់ Nito.network សកម្ម​នៅ​លើ​ប្លុក%1   ។ ការបង្វិលឥឡូវនេះ: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>ការធ្វើការឯកជនរបស់ Nito.network មិនមានប្រសិទ្ធិភាពនៅក្នុងបណ្តាញនេះ។</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>បង្កើតប្រត្តិបត្តិការមិនជោគជ័យ!</translation>
+        </message>
+        <message>
+            <source>Fee bump error</source>
+            <translation>កំហុស​ការ​បុក​ថ្លៃ</translation>
+        </message>
+        <message>
+            <source>Increase:</source>
+            <translation>ការកើនឡើង:</translation>
+        </message>
+        <message>
+            <source>New fee:</source>
+            <translation>ថ្លៃ​ថ្មី   ៖</translation>
+        </message>
+        <message>
+            <source>Confirm fee bump</source>
+            <translation>បញ្ជាក់ការបង្កើនថ្លៃសេវា</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>មិន​អាច​ធ្វើ​សេចក្តីព្រាង​ប្រតិបត្តិការ​បាន​ឡើយ   ។</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>មិន​អាច​បង្ហាញ​អាសយដ្ឋាន</translation>
+        </message>
+        <message>
+            <source>default wallet</source>
+            <translation>កាបូបលំនាំដើម</translation>
         </message>
     </context>
     <context>
@@ -3346,11 +4744,11 @@ Go to File &gt; Open Wallet to load a wallet.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>ឃ្លាសង្គ្រោះ</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>បង្ហាញឃ្លាស្ដារឡើងវិញ</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3387,6 +4785,34 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>Backup Wallet</source>
+            <translation>ការបម្រុងទុកកាបូប</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the wallet data to %1.</source>
+            <translation>មានបញ្ហាក្នុងការព្យាយាម រក្សាទុកទិន្ន័យកាបូបអេឡិចត្រូនិច %1។</translation>
+        </message>
+        <message>
+            <source>The wallet data was successfully saved to %1.</source>
+            <translation>ទិន្ន័យកាបូបអេឡិចត្រូនិច ត្រូវបានរក្សាទុកដោយជោគជ័យ %1។</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>ឃ្លាស្ដារកាបូបអាចគ្រប់គ្រងប្រាក់ដែលបានបង្កើតពីឃ្លានេះក្នុងវិសាលភាពដែលបានកំណត់ក្នុងឯកសារ។ រក្សាច្បាប់ចម្លងបម្រុងនៃ wallet.dat សម្រាប់សោថ្លានៃកំណែ V3 ឬសោថ្លាដែលបាននាំចូល។ បង្ហាញឃ្លាតែនៅកន្លែងឯកជន ហើយរក្សាទុកដោយមិនភ្ជាប់អ៊ីនធឺណិត។</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>កាបូប​នេះ​ត្រូវការ​ឃ្លា​សម្ងាត់ BIP39 ដែល​អ្នក​បាន​រក្សាទុក​ដោយ​ឡែក   ។ ឃ្លា​សម្ងាត់​មិន​ត្រូវ​បាន​បង្ហាញ​នៅ​ទីនេះ​ទេ   ។ ការ​ស្ដារ​ដោយ​ប្រើ​ឃ្លា​ស្ដារ​តែ​មួយ​នឹង​បើក​កាបូប​ផ្សេង​ទៀត   ។</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>សូមសរសេរពាក្យទាំងនេះតាមលំដាប់។ អ្នកដែលមានឃ្លានេះអាចចាយប្រាក់ដែលឃ្លានេះគ្រប់គ្រង។ កាបូបដែលបានដំឡើងកំណែពី V3 នៅតែត្រូវការច្បាប់ចម្លងបម្រុង wallet.dat សម្រាប់សោថ្លាចាស់ៗ។</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>ឃ្លា​សម្ងាត់ BIP39 ដែល​ត្រូវការ   ៖ ឃ្លា​សម្ងាត់​មិន​ត្រូវ​បាន​បង្ហាញ ឬ​រក្សាទុក​ជាមួយ​ពាក្យ​ទាំងនេះ​ទេ   ។ អ្នក​ត្រូវការ​ឃ្លា​សម្ងាត់​ជាក់លាក់​ដែល​បាន​រក្សាទុក​ដោយ​ឡែក ឃ្លា​ស្ដារ​តែ​មួយ​បើក​កាបូប​ផ្សេង​ទៀត   ។</translation>
         </message>
     </context>
     <context>
@@ -3667,6 +5093,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>កាបូប​ត្រូវ​បាន​ចាក់សោ   ។</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -3708,6 +5138,44 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>លាក់ព័ត៌មានលម្អិត...</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>មិនអាចអានការកំណត់ "%1",%2។</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransactionDescDialog</name>
+        <message>
+            <source>This pane shows a detailed description of the transaction</source>
+            <translation>ស្លាបព្រិល​នេះ​បង្ហាញ​សេចក្ដី​ពិពណ៌នា​លម្អិត​នៃ​ប្រតិបត្តិការ</translation>
+        </message>
+        <message>
+            <source>Details for %1</source>
+            <translation>លម្អិត %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

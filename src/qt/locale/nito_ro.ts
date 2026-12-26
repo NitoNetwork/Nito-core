@@ -101,6 +101,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Exporting Failed</source>
             <translation>Export nereusit</translation>
         </message>
+        <message>
+            <source>&amp;Export</source>
+            <translation>&amp;Exportă</translation>
+        </message>
     </context>
     <context>
         <name>AddressTableModel</name>
@@ -161,7 +165,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Avertisment: Dacă vă criptați portofelul și pierdeți parola, veți &lt;b&gt;Pierde tot NITO dvs.&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -177,12 +181,11 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
-            <translation>Introduceţi vechea şi noua parolă pentru portofel.
- </translation>
+            <translation>Introduceţi vechea şi noua parolă pentru portofel.</translation>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Rețineți că criptarea portofelului nu vă poate proteja pe deplin NITO-ul de a fi furat de malware care vă infectează computerul.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -228,12 +231,28 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Atenţie! Caps Lock este pornit!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Fraza de acces introdusă pentru deblocarea portofelului este incorectă. Aceasta conține un caracter nul (ex - un octet zero). Dacă fraza de accesa fost setată cu o versiune de software mai veche decât 25.0, încearcă din nou doar cu caracterele de până la - dar fără a include - primul caracter nul. Dacă va funcționa, setează o nouă frază de acces pentru a evita această problemă în viitor.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>Schimbarea frazei de acces a eșuat</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Vechea frază de acces introdusă pentru criptarea portofelului este incorectă. Aceasta conține un caracter nul (ex - un octet zero). Dacă fraza de accesa fost setată cu o versiune de software mai veche decât 25.0, încearcă din nou doar cu caracterele de până la - dar fără a include - primul caracter nul.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
         <message>
             <source>Banned Until</source>
             <translation>Banat până la</translation>
+        </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP / Mască de rețea</translation>
         </message>
     </context>
     <context>
@@ -315,42 +334,42 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n secundă</numerusform>
+                <numerusform>%n secunde</numerusform>
+                <numerusform>%n secunde</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n minut</numerusform>
+                <numerusform>%n minute</numerusform>
+                <numerusform>%n minute</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n oră</numerusform>
+                <numerusform>%n ore</numerusform>
+                <numerusform>%n ore</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n zi</numerusform>
+                <numerusform>%n zile</numerusform>
+                <numerusform>%n zile</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n săptămână</numerusform>
+                <numerusform>%n săptămâni</numerusform>
+                <numerusform>%n săptămâni</numerusform>
             </translation>
         </message>
         <message>
@@ -359,18 +378,125 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n an</numerusform>
+                <numerusform>%n ani</numerusform>
+                <numerusform>%n ani</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Nu poate fi rutabil</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Releu complet</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Blocarea relay</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Manualul</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Eroare</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Preluare adrese</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>„%1” încorporat</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Font de sistem implicit „%1”</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Personalizat...</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Imagine de ansamblu</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -511,7 +637,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Setări</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -560,9 +686,9 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
-                <numerusform />
+                <numerusform>Sa procesat %n un bloc din istoricul tranzacțiilor.</numerusform>
+                <numerusform>S-au procesat %n de blocuri din istoricul tranzacţiilor.</numerusform>
+                <numerusform>S-au procesat %n de blocuri din istoricul tranzacţiilor.</numerusform>
             </translation>
         </message>
         <message>
@@ -696,10 +822,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message numerus="yes">
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n conexiuni active la rețeaua Nito</numerusform>
+                <numerusform>%n conexiuni active către reţeaua Nito</numerusform>
+                <numerusform>%n de conexiuni active către reţeaua Nito</numerusform>
             </translation>
         </message>
         <message>
@@ -785,11 +911,89 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Afișează fraza de recuperare…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Afișează fraza de recuperare BIP39 a portofelului</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Incarca PSBT din &amp;notite</translation>
+        </message>
+        <message>
+            <source>Restore Wallet…</source>
+            <extracomment>Name of the menu item that restores wallet from a backup file.</extracomment>
+            <translation>Recupereaza Portofelul...</translation>
+        </message>
+        <message>
+            <source>Restore a wallet from a backup file</source>
+            <extracomment>Status tip for Restore Wallet menu item</extracomment>
+            <translation>Recupereaza Portofelul din fisierele rezerva</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Transfera Portofelul</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Transfera un portofel</translation>
+        </message>
+        <message>
+            <source>&amp;Minimize</source>
+            <translation>&amp;Reduce</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>Zoom</source>
+            <translation>Zoom</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Acest portofel rulează pe%1. Monedele sale nu au valoare.</translation>
+        </message>
+        <message>
+            <source>&amp;Hide</source>
+            <translation>&amp;Ascunde</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>A&amp;rata</translation>
+        </message>
+        <message>
+            <source>Show Peers tab</source>
+            <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
+            <translation>Arată fila Parteneri</translation>
+        </message>
+        <message>
+            <source>Disable network activity</source>
+            <extracomment>A context menu item.</extracomment>
+            <translation>Dezactivați activitatea în rețea</translation>
+        </message>
+        <message>
+            <source>Enable network activity</source>
+            <extracomment>A context menu item. The network activity was disabled previously.</extracomment>
+            <translation>Activați activitatea în rețea</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Se pre-sincronizează antetele (%1%)...</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Eroare creare portofel</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Nu se poate crea un portofel nou, software-ul a fost compilat fără suport sqlite (necesar pentru portofele descriptor)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -915,7 +1119,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Poate varia +/- %1 satoshi pentru fiecare intrare.</translation>
+            <translation>Poate varia +/- %1 nitoshi pentru fiecare intrare.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -928,6 +1132,34 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>(change)</source>
             <translation>(rest)</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Copiaza adresa</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>&amp;Copiaza si eticheteaza</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>copiaza &amp;valoarea</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>cop&amp;iaza ID-ul de tranzactie si indexul de iesire</translation>
+        </message>
+        <message>
+            <source>L&amp;ock unspent</source>
+            <translation>Bl&amp;ocare necheltuiţi</translation>
+        </message>
+        <message>
+            <source>&amp;Unlock unspent</source>
+            <translation>Deblocare nechelt&amp;uiţi</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -947,7 +1179,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Restaurare portofel</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -955,23 +1187,36 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Restaurarea fondurilor disponibile pentru Wallet &lt;b&gt;%1&lt;/b&gt; Din fraza de recuperare...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Restaurarea portofelului &lt;b&gt;%1&lt;/b&gt; Din fișierul de rezervă...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Restaurarea portofelului nereusita</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Avertisment restaurare portofel</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Au fost găsite mai multe dispozitive externe de semnare. Conectați un singur dispozitiv odată.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>Creeaza Protofel&lt;b&gt;%1&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>Can't list signers</source>
+            <translation>Semnatarii nu au putut fi listați</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>Au fost găsiți prea mulți semnatari externi</translation>
         </message>
     </context>
     <context>
@@ -1001,6 +1246,11 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
             <translation>Deschide portofel</translation>
         </message>
+        <message>
+            <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
+            <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
+            <translation>Deschidere Portofel&lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
     </context>
     <context>
         <name>RestoreWalletActivity</name>
@@ -1027,6 +1277,11 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Portofelul a fost restaurat cu succes.</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Restabilirea Portofelului&lt;b&gt;%1&lt;/b&gt;</translation>
         </message>
     </context>
     <context>
@@ -1108,43 +1363,106 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Fraza de recuperare</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Restaurare</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Recuperare din fraza de recuperare</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>cuvânt1 cuvânt2 ... cuvânt12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Crearea sau restaurarea portofelului</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Creați un portofel nou sau restaurați un portofel existent.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Furnizați un nume de portofel, apoi alegeți cum să continuați.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Restaurați acest portofel dintr-un fișier de rezervă wallet.dat existent. Acest lucru păstrează istoricul portofelului stocat în acel fișier.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Restaurare din fișierul wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Creează acest portofel dintr-o frază de recuperare BIP39. Istoricul complet al tranzacțiilor derivate din lanț și fondurile curente cheltuite sunt restaurate automat înainte de deschiderea portofelului.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Introduceți 12 sau 24 BIP39 Cuvinte engleze separate de spații. Istoricul complet al tranzacțiilor derivate din lanț și fondurile curente cheltuite sunt restaurate automat înainte de deschiderea portofelului. Lanțurile existente necesită indexurile istoricului portofelului și datele blocului nedecupate.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Adăugați o parolă BIP39 separată la fraza de recuperare. Aceasta nu este parola de criptare a wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Folosiți o parolă opțională BIP39</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Această frază de pasaj este un secret suplimentar asociat cu fraza de recuperare.
+Introduceți-l exact: o valoare diferită deschide un portofel diferit.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>Fraza de acces BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Confirmați fraza de acces BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Arată</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Acest lucru este separat de parola care criptează wallet.dat. Spațiile, majuscule și toate caracterele sunt semnificative.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Am salvat această frază de acces BIP39 exact și separat de fraza de recuperare.</translation>
+        </message>
+        <message>
+            <source>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</source>
+            <translation>Faceți un portofel gol. Portofelele goale nu au inițial chei private sau scripturi. Cheile private și adresele pot fi importate sau o sămânță HD poate fi setată la un moment ulterior.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Ascunde</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Compilat fără suport pentru semnătură externă (necesar pentru semnarea externă)</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>Confirmarea passphrase-ului BIP39 nu se potrivește.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Confirmă că ai salvat expresia de pasă BIP39 exact și separat.</translation>
         </message>
     </context>
     <context>
@@ -1229,10 +1547,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB spațiu disponibil</numerusform>
+                <numerusform>%n GB spațiu disponibil</numerusform>
+                <numerusform>%n GB spațiu disponibil</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -1245,10 +1563,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(%n GB necesar pentru lanț complet)</numerusform>
+                <numerusform>(%n GB necesar pentru lanț complet)</numerusform>
+                <numerusform>(%n GB necesar pentru lanț complet)</numerusform>
             </translation>
         </message>
         <message>
@@ -1266,10 +1584,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(suficient pentru a restabili backup-uri %n zile vechi)</numerusform>
+                <numerusform>(suficient pentru a restabili backup-uri %n zile vechi)</numerusform>
+                <numerusform>(suficient pentru a restabili backup-uri %n zile vechi)</numerusform>
             </translation>
         </message>
         <message>
@@ -1328,6 +1646,14 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Use a custom data directory:</source>
             <translation>Foloseşte un dosar de date personalizat:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Când faceţi clic pe OK, %1 va începe să descărcaţi şi să proceseze lanţul de bloc complet (%2 GB) .</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1350,12 +1676,16 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Do not shut down the computer until this window disappears.</source>
             <translation>Nu închide calculatorul pînă ce această fereastră nu dispare.</translation>
         </message>
+        <message>
+            <source>%1 is shutting down…</source>
+            <translation>%1 se închide</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Încercarea de a cheltui NITO afectate de tranzacții care nu sunt afișate încă nu va fi acceptată de rețea.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1395,15 +1725,31 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Indexul istoricului portofelului</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Necunoscut...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Tranzacțiile recente nu pot fi încă vizibile, astfel încât soldul portofelului dvs. poate fi incorect. Aceste informații vor fi corecte odată ce portofelul dvs. a terminat sincronizarea cu rețeaua Nito, așa cum este detaliat mai jos.</translation>
+        </message>
+        <message>
+            <source>Form</source>
+            <translation>formular</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 se sincronizează în prezent. Va descărca anteturi și blocuri de la parteneri și le va valida până când va ajunge la vârful lanțului de blocuri.</translation>
+        </message>
+        <message>
+            <source>Unknown. Syncing Headers (%1, %2%)…</source>
+            <translation>Necunoscut. Sincronizare anteturi (%1,%2%)...</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Necunoscut. Se pre- sincronizează anteturi (%1,%2%)…</translation>
         </message>
     </context>
     <context>
@@ -1416,6 +1762,14 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Lipeşte adresa din clipboard</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Deschide URI-ul Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1661,35 +2015,151 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Activează adresele private de primire Bech32x</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Activarea adreselor de primire Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Afișați adresele de primire private Bech32x, soldurile private și controlul soldului privat după blocul de activare.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Afișați Legacy (P2PKH) și P2SH-SegWit în selectorul de tip de adresă de primire.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Fire pentru proof-uri Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automat</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Limitați firele CPU pentru a crea dovezi de tranzacții private. Automat folosește până la%1 fire disponibile.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
             <translation>&amp;OK</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Dimensiunea maximă a cache-ului bazei de date. Un cache mai mare poate contribui la sincronizarea mai rapidă, după care beneficiul este mai puțin pronunțat pentru majoritatea cazurilor de utilizare. Reducerea dimensiunii cache va reduce utilizarea memoriei. Memoria mempool neutilizată este partajată pentru acest cache.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Setarea numărului de fire de verificare a script-urilor. Valorile negative corespund numărului de nuclee pe care doriți să le lăsați liber sistemului.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Acest lucru vă permite sau un instrument terț să comunice cu nodul prin linie de comandă și comenzi JSON-RPC.</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Dacă să setați o taxă de subtractare din suma ca fiind implicită sau nu.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>&amp;Scade taxa din suma în mod implicit</translation>
+        </message>
+        <message>
+            <source>Expert</source>
+            <translation>expertă</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Dacă ar trebui să se demonstreze controlul PSBT.</translation>
+        </message>
+        <message>
+            <source>External Signer (e.g. hardware wallet)</source>
+            <translation>Semnatar extern (de exemplu portofel hardware)</translation>
+        </message>
+        <message>
+            <source>&amp;External signer script path</source>
+            <translation>Cal&amp;ea scriptului semnatarului extern</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Calea completă către un script compatibil cu %1 (de exemplu, C:\Downloads\hwi.exe sau /Utilizatori/tu/Downloades/hwi.py). Atenție: malware-ul vă poate fura monedele!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Deschide automat portul client Nito de pe router. Acest lucru funcționează numai dacă routerul tău suportă NAT-PMP și este activat. Portul extern ar putea fi aleatoriu.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Por&amp;tul de mapă utilizând NAT-PMP</translation>
+        </message>
+        <message>
+            <source>Proxy &amp;IP:</source>
+            <translation>Proxy &amp;IP pentru:</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>&amp;Portul :</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>Folosește un proxy SOCKS&amp;5 separat pentru a ajunge la colegi prin serviciile Tor onion:</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>&amp;Afișează pictograma din tavă</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>URL-urile terțe (de exemplu, un explorator de blocuri) care apar în fila tranzacții ca elemente de meniu contextual. %s în URL-ul este înlocuit cu hash-ul tranzacției. Mai multe adrese URL sunt separate prin bara verticală |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>Adresele URL ale &amp;tranzacțiilor terțe</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Font în fila Prezentare generală: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Opțiunile setate în acest dialog sunt suprascrise de linia de comandă:</translation>
+        </message>
+        <message>
+            <source>Compiled without external signing support (required for external signing)</source>
+            <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
+            <translation>Compilat fără suport pentru semnătură externă (necesar pentru semnarea externă)</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Setările curente vor fi salvate la „%1”.</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1768,15 +2238,43 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>transparentă :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Scanarea portofelului este în curs. Balanțele transparente și private pot fi încă încărcate.</translation>
+        </message>
+        <message>
+            <source>Form</source>
+            <translation>formular</translation>
+        </message>
+        <message>
+            <source>Total:</source>
+            <translation>În total :</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Sold disponibil în UTXO transparente</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Sold disponibil în note private</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Eliberări</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>Modul de confidențialitate activat pentru fila Prezentare generală. Pentru a demască valorile, debifați Setări-&gt; Valori de mască.</translation>
         </message>
     </context>
     <context>
@@ -1813,6 +2311,123 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Transaction status is unknown.</source>
             <translation>Starea tranzacției este necunoscută.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Operațiuni PSBT</translation>
+        </message>
+        <message>
+            <source>Sign Tx</source>
+            <translation>Semnează tranzacția</translation>
+        </message>
+        <message>
+            <source>Broadcast Tx</source>
+            <translation>Transmisie Tx</translation>
+        </message>
+        <message>
+            <source>Failed to load transaction: %1</source>
+            <translation>Nu s-a reusit incarcarea tranzactiei: %1</translation>
+        </message>
+        <message>
+            <source>Failed to sign transaction: %1</source>
+            <translation>Nu s-a reusit semnarea tranzactiei: %1</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Nu se pot semna intrări în timp ce portofelul este blocat.</translation>
+        </message>
+        <message>
+            <source>Could not sign any more inputs.</source>
+            <translation>Nu s-au mai putut semna alte intrări.</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>Semnate intrări %1, dar sunt necesare mai multe semnături.</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>Tranzacția a fost semnată cu succes. Transacția este gata de difuzare.</translation>
+        </message>
+        <message>
+            <source>Unknown error processing transaction.</source>
+            <translation>Eroare necunoscută la procesarea tranzacției.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>Tranzacția a fost difuzată cu succes! ID tranzacție:%1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>Transmisia tranzacției a eșuat:%1</translation>
+        </message>
+        <message>
+            <source>PSBT copied to clipboard.</source>
+            <translation>PSBT copiat la clipboard.</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Tranzacție Semnată Parțial (Binar)</translation>
+        </message>
+        <message>
+            <source>PSBT saved to disk.</source>
+            <translation>PSBT salvat pe disc.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Atenție! Acest PSBT privat conține date sensibile despre tranzacție. Copiați-l sau salvați-l numai într-o locație de încredere.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Trimite %1 la %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Trimite %1 în mod privat către %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>rest privat</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Intenția de semnare a tranzacției private are un format incorect.</translation>
+        </message>
+        <message>
+            <source>Unable to calculate transaction fee or total transaction amount.</source>
+            <translation>Nu s-a putut calcula comisionul de tranzactie sau suma totala al tranzactiei.</translation>
+        </message>
+        <message>
+            <source>Pays transaction fee: </source>
+            <translation>Plateste comisionul de tranzactie: </translation>
+        </message>
+        <message>
+            <source>Transaction has %1 unsigned inputs.</source>
+            <translation>Tranzacția are %1 intrări nesemnate.</translation>
+        </message>
+        <message>
+            <source>Transaction is missing some information about inputs.</source>
+            <translation>Tranzacția lipsește unele informații despre intrări.</translation>
+        </message>
+        <message>
+            <source>Transaction still needs signature(s).</source>
+            <translation>Tranzacția încă are nevoie de semnătură/semnături.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Dar niciun portofel nu este încărcat.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet cannot sign transactions.)</source>
+            <translation>(Dar acest portofel nu poate semna tranzacții.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(Dar acest portofel nu are cheile potrivite.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>Tranzacția este complet semnată și gata pentru difuzare.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -1839,6 +2454,14 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>Payment request file handling</source>
             <translation>Manipulare fişier cerere de plată</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Nu se poate procesa cererea de plată deoarece BIP70 nu este acceptat.
+Datorită vulnerabilităților de securitate răspândite în BIP70, se recomandă cu tărie ca orice instrucțiuni ale comerciantului de a schimba portofelele să fie ignorate.
+Dacă primiți această eroare, trebuie să solicitați comerciantului să furnizeze o URI compatibilă cu BIP21.</translation>
         </message>
     </context>
     <context>
@@ -1888,6 +2511,21 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Ieşire</translation>
         </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Partener</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Ani</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -1910,6 +2548,15 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>Save QR Code</source>
             <translation>Salvează codul QR</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>&amp;Salveaza Imaginea...</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>Imagine PNG</translation>
         </message>
     </context>
     <context>
@@ -2150,6 +2797,282 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Unknown</source>
             <translation>Necunoscut</translation>
         </message>
+        <message>
+            <source>General</source>
+            <translation>generală</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>Pentru a specifica o locație non-implicit a directorului de date utilizați opțiunea '%1'.</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Blocuri</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>Pentru a specifica o locație non-default a directorului de blocuri, utilizați opțiunea '%1'.</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>Înălțimea actuală a blocului</translation>
+        </message>
+        <message>
+            <source>Permissions</source>
+            <translation>Permisiuni</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Direcția și tipul conexiunii peer:%1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>Directie/Tip</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Versiunea stratului de transport:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>transportului</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>Șirul de ID-uri de sesiune BIP324 în hex, dacă există.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>ID-ul Sesiunii</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Protocolul de rețea acest partener este conectat prin: IPv4, IPv6, Onion, I2P, sau CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Dacă vom transmite tranzacțiile către acest peer.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Releu de tranzacție</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Lățime de bandă mare BIP152 relay bloc compact: %1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Lățime de bandă ridicată</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Timpul scurs de când un bloc nou care a trecut verificările inițiale de validitate a fost primit de la acest partener.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Ultimul bloc</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Timpul scurs de când o tranzacție nouă acceptată în mempool-ul nostru a fost primită de la acest peer.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Ultima Tranzactie</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Ping minim</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>Sistemul autonom cartografiat folosit pentru diversificarea selectării de parteneri.</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>Mapează AS</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Dacă vom transmite adrese către acest peer.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Releu de adrese</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Numărul total de adrese primite de la acest partener care au fost procesate (exclude adresele care au fost eliminate din cauza limitării ratei).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Adresele procesate</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Numărul total de adrese primite de la acest partener care au fost abandonate (neprocesate) din cauza limitării ratei.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Adrese cu rate limitate</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Intrare: Inițiat de partener</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Outbound Full Relay: În mod implicit</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Outbound Block Relay: nu transmite tranzacții sau adrese</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Manual de ieșire: adăugat utilizând opțiunile de configurare RPC%1 sau%2 /%3</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: de scurtă durată, pentru adrese de testare</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Outbound Address Fetch: de scurtă durată, pentru solicitarea de adrese</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>detectând: partener poate fi v1 sau v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: Protocol de transport necriptat, simplu</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: Protocol de transport criptat BIP324</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>am selectat peer-ul pentru relay cu lățime de bandă mare</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>peer-ul ne-a ales pentru relay cu lățime de bandă mare</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>Nu este selectat niciun releu de bandă mare</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <extracomment>Context menu action to copy the address of a peer.</extracomment>
+            <translation>&amp;Copiaza adresa</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 &amp;zi</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Copiere IP/Netmask</translation>
+        </message>
+        <message>
+            <source>&amp;Unban</source>
+            <translation>&amp;Dezbanează</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Bine ai venit la consola RPC %1 .
+Folosește săgețile sus și jos pentru a naviga istoricul, iar %2 pentru a curăța ecranul.
+Folosește %3 și %4 pentru a crește sau scădea dimensiunea textului.
+Tastează %5pentru o listă a comenzilor disponibile .
+Pentru mai multe informații privind folosirea consolei, tastează %6.
+
+%7ATENȚIE: Scammerii au fost activi, cerându-le utilizatorilor să tasteze anumite comenzi, furându-le date din portofel. Nu folosi consola fără a înțelege complet ramificațiile unei comenzi. %8</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Se execută…</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(partener: %1)</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>prin %1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Fereastra nodului - [%1]</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Niciodata</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2227,27 +3150,79 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Generă o adresă SegWit învelită P2SH, începând cu 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Generează o adresă moștenită începând cu 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Generează o adresă nativă segwit.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Tranzacțiile private Nito.network se activează la blocul %1. Blocul curent:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>O etichetă opțională care se asociază cu noua adresă de primire (utilizată de dvs. pentru a identifica o factură) și care este atașată și la cererea de plată.</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>Un mesaj opțional care este atașat la cererea de plată și poate fi afișat expeditorului.</translation>
+        </message>
+        <message>
+            <source>&amp;Create new receiving address</source>
+            <translation>&amp;Creează o nouă adresă de primire</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Copiaza adresa</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>&amp;Copiaza si eticheteaza</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>Copie și &amp;mesaj</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>copiaza &amp;valoarea</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) este o upgrade la Bech32, suportul portofelului este încă limitat.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Generează o adresă de primire Bech32x Orchard începând cu nito1x.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>Nu a putut genera o nouă adresă %1</translation>
         </message>
     </context>
     <context>
@@ -2283,6 +3258,26 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>Request payment to %1</source>
             <translation>Cere plata pentru %1</translation>
+        </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Solicitați plata către...</translation>
+        </message>
+        <message>
+            <source>Label:</source>
+            <translation>Eticheta:</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;Verifica</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Verificați această adresă pe ecranul unui portofel hardware</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>&amp;Salveaza Imaginea...</translation>
         </message>
     </context>
     <context>
@@ -2368,7 +3363,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Bech32x note private. Lasă necontrolat pentru a cheltui UTXO transparente.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2436,11 +3431,11 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>transparentă :</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2480,11 +3475,11 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Bilanțul privat</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Balanța transparentă</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -2557,10 +3552,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Se estimeaza inceperea confirmarii in %n bloc.</numerusform>
+                <numerusform>Se estimeaza inceperea confirmarii in %n blocuri.</numerusform>
+                <numerusform>Se estimeaza inceperea confirmarii in %n blocuri.</numerusform>
             </translation>
         </message>
         <message>
@@ -2593,7 +3588,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>Intrări…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2625,15 +3620,15 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Selectaţi la maximum %1 note private confirmate.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Reduceți numărul de destinatari privați.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Pregătirea tranzacției private…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2711,6 +3706,123 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Immediate maximum unavailable</source>
             <translation>Suma maximă care poate fi trimisă acum nu este disponibilă</translation>
         </message>
+        <message>
+            <source>Choose…</source>
+            <translation>Alege...</translation>
+        </message>
+        <message>
+            <source>Hide transaction fee settings</source>
+            <translation>Ascunde setările taxei de tranzacție</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Specificați o taxă particularizată pe kB (1.000 octeți) din dimensiunea virtuală a tranzacției.
+
+Notă: Deoarece taxa este calculată pe bază de byte, o rată a taxei de "100 nitoshis per kvB" pentru o dimensiune de tranzacție de 500 de byte virtuale (jumătate din 1 kvB) ar da în cele din urmă o taxă de doar 50 de nitoshis.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Atunci când există mai puțin volum de tranzacții decât spațiul din blocuri, minerii și nodurile de relay pot impune o taxă minimă. Plata numai a acestei taxe minime este doar bine, dar fiți conștienți că acest lucru poate duce la o tranzacție care nu este niciodată confirmată atunci când există mai multă cerere pentru tranzacțiile Nito decât rețeaua poate procesa.</translation>
+        </message>
+        <message>
+            <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
+            <translation>O taxă prea mică poate duce la o tranzacție care nu este niciodată confirmată (citiți sfatul de instrumente)</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Taxa inteligentă nu a fost inițializată încă. Acest lucru durează de obicei câteva blocuri…)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Semnează pe dispozitiv</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Conectează portofelul hardware întâi.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Setarea căii scriptului semnator extern în Opțiuni -&gt; Portofel</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>Cr&amp;eează fără semnătură</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Creează o tranzacție Nito semnată parțial (PSBT) pentru utilizare cu, de exemplu, un portofel offline %1 sau un portofel hardware compatibil PSBT.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 din portofelul '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 la '%2'</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Doriți să creați această tranzacție?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>Vă rugăm să vă revizuiți propunerea de tranzacție. Acest lucru va produce o tranzacție Nito semnată parțial (PSBT) pe care o puteți salva sau copia și apoi semna cu, de exemplu, un portofel offline %1 sau un portofel hardware compatibil PSBT.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Vă rugăm să vă revizuiți tranzacția. Puteți crea și trimite această tranzacție sau puteți crea o tranzacție Nito semnată parțial (PSBT), pe care o puteți salva sau copia și apoi semna cu, de exemplu, un portofel offline %1 sau un portofel hardware compatibil PSBT.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Sursa de finanțare</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Pentru a revizui lista de destinatari click pe "Afișare detalii..."</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>Semnătură eșuată</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Semnatar extern negăsit</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Eșec de semnatar extern</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Sold extern:</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>Sold doar pentru monitorizare:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Portofelul are multe UTXO-uri mici. Suma a fost redusă la cea mai mare valoare care se potrivește într-o tranzacție standard. Trimiteți din nou după confirmare pentru a continua consolidarea.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2732,7 +3844,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>Adresa nito către care se face plata</translation>
+            <translation>Adresa Nito pentru a trimite plata către</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -2765,6 +3877,22 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>un mesaj a fost ataşat la nito: URI care va fi stocat cu tranzacţia pentru referinţa dvs. Notă: Acest mesaj nu va fi trimis către reţeaua nito.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>Cantitatea de trimis în unitatea selectată</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Un mesaj care a fost atașat la Nito: URI, care va fi stocat cu tranzacția pentru referința dvs. Notă: Acest mesaj nu va fi trimis prin rețeaua Nito.</translation>
         </message>
     </context>
     <context>
@@ -2806,7 +3934,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>Adresa cu care semnaţi mesajul</translation>
+            <translation>Adresa Nito cu care se semnează mesajul</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -2924,6 +4052,22 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Message verified.</source>
             <translation>Mesaj verificat.</translation>
         </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>The signed message to verify</source>
+            <translation>Mesajul semnat de verificat</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>Semnătura dată când mesajul a fost semnat</translation>
+        </message>
     </context>
     <context>
         <name>TransactionDesc</name>
@@ -2989,10 +4133,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>maturizează în %n mai multe blocuri</numerusform>
+                <numerusform>maturizează în %n mai multe blocuri</numerusform>
+                <numerusform>maturizează în %n mai multe blocuri</numerusform>
             </translation>
         </message>
         <message>
@@ -3065,23 +4209,73 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Adresa sursă indisponibilă</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 adrese de intrare</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Afișează adresele de intrare</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Ascunde adresele de intrare</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Unele adrese de intrare sunt indisponibile.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/neconfirmat, în pool de memorie</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/neconfirmată, nu în memoria de bază</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Confidențialitate</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x tranzacție privată</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Credit privat</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Indicele de ieșire (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Debit privat</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Balanța valorii private</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Multiple beneficiari</translation>
+        </message>
+        <message>
+            <source>Debit</source>
+            <translation>Debitul</translation>
+        </message>
+        <message>
+            <source>Credit</source>
+            <translation>credite</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Certificatul nu a fost verificat)</translation>
         </message>
     </context>
     <context>
@@ -3191,7 +4385,7 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x note private</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3199,23 +4393,27 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x la transparent</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Privat primit</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Trimitere privată</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Transfer intern</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>Portofelul propriu</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Mai mulți destinatari</translation>
         </message>
     </context>
     <context>
@@ -3325,6 +4523,59 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>to</source>
             <translation>către</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>Gamă...</translation>
+        </message>
+        <message>
+            <source>&amp;Copy address</source>
+            <translation>&amp;Copiaza adresa</translation>
+        </message>
+        <message>
+            <source>Copy &amp;label</source>
+            <translation>&amp;Copiaza si eticheteaza</translation>
+        </message>
+        <message>
+            <source>Copy &amp;amount</source>
+            <translation>copiaza &amp;valoarea</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>Cop&amp;iaza ID-ul de tranzactie</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Copiază t&amp;ranzacţia bruta</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Copiaza toate &amp;detaliile tranzacţiei</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>&amp;Arată detaliile tranzacţiei</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>&amp;Cresteti comisionul pentru tranzacţie</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>A&amp;bandoneaza tranzacţia</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>&amp;Editează eticheta adresei</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Arată in %1</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3338,7 +4589,35 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importă sau creează un portofel</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Nu a fost incarcat nici un portofel.
+Mergi la Fisiere&gt;Deschide Portofel ca sa incarci un portofel.
+-SAU-</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>Imposibil de decodat PSBT din clipboard (base64 nevalid)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>Incarca datele tranzactiei</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>Tranzacție semnată parțial (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>Fișierul PSBT trebuie să fie mai mic de 100 MiB</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>Nu se poate decodifica PSBT</translation>
         </message>
     </context>
     <context>
@@ -3390,15 +4669,27 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Tranzacțiile private Nito.network se activează la blocul %1. Blocul curent:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Tranzacțiile private Nito.network nu sunt active în această rețea.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Creare tranzacţie nereuşită!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Avertisment: Acest lucru poate plăti taxa suplimentară prin reducerea modificărilor de ieșire sau prin adăugarea de intrări, dacă este necesar. Se poate adăuga o nouă ieșire de schimbare dacă una nu există deja. Aceste modificări pot scăpa de confidențialitate.</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>Nu se poate proiecta tranzacția.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Nu se poate afisa adresa</translation>
         </message>
     </context>
     <context>
@@ -3438,11 +4729,11 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Fraza de recuperare</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Afișează fraza de recuperare</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3479,6 +4770,26 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>&amp;Export</source>
+            <translation>&amp;Exportă</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Fraza de recuperare controlează fondurile derivate din domeniul său de aplicare documentat. Păstrați backup-uri wallet.dat pentru V3 sau chei transparente importate. Dezvăluie doar fraza într-un loc privat și stochează-l offline.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Acest portofel necesită fraza de acces BIP39 pe care ați salvat-o separat. Passphrase nu este afișat aici. Restaurarea cu fraza de recuperare în sine deschide un portofel diferit.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Scrie aceste cuvinte în ordine. Oricine cu această frază poate cheltui fondurile pe care le acoperă. Un portofel actualizat de la V3 necesită în continuare backup-ul wallet.dat pentru cheile transparente mai vechi.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>Passphrase BIP39 necesar: passphrase nu este afișat sau stocat cu aceste cuvinte. Ai nevoie de fraza de acces exactă salvată separat; fraza de recuperare deschide un portofel diferit.</translation>
         </message>
     </context>
     <context>
@@ -3943,6 +5254,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Portofelul este blocat.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -3984,6 +5299,95 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Ascunde detaliile...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Muta portofelul</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Esti sigur ca vrei sa muti portofelul &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Migrarea va transforma acest portofel în unul sau mai multe portofele cu descriptori. Va trebui să creezi o nouă copie de siguranță a portofelului.
+Dacă portofelul conține scripturi doar pentru monitorizare, se va crea un nou portofel cu acele scripturi.
+Dacă există scripturi care pot fi rezolvate, dar nu sunt monitorizate, se va crea un alt portofel pentru acestea.
+
+Înainte de migrare se va crea o copie de siguranță a portofelului. Fișierul se va numi &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak și se va afla în dosarul acestui portofel. Dacă migrarea nu decurge corect, copia poate fi restaurată folosind funcția „Restaurează portofelul”.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Transfera Portofelul</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Migrarea portofelului &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Portofelul '%1' a fost migrat cu succes.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Scripte Watchonly au fost migrate la un portofel nou numit '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Scripturile solvabile, dar care nu au fost vizionate, au fost migrate într-un portofel nou numit "%1".</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Mutare esuata</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Mutarea s-a efectuat cu succes</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>nu s-a putut citi setarea "%1", %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(apasă q pentru a opri și a continua mai târziu)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>apasă q pentru a opri</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

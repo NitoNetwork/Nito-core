@@ -59,12 +59,13 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>Тези са вашите Биткойн адреси за изпращане на плащания. Винаги проверявайте количеството и получаващите адреси преди изпращане на монети. </translation>
+            <translation>Това са адресите ви в Nito за изпращане на плащания. Преди да изпратите средства, винаги проверявайте сумата и адреса на получателя.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Това са вашите биткойн адреси за получаване на плащания. Използвайте бутона „Създаване на нови адреси“ в раздела за получаване, за да създадете нови адреси. Подписването е възможно само с адреси от типа „наследени“.</translation>
+            <translation>Това са адресите ви в Nito за получаване на плащания. За да създадете нов адрес, използвайте бутона „Създаване на нов адрес за получаване“ в раздела за получаване.
+Подписването е възможно само с адреси от тип „legacy“.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
@@ -164,7 +165,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Внимание! Ако шифровате портфейла си и изгубите паролата, &lt;b&gt;ще изгубите всичките си NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -184,7 +185,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Не забравяйте, че криптирането на портфейла ви не може напълно да предпази вашия NITO от кражба от зловреден софтуер, който заразява вашия компютър.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -234,6 +235,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Внимание:Бутонът Caps Lock е включен.</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Паролата, въведена за дешифриране на портфейла, е неправилна. Той съдържа нулев знак (т.е. - нулев байт). Ако паролата е била зададена с версия на този софтуер преди 25.0, моля, опитайте отново само с символите до - но не включително - първия нулев знак. Ако това е успешно, моля, задайте нова парола, за да избегнете този проблем в бъдеще.</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Старата парола, въведена за дешифриране на портфейла, е неправилна. Той съдържа нулев знак (т.е. - нулев байт). Ако паролата е била зададена с версия на този софтуер преди 25.0, моля, опитайте отново само с символите до - но не включително - първия нулев знак.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
@@ -279,7 +288,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
             <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
-            <translation>Възникна фатална грешка. Проверете че файла с настройки е редактируем или опирайте да стартирате без настройки.</translation>
+            <translation>Възникна фатална грешка. Проверете дали файлът с настройки позволява запис или опитайте да стартирате с -nosettings.</translation>
         </message>
         <message>
             <source>Error: %1</source>
@@ -299,7 +308,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>Въведете Биткойн адрес (например: %1)</translation>
+            <translation>Въведете адрес на Nito (напр.%1)</translation>
         </message>
         <message>
             <source>Inbound</source>
@@ -341,37 +350,37 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n секунда</numerusform>
+                <numerusform>%n секунди</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n минути</numerusform>
+                <numerusform>%n минути</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n час</numerusform>
+                <numerusform>%n часа</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n ден</numerusform>
+                <numerusform>%n дни</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n седмица</numerusform>
+                <numerusform>%n седмици</numerusform>
             </translation>
         </message>
         <message>
@@ -380,9 +389,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n година</numerusform>
+                <numerusform>%n години</numerusform>
             </translation>
         </message>
         <message>
@@ -397,12 +406,91 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%1 GB</source>
             <translation>%1 Гигабайт</translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>Unroutable</source>
+            <translation>Неуправляеми</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Full Relay</source>
+            <extracomment>Peer connection type that relays all network information.</extracomment>
+            <translation>Пълно реле</translation>
+        </message>
+        <message>
+            <source>Block Relay</source>
+            <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Блок реле</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Ръчно</translation>
+        </message>
+        <message>
+            <source>Feeler</source>
+            <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
+            <translation>Грешка</translation>
+        </message>
+        <message>
+            <source>Address Fetch</source>
+            <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
+            <translation>Извличане на адрес</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Вграден "%1"</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Системен шрифт по подразбиране "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>По избор…</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>Преглед (&amp;O)</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -467,7 +555,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>Изпращане към Биткоин адрес</translation>
+            <translation>Изпращане към Нито адрес</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
@@ -511,7 +599,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>Пишете съобщения със своя Биткойн адрес за да докажете,че е ваш.</translation>
+            <translation>Подпишете съобщения с вашите Nito адреси, за да докажете, че ги притежавате</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -519,7 +607,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>Потвърждаване на съобщения  за да се знае,че са написани с дадените Биткойн адреси.</translation>
+            <translation>Проверете съобщенията, за да сте сигурни, че са подписани с посочени адреси Nito</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
@@ -547,7 +635,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Настройки</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -704,7 +792,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>Покажи %1 помощно съобщение за да получиш лист с възможни Биткойн команди</translation>
+            <translation>Покажи съобщението за помощ %1 за да получите списък с възможни опции за командния ред Nito</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
@@ -774,8 +862,8 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>%n свързани активно към Nito мрежата.</numerusform>
-                <numerusform>%n активно свързани към Биткойн мрежата. </numerusform>
+                <numerusform>%n активни връзки към мрежата на Nito.</numerusform>
+                <numerusform>%n активни връзки към мрежата на Nito.</numerusform>
             </translation>
         </message>
         <message>
@@ -884,11 +972,20 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Показване на фраза за възстановяване…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Показване на портфейла на фразата за възстановяване BIP39</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Този портфейл работи на%1. Монетите му нямат стойност.</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Не може да се създаде нов портфейл, софтуерът е компилиран без поддръжка на sqlite (необходим за портфейли с дескриптори)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1052,6 +1149,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>(change)</source>
             <translation>(промени)</translation>
         </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -1063,7 +1164,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
-            <translation>Създаване на уолет 1 1%1 1</translation>
+            <translation>Създаване на уолет &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Create wallet failed</source>
@@ -1083,7 +1184,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Възстановяване на Портфейл</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1091,19 +1192,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Възстановяване на наличните средства за Портфейл &lt;b&gt;%1&lt;/b&gt; от фраза за възстановяване...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Възстановяване на портфейла &lt;b&gt;%1&lt;/b&gt; от архивен файл...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Възстановяването на портфейла не бе успешно</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Предупреждение за възстановяване на портфейл</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1148,6 +1249,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Migration Successful</source>
             <translation>Миграцията е успешна</translation>
         </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Мигрирането на портфейла ще конвертира този портфейл в един или повече портфейли с дескриптори. Ще трябва да се направи нова портфейлна резервна копие.
+Ако този портфейл съдържа скриптове, ще бъде създаден нов портфейл, който съдържа тези скриптове.
+Ако този портфейл съдържа всякакви разплащаеми, но не гледани скриптове, ще бъде създаден различен и нов портфейл, който съдържа тези скриптове.
+
+Процесът на миграция ще създаде резервно копие на портфейла преди миграцията. Този архивен файл ще бъде наречен &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak и може да бъде намерен в директорията за този портфейл. В случай на неправилна миграция, резервното копие може да бъде възстановено с функционалността "Възстановяване на портфейла".</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Скриптовете само за наблюдение са мигрирани в нов портфейл с име '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Решимите, но ненаблюдавани скриптове са мигрирани в нов портфейл с име '%1'.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -1171,7 +1292,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Отваряне на портфейл &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1298,43 +1419,97 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Фраза за възстановяване</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Възстановяване</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Възстановяване от фраза за възстановяване</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>дума1 дума2 ... дума12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Създаване или възстановяване на портфейл</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Създайте нов портфейл или възстановете съществуващ портфейл.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Посочете име на портфейла, след което изберете как да продължите.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Възстановяване на този портфейл от съществуващ файл за резервно копие wallet.dat. Това запазва историята на портфейла, съхранена в този файл.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Възстановяване от wallet.dat файл</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Създайте този портфейл от фраза за възстановяване BIP39. Пълната история на транзакциите и текущите разходни средства се възстановяват автоматично преди отварянето на портфейла.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Въведете 12 или 24 BIP39 Английски думи, разделени по пространства. Пълната история на транзакциите и текущите разходни средства се възстановяват автоматично преди отварянето на портфейла. Съществуващите вериги изискват индексите на историята на портфейла и неподстригнатите блокови данни.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Добавете отделен BIP39 парола към фразата за възстановяване. Това не е паролата за криптиране wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Използвайте опционална парола BIP39</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Тази парола е допълнителна тайна, свързана с вашата фраза за възстановяване.
+Въведете го точно: различна стойност отваря различен портфейл.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 паспортна фраза</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Потвърждаване на BIP39 паспортна фраза</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Показване</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Това е отделно от паролата, която криптира wallet.dat. Интервалите, главните букви и всички знаци са значими.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Аз съм запазил тази BIP39 парола точно и отделно от фразата за възстановяване.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Скрий</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>Потвърждението на паспортната фраза BIP39 не съвпада.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Потвърдете, че сте записали паролата BIP39 точно и отделно.</translation>
         </message>
     </context>
     <context>
@@ -1373,7 +1548,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>"%1" не е валиден Биткоин адрес.</translation>
+            <translation>"%1" не е валиден Нито адрес.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
@@ -1419,7 +1594,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>Биткоин</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
@@ -1431,15 +1606,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message numerus="yes">
             <source>(of %n GB needed)</source>
             <translation>
-                <numerusform>фе</numerusform>
-                <numerusform>(от %n гигабайта са нужни)</numerusform>
+                <numerusform>(от %n ГБ необходими)</numerusform>
+                <numerusform>(от %n ГБ необходими)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>(%n GB е необходим за пълна верига)</numerusform>
+                <numerusform>(%n GB е необходим за пълна верига)</numerusform>
             </translation>
         </message>
         <message>
@@ -1460,7 +1635,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1 ще свали и съхрани копие на биткойн блокчейна.</translation>
+            <translation>%1 ще изтегли и съхрани копие на блок- верига Nito.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
@@ -1514,6 +1689,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Use a custom data directory:</source>
             <translation>Използване на директория ръчно</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Когато щракнете върху OK, %1 ще започне да изтегля и обработва пълната верига от блокове (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Изберете директория за данни</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1549,7 +1732,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Опитите за изразходване на NITO, засегнати от неоткрити транзакции, няма да бъдат приети от мрежата.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1597,15 +1780,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Индекс на историята на портфейла</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Неизвестно...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Последните транзакции може да не са видими и следователно балансът на портфейла ви може да е неправилен. Тази информация ще бъде точна, след като портфейлът ви е завършил синхронизирането с мрежата Nito, както е описано по-долу.</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Неизвестно. Предварителна синхронизация на хедъри (%1, %2%)…</translation>
         </message>
     </context>
     <context>
@@ -1618,6 +1805,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Вмъкни от клипборда</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Отваряне на URI на Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1784,7 +1979,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>Свързване с Биткойн мрежата чрез SOCKS5  прокси.</translation>
+            <translation>Свържете се с мрежата на Nito чрез прокси SOCKS5.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
@@ -1905,31 +2100,109 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Разрешаване на Bech32x за получаване на лични адреси</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Разрешаване на Legacy/P2SH за получаване на адреси</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Покажи Bech32x частни адреси за получаване, частни баланси и контроли за частни баланс след блока за активиране.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Показване на наследство (P2PKH) и P2SH-SegWit в селектора за тип адрес на получателя.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Нишки за създаване на доказателства за Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Автоматично</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Ограничаване на нишките на процесора за създаване на частни доказателства за транзакции. Автоматично използва до %1 от наличните нишки.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Пълен път до скрипт, съвместим с%1 (напр. C:\Downloads\hwi.exe или /Users/you/Downloades/hwi.py) Внимавайте: зловреден софтуер може да открадне вашите монети!</translation>
+        </message>
+        <message>
+            <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
+            <translation>Автоматично отваряне на клиентския порт Nito на маршрутизатора. Това работи само когато маршрутизаторът ви поддържа NAT-PMP и е разрешен. Външният порт може да бъде случайно.</translation>
+        </message>
+        <message>
+            <source>Map port using NA&amp;T-PMP</source>
+            <translation>Порт за карта с помощта на NA&amp;T-PMP</translation>
+        </message>
+        <message>
+            <source>Used for reaching peers via:</source>
+            <translation>Използва се за достигане на връстници чрез:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>Свържете се с мрежата Nito чрез отделен SOCKS5 прокси за услугите на Tor.</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>Използвайте отделен SOCKS&amp;5 прокси, за да достигнете до връстници чрез услугите на Tor:</translation>
+        </message>
+        <message>
+            <source>Show the icon in the system tray.</source>
+            <translation>Показва иконата в системния трайл.</translation>
+        </message>
+        <message>
+            <source>&amp;Show tray icon</source>
+            <translation>Показване на иконата на таблото (&amp;S)</translation>
+        </message>
+        <message>
+            <source>The user interface language can be set here. This setting will take effect after restarting %1.</source>
+            <translation>Езикът на потребителския интерфейс може да бъде зададен тук. Тази настройка ще влезе в сила след рестартиране на%1.</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>URL адреси на трети страни (например проучвател на блокове), които се появяват в раздела транзакции като елементи от контекстното меню. %s в URL адреса се заменя с транзакционен хеш. Множество адреси са разделени с вертикална черта |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>URL адреси на &amp;външни услуги за преглед на трансакции</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Шрифт в раздела Общ преглед: </translation>
+        </message>
+        <message>
+            <source>Open the %1 configuration file from the working directory.</source>
+            <translation>Отворете файла с конфигурация %1 от работния директорията.</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Текущите настройки ще бъдат архивирани на "%1".</translation>
+        </message>
+        <message>
+            <source>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</source>
+            <extracomment>Explanatory text about the priority order of instructions considered by client. The order from high to low being: command-line, configuration file, GUI settings.</extracomment>
+            <translation>Файлът за конфигурация се използва за задаване на опции за напреднали потребители, които надхвърлят настройките на GUI. Освен това, всички опции за командния ред ще надхвърлят този конфигурационен файл.</translation>
+        </message>
+        <message>
+            <source>The configuration file could not be opened.</source>
+            <translation>Конфигурационният файл не може да бъде отворен.</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1948,7 +2221,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>Текущата информация на екрана може да не е актуална. Вашият портфейл ще се синхронизира автоматично с мрежата на Биткоин, щом поне една връзката с нея се установи; този процес все още не е приключил.</translation>
+            <translation>Текущата информация на екрана може да не е актуална. Вашият портфейл ще се синхронизира автоматично с мрежата на Нито, щом поне една връзката с нея се установи; този процес все още не е приключил.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -1984,11 +2257,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Прозрачен:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Частно:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -2004,7 +2277,47 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Сканирането на портфейла е в ход. Прозрачните и частни баланси все още могат да бъдат заредени.</translation>
+        </message>
+        <message>
+            <source>Unconfirmed transactions to watch-only addresses</source>
+            <translation>Неподтвердени транзакции към само за наблюдение адреси</translation>
+        </message>
+        <message>
+            <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
+            <translation>Обща сума на транзакциите, които все още не са потвърдени и все още не се отчитат в баланса за изразходване</translation>
+        </message>
+        <message>
+            <source>Mined balance in watch-only addresses that has not yet matured</source>
+            <translation>Изкопаният баланс в само за наблюдение адреси, които все още не са узрели</translation>
+        </message>
+        <message>
+            <source>Current total balance in watch-only addresses</source>
+            <translation>Текущ общ баланс в адреси само за наблюдение</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Наличен за харчене баланс в прозрачни UTXO</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Наличен за харчене баланс в поверителни ноти</translation>
+        </message>
+        <message>
+            <source>Your current balance in watch-only addresses</source>
+            <translation>Вашият текущ баланс в само за наблюдение адреси</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Освобождаване</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>Режим на поверителност активиран за раздела Общ преглед. За да премахнете маската на стойностите, премахнете отметката от Настройки-&gt;Маска стойности.</translation>
         </message>
     </context>
     <context>
@@ -2033,6 +2346,131 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>or</source>
             <translation>или</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Операции на PSBT</translation>
+        </message>
+        <message>
+            <source>Broadcast Tx</source>
+            <translation>Излъчване Tx</translation>
+        </message>
+        <message>
+            <source>Copy to Clipboard</source>
+            <translation>Копиране в клипборда</translation>
+        </message>
+        <message>
+            <source>Failed to load transaction: %1</source>
+            <translation>Неуспешно зареждане на трансакция: %1</translation>
+        </message>
+        <message>
+            <source>Failed to sign transaction: %1</source>
+            <translation>Неуспешно подписване на трансакция: %1</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Не можете да подписвате входове, докато портфейлът е заключен.</translation>
+        </message>
+        <message>
+            <source>Could not sign any more inputs.</source>
+            <translation>Не можах да подпиша повече входове.</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>Подписани са%1 входа, но все още са необходими повече подписи.</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>Подписана транзакция успешно. Транзакцията е готова за излъчване.</translation>
+        </message>
+        <message>
+            <source>Unknown error processing transaction.</source>
+            <translation>Неизвестна грешка при обработката на транзакцията.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>Трансляцията е успешно! Идентификатор на транзакцията: %1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>Излъчването на транзакцията не успя:%1</translation>
+        </message>
+        <message>
+            <source>PSBT copied to clipboard.</source>
+            <translation>PSBT е копирана в клипборда.</translation>
+        </message>
+        <message>
+            <source>Save Transaction Data</source>
+            <translation>Запазване на данни за транзакции</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (Binary)</source>
+            <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
+            <translation>Частично подписана транзакция (бинарна)</translation>
+        </message>
+        <message>
+            <source>PSBT saved to disk.</source>
+            <translation>PSBT е записана на диска.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Внимание! Тази поверителна PSBT съдържа чувствителни данни за транзакцията. Копирайте или запазвайте файла само на надеждно място.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Изпраща%1 до%2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Изпраща поверително %1 до %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>поверително ресто</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Форматът на намерението за подписване на поверителната транзакция е неправилен.</translation>
+        </message>
+        <message>
+            <source>Unable to calculate transaction fee or total transaction amount.</source>
+            <translation>Не може да се изчисли таксата за транзакция или общата сума на транзакцията.</translation>
+        </message>
+        <message>
+            <source>Pays transaction fee: </source>
+            <translation>Плаща такса за транзакция: </translation>
+        </message>
+        <message>
+            <source>Transaction has %1 unsigned inputs.</source>
+            <translation>Сделката има%1 неподписани входове.</translation>
+        </message>
+        <message>
+            <source>Transaction is missing some information about inputs.</source>
+            <translation>Транзакцията липсва някаква информация за входовете.</translation>
+        </message>
+        <message>
+            <source>Transaction still needs signature(s).</source>
+            <translation>Транзакцията все още се нуждае от подписи.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Но няма портфейл зареден.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet cannot sign transactions.)</source>
+            <translation>(Но този портфейл не може да подписва транзакции.)</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(Но този портфейл няма правилните ключове.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>Транзакцията е напълно подписана и готова за излъчване.</translation>
+        </message>
+        <message>
+            <source>Transaction status is unknown.</source>
+            <translation>Статусът на транзакцията е неизвестен.</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2051,6 +2489,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Payment request file handling</source>
             <translation>Файл за справяне със заявки</translation>
+        </message>
+        <message>
+            <source>'nito://' is not a valid URI. Use 'nito:' instead.</source>
+            <translation>'nito://' не е валиден URI. Вместо това използвайте „nito:“.</translation>
+        </message>
+        <message>
+            <source>Cannot process payment request because BIP70 is not supported.
+Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
+If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
+            <translation>Не може да обработва искане за плащане, защото BIP70 не се поддържа.
+Поради широко разпространените слабости в сигурността в BIP70, силно се препоръчва да се игнорират всички инструкции на търговците за превключване на портфейли.
+Ако получите тази грешка, трябва да помолите търговеца да предостави BIP21 съвместим URI.</translation>
+        </message>
+        <message>
+            <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
+            <translation>URI не може да бъде разгледан! Това може да се дължи на невалиден Nito адрес или неправилно оформени URI параметри.</translation>
         </message>
     </context>
     <context>
@@ -2110,6 +2564,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Изходящи</translation>
         </message>
+        <message>
+            <source>Peer</source>
+            <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
+            <translation>Пър</translation>
+        </message>
     </context>
     <context>
         <name>QRImageWidget</name>
@@ -2128,6 +2587,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Save QR Code</source>
             <translation>Запази QR Код</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>Запиши изображение… (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Resulting URI too long, try to reduce the text for label / message.</source>
+            <translation>Ако URI е твърде дълъг, опитайте се да намалите текста за етикет / съобщение.</translation>
+        </message>
+        <message>
+            <source>PNG Image</source>
+            <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
+            <translation>PNG изображение</translation>
         </message>
     </context>
     <context>
@@ -2319,6 +2791,331 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Reset</source>
             <translation>&amp;Нулиране</translation>
         </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Папка с данни</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>За да зададете нестандартно местоположение на директорията с данни, използвайте опцията "%1".</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Блокове</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>За да зададете нестандартно местоположение на директорията с блокове, използвайте опцията "%1".</translation>
+        </message>
+        <message>
+            <source>Current block height</source>
+            <translation>Текуща височина на блока</translation>
+        </message>
+        <message>
+            <source>Memory Pool</source>
+            <translation>Пул за памет</translation>
+        </message>
+        <message>
+            <source>Current number of transactions</source>
+            <translation>Текущ брой транзакции</translation>
+        </message>
+        <message>
+            <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
+            <translation>Отворете регистрационния файл за отстраняване на грешки%1 от текущата директория с данни. Това може да отнеме няколко секунди за големи регистрационни файлове.</translation>
+        </message>
+        <message>
+            <source>(none)</source>
+            <translation>(няма)</translation>
+        </message>
+        <message>
+            <source>Increase font size</source>
+            <translation>Увеличаване на размера на шрифта</translation>
+        </message>
+        <message>
+            <source>Banned peers</source>
+            <translation>Забранени връстници</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>Насока и вид на връзката на връзките: %1</translation>
+        </message>
+        <message>
+            <source>Direction/Type</source>
+            <translation>Посока / тип</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Версия на транспортния слой: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Транспорт</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>Идентификационният ред на сесията BIP324 в хексимен вид, ако има такъв.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>ИД на сесия</translation>
+        </message>
+        <message>
+            <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
+            <translation>Мрежовият протокол този партньор е свързан чрез: IPv4, IPv6, Onion, I2P или CJDNS.</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Дали да препращаме транзакции към този връстник.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Транзакционни реле</translation>
+        </message>
+        <message>
+            <source>High bandwidth BIP152 compact block relay: %1</source>
+            <translation>Висока честотна лента BIP152 компактен блок реле: %1</translation>
+        </message>
+        <message>
+            <source>High Bandwidth</source>
+            <translation>Висока честотна лента</translation>
+        </message>
+        <message>
+            <source>Starting Block</source>
+            <translation>Начало Блок</translation>
+        </message>
+        <message>
+            <source>Synced Headers</source>
+            <translation>Синхронизирани заглавки</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
+            <translation>Измина време, откакто нов блок, който преминава първоначалните проверки за валидност, е получен от този връстник.</translation>
+        </message>
+        <message>
+            <source>Last Block</source>
+            <translation>Последният блок</translation>
+        </message>
+        <message>
+            <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
+            <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
+            <translation>Изминалото време от получаването на нова транзакция, приета в нашия мемпул от този партньор.</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Последна транзакция</translation>
+        </message>
+        <message>
+            <source>The duration of a currently outstanding ping.</source>
+            <translation>Продължителността на текущо изчерпателен пинг.</translation>
+        </message>
+        <message>
+            <source>Ping Wait</source>
+            <translation>Пин чака</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Мин Пинг</translation>
+        </message>
+        <message>
+            <source>Time Offset</source>
+            <translation>Отклонение от времето</translation>
+        </message>
+        <message>
+            <source>The mapped Autonomous System used for diversifying peer selection.</source>
+            <translation>Картографираната Автономна Система, използвана за диверсифициране на селекцията на връстници.</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>Съответстваща AS</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Дали ще препращаме адреси към този връстник.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Адрес на релето</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Общият брой адреси, получени от този партньор, които са били обработени (изключва адресите, които са били отхвърлени поради ограничаване на скоростта).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Обработени адреси</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Общ брой на адресите, получени от този партньор, които са били отхвърлени (не са обработени) поради ограничаване на тарифите.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Адреси с ограничена скорост</translation>
+        </message>
+        <message>
+            <source>Inbound: initiated by peer</source>
+            <extracomment>Explanatory text for an inbound peer connection.</extracomment>
+            <translation>Входящ: иницииран от връстник</translation>
+        </message>
+        <message>
+            <source>Outbound Full Relay: default</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
+            <translation>Изходящ пълно реле: по подразбиране</translation>
+        </message>
+        <message>
+            <source>Outbound Block Relay: does not relay transactions or addresses</source>
+            <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
+            <translation>Изходящ блок релей: не препраща транзакции или адреси</translation>
+        </message>
+        <message>
+            <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
+            <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
+            <translation>Изход на ръководството: добавен с помощта на RPC %1 или %2/%3 опции за конфигурация</translation>
+        </message>
+        <message>
+            <source>Outbound Feeler: short-lived, for testing addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
+            <translation>Outbound Feeler: краткотраен, за тестване на адреси</translation>
+        </message>
+        <message>
+            <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
+            <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
+            <translation>Изходящ адрес извличане: краткотрайно, за търсене на адреси</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>детекция: Peer може да бъде v1 или v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: нешифрован протокол за транспорт с просто текст</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>V2 - протокол за транспорт с шифроване BIP324</translation>
+        </message>
+        <message>
+            <source>we selected the peer for high bandwidth relay</source>
+            <translation>Избрахме връстника за реле с висока честотна лента</translation>
+        </message>
+        <message>
+            <source>the peer selected us for high bandwidth relay</source>
+            <translation>партньорът ни избра за високоскоростно реле</translation>
+        </message>
+        <message>
+            <source>no high bandwidth relay selected</source>
+            <translation>Няма избрани реле за висока честотна лента</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Disconnect</source>
+            <translation>&amp;Прекъсване на връзката</translation>
+        </message>
+        <message>
+            <source>1 &amp;hour</source>
+            <translation>1 час (&amp;H)</translation>
+        </message>
+        <message>
+            <source>1 d&amp;ay</source>
+            <translation>1 ден (&amp;A)</translation>
+        </message>
+        <message>
+            <source>1 &amp;week</source>
+            <translation>1 седмица (&amp;W)</translation>
+        </message>
+        <message>
+            <source>1 &amp;year</source>
+            <translation>1 година (&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>Копиране на IP/Netmask (&amp;C)</translation>
+        </message>
+        <message>
+            <source>&amp;Unban</source>
+            <translation>&amp;Отмяна на забраната</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>Добре дошли в RPC конзолата на %1.
+Използвайте стрелките нагоре и надолу за преглед на историята, а %2 за изчистване на екрана.
+Използвайте %3 и %4 за увеличаване или намаляване на размера на шрифта.
+Въведете %5 за преглед на наличните команди.
+За повече информация относно използването на конзолата въведете %6.
+
+%7ПРЕДУПРЕЖДЕНИЕ! Измамници подтикват потребители да въвеждат команди тук и така крадат средствата от портфейлите им. Не използвайте конзолата, ако не разбирате напълно последиците от изпълнението на командата.%8</translation>
+        </message>
+        <message>
+            <source>Network activity disabled</source>
+            <translation>Мрежовата активност е забранена</translation>
+        </message>
+        <message>
+            <source>Executing command using "%1" wallet</source>
+            <translation>Изпълнение на командата с портфейл "%1"</translation>
+        </message>
+        <message>
+            <source>Executing…</source>
+            <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
+            <translation>Изпълнение...</translation>
+        </message>
+        <message>
+            <source>(peer: %1)</source>
+            <translation>(партньор:%1)</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Прозорец на възел - [%1]</translation>
+        </message>
+        <message>
+            <source>Ban for</source>
+            <translation>Забрана за</translation>
+        </message>
+        <message>
+            <source>Never</source>
+            <translation>Никога</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2392,27 +3189,83 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Създава P2SH-опакован SegWit адрес, започващ с 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Създава наследствен адрес, започващ с 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Генерира нативен адрес.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network частни транзакции се активират на блок %1. Текущ блок:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
+            <translation>Изборно съобщение, което да се прикачи към искането за плащане, което ще се покаже, когато искането бъде отворено. Забележка: Съобщението няма да бъде изпратено с плащането през мрежата Nito.</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
+            <translation>По желание етикет, който да се свърже с новия адрес за получаване (използван от Вас за идентифициране на фактурата) и който също се прикрепя към искането за плащане.</translation>
+        </message>
+        <message>
+            <source>An optional label to associate with the new receiving address.</source>
+            <translation>Опционална етикет, който да се свърже с новия адрес на получаване.</translation>
+        </message>
+        <message>
+            <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
+            <translation>Изборно съобщение, което е приложено към искането за плащане и може да бъде показано на подателя.</translation>
+        </message>
+        <message>
+            <source>&amp;Create new receiving address</source>
+            <translation>Създаване на нов адрес за получаване (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Show the selected request (does the same as double clicking an entry)</source>
+            <translation>Показване на избраната заявка (също като двойно щракване върху запис)</translation>
+        </message>
+        <message>
+            <source>Remove the selected entries from the list</source>
+            <translation>Премахване на избраните записи от списъка</translation>
+        </message>
+        <message>
+            <source>Copy &amp;message</source>
+            <translation>Копиране на съобщението (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) е надстройка към Bech32, подкрепата за портфейла все още е ограничена.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Създава Bech32x Orchard получаващ адрес, започващ с nito1x.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>Не можа да се генерира нов адрес%1</translation>
         </message>
     </context>
     <context>
@@ -2449,6 +3302,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Request payment to %1</source>
             <translation>Изискване на плащане от %1</translation>
         </message>
+        <message>
+            <source>Request payment to …</source>
+            <translation>Искане за плащане до …</translation>
+        </message>
+        <message>
+            <source>Address:</source>
+            <translation>Адрес:</translation>
+        </message>
+        <message>
+            <source>&amp;Verify</source>
+            <translation>&amp;Проверка</translation>
+        </message>
+        <message>
+            <source>Verify this address on e.g. a hardware wallet screen</source>
+            <translation>Потвърдете този адрес например на екрана на хардуерния портфейл</translation>
+        </message>
+        <message>
+            <source>&amp;Save Image…</source>
+            <translation>Запиши изображение… (&amp;S)</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -2471,6 +3344,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>(no message)</source>
             <translation>(без съобщение)</translation>
+        </message>
+        <message>
+            <source>(no amount requested)</source>
+            <translation>(не е поискана сума)</translation>
+        </message>
+        <message>
+            <source>Requested</source>
+            <translation>поискани</translation>
         </message>
     </context>
     <context>
@@ -2561,11 +3442,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Прозрачен:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Частно:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2605,11 +3486,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Личен баланс</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Прозрачен баланс</translation>
         </message>
         <message>
             <source>or</source>
@@ -2645,9 +3526,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Очаква се да започне потвърждаване в рамките на %n блока.</numerusform>
+                <numerusform>Очаква се да започне потвърждаване в рамките на %n блока.</numerusform>
             </translation>
         </message>
         <message>
@@ -2664,7 +3545,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Използвайте Bech32x лични бележки. Оставете неотметнато, за да харчите прозрачни UTXO.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2680,7 +3561,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Inputs…</translation>
+            <translation>Входове…</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -2712,15 +3593,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Изберете най-много %1 потвърдени частни бележки.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Намаляване на броя на частните получатели.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Подготвяне на частна сделка…</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -2798,6 +3679,172 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Immediate maximum unavailable</source>
             <translation>Максималната сума за незабавно изпращане не е налична</translation>
         </message>
+        <message>
+            <source>Choose…</source>
+            <translation>Избери…</translation>
+        </message>
+        <message>
+            <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
+            <translation>Използването на таксата за обратно изкупуване може да доведе до изпращане на транзакция, която ще отнеме няколко часа или дни (или никога) за потвърждаване. Помислете за избор на таксата ръчно или изчакайте, докато не сте валидирали пълната верига.</translation>
+        </message>
+        <message>
+            <source>Warning: Fee estimation is currently not possible.</source>
+            <translation>Внимание: Оценка на таксата в момента не е възможно.</translation>
+        </message>
+        <message>
+            <source>Hide transaction fee settings</source>
+            <translation>Скриване на настройките за таксата за транзакция</translation>
+        </message>
+        <message>
+            <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
+
+Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
+            <translation>Задайте такса по избор за всеки kB (1 000 байта) от виртуалния размер на трансакцията.
+
+Забележка: Таксата се изчислява на байт. При ставка от 100 нитоши за kvB и размер на трансакцията от 500 виртуални байта (половината от 1 kvB) крайната такса ще е само 50 нитоши.</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Когато има по-малък обем на транзакциите от пространството в блоковете, копачите, както и релейните възли могат да наложат минимална такса. Плащането само на тази минимална такса е добре, но имайте предвид, че това може да доведе до транзакция, която никога не се потвърждава, когато има повече търсене на транзакции на Nito, отколкото мрежата може да обработи.</translation>
+        </message>
+        <message>
+            <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
+            <translation>Твърде ниска такса може да доведе до никога не потвърждаваща транзакция (прочетете съвета за инструменти)</translation>
+        </message>
+        <message>
+            <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
+            <translation>(Смарт таксата все още не е инициализирана. Това обикновено отнема няколко блока…)</translation>
+        </message>
+        <message>
+            <source>Confirmation time target:</source>
+            <translation>Потвърждение време цел:</translation>
+        </message>
+        <message>
+            <source>Enable Replace-By-Fee</source>
+            <translation>Активиране на Замяна-по-такса</translation>
+        </message>
+        <message>
+            <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
+            <translation>С BIP-125 (заместване на таксата) можете да увеличите таксата за транзакция, след като тя бъде изпратена. Без това може да се препоръча по-висока такса, за да се компенсира увеличеният риск от забавяне на транзакцията.</translation>
+        </message>
+        <message>
+            <source>%1 (%2 blocks)</source>
+            <translation>%1 (%2 блокове)</translation>
+        </message>
+        <message>
+            <source>Sign on device</source>
+            <extracomment>"device" usually means a hardware wallet.</extracomment>
+            <translation>Вход на устройство</translation>
+        </message>
+        <message>
+            <source>Connect your hardware wallet first.</source>
+            <translation>Свържете хардуерния си портфейл първо.</translation>
+        </message>
+        <message>
+            <source>Set external signer script path in Options -&gt; Wallet</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Задайте пътя на външния скрипт за подписване в Опции -&gt; Портфейл</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>Създай без подпис (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>Създава частично подписана транзакция Nito (PSBT) за използване с например офлайн портфейл %1 или хардуерно портфейл, съвместим с PSBT.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 от портфейл '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 до '%2'</translation>
+        </message>
+        <message>
+            <source>%1 to %2</source>
+            <translation>%1 до%2</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Искате ли да създадете тази транзакция?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>Моля, прегледайте предложението за транзакция. Това ще доведе до частично подписана транзакция Nito (PSBT), която можете да запишете или копирате и след това да подпишете с, например, офлайн портфейл %1 или хардуерно портфейл, съвместим с PSBT.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Прегледайте трансакцията си. Можете да я създадете и изпратите или да създадете частично подписана трансакция в Nito (PSBT). Можете да я запишете или копирате и след това да я подпишете например с офлайн портфейл %1 или с хардуерен портфейл, който поддържа PSBT.</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction.</source>
+            <extracomment>Text to prompt a user to review the details of the transaction they are attempting to send.</extracomment>
+            <translation>Моля, прегледайте транзакцията си.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Източник на финансиране</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>You can increase the fee later (signals Replace-By-Fee, BIP-125).</source>
+            <translation>Можете да увеличите таксата по-късно (сигнали Замяна-с-такса, БИП-125).</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>Не се сигнализира за заместване с такса, BIP-125.</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>За да прегледате списъка с получатели кликнете върху "Показване на подробности..."</translation>
+        </message>
+        <message>
+            <source>Sign failed</source>
+            <translation>Подписването не успя</translation>
+        </message>
+        <message>
+            <source>External signer not found</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Външен подписващ не е намерен</translation>
+        </message>
+        <message>
+            <source>External signer failure</source>
+            <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
+            <translation>Външен подписващ неуспех</translation>
+        </message>
+        <message>
+            <source>External balance:</source>
+            <translation>Външен баланс :</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>Баланс само за часовника:</translation>
+        </message>
+        <message>
+            <source>The recipient address is not valid. Please recheck.</source>
+            <translation>Адресът на получателя не е валиден. Моля да прегледате.</translation>
+        </message>
+        <message>
+            <source>A fee higher than %1 is considered an absurdly high fee.</source>
+            <translation>Такса по-висока от %1 се счита за абсурдно висока такса.</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Портфейлът има много малки UTXO. Сумата е намалена до най-голямата стойност, която се побира в една стандартна транзакция. Изпратете отново след потвърждение, за да продължите консолидирането.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -2833,6 +3880,38 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Message:</source>
             <translation>Съобщение:</translation>
         </message>
+        <message>
+            <source>The Nito address to send the payment to</source>
+            <translation>Адресът на Nito за изпращане на плащането до</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter a label for this address to add it to the list of used addresses</source>
+            <translation>Въведете етикет за този адрес, за да го добавите към списъка с използвани адреси</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>Сумата, която да изпратите в избраната единица</translation>
+        </message>
+        <message>
+            <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+            <translation>Таксата ще бъде приспадната от сумата, която ще бъде изпратена. Получателят ще получи по-малко NITO, отколкото въведете в полето сума. Ако са избрани няколко получателя, таксата се разпределя равномерно.</translation>
+        </message>
+        <message>
+            <source>S&amp;ubtract fee from amount</source>
+            <translation>&amp;Приспадане на таксата от сумата</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Съобщение, което е прикрепено към Nito: URI, което ще бъде съхранено с транзакцията за вашата справка. Забележка: Това съобщение няма да бъде изпратено през мрежата на Nito.</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -2866,7 +3945,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>Подпишете съобщение като доказателство, че притежавате определен адрес</translation>
+            <translation>Подпишете съобщението, за да докажете, че притежавате този адрес на Nito</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -2882,7 +3961,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>Проверете съобщение, за да сте сигурни че е подписано с определен Биткоин адрес</translation>
+            <translation>Проверете съобщение, за да сте сигурни че е подписано с определен Нито адрес</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -2939,6 +4018,50 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Message verified.</source>
             <translation>Съобщението е потвърдено.</translation>
+        </message>
+        <message>
+            <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
+            <translation>Можете да подпишете съобщения / споразумения с вашите адреси, за да докажете, че можете да получавате изпратени до тях от NITO. Внимавайте да не подписвате нещо неясно или произволно, тъй като фишинг атаките могат да се опитат да ви подмамят да подпишете самоличността си. Подписвайте само изцяло подробни декларации, с които сте съгласни.</translation>
+        </message>
+        <message>
+            <source>The Nito address to sign the message with</source>
+            <translation>Адресът на Nito за подписване на съобщението с</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Reset all sign message fields</source>
+            <translation>Нулиране на всички полета за подписване на съобщения</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>Въведете адреса на получателя, съобщението (уверете се, че копирате точно прекъсванията на линиите, просрочените места, разделите и т.н.) и подпис по-долу, за да проверите съобщението. Бъдете внимателни да не четете повече в подписа, отколкото в самия подписан съобщение, за да избегнете да бъдете измамени от човек-в-средната атака. Имайте предвид, че това само доказва, че подписващата страна получава с адреса, тя не може да докаже изпращането на всяка транзакция!</translation>
+        </message>
+        <message>
+            <source>The Nito address the message was signed with</source>
+            <translation>На адрес на Nito съобщението е подписано с</translation>
+        </message>
+        <message>
+            <source>The signed message to verify</source>
+            <translation>Подписаното съобщение за проверка</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>Подписът, даден, когато съобщението е подписано</translation>
+        </message>
+        <message>
+            <source>Reset all verify message fields</source>
+            <translation>Рестартирайте всички полета за проверка на съобщенията</translation>
+        </message>
+        <message>
+            <source>No error</source>
+            <translation>Няма грешка</translation>
         </message>
     </context>
     <context>
@@ -2999,9 +4122,9 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>узрява в %n повече блокове</numerusform>
+                <numerusform>узрява в %n повече блокове</numerusform>
             </translation>
         </message>
         <message>
@@ -3062,23 +4185,95 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Източник адрес недостъпни</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 входни адреса</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Показване на входни адреси</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Скриване на входни адреси</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Някои входни адреси не са достъпни.</translation>
+        </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>конфликт с транзакция с %1 потвърждения</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/непотвърдено, в басейн с памет</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/непотвърдено, не е в паметта</translation>
+        </message>
+        <message>
+            <source>abandoned</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an abandoned transaction.</extracomment>
+            <translation>изоставени</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Приватност</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x частна транзакция</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Частен кредит</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Индекс на изхода (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Частен дебит</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Баланс на частната стойност</translation>
+        </message>
+        <message>
+            <source>Transaction total size</source>
+            <translation>Общ размер на транзакцията</translation>
+        </message>
+        <message>
+            <source>Transaction virtual size</source>
+            <translation>Виртуален размер на транзакцията</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>Многобройни получатели</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Сертификатът не е проверен)</translation>
+        </message>
+        <message>
+            <source>Inputs</source>
+            <translation>Входни данни</translation>
+        </message>
+        <message>
+            <source>true</source>
+            <translation>вярно</translation>
+        </message>
+        <message>
+            <source>false</source>
+            <translation>фалшиви</translation>
         </message>
     </context>
     <context>
@@ -3086,6 +4281,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>This pane shows a detailed description of the transaction</source>
             <translation>Описание на транзакцията</translation>
+        </message>
+        <message>
+            <source>Details for %1</source>
+            <translation>Подробности за%1</translation>
         </message>
     </context>
     <context>
@@ -3168,7 +4367,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x частна бележка</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3176,23 +4375,43 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x за прозрачни</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Частно получено</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Частно изпратено</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Вътрешен трансфер</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>Собствен портфейл</translation>
+        </message>
+        <message>
+            <source>Abandoned</source>
+            <translation>Изоставено</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Многобройни получатели</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
+        </message>
+        <message>
+            <source>Whether or not a watch-only address is involved in this transaction.</source>
+            <translation>Независимо дали в тази транзакция е замесен само адрес за наблюдение.</translation>
+        </message>
+        <message>
+            <source>User-defined intent/purpose of the transaction.</source>
+            <translation>Потребителско определено намерение/цел на транзакцията.</translation>
         </message>
     </context>
     <context>
@@ -3310,6 +4529,51 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>to</source>
             <translation>до</translation>
         </message>
+        <message>
+            <source>Range…</source>
+            <translation>От…</translation>
+        </message>
+        <message>
+            <source>Enter address, transaction id, or label to search</source>
+            <translation>Въведете адрес, идентификатор на транзакция или етикет, за да търсите</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID</source>
+            <translation>Копиране на &amp;ID на транзакцията</translation>
+        </message>
+        <message>
+            <source>Copy &amp;raw transaction</source>
+            <translation>Копиране на трансакцията в &amp;необработен вид</translation>
+        </message>
+        <message>
+            <source>Copy full transaction &amp;details</source>
+            <translation>Копиране на пълни подробности за транзакцията (&amp;D)</translation>
+        </message>
+        <message>
+            <source>&amp;Show transaction details</source>
+            <translation>Подробности за транзакцията (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Increase transaction &amp;fee</source>
+            <translation>Увеличаване на &amp;таксата за трансакцията</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>&amp;Отказ от трансакцията</translation>
+        </message>
+        <message>
+            <source>&amp;Edit address label</source>
+            <translation>Редактиране на адресния етикет (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Показване в%1</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the transaction history to %1.</source>
+            <translation>Настъпи грешка при опит да се запише историята на транзакциите до %1.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3327,7 +4591,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Импортиране или създаване на портфейл</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Не е зареден портфейл.
+Отидете на файл &gt; Отворете портфейл, за да зареждате портфейла.
+- Или -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>Невъзможност за декодиране на PSBT от клипборд (невалиден base64)</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>Зареждане на данни за транзакции</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>Файлът PSBT трябва да е по-малък от 100 MB</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>Невъзможно е да се дешифрира PSBT</translation>
         </message>
     </context>
     <context>
@@ -3342,15 +4630,64 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network частни транзакции се активират на блок %1. Текущ блок:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Частните транзакции на Nito.network не са активни в тази мрежа.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Грешка при създаването на транзакция!</translation>
+        </message>
+        <message>
+            <source>Fee bump error</source>
+            <translation>Грешка при таксата</translation>
+        </message>
+        <message>
+            <source>Increasing transaction fee failed</source>
+            <translation>Увеличаването на таксата за транзакция се провали</translation>
+        </message>
+        <message>
+            <source>Do you want to increase the fee?</source>
+            <extracomment>Asks a user if they would like to manually increase the fee of a transaction that has already been created.</extracomment>
+            <translation>Искате ли да увеличите таксата?</translation>
+        </message>
+        <message>
+            <source>Current fee:</source>
+            <translation>Текуща такса за участие:</translation>
+        </message>
+        <message>
+            <source>Increase:</source>
+            <translation>Увеличаване:</translation>
+        </message>
+        <message>
+            <source>New fee:</source>
+            <translation>Новият феър:</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Предупреждение: Това може да плати допълнителната такса чрез намаляване на изхода на промяна или добавяне на входове, когато е необходимо. Тя може да добави нова промяна на изхода, ако такъв вече не съществува. Тези промени могат потенциално да изтекат поверителността.</translation>
+        </message>
+        <message>
+            <source>Confirm fee bump</source>
+            <translation>Потвърдете таксата</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>Не може да се направи сделка.</translation>
+        </message>
+        <message>
+            <source>Can't sign transaction.</source>
+            <translation>Не може да се подпише сделка.</translation>
+        </message>
+        <message>
+            <source>Could not commit transaction</source>
+            <translation>Не можа да се извърши транзакцията</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Не може да се покаже адреса</translation>
         </message>
     </context>
     <context>
@@ -3394,11 +4731,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Фраза за възстановяване</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Показване на фраза за възстановяване</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3435,6 +4772,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Фразата за възстановяване контролира средствата, получени от документирания му обхват. Запазете wallet.dat резервни копия за V3 или импортирани прозрачни ключове. Само разкрие фразата в частно място и да го съхранявате офлайн.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Този портфейл изисква паролата BIP39, която сте записали отделно. Паролата не е показана тук. Възстановяването само с фразата за възстановяване отваря различен портфейл.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Напишете тези думи по ред. Всеки с тази фраза може да изразходва средствата, които покрива. Портфейлът, надстроен от V3, все още изисква своя wallet.dat резервна копие за по-стари прозрачни ключове.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 Passphrase изисква: Passphrases не се показва или съхранява с тези думи. Необходимо е да се запази точното парола отделно; само фразата за възстановяване отваря различен портфейл.</translation>
         </message>
     </context>
     <context>
@@ -3695,6 +5048,14 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>The transaction amount is too small to pay the fee</source>
+            <translation>Сумата на транзакцията е твърде малка, за да се заплати таксата</translation>
+        </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Портфейлът е заключен.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -3759,6 +5120,44 @@ Continue?</translation>
         <message>
             <source>Create Unsigned</source>
             <translation>Създай без подпис</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Не можа да се прочете настройката "%1",%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SplashScreen</name>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(Натиснете q за да изключите и продължете по-късно)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>Натиснете Q за изключване</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

@@ -9,6 +9,102 @@
             <source>Copy the currently selected address to the system clipboard</source>
             <translation>کپی آدرسی که اکنون انتخاب کردید در کلیپ بورد سیستم</translation>
         </message>
+        <message>
+            <source>Enter address or label to search</source>
+            <translation>برای جستجو یک آدرس یا برچسب را وارد کنید</translation>
+        </message>
+        <message>
+            <source>Right-click to edit address or label</source>
+            <translation>برای ویرایش آدرس یا برچسب راست کلیک کنید</translation>
+        </message>
+        <message>
+            <source>&amp;New</source>
+            <translation>&amp;جدید</translation>
+        </message>
+        <message>
+            <source>&amp;Copy</source>
+            <translation>هم افزایی (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Delete the currently selected address from the list</source>
+            <translation>آدرس انتخاب شده را از لیست پاک کنید</translation>
+        </message>
+        <message>
+            <source>&amp;Delete</source>
+            <translation>&amp;حذف</translation>
+        </message>
+        <message>
+            <source>Export the data in the current tab to a file</source>
+            <translation>داده های موجود در برگه فعلی را به یک فایل صادر کنید</translation>
+        </message>
+        <message>
+            <source>&amp;Export</source>
+            <translation>&amp;صدور</translation>
+        </message>
+        <message>
+            <source>C&amp;lose</source>
+            <translation>بستن (&amp;L)</translation>
+        </message>
+        <message>
+            <source>Choose the address to send coins to</source>
+            <translation>آدرسی را برای ارسال سکه‌ها انتخاب کنید</translation>
+        </message>
+        <message>
+            <source>Choose the address to receive coins with</source>
+            <translation>آدرسی را برای دریافت سکه‌ها انتخاب کنید</translation>
+        </message>
+        <message>
+            <source>C&amp;hoose</source>
+            <translation>&amp;انتخاب</translation>
+        </message>
+        <message>
+            <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
+            <translation>این آدرس های Nito شما برای ارسال پرداخت است. همیشه مقدار و آدرس دریافت کننده را قبل از ارسال سکه بررسی کنید.</translation>
+        </message>
+        <message>
+            <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
+Signing is only possible with addresses of the type 'legacy'.</source>
+            <translation>این آدرس های Nito شما برای دریافت پرداخت است. برای ایجاد نشانی‌های جدید ، از دکمۀ » ایجاد نشانی دریافت جدید « در تب گیرنده استفاده کنید.
+امضای فقط با نشانیهای نوع » legacy « ممکن است</translation>
+        </message>
+        <message>
+            <source>&amp;Copy Address</source>
+            <translation>&amp;کپی کردن آدرس</translation>
+        </message>
+        <message>
+            <source>Copy &amp;Label</source>
+            <translation>&amp;کپی کردن برچسب</translation>
+        </message>
+        <message>
+            <source>&amp;Edit</source>
+            <translation>&amp;ویرایش</translation>
+        </message>
+        <message>
+            <source>Export Address List</source>
+            <translation>صادر کردن فهرستی از آدرس‌ها</translation>
+        </message>
+        <message>
+            <source>Comma separated file</source>
+            <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
+            <translation>فایل جدا شده با کاما</translation>
+        </message>
+        <message>
+            <source>Exporting Failed</source>
+            <translation>اجرای خروجی ناموفق بود</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the address list to %1. Please try again.</source>
+            <extracomment>An error message. %1 is a stand-in argument for the name of the file we attempted to save to.</extracomment>
+            <translation>هنگام ذخیره کردن فهرست آدرس ها در فایل %1 خطایی پیش آمد. لطفاً دوباره تلاش کنید.</translation>
+        </message>
+        <message>
+            <source>Sending addresses - %1</source>
+            <translation>آدرس های ارسال - %1</translation>
+        </message>
+        <message>
+            <source>Receiving addresses - %1</source>
+            <translation>آدرس های دریافتی - %1</translation>
+        </message>
     </context>
     <context>
         <name>AskPassphraseDialog</name>
@@ -22,18 +118,15 @@
         </message>
         <message>
             <source>IMPORTANT: Any previous backups you have made of your wallet file should be replaced with the newly generated, encrypted wallet file. For security reasons, previous backups of the unencrypted wallet file will become useless as soon as you start using the new, encrypted wallet.</source>
-            <translation>مهم: پشتیبان گیری قبلی که از پرونده کیف پول خود انجام داده اید باید با پرونده کیف پول رمزگذاری شده تازه ایجاد شده جایگزین شود. به دلایل امنیتی ، به محض شروع استفاده از کیف پول رمزگذاری شده جدید ، پشتیبان گیری قبلی از پرونده کیف پول رمزگذاری نشده فایده ای نخواهد داشت.
- </translation>
+            <translation>مهم: پشتیبان گیری قبلی که از پرونده کیف پول خود انجام داده اید باید با پرونده کیف پول رمزگذاری شده تازه ایجاد شده جایگزین شود. به دلایل امنیتی ، به محض شروع استفاده از کیف پول رمزگذاری شده جدید ، پشتیبان گیری قبلی از پرونده کیف پول رمزگذاری نشده فایده ای نخواهد داشت.</translation>
         </message>
         <message>
             <source>Wallet encryption failed</source>
-            <translation>رمزگذاری کیف پول انجام نشد
- </translation>
+            <translation>رمزگذاری کیف پول انجام نشد</translation>
         </message>
         <message>
             <source>Wallet encryption failed due to an internal error. Your wallet was not encrypted.</source>
-            <translation>رمزگذاری کیف پول به دلیل خطای داخلی انجام نشد. کیف پول شما رمزگذاری نشده است.
- </translation>
+            <translation>رمزگذاری کیف پول به دلیل خطای داخلی انجام نشد. کیف پول شما رمزگذاری نشده است.</translation>
         </message>
         <message>
             <source>The supplied passphrases do not match.</source>
@@ -41,13 +134,11 @@
         </message>
         <message>
             <source>Wallet unlock failed</source>
-            <translation>باز کردن قفل کیف پول انجام نشد
- </translation>
+            <translation>باز کردن قفل کیف پول انجام نشد</translation>
         </message>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
-            <translation>عبارت عبور وارد شده برای رمزگشایی کیف پول نادرست است.
- </translation>
+            <translation>عبارت عبور وارد شده برای رمزگشایی کیف پول نادرست است.</translation>
         </message>
         <message>
             <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
@@ -55,8 +146,7 @@
         </message>
         <message>
             <source>Warning: The Caps Lock key is on!</source>
-            <translation>هشدار: کلید کلاه قفل  روشن است!
- </translation>
+            <translation>هشدار: کلید کلاه قفل  روشن است!</translation>
         </message>
         <message>
             <source>This operation needs your wallet passphrase to unlock the wallet.</source>
@@ -73,6 +163,70 @@
         <message>
             <source>Unlock wallet</source>
             <translation>باز کردن قفل کیف پول</translation>
+        </message>
+        <message>
+            <source>Passphrase Dialog</source>
+            <translation>دیالوگ رمزعبور</translation>
+        </message>
+        <message>
+            <source>New passphrase</source>
+            <translation>جمله عبور تازه را وارد کنید</translation>
+        </message>
+        <message>
+            <source>Repeat new passphrase</source>
+            <translation>جملۀ عبور تازه را دوباره وارد کنید</translation>
+        </message>
+        <message>
+            <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
+            <translation>رمز جدید را برای کیف پول خود وارد کنید. &lt;br/&gt;لطفاً از رمزی استفاده کنید که&lt;b&gt;ده یا بیشتر از ده حرف که بصورت تصادفی انتخاب شده اند&lt;/b&gt;، یا &lt;b&gt; حداقل هشت کلمه باشند&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>Encrypt wallet</source>
+            <translation>رمزگذاری کیف پول</translation>
+        </message>
+        <message>
+            <source>Change passphrase</source>
+            <translation>تغییر رمزعبور</translation>
+        </message>
+        <message>
+            <source>Enter the old passphrase and new passphrase for the wallet.</source>
+            <translation>رمز عبور قدیمی و رمز عبور جدید کیف پول خود را وارد کنید.</translation>
+        </message>
+        <message>
+            <source>Confirm wallet encryption</source>
+            <translation>تایید رمزگذاری کیف پول</translation>
+        </message>
+        <message>
+            <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
+            <translation>هشدار: اگر کیف پول را رمزگذاری کنید و عبارت عبور خود را گم کنید، &lt;b&gt;همهٔ NITO خود را از دست خواهید داد&lt;/b&gt;!</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to encrypt your wallet?</source>
+            <translation>مطمئن هستید که می خواهید کیف پول خود را رمزگذاری کنید؟</translation>
+        </message>
+        <message>
+            <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
+            <translation>به یاد داشته باشید که رمزگذاری کیف پول شما نمی تواند به طور کامل از NITO خود را از سرقت توسط نرم افزار مضر که کامپیوتر شما را آلوده می کند محافظت کند.</translation>
+        </message>
+        <message>
+            <source>Wallet to be encrypted</source>
+            <translation>کیف پول رمز نگاری شده است</translation>
+        </message>
+        <message>
+            <source>Wallet encrypted</source>
+            <translation>کیف پول رمزگذاری شد</translation>
+        </message>
+        <message>
+            <source>Wallet passphrase was successfully changed.</source>
+            <translation>عبارت عبور کیف پول با موفقیت تغییر کرد.</translation>
+        </message>
+        <message>
+            <source>Passphrase change failed</source>
+            <translation>تغییر عبارت عبور ناموفق بود.</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>عبارت عبور قدیمی وارد شده برای رمزگشایی کیف پول نادرست است. این عبارت عبور شامل یک کاراکتر تهی (به عنوان مثال - کاراکتری با حجم صفر بایت) است . اگر عبارت عبور خود را در نسخه ای از این نرم افزار تا قبل از نسخه  25.0 تنظیم کرده اید ،لطفا دوباره عبارت عبور را تا قبل از کاراکتر تهی یا NULL امتحان کنید ( خود کاراکتر تهی را درج نکنید ).</translation>
         </message>
     </context>
     <context>
@@ -94,7 +248,7 @@
         </message>
         <message>
             <source>Runaway exception</source>
-            <translation>استثناء فراری (این استثناء نشان دهنده این است که هسته بیتکوین نتوانست چیزی را در کیف(والت) بنویسد.)</translation>
+            <translation>استثنای مهارنشده</translation>
         </message>
         <message>
             <source>Internal error</source>
@@ -103,6 +257,10 @@
         <message>
             <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
             <translation>یک ارور داخلی رخ داده است. %1 تلاش خواهد کرد تا با امنیت ادامه دهد. این یک باگ غیر منتظره است که میتواند به صورت شرح شده در زیر این متن گزارش شود.</translation>
+        </message>
+        <message>
+            <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
+            <translation>یک خطای مرگبار رخ داد.%1 دیگر نمی‌تواند با امنیت ادامه دهد و خارج می‌شود.</translation>
         </message>
     </context>
     <context>
@@ -131,7 +289,7 @@
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>آدرس بیت کوین را وارد کنید (به طور مثال %1)</translation>
+            <translation>آدرس Nito را وارد کنید (برای مثال %1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
@@ -199,31 +357,31 @@
         <message numerus="yes">
             <source>%n second(s)</source>
             <translation>
-                <numerusform>%n second(s)</numerusform>
+                <numerusform>%n ثانیه</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
             <translation>
-                <numerusform>%n minute(s)</numerusform>
+                <numerusform>%n دقیقه</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
             <translation>
-                <numerusform>%n hour(s)</numerusform>
+                <numerusform>%n ساعت</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
             <translation>
-                <numerusform>%n day(s)</numerusform>
+                <numerusform>%n روز</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
             <translation>
-                <numerusform>%n week(s)</numerusform>
+                <numerusform>%n هفته</numerusform>
             </translation>
         </message>
         <message>
@@ -233,7 +391,7 @@
         <message numerus="yes">
             <source>%n year(s)</source>
             <translation>
-                <numerusform>%n year(s)</numerusform>
+                <numerusform>%n سال</numerusform>
             </translation>
         </message>
         <message>
@@ -252,17 +410,70 @@
             <source>%1 GB</source>
             <translation>%1 گیگابایت</translation>
         </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Inbound</source>
+            <extracomment>An inbound connection from a peer. An inbound connection is a connection initiated by a peer.</extracomment>
+            <translation>ورودی</translation>
+        </message>
+        <message>
+            <source>Outbound</source>
+            <extracomment>An outbound connection to a peer. An outbound connection is a connection initiated by us.</extracomment>
+            <translation>برون‌شونده</translation>
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation>میزان وجه:</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>تعبیه شده%1</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>فونت پیش فرض سیستم «%1»</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>سفارشی...</translation>
+        </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>بازبینی (&amp;O)</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
-            <translation>نمایش کلی کیف پول
- </translation>
+            <translation>نمایش کلی کیف پول</translation>
         </message>
         <message>
             <source>&amp;Transactions</source>
@@ -302,8 +513,7 @@
         </message>
         <message>
             <source>Create a new wallet</source>
-            <translation>کیف پول جدیدی ایجاد کنید
- </translation>
+            <translation>کیف پول جدیدی ایجاد کنید</translation>
         </message>
         <message>
             <source>&amp;Minimize</source>
@@ -316,16 +526,15 @@
         </message>
         <message>
             <source>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</source>
-            <translation>پراکسی &lt;br&gt;فعال شده است: %1&lt;/br&gt;</translation>
+            <translation>پراکسی &lt;b&gt;فعال&lt;/b&gt; شده است: %1</translation>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>ارسال کوین به آدرس بیت کوین</translation>
+            <translation>فرستادن سکه‌ها به یک آدرس Nito</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
-            <translation>پشتیبان گیری از کیف پول به مکان دیگر
- </translation>
+            <translation>پشتیبان گیری از کیف پول به مکان دیگر</translation>
         </message>
         <message>
             <source>Change the passphrase used for wallet encryption</source>
@@ -349,8 +558,7 @@
         </message>
         <message>
             <source>Encrypt the private keys that belong to your wallet</source>
-            <translation>کلیدهای خصوصی متعلق به کیف پول شما را رمزگذاری کنید
- </translation>
+            <translation>کلیدهای خصوصی متعلق به کیف پول شما را رمزگذاری کنید</translation>
         </message>
         <message>
             <source>&amp;Backup Wallet…</source>
@@ -366,7 +574,7 @@
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
-            <translation>پیام‌ها را با آدرس بیت‌کوین خود امضا کنید تا مالکیت آن‌ها را اثبات کنید</translation>
+            <translation>پیامها را با آدرس Nito خود امضا کنید تا ثابت کنید که آنها متعلق به شما هستند</translation>
         </message>
         <message>
             <source>&amp;Verify message…</source>
@@ -398,7 +606,7 @@
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>تنظیمات (&amp;S)</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -508,13 +716,11 @@
         </message>
         <message>
             <source>Open Wallet</source>
-            <translation>کیف پول را باز کنید
- </translation>
+            <translation>کیف پول را باز کنید</translation>
         </message>
         <message>
             <source>Open a wallet</source>
-            <translation>کیف پول را باز کنید
- </translation>
+            <translation>کیف پول را باز کنید</translation>
         </message>
         <message>
             <source>Close wallet</source>
@@ -536,8 +742,7 @@
         </message>
         <message>
             <source>default wallet</source>
-            <translation>کیف پول پیش فرض
- </translation>
+            <translation>کیف پول پیش فرض</translation>
         </message>
         <message>
             <source>No wallets available</source>
@@ -587,7 +792,7 @@
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>%n active connection(s) to Nito network.</numerusform>
+                <numerusform>%n اتصال فعال به شبکه Nito.</numerusform>
             </translation>
         </message>
         <message>
@@ -680,13 +885,11 @@
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;unlocked&lt;/b&gt;</source>
-            <translation>کیف پول است &lt;b&gt; رمزگذاری شده &lt;/b&gt; و در حال حاضر &lt;b&gt; تفسیر شده است &lt;/b&gt;
- </translation>
+            <translation>کیف پول است &lt;b&gt; رمزگذاری شده &lt;/b&gt; و در حال حاضر &lt;b&gt; تفسیر شده است &lt;/b&gt;</translation>
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;locked&lt;/b&gt;</source>
-            <translation>کیف پول است &lt;b&gt; رمزگذاری شده &lt;/b&gt; و در حال حاضر &lt;b&gt; تفسیر شده &lt;/b&gt;
- </translation>
+            <translation>کیف پول است &lt;b&gt; رمزگذاری شده &lt;/b&gt; و در حال حاضر &lt;b&gt; تفسیر شده &lt;/b&gt;</translation>
         </message>
         <message>
             <source>Original message:</source>
@@ -694,11 +897,72 @@
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>نمایش عبارت بازیابی...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>نمایش عبارت بازیابی BIP39 کیف پول</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Verify messages to ensure they were signed with specified Nito addresses</source>
+            <translation>بررسی پیام ها برای اطمینان از اینکه با آدرس های Nito مشخص شده امضا شده اند</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction</source>
+            <translation>بار کردن معاملۀ Nito امضا شده جزئی</translation>
+        </message>
+        <message>
+            <source>Load Partially Signed Nito Transaction from clipboard</source>
+            <translation>بار کردن معاملۀ Nito امضا شده جزئی از تخته یادداشت</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>انتقال کیف پول</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>انتقال یک کیف پول</translation>
+        </message>
+        <message>
+            <source>Show the %1 help message to get a list with possible Nito command-line options</source>
+            <translation>نمایش پیام کمک%1 برای گرفتن فهرست گزینه‌های خط فرمان Nito ممکن</translation>
+        </message>
+        <message>
+            <source>&amp;Mask values</source>
+            <translation>مقادیر ماسک (&amp;M)</translation>
+        </message>
+        <message>
+            <source>Mask the values in the Overview tab</source>
+            <translation>مخفی کردن مقادیر در تب خلاصه</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>این کیف پول در%1 در حال اجراست. سکه‌های آن ارزشی ندارند.</translation>
+        </message>
+        <message>
+            <source>Wallet:</source>
+            <translation>کیف پول:</translation>
+        </message>
+        <message>
+            <source>S&amp;how</source>
+            <translation>نمایش (&amp;H)</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>خطا در ایجاد کیف پول</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>نمی‌توان کیف پول جدیدی ایجاد کرد ، نرم‌افزار بدون پشتیبانی sqlite (برای کیف پول‌های توصیف‌گر لازم است) کامپایل شده است</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -725,8 +989,7 @@
         <name>CoinControlDialog</name>
         <message>
             <source>Coin Selection</source>
-            <translation>انتخاب سکه
- </translation>
+            <translation>انتخاب سکه</translation>
         </message>
         <message>
             <source>Quantity:</source>
@@ -812,14 +1075,61 @@
             <source>(change)</source>
             <translation>(تغییر)</translation>
         </message>
+        <message>
+            <source>(un)select all</source>
+            <translation>(عدم)انتخاب همه</translation>
+        </message>
+        <message>
+            <source>Tree mode</source>
+            <translation>حالت درختی</translation>
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation>میزان وجه:</translation>
+        </message>
+        <message>
+            <source>Received with label</source>
+            <translation>دریافت شده با برچسب</translation>
+        </message>
+        <message>
+            <source>Received with address</source>
+            <translation>دریافت شده با آدرس</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>تاریخ</translation>
+        </message>
+        <message>
+            <source>Confirmations</source>
+            <translation>تاییدیه</translation>
+        </message>
+        <message>
+            <source>Confirmed</source>
+            <translation>تایید شده</translation>
+        </message>
+        <message>
+            <source>Copy amount</source>
+            <translation>کپی مقدار</translation>
+        </message>
+        <message>
+            <source>Can vary +/- %1 satoshi(s) per input.</source>
+            <translation>می‌تواند +/-%1 ساتوشی را در هر ورودی تغییر دهد.</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
+        </message>
+        <message>
+            <source>(no label)</source>
+            <translation>(برچسبی ندارد)</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
         <message>
             <source>Create Wallet</source>
             <extracomment>Title of window indicating the progress of creation of a new wallet.</extracomment>
-            <translation>ایجاد کیف پول
- </translation>
+            <translation>ایجاد کیف پول</translation>
         </message>
         <message>
             <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
@@ -828,13 +1138,11 @@
         </message>
         <message>
             <source>Create wallet failed</source>
-            <translation>کیف پول "ایجاد" نشد
- </translation>
+            <translation>کیف پول "ایجاد" نشد</translation>
         </message>
         <message>
             <source>Create wallet warning</source>
-            <translation>هشدار کیف پول ایجاد کنید
- </translation>
+            <translation>هشدار کیف پول ایجاد کنید</translation>
         </message>
         <message>
             <source>Can't list signers</source>
@@ -846,7 +1154,7 @@
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>بازیابی کیف پول</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -854,19 +1162,19 @@
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>بازگرداندن منابع موجود برای کیف پول &lt;b&gt;%1&lt;/b&gt; از عبارت بازیابی...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>بازسازی کیف پول &lt;b&gt;%1&lt;/b&gt; از فایل های پشتیبان...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>بازیابی کیف پول انجام نشد</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>هشدار بازیابی کیف پول</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -893,19 +1201,17 @@
         </message>
         <message>
             <source>default wallet</source>
-            <translation>کیف پول پیش فرض
- </translation>
+            <translation>کیف پول پیش فرض</translation>
         </message>
         <message>
             <source>Open Wallet</source>
             <extracomment>Title of window indicating the progress of opening of a wallet.</extracomment>
-            <translation>کیف پول را باز کنید
- </translation>
+            <translation>کیف پول را باز کنید</translation>
         </message>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>در حال باز کردن کیف پول &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -953,6 +1259,14 @@
         <message>
             <source>Close all wallets</source>
             <translation>همه‌ی کیف پول‌ها را ببند</translation>
+        </message>
+        <message>
+            <source>Closing the wallet for too long can result in having to resync the entire chain if pruning is enabled.</source>
+            <translation>بسته شدن کیف پول برای مدت طولانی می تواند منجر به نیاز به تجدید همت تمام زنجیره شود اگر قطع کردن فعال شود.</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close all wallets?</source>
+            <translation>مطمئنید که می‌خواهید همۀ کیف پولها را ببندید ؟</translation>
         </message>
     </context>
     <context>
@@ -1021,43 +1335,97 @@
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>عبارت بازیابی</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>بازسازی</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>بازگردانی از عبارت بازیابی</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>واژه۱ واژه۲ ... واژه۱۲/۲۴</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>ایجاد یا بازگرداندن کیف پول</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>یک کیف پول جدید ایجاد کنید یا یک کیف پول موجود را بازگردانید.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>یک نام کیف پول را ارائه دهید، سپس انتخاب کنید که چگونه ادامه دهید.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>بازگرداندن این کیف پول از یک پروندۀ پشتیبان wallet.dat موجود این تاریخچه کیف پول را در آن پرونده ذخیره می‌کند.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>بازگردانی از پروندۀ wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>ایجاد این کیف پول از یک عبارت بازیابی BIP39. تاریخچه کامل تراکنش‌های مشتق شده از زنجیره و منابع قابل صرف فعلی به صورت خودکار قبل از باز شدن کیف پول بازگردانده می‌شوند.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>وارد 12 یا 24 BIP39 کلمات انگلیسی جدا شده توسط فضای. تاریخچه کامل تراکنش‌های مشتق شده از زنجیره و منابع قابل صرف فعلی به صورت خودکار قبل از باز شدن کیف پول بازگردانده می‌شوند. زنجیره‌های موجود نیازمند تاریخچه کیف پول و داده‌های بلوک غیربرش خورده هستند.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>یک عبارت عبور جداگانه BIP39 را به عبارت بازیابی اضافه کنید. این گذرواژه رمزنگاری wallet.dat نیست.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>استفاده از یک عبارت عبور اختیاری BIP39</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>این عبارت عبور یک راز اضافی مرتبط با عبارت بازیابی شماست.
+به طور دقیق آن را وارد کنید: یک ارزش متفاوت یک کیف پول متفاوت را باز می کند.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>گذرواژه BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>تأیید عبارت عبور BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>نمایش</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>این از رمز عبور که wallet.dat را رمزگذاری می‌کند جداست. فضاها، حروف بزرگ و کوچک و تمام کاراکترها مهم هستند.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>من این عبارت عبور BIP39 را دقیقاً و جدا از عبارت بازیابی ذخیره کردم</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>پنهان کردن</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>تأیید عبارت عبور BIP39 تطابق ندارد.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>تایید کنید که شما Passphrase BIP39 را دقیقا و جداگانه ذخیره کرده اید.</translation>
         </message>
     </context>
     <context>
@@ -1096,7 +1464,7 @@
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>آدرس وارد شده "%1" آدرس معتبر بیت کوین نیست.</translation>
+            <translation>نشانی وارد شده »%1 « ، نشانی Nito معتبری نیست.</translation>
         </message>
         <message>
             <source>The entered address "%1" is already in the address book with label "%2".</source>
@@ -1109,6 +1477,10 @@
         <message>
             <source>New key generation failed.</source>
             <translation>تولید کلید جدید به خطا انجامید.</translation>
+        </message>
+        <message>
+            <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
+            <translation>نشانی »%1 « از قبل به عنوان نشانی دریافت‌کننده با برچسب »%2 « وجود دارد ، بنابراین نمی‌توان آن را به عنوان نشانی فرستنده اضافه کرد.</translation>
         </message>
     </context>
     <context>
@@ -1127,15 +1499,18 @@
         </message>
         <message>
             <source>Cannot create data directory here.</source>
-            <translation>نمی توانید فهرست داده را در اینجا ایجاد کنید.
- </translation>
+            <translation>نمی توانید فهرست داده را در اینجا ایجاد کنید.</translation>
+        </message>
+        <message>
+            <source>Directory already exists. Add %1 if you intend to create a new directory here.</source>
+            <translation>این پوشه در حال حاضر وجود دارد. اگر می‌خواهید یک دایرکتوری جدید در این‌جا ایجاد کنید، %1 را اضافه کنید.</translation>
         </message>
     </context>
     <context>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>بیت کوین</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
@@ -1208,21 +1583,31 @@
         </message>
         <message>
             <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
-            <translation>وقتی تأیید را کلیک می‌کنید، %1 شروع به دانلود و پردازش زنجیره بلاک %4 کامل (%2 گیگابایت) می‌کند که با اولین تراکنش‌ها در %3 شروع می‌شود که %4 در ابتدا راه‌اندازی می شود.</translation>
+            <translation>هنگامی که شما بر روی OK کلیک کنید، %1 شروع به دانلود و پردازش کل زنجیره بلوک خواهد کرد (%2 GB).</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
-            <translation>اگر تصمیم بگیرید که فضای ذخیره سازی زنجیره بلوک (هرس) را محدود کنید ، داده های تاریخی باید بارگیری و پردازش شود ، اما اگر آن را حذف کنید ، اگر شما دیسک کم استفاده کنید.
- </translation>
+            <translation>اگر تصمیم بگیرید که فضای ذخیره سازی زنجیره بلوک (هرس) را محدود کنید ، داده های تاریخی باید بارگیری و پردازش شود ، اما اگر آن را حذف کنید ، اگر شما دیسک کم استفاده کنید.</translation>
         </message>
         <message>
             <source>Use the default data directory</source>
-            <translation>از فهرست داده شده پیش استفاده کنید
- </translation>
+            <translation>از فهرست داده شده پیش استفاده کنید</translation>
         </message>
         <message>
             <source>Use a custom data directory:</source>
             <translation>از یک فهرست داده سفارشی استفاده کنید:</translation>
+        </message>
+        <message>
+            <source>This initial synchronisation is very demanding, and may expose hardware problems with your computer that had previously gone unnoticed. Each time you run %1, it will continue downloading where it left off.</source>
+            <translation>این همگام‌سازی اولیه بسیار پرهزینه است و ممکن است مشکلات سخت‌افزاری را با کامپیوتر شما که قبلاً نادیده گرفته شده بود، آشکار کند. هر بار که%1 را اجرا می‌کنید ، بارگیری را از جایی که متوقف شد ، ادامه می‌دهد.</translation>
+        </message>
+        <message>
+            <source>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</source>
+            <translation>بازگرداندن این تنظیمات نیازمند بارگیری مجدد کل زنجیره بلوکی است. سریع تر است که اول کل زنجیره را دانلود کنید و بعداً آن را قطع کنید. برخی از ویژگی های پیشرفته را غیرفعال می کند.</translation>
+        </message>
+        <message>
+            <source>%1 will download and store a copy of the Nito block chain.</source>
+            <translation>%1 رونوشت زنجیرۀ بلوک Nito را بارگیری و ذخیره می‌کند.</translation>
         </message>
     </context>
     <context>
@@ -1303,15 +1688,23 @@
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>برچسب ها: Wallet History Index</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>ناشناس...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>ممکن است تراکنش‌های اخیر هنوز دیده نشوند ، و بنابراین ممکن است توازن کیف پول شما نادرست باشد. این اطلاعات درست خواهد شد هنگامی که کیف پول شما به طور کامل با شبکه Nito همگام سازی را به پایان رسانده است، به عنوان در زیر به طور دقیق بیان شده است.</translation>
+        </message>
+        <message>
+            <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
+            <translation>تلاش برای صرف NITO که توسط تراکنش‌های هنوز نمایش داده نشده تحت تأثیر قرار گرفته است، توسط شبکه پذیرفته نخواهد شد.</translation>
+        </message>
+        <message>
+            <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
+            <translation>%1 هم‌اکنون در حال همگام‌سازی است. سرآیندها و بلوکها را از همتایان بارگیری می‌کند و تا رسیدن به انتهای زنجیرۀ بلوک ، آن‌ها را تأیید می‌کند.</translation>
         </message>
     </context>
     <context>
@@ -1324,6 +1717,10 @@
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>استفاده از آدرس کلیپ بورد</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>باز کردن URI نیتو (Nito)</translation>
         </message>
     </context>
     <context>
@@ -1350,7 +1747,7 @@
         </message>
         <message>
             <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
-            <translation>مسیر کامل به یک %1 اسکریپت سازگار ( مانند C:\Downloads\hwi.exe یا  /Users/you/Downloads/hwi.py ) اخطار: بدافزار میتواند بیتکوین های شما را به سرقت ببرد!</translation>
+            <translation>مسیر کامل اسکریپت سازگار با %1 (برای مثال C:\Downloads\hwi.exe یا /Users/you/Downloads/hwi.py). هشدار! بدافزار می‌تواند سکه‌های شما را بدزدد!</translation>
         </message>
         <message>
             <source>Options set in this dialog are overridden by the command line:</source>
@@ -1362,8 +1759,7 @@
         </message>
         <message>
             <source>Reset all client options to default.</source>
-            <translation>تمام گزینه های مشتری را به طور پیش فرض بازنشانی کنید.
- </translation>
+            <translation>تمام گزینه های مشتری را به طور پیش فرض بازنشانی کنید.</translation>
         </message>
         <message>
             <source>&amp;Reset Options</source>
@@ -1443,7 +1839,7 @@
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>باز کردن خودکار درگاه شبکهٔ بیت‌کوین روی روترها. تنها زمانی کار می‌کند که روتر از پروتکل UPnP پشتیبانی کند و این پروتکل فعال باشد.</translation>
+            <translation>به صورت خودکار درگاه مشتری Nito را در روتر باز کنید. این تنها زمانی کار می‌کند که مسیریاب شما از UPnP پشتیبانی می‌کند و فعال شده‌است.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
@@ -1451,7 +1847,7 @@
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>باز کردن خودکار درگاه شبکهٔ بیت‌کوین روی روتر. این پروسه تنها زمانی کار می‌کند که روتر از پروتکل NAT-PMP  پشتیبانی کند و این پروتکل فعال باشد. پورت خارجی میتواند تصادفی باشد </translation>
+            <translation>به صورت خودکار درگاه مشتری Nito را در روتر باز کنید. این تنها زمانی کار می‌کند که روتر شما از NAT-PMP پشتیبانی می‌کند و فعال شده‌است. درگاه خارجی ممکن است تصادفی باشد.</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
@@ -1467,7 +1863,7 @@
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>از طریق یک پروکسی SOCKS5 به شبکه بیت کوین متصل شوید.</translation>
+            <translation>از طریق یک پیشکار SOCKS5 به شبکه Nito متصل شوید.</translation>
         </message>
         <message>
             <source>Proxy &amp;IP:</source>
@@ -1479,13 +1875,11 @@
         </message>
         <message>
             <source>Port of the proxy (e.g. 9050)</source>
-            <translation>بندر پروکسی (به عنوان مثال 9050)
- </translation>
+            <translation>بندر پروکسی (به عنوان مثال 9050)</translation>
         </message>
         <message>
             <source>Used for reaching peers via:</source>
-            <translation>برای دسترسی به همسالان از طریق:
- </translation>
+            <translation>برای دسترسی به همسالان از طریق:</translation>
         </message>
         <message>
             <source>Tor</source>
@@ -1529,8 +1923,7 @@
         </message>
         <message>
             <source>Choose the default subdivision unit to show in the interface and when sending coins.</source>
-            <translation>واحد تقسیم پیش فرض را برای نشان دادن در رابط کاربری و هنگام ارسال سکه انتخاب کنید.
- </translation>
+            <translation>واحد تقسیم پیش فرض را برای نشان دادن در رابط کاربری و هنگام ارسال سکه انتخاب کنید.</translation>
         </message>
         <message>
             <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
@@ -1542,8 +1935,7 @@
         </message>
         <message>
             <source>Whether to show coin control features or not.</source>
-            <translation>آیا ویژگی های کنترل سکه را نشان می دهد یا خیر.
- </translation>
+            <translation>آیا ویژگی های کنترل سکه را نشان می دهد یا خیر.</translation>
         </message>
         <message>
             <source>&amp;OK</source>
@@ -1569,8 +1961,7 @@
         <message>
             <source>Confirm options reset</source>
             <extracomment>Window title text of pop-up window shown when the user has chosen to reset options.</extracomment>
-            <translation>باز نشانی گزینه ها را تأیید کنید
-  </translation>
+            <translation>باز نشانی گزینه ها را تأیید کنید</translation>
         </message>
         <message>
             <source>Client restart required to activate changes.</source>
@@ -1595,9 +1986,7 @@
         <message>
             <source>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</source>
             <extracomment>Explanatory text about the priority order of instructions considered by client. The order from high to low being: command-line, configuration file, GUI settings.</extracomment>
-            <translation>از پرونده پیکربندی برای انتخاب گزینه های کاربر پیشرفته استفاده می شود که تنظیمات ونک را نادیده می شود. بعلاوه ، هر گزینه خط فرمان این پرونده پیکربندی را لغو می کند. 
-
- </translation>
+            <translation>از پرونده پیکربندی برای انتخاب گزینه های کاربر پیشرفته استفاده می شود که تنظیمات ونک را نادیده می شود. بعلاوه ، هر گزینه خط فرمان این پرونده پیکربندی را لغو می کند.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -1625,31 +2014,103 @@
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>فعال‌سازی نشانی‌های دریافت خصوصی Bech32x</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>فعال‌سازی نشانی‌های دریافتی Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>نمایش آدرس های دریافت خصوصی Bech32x، توازن های خصوصی و کنترل های توازن خصوصی پس از بلوک فعال سازی.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>نمایش Legacy (P2PKH) و P2SH-SegWit در انتخاب‌کننده نوع آدرس دریافتی.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>رشته‌ها برای اثبات‌های Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>اتوماتیک</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>محدود کردن سیم های CPU برای ایجاد اثبات معاملات خصوصی خودکار ، تا%1 رشته موجود را استفاده می‌کند.</translation>
+        </message>
+        <message>
+            <source>&amp;Start %1 on system login</source>
+            <translation>شروع %1 در سیستم Login (&amp;S)</translation>
+        </message>
+        <message>
+            <source>Prune &amp;block storage to</source>
+            <translation>کاهش فضای ذخیره‌سازی &amp;بلوک‌ها به</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Number of script &amp;verification threads</source>
+            <translation>تعداد رشته‌های تأیید دست‌نوشته‌ها (&amp;V)</translation>
+        </message>
+        <message>
+            <source>(0 = auto, &lt;0 = leave that many cores free)</source>
+            <translation>(0 = خودکار، &lt;0 = آن تعداد هسته را آزاد بگذارید)</translation>
+        </message>
+        <message>
+            <source>If you disable the spending of unconfirmed change, the change from a transaction cannot be used until that transaction has at least one confirmation. This also affects how your balance is computed.</source>
+            <translation>اگر شما هزینه کردن تغییر تأیید نشده را غیرفعال کنید، تغییر از یک تراکنش نمی‌تواند استفاده شود تا زمانی که آن تراکنش حداقل یک تأیید داشته باشد. این همچنین تاثیر می گذارد که چگونه توازن شما محاسبه می شود.</translation>
+        </message>
+        <message>
+            <source>&amp;Spend unconfirmed change</source>
+            <translation>&amp;خرج کردن باقی‌ماندهٔ تأییدنشدهٔ تراکنش</translation>
+        </message>
+        <message>
+            <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
+            <translation>اتصال از طریق پیشکار SO&amp;CKS5) پیشکار پیش‌فرض (:</translation>
+        </message>
+        <message>
+            <source>IP address of the proxy (e.g. IPv4: 127.0.0.1 / IPv6: ::1)</source>
+            <translation>آدرس IP پروکسی (e.g. IPv4: 127.0.0.1 / IPv6::1)</translation>
+        </message>
+        <message>
+            <source>Shows if the supplied default SOCKS5 proxy is used to reach peers via this network type.</source>
+            <translation>نشان می‌دهد که آیا پیشکار پیش‌فرض SOCKS5 برای دسترسی به همتایان از طریق این نوع شبکه استفاده می‌شود.</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
+            <translation>به شبکه Nito از طریق یک پروکسی جداگانه SOCKS5 برای خدمات تور لوله متصل شوید.</translation>
+        </message>
+        <message>
+            <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
+            <translation>استفاده از پیشکار جداگانه SOCKS&amp;5 برای دسترسی به همتاها از طریق خدمات Tor onion:</translation>
+        </message>
+        <message>
+            <source>Minimize instead of exit the application when the window is closed. When this option is enabled, the application will be closed only after selecting Exit in the menu.</source>
+            <translation>کاهش به جای خروج از برنامه زمانی که پنجره بسته است. هنگامی که این گزینه فعال می شود، برنامه تنها پس از انتخاب خارج از منوی بسته می شود.</translation>
+        </message>
+        <message>
+            <source>The user interface language can be set here. This setting will take effect after restarting %1.</source>
+            <translation>زبان رابط کاربری را می توان در اینجا تنظیم کرد. این تنظیم پس از راه اندازی مجدد %1 اعمال می شود.</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>فونت در برگه کلی: </translation>
+        </message>
+        <message>
+            <source>Open the %1 configuration file from the working directory.</source>
+            <translation>باز کردن پروندۀ پیکربندی%1 از فهرست راهنمای کاری.</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1675,8 +2136,7 @@
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>اطلاعات نمایش داده شده ممکن است قدیمی باشد. کیف پول شما پس از برقراری اتصال به طور خودکار با شبکه Nito همگام سازی می شود ، اما این روند هنوز کامل نشده است.
- </translation>
+            <translation>اطلاعات نمایش داده شده ممکن است قدیمی باشد. کیف پول شما پس از برقراری اتصال به طور خودکار با شبکه Nito همگام سازی می شود ، اما این روند هنوز کامل نشده است.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
@@ -1716,11 +2176,11 @@
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>شفاف:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>خصوصی:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1748,7 +2208,31 @@
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>اسکن کیف پول در حال انجام است. توازن‌های شفاف و خصوصی هنوز می‌توانند بارگیری شوند.</translation>
+        </message>
+        <message>
+            <source>Current total balance in watch-only addresses</source>
+            <translation>توازن کل جاری در نشانی‌های فقط-نگاه‌داری</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>موجودی قابل خرج در UTXOهای شفاف</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>موجودی قابل خرج در اسکناس‌های خصوصی</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>انتشار</translation>
+        </message>
+        <message>
+            <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
+            <translation>حالت خصوصی برای صفحه نمایش نمایش فعال شده است. برای پاک کردن ماسک مقادیر، گزینه Settings-&gt;Mask values را غیرفعال کنید.</translation>
         </message>
     </context>
     <context>
@@ -1808,12 +2292,99 @@
         </message>
         <message>
             <source>(But this wallet cannot sign transactions.)</source>
-            <translation>(اما این کیف پول نمی تواند معاملات را امضا کند.)
- </translation>
+            <translation>(اما این کیف پول نمی تواند معاملات را امضا کند.)</translation>
         </message>
         <message>
             <source>Transaction status is unknown.</source>
             <translation>وضعیت عملیات نامشخص است.</translation>
+        </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>عملیات PSBT</translation>
+        </message>
+        <message>
+            <source>Sign Tx</source>
+            <translation>امضای Tx</translation>
+        </message>
+        <message>
+            <source>Broadcast Tx</source>
+            <translation>پخش Tx</translation>
+        </message>
+        <message>
+            <source>Failed to load transaction: %1</source>
+            <translation>بار کردن معاملۀ:%1 شکست خورد</translation>
+        </message>
+        <message>
+            <source>Failed to sign transaction: %1</source>
+            <translation>عدم ثبت نام معامله: %1</translation>
+        </message>
+        <message>
+            <source>Could not sign any more inputs.</source>
+            <translation>نمی‌توان ورودی‌های بیشتری را امضا کرد.</translation>
+        </message>
+        <message>
+            <source>Signed %1 inputs, but more signatures are still required.</source>
+            <translation>%1 ورودی امضا شد ، اما هنوز امضای بیشتری لازم است.</translation>
+        </message>
+        <message>
+            <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
+            <translation>معامله با موفقیت امضا شد. این معامله آماده پخش است.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>ارسال پیام به موفقیت رسید! شناسۀ معامله:%1</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast failed: %1</source>
+            <translation>پخش معاملۀ شکست خورد:%1</translation>
+        </message>
+        <message>
+            <source>PSBT copied to clipboard.</source>
+            <translation>PSBT به clipboard کاپی شده است.</translation>
+        </message>
+        <message>
+            <source>PSBT saved to disk.</source>
+            <translation>PSBT به دیسک ذخیره شده است.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>هشدار! این PSBT خصوصی جزئیات حساس تراکنش را در بر دارد. آن را فقط در مقصدی قابل اعتماد کپی یا ذخیره کنید.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>%1را به %2 ارسال می کند</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>%1 را به‌صورت خصوصی به %2 می‌فرستد</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>باقی‌ماندهٔ برگشتی خصوصی</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>قالب قصد امضای تراکنش خصوصی نامعتبر است.</translation>
+        </message>
+        <message>
+            <source>Unable to calculate transaction fee or total transaction amount.</source>
+            <translation>نمی توان هزینه معاملات یا کل مبلغ معاملات را محاسبه کرد.</translation>
+        </message>
+        <message>
+            <source>Pays transaction fee: </source>
+            <translation>پرداخت هزینه معاملات: </translation>
+        </message>
+        <message>
+            <source>Transaction is missing some information about inputs.</source>
+            <translation>در این معامله برخی از اطلاعات مربوط به واردات از دست می آید.</translation>
+        </message>
+        <message>
+            <source>(But this wallet does not have the right keys.)</source>
+            <translation>(اما این کیف پول کلید های صحیح ندارد.)</translation>
+        </message>
+        <message>
+            <source>Transaction is fully signed and ready for broadcast.</source>
+            <translation>معامله کاملاً امضا شده و آماده پخش است</translation>
         </message>
     </context>
     <context>
@@ -1824,8 +2395,7 @@
         </message>
         <message>
             <source>Cannot start nito: click-to-pay handler</source>
-            <translation>نمی توان بیت کوین را شروع کرد: کنترل کننده کلیک برای پرداخت
- </translation>
+            <translation>نمی توان بیت کوین را شروع کرد: کنترل کننده کلیک برای پرداخت</translation>
         </message>
         <message>
             <source>URI handling</source>
@@ -1835,11 +2405,21 @@
             <source>Cannot process payment request because BIP70 is not supported.
 Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
 If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
-            <translation>نمی توان درخواست پرداخت را پردازش کرد زیرا BIP70 پشتیبانی نمی شود. به دلیل نقص های امنیتی گسترده در BIP70، اکیداً توصیه می شود که هر دستورالعمل فروشنده برای تغییر کیف پول نادیده گرفته شود. اگر این خطا را دریافت می کنید، باید از فروشنده درخواست کنید که یک URI سازگار با BIP21 ارائه دهد.</translation>
+            <translation>امکان پردازش درخواست پرداخت وجود ندارد زیرا BIP70 پشتیبانی نمی شود.
+به دلیل ضعف های امنیتی گسترده در BIP70، توصیه می شود که هرگونه دستورالعمل تجاری برای تغییر کیف پول نادیده بگیرد.
+اگر این خطا را دریافت می کنید، باید از فروشنده درخواست کنید که یک URI سازگار با BIP21 را ارائه دهد.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
             <translation>درحال پردازش درخواست پرداخت</translation>
+        </message>
+        <message>
+            <source>'nito://' is not a valid URI. Use 'nito:' instead.</source>
+            <translation>'nito://' یک URI معتبر نیست. به جای آن از 'nito:' استفاده کنید.</translation>
+        </message>
+        <message>
+            <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
+            <translation>URI نمی‌تواند تجزیه شود! این ممکن است به دلیل یک آدرس Nito غیرفعال یا پارامترهای URI اشتباه تشکیل شده باشد.</translation>
         </message>
     </context>
     <context>
@@ -1888,6 +2468,21 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Network</source>
             <extracomment>Title of Peers Table column which states the network the peer connected through.</extracomment>
             <translation>شبکه</translation>
+        </message>
+        <message>
+            <source>Inbound</source>
+            <extracomment>An Inbound Connection from a Peer.</extracomment>
+            <translation>ورودی</translation>
+        </message>
+        <message>
+            <source>Outbound</source>
+            <extracomment>An Outbound Connection to a Peer.</extracomment>
+            <translation>برون‌شونده</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <extracomment>Title of Peers Table column which contains the IP/Onion/I2P address of the connected peer.</extracomment>
+            <translation>آدرس</translation>
         </message>
     </context>
     <context>
@@ -1978,8 +2573,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Memory usage</source>
-            <translation>استفاده از حافظه
- </translation>
+            <translation>استفاده از حافظه</translation>
         </message>
         <message>
             <source>Wallet: </source>
@@ -2039,8 +2633,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>The mapped Autonomous System used for diversifying peer selection.</source>
-            <translation>سیستم خودمختار نگاشت شده برای متنوع سازی انتخاب همتا استفاده می شود.
- </translation>
+            <translation>سیستم خودمختار نگاشت شده برای متنوع سازی انتخاب همتا استفاده می شود.</translation>
         </message>
         <message>
             <source>Whether we relay addresses to this peer.</source>
@@ -2316,6 +2909,128 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Unknown</source>
             <translation>ناشناس یا نامعلوم</translation>
         </message>
+        <message>
+            <source>To specify a non-default location of the data directory use the '%1' option.</source>
+            <translation>برای مشخص کردن یک مکان غیر پیش‌فرض برای فهرست راهنمای داده ، از گزینۀ »%1 « استفاده کنید.</translation>
+        </message>
+        <message>
+            <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
+            <translation>برای مشخص کردن یک مکان غیر پیش‌فرض برای فهرست راهنمای بلوکها ، از گزینۀ »%1 « استفاده کنید.</translation>
+        </message>
+        <message>
+            <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
+            <translation>فایل %1 debug log را از دیپلم داده های فعلی باز کنید. این کار می‌تواند برای فایل‌های LOG بزرگ چند ثانیه طول بکشد.</translation>
+        </message>
+        <message>
+            <source>Permissions</source>
+            <translation>مجوزها</translation>
+        </message>
+        <message>
+            <source>The direction and type of peer connection: %1</source>
+            <translation>جهت و نوع اتصال همتا:%1</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>نسخه فرمت حمل و نقل: %1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>حمل و نقل</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>رشته شناسه نشست BIP324 به صورت هگزا، اگر وجود داشته باشد.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>ID جلسه</translation>
+        </message>
+        <message>
+            <source>Synced Headers</source>
+            <translation>سرآیندهای همگام‌سازی‌شده</translation>
+        </message>
+        <message>
+            <source>The duration of a currently outstanding ping.</source>
+            <translation>مدت پینگ جاری باقی‌مانده.</translation>
+        </message>
+        <message>
+            <source>Time Offset</source>
+            <translation>زمان تفرقه</translation>
+        </message>
+        <message>
+            <source>Mapped AS</source>
+            <translation>سامانهٔ متناظر (AS)</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>تعداد کل آدرس‌های دریافت شده از این همتا که پردازش شده‌اند (آدرس‌هایی که به دلیل محدودیت نرخ حذف شده‌اند را حذف می‌کند).</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>تعداد کل آدرس های دریافت شده از این همتایانی که به دلیل محدود کردن نرخ (نظام) کاهش یافته اند (نقل نشده اند).</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>تشخیص: همتا می‌تواند v1 یا v2 باشد</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: پروتکل حمل و نقل بدون رمزگذاری، متن ساده</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: پروتکل انتقال رمزگذاری‌شده بر پایهٔ BIP324</translation>
+        </message>
+        <message>
+            <source>Welcome to the %1 RPC console.
+Use up and down arrows to navigate history, and %2 to clear screen.
+Use %3 and %4 to increase or decrease the font size.
+Type %5 for an overview of available commands.
+For more information on using this console, type %6.
+
+%7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
+            <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
+            <translation>به کنسول RPC برنامهٔ %1 خوش آمدید.
+برای مرور تاریخچه از کلیدهای جهت بالا و پایین و برای پاک کردن صفحه از %2 استفاده کنید.
+برای بزرگ یا کوچک کردن قلم از %3 و %4 استفاده کنید.
+برای دیدن فهرست فرمان‌های موجود، %5 را وارد کنید.
+برای اطلاعات بیشتر دربارهٔ استفاده از این کنسول، %6 را وارد کنید.
+
+%7هشدار! کلاهبرداران کاربران را به وارد کردن فرمان‌هایی در اینجا ترغیب می‌کنند و از این راه دارایی کیف پولشان را می‌دزدند. تا زمانی که همهٔ پیامدهای اجرای یک فرمان را به‌طور کامل درک نکرده‌اید، از این کنسول استفاده نکنید.%8</translation>
+        </message>
+        <message>
+            <source>Executing command using "%1" wallet</source>
+            <translation>اجرای فرمان با استفاده از کیف پول "%1"</translation>
+        </message>
+        <message>
+            <source>via %1</source>
+            <translation>با %1</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>پنجره گره - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2333,38 +3048,31 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>یک پیام اختیاری برای پیوست به درخواست پرداخت ، که با باز شدن درخواست نمایش داده می شود. توجه: پیام با پرداخت از طریق شبکه بیت کوین ارسال نمی شود.
- </translation>
+            <translation>یک پیام اختیاری برای پیوست به درخواست پرداخت، که هنگام باز کردن درخواست نمایش داده خواهد شد. توجه: پیام با پرداخت از طریق شبکه Nito ارسال نمی شود.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
-            <translation>یک برچسب اختیاری برای ارتباط با آدرس دریافت کننده جدید.
- </translation>
+            <translation>یک برچسب اختیاری برای ارتباط با آدرس دریافت کننده جدید.</translation>
         </message>
         <message>
             <source>Use this form to request payments. All fields are &lt;b&gt;optional&lt;/b&gt;.</source>
-            <translation>برای درخواست پرداخت از این فرم استفاده کنید. همه زمینه ها &lt;b&gt; اختیاری &lt;/b&gt;.
- </translation>
+            <translation>برای درخواست پرداخت از این فرم استفاده کنید. همه زمینه ها &lt;b&gt; اختیاری &lt;/b&gt;.</translation>
         </message>
         <message>
             <source>An optional amount to request. Leave this empty or zero to not request a specific amount.</source>
-            <translation>مبلغ اختیاری برای درخواست این را خالی یا صفر بگذارید تا مبلغ مشخصی درخواست نشود.
- </translation>
+            <translation>مبلغ اختیاری برای درخواست این را خالی یا صفر بگذارید تا مبلغ مشخصی درخواست نشود.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
-            <translation>یک برچسب اختیاری برای ارتباط با آدرس دریافت کننده جدید (استفاده شده توسط شما برای شناسایی فاکتور). همچنین به درخواست پرداخت پیوست می شود.
- </translation>
+            <translation>یک برچسب اختیاری برای ارتباط با آدرس دریافت کننده جدید (استفاده شده توسط شما برای شناسایی فاکتور). همچنین به درخواست پرداخت پیوست می شود.</translation>
         </message>
         <message>
             <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
-            <translation>پیام اختیاری که به درخواست پرداخت پیوست شده و ممکن است برای فرستنده نمایش داده شود.
- </translation>
+            <translation>پیام اختیاری که به درخواست پرداخت پیوست شده و ممکن است برای فرستنده نمایش داده شود.</translation>
         </message>
         <message>
             <source>&amp;Create new receiving address</source>
-            <translation>&amp; ایجاد آدرس دریافت جدید
- </translation>
+            <translation>&amp; ایجاد آدرس دریافت جدید</translation>
         </message>
         <message>
             <source>Clear all fields of the form.</source>
@@ -2380,8 +3088,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Show the selected request (does the same as double clicking an entry)</source>
-            <translation>نمایش درخواست انتخاب شده (همانند دوبار کلیک کردن بر روی ورودی)
- </translation>
+            <translation>نمایش درخواست انتخاب شده (همانند دوبار کلیک کردن بر روی ورودی)</translation>
         </message>
         <message>
             <source>Show</source>
@@ -2450,27 +3157,43 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>یک نشانی SegWit در قالب P2SH می‌سازد که با 3 شروع می‌شود.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>ایجاد آدرس ارثی که با 1 شروع می شود.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>یک آدرس محلی segwit تولید می‌کند.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>معاملات خصوصی Nito.network در بلوک%1 فعال می‌شوند. بلوک فعلی: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>یک Bech32x Orchard آدرس دریافتی را ایجاد می‌کند که با nito1x شروع می‌شود.</translation>
+        </message>
+        <message>
+            <source>Could not generate new %1 address</source>
+            <translation>نتوانست نشانی جدید%1 را ایجاد کند</translation>
         </message>
     </context>
     <context>
@@ -2523,6 +3246,10 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Request payment to %1</source>
             <translation>درخواست پرداخت به %1</translation>
         </message>
+        <message>
+            <source>Wallet:</source>
+            <translation>کیف پول:</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -2542,6 +3269,18 @@ If you are receiving this error you should request the merchant provide a BIP21 
             <source>Requested</source>
             <translation>درخواست شده</translation>
         </message>
+        <message>
+            <source>Date</source>
+            <translation>تاریخ</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>لیبل</translation>
+        </message>
+        <message>
+            <source>(no label)</source>
+            <translation>(برچسبی ندارد)</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsDialog</name>
@@ -2551,8 +3290,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Coin Control Features</source>
-            <translation>ویژگی های کنترل سکه
- </translation>
+            <translation>ویژگی های کنترل سکه</translation>
         </message>
         <message>
             <source>automatically selected</source>
@@ -2592,7 +3330,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>صرف کردن یادداشت‌های خصوصی Bech32x برای صرف UTXOهای شفاف علامت‌گذاری نشده بگذارید.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2672,8 +3410,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
-            <translation>با Replace-By-Fee (BIP-125) می توانید هزینه معامله را پس از ارسال آن افزایش دهید. بدون این ، ممکن است هزینه بیشتری برای جبران افزایش خطر تاخیر در معامله پیشنهاد شود.
- </translation>
+            <translation>با Replace-By-Fee (BIP-125) می توانید هزینه معامله را پس از ارسال آن افزایش دهید. بدون این ، ممکن است هزینه بیشتری برای جبران افزایش خطر تاخیر در معامله پیشنهاد شود.</translation>
         </message>
         <message>
             <source>Clear &amp;All</source>
@@ -2685,11 +3422,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>شفاف:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>خصوصی:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2725,11 +3462,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>توازن خصوصی</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>تعادل شفاف</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -2800,7 +3537,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
-            <translation>لطفا معامله خود را بررسی کنید  می توانید این تراکنش را ایجاد و ارسال کنید یا یک تراکنش بیت کوین با امضای جزئی (PSBT) ایجاد کنید، که می توانید آن را ذخیره یا کپی کنید و سپس با آن امضا کنید، به عنوان مثال، یک کیف پول آفلاین %1، یا یک کیف پول سخت افزاری سازگار با PSBT.</translation>
+            <translation>لطفا، معامله تون رو بررسي کنيد می‌توانید این تراکنش را ایجاد و ارسال کنید ، یا یک تراکنش Nito امضا شده جزئی) PSBT (را ایجاد کنید ، که می‌توانید ذخیره‌اش کنید یا رونوشتش کنید و سپس با ، برای مثال ، یک کیف پول غیر خطی%1 ، یا یک کیف پول سخت‌افزاری سازگار با PSBT ، امضا کنید.</translation>
         </message>
         <message>
             <source>Please, review your transaction.</source>
@@ -2839,8 +3576,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The amount to pay must be larger than 0.</source>
-            <translation>مبلغ پرداختی باید بیشتر از 0 باشد.
- </translation>
+            <translation>مبلغ پرداختی باید بیشتر از 0 باشد.</translation>
         </message>
         <message>
             <source>The amount exceeds your balance.</source>
@@ -2869,7 +3605,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
             <translation>
-                <numerusform>Estimated to begin confirmation within %n block(s).</numerusform>
+                <numerusform>تایید شدن تخمین زده شده تراکنش برابر است با: %n بلاک.</numerusform>
             </translation>
         </message>
         <message>
@@ -2926,15 +3662,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>برگزیدن حداکثر%1 یادداشت خصوصی تأیید‌شده.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>تعداد گیرنده‌های خصوصی را کاهش دهید.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>آماده‌سازی معاملۀ خصوصی...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3012,6 +3748,65 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>حداکثر مبلغ قابل ارسال فوری در دسترس نیست</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>هنگامی که حجم تراکنش کمتر از فضای موجود در بلوک‌ها باشد، استخراج‌کنندگان و همچنین گره‌های انتقالی ممکن است یک هزینهٔ حداقلی را اعمال کنند. پرداخت فقط این هزینه حداقل خوب است، اما بدانید که این می تواند منجر به یک معامله ای که هرگز تایید نمی شود، زمانی که تقاضا برای معامله های Nito بیشتر از آنچه شبکه می تواند پردازش کند باشد.</translation>
+        </message>
+        <message>
+            <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
+            <translation>هزینه بسیار پایین ممکن است منجر به تایید هرگز به معامله شود (برای مطالعه راهنمای ابزار)</translation>
+        </message>
+        <message>
+            <source>Copy amount</source>
+            <translation>کپی مقدار</translation>
+        </message>
+        <message>
+            <source>Cr&amp;eate Unsigned</source>
+            <translation>ایجاد تراکنش بدون امضا (&amp;E)</translation>
+        </message>
+        <message>
+            <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <translation>ایجاد یک تراکنش Nito امضا شده جزئی) PSBT (برای استفاده با ، برای مثال ، یک کیف پول برون‌خط%1 ، یا یک کیف پول سخت‌افزاری سازگار با PSBT.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 از کیف پول «%2»</translation>
+        </message>
+        <message>
+            <source>%1 to '%2'</source>
+            <translation>%1 به ‘%2’</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
+            <translation>لطفا، پيشنهاد معامله تون رو بررسي کنيد این یک تراکنش Nito امضا شده جزئی) PSBT (را تولید می‌کند که می‌توانید ذخیره یا رونوشت کنید و سپس با ، برای مثال ، یک کیف پول خارج از خط%1 ، یا یک کیف پول سخت‌افزاری سازگار با PSBT ، امضا کنید.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>منبع مالی</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>Not signalling Replace-By-Fee, BIP-125.</source>
+            <translation>بدون سیگنال جایگزین با هزینه، BIP-125.</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>برای بررسی فهرست گیرنده‌ها ، روی » نمایش جزئیات... ‌« کلیک کنید</translation>
+        </message>
+        <message>
+            <source>Watch-only balance:</source>
+            <translation>توازن فقط تماشای:</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>کیف پول دارای تعداد زیادی از UTXO های کوچک است. این مبلغ به حداکثر ارزشی که در یک معامله استاندارد مناسب است کاهش یافت. برای ادامه دادن به یکپارچه‌سازی پس از تأیید دوباره ارسال کنید.</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3021,8 +3816,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Pay &amp;To:</source>
-            <translation>پرداخت به:
- </translation>
+            <translation>پرداخت به:</translation>
         </message>
         <message>
             <source>&amp;Label:</source>
@@ -3034,8 +3828,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>آدرس Nito برای ارسال پرداخت به
- </translation>
+            <translation>آدرس Nito برای ارسال پرداخت به</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
@@ -3052,6 +3845,34 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Message:</source>
             <translation>پیام:</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter a label for this address to add it to the list of used addresses</source>
+            <translation>برای افزودن این نشانی به فهرست نشانیهای مورد استفاده ، یک برچسب برای آن وارد کنید</translation>
+        </message>
+        <message>
+            <source>The amount to send in the selected unit</source>
+            <translation>مبلغی که باید در واحد انتخاب شده ارسال شود</translation>
+        </message>
+        <message>
+            <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
+            <translation>هزینه از مبلغ ارسال شده اخراج خواهد شد. دریافت کننده NITO کمتر از آنچه که شما وارد می کنید در زمینه مقدار دریافت خواهد کرد. اگر چندین دریافت کننده انتخاب شوند، هزینه به طور مساوی تقسیم می شود.</translation>
+        </message>
+        <message>
+            <source>S&amp;ubtract fee from amount</source>
+            <translation>&amp;کسر کارمزد از مبلغ</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>یک پیام که به Nito: URI متصل شده که با تراکنش برای مرجع شما ذخیره خواهد شد. توجه: این پیام از طریق شبکه Nito ارسال نخواهد شد.</translation>
         </message>
     </context>
     <context>
@@ -3089,7 +3910,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>نشانی بیت‌کوین برای امضاء پیغام با آن</translation>
+            <translation>نشانی Nito برای امضا کردن پیام با</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
@@ -3113,7 +3934,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>پیام را امضا کنید تا ثابت کنید این آدرس بیت‌کوین متعلق به شماست</translation>
+            <translation>ارسال پیام برای ثابت کردن شما مالک این آدرس Nito</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
@@ -3133,17 +3954,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>نشانی بیت‌کوین که پیغام با آن امضاء شده</translation>
+            <translation>آدرس Nito که پیام با آن امضا شده است</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
-            <translation>پیام امضا شده برای تأیید
- </translation>
+            <translation>پیام امضا شده برای تأیید</translation>
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>پیام را تأیید کنید تا مطمئن شوید با آدرس Nito مشخص شده امضا شده است
- </translation>
+            <translation>پیام را تأیید کنید تا مطمئن شوید با آدرس Nito مشخص شده امضا شده است</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
@@ -3163,8 +3982,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Please check the address and try again.</source>
-            <translation>لطفا ادرس را بررسی کرده و دوباره امتحان کنید.
- </translation>
+            <translation>لطفا ادرس را بررسی کرده و دوباره امتحان کنید.</translation>
         </message>
         <message>
             <source>The entered address does not refer to a key.</source>
@@ -3172,8 +3990,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Wallet unlock was cancelled.</source>
-            <translation>باز کردن قفل کیف پول لغو شد.
- </translation>
+            <translation>باز کردن قفل کیف پول لغو شد.</translation>
         </message>
         <message>
             <source>No error</source>
@@ -3210,6 +4027,26 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Message verified.</source>
             <translation>پیام شما تایید شد</translation>
+        </message>
+        <message>
+            <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
+            <translation>شما می توانید با آدرس های خود پیام ها / توافقنامه ها را امضا کنید تا اثبات کنید که می توانید NITO را به آنها ارسال کنید. مراقب باشید که هیچ چیز مبهم یا تصادفی را امضا نکنید، زیرا حملات هک ممکن است سعی کنند شما را فریب دهند تا هویت خود را به آنها امضا کنید. فقط اظهارات کاملاً مفصلي رو که قبول داري امضا کن</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
+            <translation>برای تأیید پیام ، نشانی ، پیام گیرنده (مطمئن شوید که تمام خطوط ، فضاها ، تبها و غیره را دقیقاً رونوشت کرده‌اید) و امضای آن را در زیر وارد کنید. توجه داشته باشید که بیشتر از آنچه در پیام امضا شده است، در امضای خود نخوانید تا از فریب خوردن توسط حملهٔ مرد میانی جلوگیری کنید. توجه داشته باشید که این فقط ثابت می کند که طرف امضا کننده با آدرس دریافت می کند، آن را نمی تواند ثابت کند ارسال هر معامله!</translation>
+        </message>
+        <message>
+            <source>The signature given when the message was signed</source>
+            <translation>امضای داده‌شده هنگام امضا کردن پیام</translation>
         </message>
     </context>
     <context>
@@ -3290,7 +4127,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
             <translation>
-                <numerusform>matures in %n more block(s)</numerusform>
+                <numerusform>matures in %n more block</numerusform>
             </translation>
         </message>
         <message>
@@ -3339,8 +4176,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Debug information</source>
-            <translation>اطلاعات اشکال زدایی
-  </translation>
+            <translation>اطلاعات اشکال زدایی</translation>
         </message>
         <message>
             <source>Transaction</source>
@@ -3360,23 +4196,82 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>نشانی منبع در دسترس نیست</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>نشانیهای ورودی%1</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>نمایش نشانیهای ورودی</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>مخفی کردن نشانیهای ورودی</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>برخی از آدرس‌های ورودی در دسترس نیستند.</translation>
+        </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>با یک معامله با %1 تایید درگیری</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/تایید نشده، در مجموعه حافظه</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/ عدم تایید، در حافظه نیست</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>تاریخ</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>حریم خصوصی</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>تراکنش خصوصی Bech32x</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>اعتبار خصوصی</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>شاخص خروجی (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>بدهی خصوصی</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>ارزش متوازن خصوصی</translation>
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation>میزان وجه:</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>دریافت کنندگان متعدد</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (گواهی تایید نشد)</translation>
+        </message>
+        <message>
+            <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
+            <translation>سکه‌های تولید‌شده باید قبل از مصرف ،%1 بلوک را به پایان برسانند. هنگامی که این بلوک ایجاد شد، آن را به شبکه پخش می کرد تا به زنجیره بلوک اضافه شود. اگر آن را به زنجیره وارد نمی کند، وضعیت آن به "نه پذیرفته" تغییر می کند و قابل صرف نخواهد شد. این ممکن است گاهی اوقات اتفاق بیفتد اگر گره دیگری بلوک را در عرض چند ثانیه از شما تولید کند.</translation>
         </message>
     </context>
     <context>
@@ -3454,7 +4349,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>یادداشت خصوصی Bech32x</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3462,23 +4357,59 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x به شفاف</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>دریافت خصوصی</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>فرستاده شده خصوصی</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>انتقال داخلی</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>کیف پول شخصی</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>تاریخ</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>لیبل</translation>
+        </message>
+        <message>
+            <source>Confirming (%1 of %2 recommended confirmations)</source>
+            <translation>تایید (%1 از %2 تایید توصیه شده)</translation>
+        </message>
+        <message>
+            <source>Conflicted</source>
+            <translation>تناقض</translation>
+        </message>
+        <message>
+            <source>Immature (%1 confirmations, will be available after %2)</source>
+            <translation>نامرئی (%1 تایید، بعد از %2)</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>دریافت کنندگان متعدد</translation>
+        </message>
+        <message>
+            <source>(no label)</source>
+            <translation>(برچسبی ندارد)</translation>
+        </message>
+        <message>
+            <source>Whether or not a watch-only address is involved in this transaction.</source>
+            <translation>نشان می‌دهد که آیا در این تراکنش از نشانی فقط‌نظارتی استفاده شده است یا خیر.</translation>
+        </message>
+        <message>
+            <source>User-defined intent/purpose of the transaction.</source>
+            <translation>هدف/ هدف/ هدف از معامله توسط کاربر</translation>
         </message>
     </context>
     <context>
@@ -3604,6 +4535,43 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>to</source>
             <translation>به</translation>
         </message>
+        <message>
+            <source>Other</source>
+            <translation>بقیه</translation>
+        </message>
+        <message>
+            <source>Comma separated file</source>
+            <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
+            <translation>فایل جدا شده با کاما</translation>
+        </message>
+        <message>
+            <source>Confirmed</source>
+            <translation>تایید شده</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>تاریخ</translation>
+        </message>
+        <message>
+            <source>Label</source>
+            <translation>لیبل</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>آدرس</translation>
+        </message>
+        <message>
+            <source>Exporting Failed</source>
+            <translation>اجرای خروجی ناموفق بود</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the transaction history to %1.</source>
+            <translation>یک خطا در تلاش برای ذخیره تاریخچه معاملات به %1 رخ داد.</translation>
+        </message>
+        <message>
+            <source>The transaction history was successfully saved to %1.</source>
+            <translation>تاریخچه معاملات با موفقیت به %1 ذخیره شد.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -3618,7 +4586,35 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>واردات یا ایجاد یک کیف پول</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>هیچ کیف پول بارگذاری نشده است.
+برای دانلود یک کیف پول، به File &gt; Open Wallet بروید.
+یا -</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT from clipboard (invalid base64)</source>
+            <translation>قادر به رمزگشایی PSBT از تخته یادداشت نیست) base64 نامعتبر (</translation>
+        </message>
+        <message>
+            <source>Load Transaction Data</source>
+            <translation>بار کردن داده‌های معامله</translation>
+        </message>
+        <message>
+            <source>Partially Signed Transaction (*.psbt)</source>
+            <translation>معاملۀ امضا شده جزئی (*.psbt)</translation>
+        </message>
+        <message>
+            <source>PSBT file must be smaller than 100 MiB</source>
+            <translation>فایل PSBT باید کمتر از 100 MB باشد</translation>
+        </message>
+        <message>
+            <source>Unable to decode PSBT</source>
+            <translation>قادر به رمزگشایی PSBT نیست</translation>
         </message>
     </context>
     <context>
@@ -3671,28 +4667,42 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>default wallet</source>
-            <translation>کیف پول پیش فرض
- </translation>
+            <translation>کیف پول پیش فرض</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>معاملات خصوصی Nito.network در بلوک%1 فعال می‌شوند. بلوک فعلی: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>معاملات خصوصی Nito.network در این شبکه فعال نیستند.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>ایجاد تراکنش با خطا مواجه شد!</translation>
+        </message>
+        <message>
+            <source>Fee bump error</source>
+            <translation>خطا در افزایش کارمزد</translation>
+        </message>
+        <message>
+            <source>Confirm fee bump</source>
+            <translation>تأیید افزایش کارمزد</translation>
+        </message>
+        <message>
+            <source>Can't draft transaction.</source>
+            <translation>نمی توان قرارداد را تهیه کرد.</translation>
+        </message>
+        <message>
+            <source>Could not commit transaction</source>
+            <translation>نمی‌توان معامله را تسلیم کرد</translation>
         </message>
     </context>
     <context>
         <name>WalletView</name>
         <message>
             <source>Backup Wallet</source>
-            <translation>کیف پول پشتیبان
- </translation>
+            <translation>کیف پول پشتیبان</translation>
         </message>
         <message>
             <source>Wallet Data</source>
@@ -3701,13 +4711,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Backup Failed</source>
-            <translation>پشتیبان گیری انجام نشد
- </translation>
+            <translation>پشتیبان گیری انجام نشد</translation>
         </message>
         <message>
             <source>Backup Successful</source>
-            <translation>پشتیبان گیری موفقیت آمیز است
- </translation>
+            <translation>پشتیبان گیری موفقیت آمیز است</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -3715,11 +4723,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>عبارت بازیابی</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>نمایش عبارت بازیابی</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -3756,6 +4764,38 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>&amp;Export</source>
+            <translation>&amp;صدور</translation>
+        </message>
+        <message>
+            <source>Export the data in the current tab to a file</source>
+            <translation>داده های موجود در برگه فعلی را به یک فایل صادر کنید</translation>
+        </message>
+        <message>
+            <source>There was an error trying to save the wallet data to %1.</source>
+            <translation>یک خطا در تلاش برای ذخیره اطلاعات کیف پول به %1 رخ داد.</translation>
+        </message>
+        <message>
+            <source>The wallet data was successfully saved to %1.</source>
+            <translation>اطلاعات کیف پول با موفقیت به %1 ذخیره شد.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>عبارت بازگرداندن کنترل می کند که منابع از مقیاس ثبت شده آن صادر می شود. پشتیبان wallet.dat برای V3 یا کلیدهای شفاف وارد شده را نگه دارید. فقط عبارت رو در يه جاي خصوصي آشکار کن و اون رو آفلاين نگه دار</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>این کیف پول ، گذرواژه BIP39 را که جداگانه ذخیره کردید ، نیاز دارد. عبارت عبور در اینجا نمایش داده نمی‌شود. بازگرداندن با عبارت بازیابی به تنهایی یک کیف پول متفاوت را باز می‌کند.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>اين کلمات رو به ترتيب بنويس هر کس که این جمله را دارد می تواند پولی را که پوشش می دهد، صرف کند. کیف پول ارتقا یافته از V3 هنوز نیاز به پشتیبان wallet.dat برای کلیدهای شفاف قدیمی دارد.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>عبارت عبور BIP39 مورد نیاز است: عبارت عبور با این کلمات نمایش داده یا ذخیره نمی‌شود. شما نیاز به کلمه عبور دقیق را به صورت جداگانه ذخیره می کنید؛ فقط کلمه بازسازی یک کیف پول متفاوت را باز می کند.</translation>
         </message>
     </context>
     <context>
@@ -4107,8 +5147,7 @@ The wallet might have been tampered with or created with malicious intent.
         </message>
         <message>
             <source>The transaction amount is too small to pay the fee</source>
-            <translation>مبلغ معامله برای پرداخت هزینه بسیار ناچیز است
- </translation>
+            <translation>مبلغ معامله برای پرداخت هزینه بسیار ناچیز است</translation>
         </message>
         <message>
             <source>The wallet will avoid paying less than the minimum relay fee.</source>
@@ -4366,6 +5405,10 @@ The wallet might have been tampered with or created with malicious intent.
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>کیف پول بسته است.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4407,6 +5450,92 @@ The wallet might have been tampered with or created with malicious intent.
         <message>
             <source>Hide Details...</source>
             <translation>پنهان کردن جزئیات...</translation>
+        </message>
+    </context>
+    <context>
+        <name>AddressTableModel</name>
+        <message>
+            <source>Label</source>
+            <translation>لیبل</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>آدرس</translation>
+        </message>
+        <message>
+            <source>(no label)</source>
+            <translation>(بدون لیبل)</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>انتقال کیف پول</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>آیا مطمئن هستید که می خواهید کیف پول را مهاجرت کنید؟ &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>با مهاجرت، این کیف پول به یک یا چند کیف پول مبتنی بر توصیفگر تبدیل می‌شود. پس از مهاجرت باید نسخهٔ پشتیبان جدیدی از کیف پول تهیه کنید.
+اگر این کیف پول اسکریپت‌های فقط‌نظارتی داشته باشد، کیف پول جدیدی برای نگهداری آن‌ها ساخته می‌شود.
+اگر این کیف پول اسکریپت‌هایی داشته باشد که روش برآورده کردن شرایط خرج‌کردن آن‌ها مشخص است اما تحت نظارت نیستند، کیف پول جدید و جداگانه‌ای برای نگهداری آن‌ها ساخته می‌شود.
+
+پیش از مهاجرت، یک نسخهٔ پشتیبان از کیف پول تهیه می‌شود. نام فایل پشتیبان &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak خواهد بود و آن را در پوشهٔ همین کیف پول خواهید یافت. اگر در مهاجرت مشکلی پیش بیاید، می‌توانید با گزینهٔ «بازیابی کیف پول» نسخهٔ پشتیبان را بازیابی کنید.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>انتقال کیف پول</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>مهاجرت کیف پول &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>کیف پول »%1 « با موفقیت مهاجرت شد.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>اسکریپت های Watchonly با موفقیت به کیف پول '%1' منتقل گردیدند.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>اسکریپت های قابل حل اما تماشا نشده به کیف پول جدیدی به نام "%1" منتقل شده اند.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>مهاجرت شکست خورد</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>مهاجرت موفق</translation>
+        </message>
+    </context>
+    <context>
+        <name>UnitDisplayStatusBarControl</name>
+        <message>
+            <source>Unit to show amounts in. Click to select another unit.</source>
+            <translation>واحد نمایش مقادیر. برای انتخاب یک واحد دیگر کلیک کنید.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

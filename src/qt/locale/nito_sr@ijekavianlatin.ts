@@ -11,11 +11,11 @@
         </message>
         <message>
             <source>&amp;New</source>
-            <translation>&amp;Ново</translation>
+            <translation>&amp;Novo</translation>
         </message>
         <message>
             <source>Copy the currently selected address to the system clipboard</source>
-            <translation>Копирај тренутно одабрану адресу</translation>
+            <translation>Kopiraj trenutno odabranu adresu</translation>
         </message>
         <message>
             <source>&amp;Copy</source>
@@ -27,15 +27,15 @@
         </message>
         <message>
             <source>Delete the currently selected address from the list</source>
-            <translation>Обриши тренутно одабрану адресу са листе</translation>
+            <translation>Obriši trenutno odabranu adresu sa liste</translation>
         </message>
         <message>
             <source>Enter address or label to search</source>
-            <translation>Унеси адресу или назив ознаке за претрагу</translation>
+            <translation>Unesi adresu ili naziv oznake za pretragu</translation>
         </message>
         <message>
             <source>Export the data in the current tab to a file</source>
-            <translation>Извези податке из одабране картице у датотеку</translation>
+            <translation>Izvezi podatke iz odabrane kartice u datoteku</translation>
         </message>
         <message>
             <source>&amp;Export</source>
@@ -43,15 +43,15 @@
         </message>
         <message>
             <source>&amp;Delete</source>
-            <translation>&amp;Обриши</translation>
+            <translation>&amp;Obriši</translation>
         </message>
         <message>
             <source>Choose the address to send coins to</source>
-            <translation>Одабери адресу за слање</translation>
+            <translation>Odaberi adresu za slanje</translation>
         </message>
         <message>
             <source>Choose the address to receive coins with</source>
-            <translation>Одабери адресу за примање</translation>
+            <translation>Odaberi adresu za primanje</translation>
         </message>
         <message>
             <source>C&amp;hoose</source>
@@ -59,17 +59,17 @@
         </message>
         <message>
             <source>These are your Nito addresses for sending payments. Always check the amount and the receiving address before sending coins.</source>
-            <translation>Ово су твоје Биткоин адресе за слање уплата. Увек добро провери износ и адресу на коју шаљеш пре него што пошаљеш уплату.</translation>
+            <translation>Ovo su Vaše Nito adrese na koju se vrše uplate. Uvek proverite iznos i prijemnu adresu pre slanja novčića.</translation>
         </message>
         <message>
             <source>These are your Nito addresses for receiving payments. Use the 'Create new receiving address' button in the receive tab to create new addresses.
 Signing is only possible with addresses of the type 'legacy'.</source>
-            <translation>Ово су твоје Биткоин адресе за приманје уплата. Користи дугме „Направи нову адресу за примање” у картици за примање за креирање нових адреса.
-Потписивање је могуће само за адресе типа 'legacy'.</translation>
+            <translation>Ovo su tvoje Nito adrese za primanje uplata. Koristi dugme „Napravi novu adresu za primanje” u kartici za primanje za kreiranje novih adresa.
+Potpisivanje je moguće samo za adrese tipa 'legacy'.</translation>
         </message>
         <message>
             <source>&amp;Copy Address</source>
-            <translation>&amp;Копирај Адресу</translation>
+            <translation>&amp;Kopiraj Adresu</translation>
         </message>
         <message>
             <source>Copy &amp;Label</source>
@@ -81,29 +81,29 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Export Address List</source>
-            <translation>Извези Листу Адреса</translation>
+            <translation>Izvezi Listu Adresa</translation>
         </message>
         <message>
             <source>Comma separated file</source>
             <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
-            <translation>CSV фајл</translation>
+            <translation>CSV fajl</translation>
         </message>
         <message>
             <source>There was an error trying to save the address list to %1. Please try again.</source>
             <extracomment>An error message. %1 is a stand-in argument for the name of the file we attempted to save to.</extracomment>
-            <translation>Десила се грешка приликом покушаја да се листа адреса сачува на  %1. Молимо покушајте поново.</translation>
+            <translation>Desila se greška prilikom pokušaja da se lista adresa sačuva na  %1. Molimo pokušajte ponovo.</translation>
         </message>
         <message>
             <source>Sending addresses - %1</source>
-            <translation>Адреса пошиљаоца - %1</translation>
+            <translation>Adresa pošiljaoca - %1</translation>
         </message>
         <message>
             <source>Receiving addresses - %1</source>
-            <translation>Адресе за примање - %1</translation>
+            <translation>Adrese za primanje - %1</translation>
         </message>
         <message>
             <source>Exporting Failed</source>
-            <translation>Извоз Неуспешан</translation>
+            <translation>Izvoz Neuspešan</translation>
         </message>
     </context>
     <context>
@@ -114,7 +114,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Address</source>
-            <translation>Адреса</translation>
+            <translation>Adresa</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -125,7 +125,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>AskPassphraseDialog</name>
         <message>
             <source>Passphrase Dialog</source>
-            <translation>Прозор за унос лозинке</translation>
+            <translation>Prozor za unos lozinke</translation>
         </message>
         <message>
             <source>Enter passphrase</source>
@@ -133,11 +133,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>New passphrase</source>
-            <translation>Нова лозинка</translation>
+            <translation>Nova lozinka</translation>
         </message>
         <message>
             <source>Repeat new passphrase</source>
-            <translation>Понови нову лозинку</translation>
+            <translation>Ponovi novu lozinku</translation>
         </message>
         <message>
             <source>Show passphrase</source>
@@ -149,7 +149,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>This operation needs your wallet passphrase to unlock the wallet.</source>
-            <translation>Ова операција захтева да унесеш лозинку новчаника како би се новчаник откључао.</translation>
+            <translation>Ova operacija zahteva da uneseš lozinku novčanika kako bi se novčanik otključao.</translation>
         </message>
         <message>
             <source>Unlock wallet</source>
@@ -157,15 +157,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Change passphrase</source>
-            <translation>Измени лозинку</translation>
+            <translation>Izmeni lozinku</translation>
         </message>
         <message>
             <source>Confirm wallet encryption</source>
-            <translation>Потврди шифрирање новчаника</translation>
+            <translation>Potvrdi šifriranje novčanika</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Upozorenje! Ako šifrujete novčanik i izgubite pristupnu frazu, &lt;b&gt;izgubićete sve svoje NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -177,19 +177,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Enter the new passphrase for the wallet.&lt;br/&gt;Please use a passphrase of &lt;b&gt;ten or more random characters&lt;/b&gt;, or &lt;b&gt;eight or more words&lt;/b&gt;.</source>
-            <translation>Унеси нову приступну фразу за новчаник&lt;br/&gt;Молимо користи приступну фразу од десет или више насумичних карактера&lt;b&gt;,или&lt;b&gt;осам или више речи&lt;/b&gt;.</translation>
+            <translation>Unesite lozinku u novčanik. &lt;br/&gt;Molimo, koristite lozinku koja ima &lt;b&gt; deset ili više nasumičnih znakova&lt;/b&gt;, ili &lt;b&gt;osam ili više reči&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>Enter the old passphrase and new passphrase for the wallet.</source>
-            <translation>Унеси стару лозинку и нову лозинку новчаника.</translation>
+            <translation>Unesi staru lozinku i novu lozinku novčanika.</translation>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Zapamtite da šifrovanje novčanika ne može u potpunosti zaštititi vaš NITO od krađe od strane malvare koji inficiraju vaš računar.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
-            <translation>Новчаник за шифрирање</translation>
+            <translation>Novčanik za šifriranje</translation>
         </message>
         <message>
             <source>Your wallet is about to be encrypted. </source>
@@ -197,7 +197,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Your wallet is now encrypted. </source>
-            <translation>Твој новчаник сада је шифриран.</translation>
+            <translation>Tvoj novčanik sada je šifriran.</translation>
         </message>
         <message>
             <source>IMPORTANT: Any previous backups you have made of your wallet file should be replaced with the newly generated, encrypted wallet file. For security reasons, previous backups of the unencrypted wallet file will become useless as soon as you start using the new, encrypted wallet.</source>
@@ -205,15 +205,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet encryption failed</source>
-            <translation>Шифрирање новчаника неуспешно.</translation>
+            <translation>Šifriranje novčanika neuspešno.</translation>
         </message>
         <message>
             <source>Wallet encryption failed due to an internal error. Your wallet was not encrypted.</source>
-            <translation>Шифрирање новчаника није успело због интерне грешке. Ваш новчаник није шифриран.</translation>
+            <translation>Šifriranje novčanika nije uspelo zbog interne greške. Vaš novčanik nije šifriran.</translation>
         </message>
         <message>
             <source>The supplied passphrases do not match.</source>
-            <translation>Лозинке које сте унели нису исте.</translation>
+            <translation>Lozinke koje ste uneli nisu iste.</translation>
         </message>
         <message>
             <source>Wallet unlock failed</source>
@@ -221,7 +221,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
-            <translation>Лозинка коју сте унели за дешифровање новчаника је погрешна.</translation>
+            <translation>Lozinka koju ste uneli za dešifrovanje novčanika je pogrešna.</translation>
         </message>
         <message>
             <source>Wallet passphrase was successfully changed.</source>
@@ -235,23 +235,35 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Warning: The Caps Lock key is on!</source>
             <translation>Upozorenje: Caps Lock je uključen!</translation>
         </message>
+        <message>
+            <source>The passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character. If this is successful, please set a new passphrase to avoid this issue in the future.</source>
+            <translation>Pristupna fraza uneta za dešifrovanje novčanika je netačna. Sadrži nulti karakter (tj. - nulti bajt). Ako je pristupna fraza postavljena sa verzijom ovog softvera starijom od 25.0, pokušajte ponovo samo sa znakovima do — ali ne uključujući — prvog nultog znaka. Ako je ovo uspešno, postavite novu pristupnu frazu da biste izbegli ovaj problem u budućnosti.</translation>
+        </message>
+        <message>
+            <source>The old passphrase entered for the wallet decryption is incorrect. It contains a null character (ie - a zero byte). If the passphrase was set with a version of this software prior to 25.0, please try again with only the characters up to — but not including — the first null character.</source>
+            <translation>Stara pristupna fraza uneta za dešifrovanje novčanika je netačna. Sadrži nulti karakter (tj. - nulti bajt). Ako je pristupna fraza postavljena sa verzijom ovog softvera starijom od 25.0, pokušajte ponovo sa samo znakovima do — ali ne uključujući — prvog nultog znaka.</translation>
+        </message>
     </context>
     <context>
         <name>BanTableModel</name>
         <message>
             <source>Banned Until</source>
-            <translation>Забрањен до</translation>
+            <translation>Zabranjen do</translation>
+        </message>
+        <message>
+            <source>IP/Netmask</source>
+            <translation>IP / Netmask</translation>
         </message>
     </context>
     <context>
         <name>NitoApplication</name>
         <message>
             <source>Runaway exception</source>
-            <translation>Изузетак покретања</translation>
+            <translation>Izuzetak pokretanja</translation>
         </message>
         <message>
             <source>A fatal error occurred. %1 can no longer continue safely and will quit.</source>
-            <translation>Дошло је до фаталне грешке. 1%1 даље не може безбедно да настави, те ће се угасити.</translation>
+            <translation>Došlo je do fatalne greške. %1 dalje ne može bezbedno da nastavi, te će se ugasiti.</translation>
         </message>
         <message>
             <source>Internal error</source>
@@ -259,7 +271,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
-            <translation>Догодила се интерна грешка. %1 ће покушати да настави безбедно. Ово је неочекивана грешка која може да се пријави као што је објашњено испод.</translation>
+            <translation>Dogodila se interna greška. %1 će pokušati da nastavi bezbedno. Ovo je neočekivana greška koja može da se prijavi kao što je objašnjeno ispod.</translation>
+        </message>
+        <message>
+            <source>Settings file %1 might be corrupt or invalid.</source>
+            <translation>Datoteka podešavanja %1 je možda oštećena ili nevažeća.</translation>
         </message>
     </context>
     <context>
@@ -272,7 +288,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>A fatal error occurred. Check that settings file is writable, or try running with -nosettings.</source>
             <extracomment>Explanatory text shown on startup when the settings file could not be written. Prompts user to check that we have the ability to write to the file. Explains that the user has the option of running without a settings file.</extracomment>
-            <translation>Догодила се фатална грешка. Проверите да ли је могуће уписивати у "settings" фајл или покушајте да покренете са "-nosettings".</translation>
+            <translation>Dogodila se fatalna greška. Proverite da li je moguće upisivati u "settings" fajl ili pokušajte da pokrenete sa "-nosettings".</translation>
         </message>
         <message>
             <source>Error: %1</source>
@@ -280,7 +296,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>%1 didn't yet exit safely…</source>
-            <translation>1%1 још увек није изашао безбедно…</translation>
+            <translation>%1 još uvek nije izašao bezbedno…</translation>
         </message>
         <message>
             <source>unknown</source>
@@ -288,50 +304,50 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Amount</source>
-            <translation>Износ</translation>
+            <translation>Iznos</translation>
         </message>
         <message>
             <source>Enter a Nito address (e.g. %1)</source>
-            <translation>Унеси Биткоин адресу, (нпр %1)</translation>
+            <translation>Unesi Nito adresu, (npr %1)</translation>
         </message>
         <message>
             <source>Unroutable</source>
-            <translation>Немогуће преусмерити</translation>
+            <translation>Nemoguće preusmeriti</translation>
         </message>
         <message>
             <source>Inbound</source>
             <extracomment>An inbound connection from a peer. An inbound connection is a connection initiated by a peer.</extracomment>
-            <translation>Долазеће</translation>
+            <translation>Dolazeće</translation>
         </message>
         <message>
             <source>Outbound</source>
             <extracomment>An outbound connection to a peer. An outbound connection is a connection initiated by us.</extracomment>
-            <translation>Одлазеће</translation>
+            <translation>Odlazeće</translation>
         </message>
         <message>
             <source>Full Relay</source>
             <extracomment>Peer connection type that relays all network information.</extracomment>
-            <translation>Потпуна предаја</translation>
+            <translation>Potpuna predaja</translation>
         </message>
         <message>
             <source>Block Relay</source>
             <extracomment>Peer connection type that relays network information about blocks and not transactions or addresses.</extracomment>
-            <translation>Блокирана предаја</translation>
+            <translation>Blokirana predaja</translation>
         </message>
         <message>
             <source>Manual</source>
             <extracomment>Peer connection type established manually through one of several methods.</extracomment>
-            <translation>Упутство</translation>
+            <translation>Uputstvo</translation>
         </message>
         <message>
             <source>Feeler</source>
             <extracomment>Short-lived peer connection type that tests the aliveness of known addresses.</extracomment>
-            <translation>Сензор</translation>
+            <translation>Senzor</translation>
         </message>
         <message>
             <source>Address Fetch</source>
             <extracomment>Short-lived peer connection type that solicits known addresses from a peer.</extracomment>
-            <translation>Преузимање адресе</translation>
+            <translation>Preuzimanje adrese</translation>
         </message>
         <message>
             <source>None</source>
@@ -339,70 +355,136 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>N/A</source>
-            <translation>Није применљиво</translation>
+            <translation>Nije primenljivo</translation>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n sekunda</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n minuta</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n čas</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n dan</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n nedelja</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 and %2</source>
-            <translation>%1 и %2</translation>
+            <translation>%1 i %2</translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n godina</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 kB</source>
-            <translation>%1 килобајта</translation>
+            <translation>%1 kilobajta</translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>Ugrađeno „%1 “</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Podrazumevano sistemsko font "%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Prilagođeno…</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Pregled</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -410,7 +492,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Transactions</source>
-            <translation>&amp;Трансакције</translation>
+            <translation>&amp;Transakcije</translation>
         </message>
         <message>
             <source>Browse transaction history</source>
@@ -418,7 +500,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>E&amp;xit</source>
-            <translation>И&amp;злаз</translation>
+            <translation>I&amp;zlaz</translation>
         </message>
         <message>
             <source>Quit application</source>
@@ -426,7 +508,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;About %1</source>
-            <translation>&amp;О %1</translation>
+            <translation>&amp;O %1</translation>
         </message>
         <message>
             <source>Show information about %1</source>
@@ -442,11 +524,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Modify configuration options for %1</source>
-            <translation>Измени конфигурацију поставки за %1</translation>
+            <translation>Izmeni konfiguraciju postavki za %1</translation>
         </message>
         <message>
             <source>Create a new wallet</source>
-            <translation>Направи нови ночаник</translation>
+            <translation>Napravi novi nočanik</translation>
         </message>
         <message>
             <source>&amp;Minimize</source>
@@ -459,27 +541,27 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Network activity disabled.</source>
             <extracomment>A substring of the tooltip.</extracomment>
-            <translation>Активност на мрежи искључена.</translation>
+            <translation>Aktivnost na mreži isključena.</translation>
         </message>
         <message>
             <source>Proxy is &lt;b&gt;enabled&lt;/b&gt;: %1</source>
-            <translation>Прокси је &lt;b&gt;омогућен&lt;/b&gt;: %1</translation>
+            <translation>Proksi je &lt;b&gt;omogućen&lt;/b&gt;: %1</translation>
         </message>
         <message>
             <source>Send coins to a Nito address</source>
-            <translation>Пошаљи новац на Биткоин адресу</translation>
+            <translation>Pošalji novčiće na Nito adresu</translation>
         </message>
         <message>
             <source>Backup wallet to another location</source>
-            <translation>Направи резервну копију новчаника на другој локацији</translation>
+            <translation>Napravi rezervnu kopiju novčanika na drugoj lokaciji</translation>
         </message>
         <message>
             <source>Change the passphrase used for wallet encryption</source>
-            <translation>Мењање лозинке којом се шифрује новчаник</translation>
+            <translation>Menjanje lozinke kojom se šifruje novčanik</translation>
         </message>
         <message>
             <source>&amp;Send</source>
-            <translation>&amp;Пошаљи</translation>
+            <translation>&amp;Pošalji</translation>
         </message>
         <message>
             <source>&amp;Receive</source>
@@ -487,27 +569,27 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Options…</source>
-            <translation>&amp;Опције...</translation>
+            <translation>&amp;Opcije...</translation>
         </message>
         <message>
             <source>&amp;Encrypt Wallet…</source>
-            <translation>&amp;Енкриптуј новчаник</translation>
+            <translation>&amp;Enkriptuj novčanik</translation>
         </message>
         <message>
             <source>Encrypt the private keys that belong to your wallet</source>
-            <translation>Шифрирај приватни клуљ који припада новчанику.</translation>
+            <translation>Šifriraj privatni klulj koji pripada novčaniku.</translation>
         </message>
         <message>
             <source>&amp;Backup Wallet…</source>
-            <translation>&amp;Резервна копија новчаника</translation>
+            <translation>&amp;Rezervna kopija novčanika</translation>
         </message>
         <message>
             <source>&amp;Change Passphrase…</source>
-            <translation>&amp;Измени приступну фразу</translation>
+            <translation>&amp;Izmeni pristupnu frazu</translation>
         </message>
         <message>
             <source>Sign &amp;message…</source>
-            <translation>Потпиши &amp;поруку</translation>
+            <translation>Potpiši &amp;poruku</translation>
         </message>
         <message>
             <source>Sign messages with your Nito addresses to prove you own them</source>
@@ -515,31 +597,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Verify message…</source>
-            <translation>&amp;Верификуј поруку</translation>
+            <translation>&amp;Verifikuj poruku</translation>
         </message>
         <message>
             <source>Verify messages to ensure they were signed with specified Nito addresses</source>
-            <translation>Верификуј поруке и утврди да ли су потписане од стране спецификованих Биткоин адреса</translation>
+            <translation>Proverite poruke da biste utvrdili sa kojim Nito adresama su potpisane</translation>
         </message>
         <message>
             <source>&amp;Load PSBT from file…</source>
-            <translation>&amp;Учитава ”PSBT” из датотеке…</translation>
+            <translation>&amp;Učitava ”PSBT” iz datoteke…</translation>
         </message>
         <message>
             <source>Open &amp;URI…</source>
-            <translation>Отвори &amp;URI</translation>
+            <translation>Otvori &amp;URI</translation>
         </message>
         <message>
             <source>Close Wallet…</source>
-            <translation>Затвори новчаник...</translation>
+            <translation>Zatvori novčanik...</translation>
         </message>
         <message>
             <source>Create Wallet…</source>
-            <translation>Направи новчаник...</translation>
+            <translation>Napravi novčanik...</translation>
         </message>
         <message>
             <source>Close All Wallets…</source>
-            <translation>Затвори све новчанике...</translation>
+            <translation>Zatvori sve novčanike...</translation>
         </message>
         <message>
             <source>&amp;File</source>
@@ -547,11 +629,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Podešavanja</translation>
         </message>
         <message>
             <source>&amp;Help</source>
-            <translation>&amp;Помоћ</translation>
+            <translation>&amp;Pomoć</translation>
         </message>
         <message>
             <source>Tabs toolbar</source>
@@ -559,103 +641,101 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Synchronizing with network…</source>
-            <translation>Синхронизација са мрежом...</translation>
+            <translation>Sinhronizacija sa mrežom...</translation>
         </message>
         <message>
             <source>Indexing blocks on disk…</source>
-            <translation>Индексирање блокова на диску…</translation>
+            <translation>Indeksiranje blokova na disku…</translation>
         </message>
         <message>
             <source>Processing blocks on disk…</source>
-            <translation>Процесуирање блокова на диску</translation>
+            <translation>Procesuiranje blokova na disku</translation>
         </message>
         <message>
             <source>Connecting to peers…</source>
-            <translation>Повезивање са клијентима...</translation>
+            <translation>Povezivanje sa klijentima...</translation>
         </message>
         <message>
             <source>Request payments (generates QR codes and nito: URIs)</source>
-            <translation>Затражи плаћање (генерише QR кодове и биткоин: URI-е)</translation>
+            <translation>Zatraži plaćanja (generiše QR kodove i nito: URI adrese)</translation>
         </message>
         <message>
             <source>Show the list of used sending addresses and labels</source>
-            <translation>Прегледајте листу коришћених адреса и етикета за слање уплата</translation>
+            <translation>Pregledajte listu korišćenih adresa i etiketa za slanje uplata</translation>
         </message>
         <message>
             <source>Show the list of used receiving addresses and labels</source>
-            <translation>Прегледајте листу коришћених адреса и етикета за пријем уплата</translation>
+            <translation>Pregledajte listu korišćenih adresa i etiketa za prijem uplata</translation>
         </message>
         <message>
             <source>&amp;Command-line options</source>
-            <translation>&amp;Опције командне линије</translation>
+            <translation>&amp;Opcije komandne linije</translation>
         </message>
         <message numerus="yes">
             <source>Processed %n block(s) of transaction history.</source>
             <translation>
-                <numerusform />
-                <numerusform />
-                <numerusform />
+                <numerusform>Obrađeno%n blokova istorije transakcija.</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 behind</source>
-            <translation>%1 уназад</translation>
+            <translation>%1 unazad</translation>
         </message>
         <message>
             <source>Catching up…</source>
-            <translation>Ажурирање у току...</translation>
+            <translation>Ažuriranje u toku...</translation>
         </message>
         <message>
             <source>Last received block was generated %1 ago.</source>
-            <translation>Последњи примљени блок је направљен пре %1.</translation>
+            <translation>Poslednji primljeni blok je napravljen pre %1.</translation>
         </message>
         <message>
             <source>Transactions after this will not yet be visible.</source>
-            <translation>Трансакције након овога још неће бити видљиве.</translation>
+            <translation>Transakcije nakon ovoga još neće biti vidljive.</translation>
         </message>
         <message>
             <source>Error</source>
-            <translation>Грешка</translation>
+            <translation>Greška</translation>
         </message>
         <message>
             <source>Warning</source>
-            <translation>Упозорење</translation>
+            <translation>Upozorenje</translation>
         </message>
         <message>
             <source>Information</source>
-            <translation>Информације</translation>
+            <translation>Informacije</translation>
         </message>
         <message>
             <source>Up to date</source>
-            <translation>Ажурирано</translation>
+            <translation>Ažurirano</translation>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction</source>
-            <translation>Учитај делимично потписану Nito трансакцију</translation>
+            <translation>Učitaj delimično potpisanu Nito transakciju</translation>
         </message>
         <message>
             <source>Load Partially Signed Nito Transaction from clipboard</source>
-            <translation>Учитај делимично потписану Nito трансакцију из clipboard-a</translation>
+            <translation>Učitaj delimično potpisanu Nito transakciju iz clipboard-a</translation>
         </message>
         <message>
             <source>Node window</source>
-            <translation>Ноде прозор</translation>
+            <translation>Node prozor</translation>
         </message>
         <message>
             <source>Open node debugging and diagnostic console</source>
-            <translation>Отвори конзолу за ноде дебуг и дијагностику</translation>
+            <translation>Otvori konzolu za node debug i dijagnostiku</translation>
         </message>
         <message>
             <source>&amp;Sending addresses</source>
-            <translation>&amp;Адресе за слање</translation>
+            <translation>&amp;Adrese za slanje</translation>
         </message>
         <message>
             <source>&amp;Receiving addresses</source>
-            <translation>&amp;Адресе за примање</translation>
+            <translation>&amp;Adrese za primanje</translation>
         </message>
         <message>
             <source>Open a nito: URI</source>
-            <translation>Отвори биткоин: URI</translation>
+            <translation>Otvori nito: URI</translation>
         </message>
         <message>
             <source>Open Wallet</source>
@@ -663,75 +743,75 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Open a wallet</source>
-            <translation>Отвори новчаник</translation>
+            <translation>Otvori novčanik</translation>
         </message>
         <message>
             <source>Close wallet</source>
-            <translation>Затвори новчаник</translation>
+            <translation>Zatvori novčanik</translation>
         </message>
         <message>
             <source>Restore Wallet…</source>
             <extracomment>Name of the menu item that restores wallet from a backup file.</extracomment>
-            <translation>Поврати новчаник...</translation>
+            <translation>Povrati novčanik...</translation>
         </message>
         <message>
             <source>Close all wallets</source>
-            <translation>Затвори све новчанике</translation>
+            <translation>Zatvori sve novčanike</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
-            <translation>Пренеси Новчаник</translation>
+            <translation>Prenesi Novčanik</translation>
         </message>
         <message>
             <source>Migrate a wallet</source>
-            <translation>Пренеси новчаник</translation>
+            <translation>Prenesi novčanik</translation>
         </message>
         <message>
             <source>Show the %1 help message to get a list with possible Nito command-line options</source>
-            <translation>Прикажи  поруку помоћи %1 за листу са могућим опцијама Биткоин командне линије</translation>
+            <translation>Prikaži  poruku pomoći %1 za listu sa mogućim opcijama Nito komandne linije</translation>
         </message>
         <message>
             <source>&amp;Mask values</source>
-            <translation>&amp;Маскирај вредности</translation>
+            <translation>&amp;Maskiraj vrednosti</translation>
         </message>
         <message>
             <source>Mask the values in the Overview tab</source>
-            <translation>Филтрирај вредности у картици за преглед</translation>
+            <translation>Filtriraj vrednosti u kartici za pregled</translation>
         </message>
         <message>
             <source>default wallet</source>
-            <translation>подразумевани новчаник</translation>
+            <translation>podrazumevani novčanik</translation>
         </message>
         <message>
             <source>No wallets available</source>
-            <translation>Нема доступних новчаника</translation>
+            <translation>Nema dostupnih novčanika</translation>
         </message>
         <message>
             <source>Wallet Data</source>
             <extracomment>Name of the wallet data file format.</extracomment>
-            <translation>Подаци Новчаника</translation>
+            <translation>Podaci Novčanika</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
             <extracomment>Title of pop-up window shown when the user is attempting to restore a wallet.</extracomment>
-            <translation>Поврати Новчаник</translation>
+            <translation>Povrati Novčanik</translation>
         </message>
         <message>
             <source>Wallet Name</source>
             <extracomment>Label of the input field where the name of the wallet is entered.</extracomment>
-            <translation>Име Новчаника</translation>
+            <translation>Ime Novčanika</translation>
         </message>
         <message>
             <source>Zoom</source>
-            <translation>Увећај</translation>
+            <translation>Uvećaj</translation>
         </message>
         <message>
             <source>Main Window</source>
-            <translation>Главни прозор</translation>
+            <translation>Glavni prozor</translation>
         </message>
         <message>
             <source>%1 client</source>
-            <translation>%1 клијент</translation>
+            <translation>%1 klijent</translation>
         </message>
         <message>
             <source>&amp;Hide</source>
@@ -739,36 +819,34 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>S&amp;how</source>
-            <translation>&amp;Прикажи</translation>
+            <translation>&amp;Prikaži</translation>
         </message>
         <message numerus="yes">
             <source>%n active connection(s) to Nito network.</source>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
-                <numerusform>%n активних конекција са Биткоин мрежом</numerusform>
-                <numerusform>%n активних конекција са Биткоин мрежом</numerusform>
-                <numerusform>%n активних конекција са Биткоин мрежом</numerusform>
+                <numerusform>%n aktivnih konekcija sa Nito mrežom</numerusform>
             </translation>
         </message>
         <message>
             <source>Click for more actions.</source>
             <extracomment>A substring of the tooltip. "More actions" are available via the context menu.</extracomment>
-            <translation>Клик за више акција</translation>
+            <translation>Klik za više akcija</translation>
         </message>
         <message>
             <source>Show Peers tab</source>
             <extracomment>A context menu item. The "Peers tab" is an element of the "Node window".</extracomment>
-            <translation>Прикажи картицу са ”Клијентима”</translation>
+            <translation>Prikaži karticu sa ”Klijentima”</translation>
         </message>
         <message>
             <source>Disable network activity</source>
             <extracomment>A context menu item.</extracomment>
-            <translation>Онемогући мрежне активности</translation>
+            <translation>Onemogući mrežne aktivnosti</translation>
         </message>
         <message>
             <source>Enable network activity</source>
             <extracomment>A context menu item. The network activity was disabled previously.</extracomment>
-            <translation>Омогући мрежне активности</translation>
+            <translation>Omogući mrežne aktivnosti</translation>
         </message>
         <message>
             <source>Error: %1</source>
@@ -776,83 +854,130 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Warning: %1</source>
-            <translation>Упозорење: %1</translation>
+            <translation>Upozorenje: %1</translation>
         </message>
         <message>
             <source>Date: %1
 </source>
-            <translation>Датум: %1
+            <translation>Datum: %1
 </translation>
         </message>
         <message>
             <source>Amount: %1
 </source>
-            <translation>Износ: %1
+            <translation>Iznos: %1
 </translation>
         </message>
         <message>
             <source>Wallet: %1
 </source>
-            <translation>Новчаник: %1
+            <translation>Novčanik: %1
 </translation>
         </message>
         <message>
             <source>Type: %1
 </source>
-            <translation>Тип: %1
+            <translation>Tip: %1
 </translation>
         </message>
         <message>
             <source>Label: %1
 </source>
-            <translation>Ознака: %1
+            <translation>Oznaka: %1
 </translation>
         </message>
         <message>
             <source>Address: %1
 </source>
-            <translation>Адреса: %1
+            <translation>Adresa: %1
 </translation>
         </message>
         <message>
             <source>Sent transaction</source>
-            <translation>Послата трансакција</translation>
+            <translation>Poslata transakcija</translation>
         </message>
         <message>
             <source>Incoming transaction</source>
-            <translation>Долазна трансакција</translation>
+            <translation>Dolazna transakcija</translation>
         </message>
         <message>
             <source>HD key generation is &lt;b&gt;enabled&lt;/b&gt;</source>
-            <translation>Генерисање ХД кључа је &lt;b&gt;омогућено&lt;/b&gt;</translation>
+            <translation>Generisanje HD ključa je &lt;b&gt;omogućeno&lt;/b&gt;</translation>
         </message>
         <message>
             <source>HD key generation is &lt;b&gt;disabled&lt;/b&gt;</source>
-            <translation>Генерисање ХД кључа је &lt;b&gt;онеомогућено&lt;/b&gt;</translation>
+            <translation>Generisanje HD ključa je &lt;b&gt;oneomogućeno&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Private key &lt;b&gt;disabled&lt;/b&gt;</source>
-            <translation>Приватни кључ &lt;b&gt;онемогућен&lt;/b&gt;</translation>
+            <translation>Privatni ključ &lt;b&gt;onemogućen&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;unlocked&lt;/b&gt;</source>
-            <translation>Новчаник јс &lt;b&gt;шифриран&lt;/b&gt; и тренутно &lt;b&gt;откључан&lt;/b&gt;</translation>
+            <translation>Novčanik js &lt;b&gt;šifriran&lt;/b&gt; i trenutno &lt;b&gt;otključan&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Wallet is &lt;b&gt;encrypted&lt;/b&gt; and currently &lt;b&gt;locked&lt;/b&gt;</source>
-            <translation>Новчаник јс &lt;b&gt;шифрован&lt;/b&gt; и тренутно &lt;b&gt;закључан&lt;/b&gt;</translation>
+            <translation>Novčanik js &lt;b&gt;šifrovan&lt;/b&gt; i trenutno &lt;b&gt;zaključan&lt;/b&gt;</translation>
         </message>
         <message>
             <source>Original message:</source>
-            <translation>Оригинална порука:</translation>
+            <translation>Originalna poruka:</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Show Recovery Fraza ...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Prikaži BIP39 rečenicu za oporavak novčanika</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Load PSBT from &amp;clipboard…</source>
+            <translation>Učitaj ”PSBT” iz privremene memorije (&amp;C)</translation>
+        </message>
+        <message>
+            <source>Restore a wallet from a backup file</source>
+            <extracomment>Status tip for Restore Wallet menu item</extracomment>
+            <translation>Povrati novčanik koristeći backup fajl</translation>
+        </message>
+        <message>
+            <source>Load Wallet Backup</source>
+            <extracomment>The title for Restore Wallet File Windows</extracomment>
+            <translation>Učitaj rezevnu kopiju novčanika</translation>
+        </message>
+        <message>
+            <source>&amp;Window</source>
+            <translation>&amp;Prozor</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Ovaj novčanik radi na %1. Monete nemaju vrednost.</translation>
+        </message>
+        <message>
+            <source>Syncing Headers (%1%)…</source>
+            <translation>Sinhronizujem Najnovije Blokove (%1%)…</translation>
+        </message>
+        <message>
+            <source>Pre-syncing Headers (%1%)…</source>
+            <translation>Pred- sinhronizujem zaglavlja (%1%)…</translation>
+        </message>
+        <message>
+            <source>Error creating wallet</source>
+            <translation>Greška u kreiranju novčanika</translation>
+        </message>
+        <message>
+            <source>Cannot create new wallet, the software was compiled without sqlite support (required for descriptor wallets)</source>
+            <translation>Ne mogu da kreiram novi novac, softver je kompiliran bez podrške za sqlite (potreban za opisne novčanike)</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -879,22 +1004,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>UnitDisplayStatusBarControl</name>
         <message>
             <source>Unit to show amounts in. Click to select another unit.</source>
-            <translation>Јединица у којој се приказују износи. Притисни да се прикаже друга јединица.</translation>
+            <translation>Jedinica u kojoj se prikazuju iznosi. Pritisni da se prikaže druga jedinica.</translation>
         </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
         <message>
             <source>Coin Selection</source>
-            <translation>Избор новчића</translation>
+            <translation>Izbor novčića</translation>
         </message>
         <message>
             <source>Quantity:</source>
-            <translation>Количина:</translation>
+            <translation>Količina:</translation>
         </message>
         <message>
             <source>Bytes:</source>
-            <translation>Бајта:</translation>
+            <translation>Bajta:</translation>
         </message>
         <message>
             <source>Amount:</source>
@@ -906,99 +1031,99 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>After Fee:</source>
-            <translation>Након накнаде:</translation>
+            <translation>Nakon naknade:</translation>
         </message>
         <message>
             <source>Change:</source>
-            <translation>Кусур:</translation>
+            <translation>Kusur:</translation>
         </message>
         <message>
             <source>(un)select all</source>
-            <translation>(Де)Селектуј све</translation>
+            <translation>(De)Selektuj sve</translation>
         </message>
         <message>
             <source>Tree mode</source>
-            <translation>Прикажи као стабло</translation>
+            <translation>Prikaži kao stablo</translation>
         </message>
         <message>
             <source>List mode</source>
-            <translation>Прикажи као листу</translation>
+            <translation>Prikaži kao listu</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation>Износ</translation>
+            <translation>Iznos</translation>
         </message>
         <message>
             <source>Received with label</source>
-            <translation>Примљено са ознаком</translation>
+            <translation>Primljeno sa oznakom</translation>
         </message>
         <message>
             <source>Received with address</source>
-            <translation>Примљено са адресом</translation>
+            <translation>Primljeno sa adresom</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation>Датум</translation>
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Confirmations</source>
-            <translation>Потврде</translation>
+            <translation>Potvrde</translation>
         </message>
         <message>
             <source>Confirmed</source>
-            <translation>Потврђено</translation>
+            <translation>Potvrđeno</translation>
         </message>
         <message>
             <source>Copy amount</source>
-            <translation>Копирај износ</translation>
+            <translation>Kopiraj iznos</translation>
         </message>
         <message>
             <source>&amp;Copy address</source>
-            <translation>&amp;Копирај адресу</translation>
+            <translation>&amp;Kopiraj adresu</translation>
         </message>
         <message>
             <source>Copy &amp;label</source>
-            <translation>Копирај &amp;означи</translation>
+            <translation>Kopiraj &amp;označi</translation>
         </message>
         <message>
             <source>Copy &amp;amount</source>
-            <translation>Копирај &amp;износ</translation>
+            <translation>Kopiraj &amp;iznos</translation>
         </message>
         <message>
             <source>L&amp;ock unspent</source>
-            <translation>Закључај непотрошено</translation>
+            <translation>Zaključaj nepotrošeno</translation>
         </message>
         <message>
             <source>&amp;Unlock unspent</source>
-            <translation>Откључај непотрошено</translation>
+            <translation>Otključaj nepotrošeno</translation>
         </message>
         <message>
             <source>Copy quantity</source>
-            <translation>Копирај количину</translation>
+            <translation>Kopiraj količinu</translation>
         </message>
         <message>
             <source>Copy fee</source>
-            <translation>Копирај провизију</translation>
+            <translation>Kopiraj proviziju</translation>
         </message>
         <message>
             <source>Copy after fee</source>
-            <translation>Копирај након провизије</translation>
+            <translation>Kopiraj nakon provizije</translation>
         </message>
         <message>
             <source>Copy bytes</source>
-            <translation>Копирај бајтове</translation>
+            <translation>Kopiraj bajtove</translation>
         </message>
         <message>
             <source>Copy change</source>
-            <translation>Копирај кусур</translation>
+            <translation>Kopiraj kusur</translation>
         </message>
         <message>
             <source>(%1 locked)</source>
-            <translation>(%1 закључан)</translation>
+            <translation>(%1 zaključan)</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Може варирати  +/- %1 сатоши(ја) по инпуту.</translation>
+            <translation>Može varirati  +/- %1 satoši(ja) po inputu.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1006,11 +1131,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>change from %1 (%2)</source>
-            <translation>Измени од %1 (%2)</translation>
+            <translation>Izmeni od %1 (%2)</translation>
         </message>
         <message>
             <source>(change)</source>
-            <translation>(промени)</translation>
+            <translation>(promeni)</translation>
+        </message>
+        <message>
+            <source>Copy transaction &amp;ID and output index</source>
+            <translation>Kopiraj transakciju &amp;ID i izlazni index</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1018,23 +1151,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Create Wallet</source>
             <extracomment>Title of window indicating the progress of creation of a new wallet.</extracomment>
-            <translation>Направи новчаник</translation>
+            <translation>Napravi novčanik</translation>
         </message>
         <message>
             <source>Create wallet failed</source>
-            <translation>Креирање новчаника неуспешно</translation>
+            <translation>Kreiranje novčanika neuspešno</translation>
         </message>
         <message>
             <source>Create wallet warning</source>
-            <translation>Направи упозорење за новчаник</translation>
+            <translation>Napravi upozorenje za novčanik</translation>
         </message>
         <message>
             <source>Can't list signers</source>
-            <translation>Не могу да излистам потписнике</translation>
+            <translation>Ne mogu da izlistam potpisnike</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Povrati Novčanik</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1042,23 +1175,32 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Vraćanje dostupnih sredstava za novčanik &lt;b&gt;%1&lt;/b&gt; iz fraze za oporavak...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Restauracija novčanika &lt;b&gt;%1&lt;/b&gt; iz rezervne fajl...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Restauracija novčanika nije uspela</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Obnovite upozorenje za novčanik</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
             <translation>Otkriveno je više spoljnih potpisnika. Povežite samo jedan uređaj istovremeno.</translation>
+        </message>
+        <message>
+            <source>Creating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the create wallet progress window which indicates to the user which wallet is currently being created.</extracomment>
+            <translation>Kreiranje novčanika &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Too many external signers found</source>
+            <translation>Previše spoljnih potpisnika pronađeno</translation>
         </message>
     </context>
     <context>
@@ -1073,22 +1215,66 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>MigrateWalletActivity</name>
         <message>
             <source>Migrate Wallet</source>
-            <translation>Пренеси Новчаник</translation>
+            <translation>Prenesi Novčanik</translation>
+        </message>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Prenesi novčanik</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Da li si siuran da želiš da preneseš novčanik &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Prelaskom na novi format ovaj novčanik će se pretvoriti u jedan ili više novčanika sa deskriptorima. Potrebno je da napravite novu rezervnu kopiju novčanika.
+Ako novčanik sadrži skripte samo za praćenje, za njih će se napraviti novi novčanik.
+Ako novčanik sadrži skripte za koje je poznato kako se ispunjavaju uslovi trošenja, ali se ne prate, za njih će se napraviti zaseban novi novčanik.
+
+Pre prelaska na novi format napraviće se rezervna kopija novčanika. Datoteka rezervne kopije zvaće se &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak i nalaziće se u fascikli ovog novčanika. Ako dođe do greške pri prelasku, rezervnu kopiju možete vratiti pomoću opcije „Povrati Novčanik“.</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Prenošenje novčanika &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>Novčanik '%1' je uspešno prenešen.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Samo skripti su migrirani na novi novčanik nazvan '%1'.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Skriptovi koji se mogu rešiti, ali nisu gledani, migrirali su u novi novčanik nazvan '%1'.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Prenošenje novčanika je neuspešno</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Prenošenje novčanika je uspešno</translation>
         </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
         <message>
             <source>Open wallet failed</source>
-            <translation>Отварање новчаника неуспешно</translation>
+            <translation>Otvaranje novčanika neuspešno</translation>
         </message>
         <message>
             <source>Open wallet warning</source>
-            <translation>Упозорење приликом отварања новчаника</translation>
+            <translation>Upozorenje prilikom otvaranja novčanika</translation>
         </message>
         <message>
             <source>default wallet</source>
-            <translation>подразумевани новчаник</translation>
+            <translation>podrazumevani novčanik</translation>
         </message>
         <message>
             <source>Open Wallet</source>
@@ -1098,7 +1284,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Otvanjare novčanika &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1106,34 +1292,54 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
-            <translation>Поврати Новчаник</translation>
+            <translation>Povrati Novčanik</translation>
         </message>
         <message>
             <source>Wallet restored successfully.</source>
             <translation>Novčanik je uspješno vraćen.</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
+            <translation>Restauracija novčanika &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Restauracija novčanika nije uspela</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Obnovite upozorenje za novčanik</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Vraćanje poruke novčanik</translation>
         </message>
     </context>
     <context>
         <name>WalletController</name>
         <message>
             <source>Close wallet</source>
-            <translation>Затвори новчаник</translation>
+            <translation>Zatvori novčanik</translation>
         </message>
         <message>
             <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
-            <translation>Да ли сте сигурни да желите да затворите новчаник &lt;i&gt;%1&lt;/i&gt;?</translation>
+            <translation>Da li ste sigurni da želite da zatvorite novčanik &lt;i&gt;%1&lt;/i&gt;?</translation>
         </message>
         <message>
             <source>Closing the wallet for too long can result in having to resync the entire chain if pruning is enabled.</source>
-            <translation>Услед затварања новчаника на дугачки период времена може се десити да је потребна поновна синхронизација комплетног ланца, уколико је дозвољено резање.</translation>
+            <translation>Usled zatvaranja novčanika na dugački period vremena može se desiti da je potrebna ponovna sinhronizacija kompletnog lanca, ukoliko je dozvoljeno rezanje.</translation>
         </message>
         <message>
             <source>Close all wallets</source>
-            <translation>Затвори све новчанике</translation>
+            <translation>Zatvori sve novčanike</translation>
         </message>
         <message>
             <source>Are you sure you wish to close all wallets?</source>
-            <translation>Да ли сигурно желите да затворите све новчанике?</translation>
+            <translation>Da li sigurno želite da zatvorite sve novčanike?</translation>
         </message>
     </context>
     <context>
@@ -1144,23 +1350,23 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Wallet Name</source>
-            <translation>Име Новчаника</translation>
+            <translation>Ime Novčanika</translation>
         </message>
         <message>
             <source>Wallet</source>
-            <translation>Новчаник</translation>
+            <translation>Novčanik</translation>
         </message>
         <message>
             <source>Encrypt the wallet. The wallet will be encrypted with a passphrase of your choice.</source>
-            <translation>Шифрирај новчаник. Новчаник ће бити шифриран лозинком коју одаберете.</translation>
+            <translation>Šifriraj novčanik. Novčanik će biti šifriran lozinkom koju odaberete.</translation>
         </message>
         <message>
             <source>Encrypt Wallet</source>
-            <translation>Шифрирај новчаник</translation>
+            <translation>Šifriraj novčanik</translation>
         </message>
         <message>
             <source>Advanced Options</source>
-            <translation>Напредне опције</translation>
+            <translation>Napredne opcije</translation>
         </message>
         <message>
             <source>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</source>
@@ -1168,33 +1374,32 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Disable Private Keys</source>
-            <translation>Онемогући Приватне Кључеве</translation>
+            <translation>Onemogući Privatne Ključeve</translation>
         </message>
         <message>
             <source>Make a blank wallet. Blank wallets do not initially have private keys or scripts. Private keys and addresses can be imported, or an HD seed can be set, at a later time.</source>
-            <translation>Направи празан новчаник. Празни новчанци немају приватане кључеве или скрипте. Приватни кључеви могу се увести, или HD семе може бити постављено касније.</translation>
+            <translation>Napravi prazan novčanik. Prazni novčanci nemaju privatane ključeve ili skripte. Privatni ključevi mogu se uvesti, ili HD seme može biti postavljeno kasnije.</translation>
         </message>
         <message>
             <source>Make Blank Wallet</source>
-            <translation>Направи Празан Новчаник</translation>
+            <translation>Napravi Prazan Novčanik</translation>
         </message>
         <message>
             <source>Use an external signing device such as a hardware wallet. Configure the external signer script in wallet preferences first.</source>
-            <translation>Користите спољни уређај за потписивање као што је хардверски новчаник. Прво конфигуришите скрипту спољног потписника у подешавањима новчаника.
-</translation>
+            <translation>Koristite spoljni uređaj za potpisivanje kao što je hardverski novčanik. Prvo konfigurišite skriptu spoljnog potpisnika u podešavanjima novčanika.</translation>
         </message>
         <message>
             <source>External signer</source>
-            <translation>Екстерни потписник</translation>
+            <translation>Eksterni potpisnik</translation>
         </message>
         <message>
             <source>Create</source>
-            <translation>Направи</translation>
+            <translation>Napravi</translation>
         </message>
         <message>
             <source>Compiled without external signing support (required for external signing)</source>
             <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
-            <translation>Састављено без подршке за спољно потписивање (потребно за спољно потписивање)</translation>
+            <translation>Sastavljeno bez podrške za spoljno potpisivanje (potrebno za spoljno potpisivanje)</translation>
         </message>
         <message>
             <source>Create this wallet from a BIP39 recovery phrase. The wallet restores currently spendable funds first; full visible history can be rebuilt from the Transactions page after it opens.</source>
@@ -1202,43 +1407,97 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Fraza za povratak</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Obnovi</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Obnoviti iz recovery fraze</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>reč1 reč2 ... reč12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Kreiranje ili restauracija novčanika</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Kreirajte novu novčaniku ili obnovite postojeću.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Dajte ime novčanika, a zatim izaberite kako da nastavite.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Vratite ovaj novčanik iz postojeće wallet.dat rezervne datoteke. Ovo čuva istoriju novčanika sačuvanu u tom fajlu.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Vraćanje iz wallet.dat fajla</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Napravi ovaj novac iz BIP39 fraze za oporavak. Kompletna istorija transakcija izvedena iz lanca i trenutna sredstva koja se mogu potrošiti se vraćaju automatski pre otvaranja novčanika.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Unesete 12 ili 24 BIP39 engleske reči odvojene razmacima. Kompletna istorija transakcija izvedena iz lanca i trenutna sredstva koja se mogu potrošiti se vraćaju automatski pre otvaranja novčanika. Postojeći lanci zahtevaju istorijske indekse novčanika i neobrađene blok podatke.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Dodajte posebnu BIP39 passphrazu u resetovanje fraze. Ovo nije lozinka za kriptiranje wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Koristite opcionu BIP39 pasošnu frazu</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Ova ključna fraza je dodatna tajna povezana sa vašem frazom za povratak.
+Unesite ga tačno: drugačija vrednost otvara drugačiji novčanik.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>BIP39 ključna fraza</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Potvrdite BIP39 šifru</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Prikaži</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Ovo je odvojeno od lozinki koja kriptira wallet.dat. Prostrani, kapitalizacija i svi likovi su značajni.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>Sačuvao sam ovu BIP39 passphrazu tačno i odvojeno od resetovanja fraze.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Sakrij</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>BIP39 šifra za potvrdu se ne podudara.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Potvrdite da ste sačuvali BIP39 pasošfrasu tačno i odvojeno.</translation>
         </message>
     </context>
     <context>
@@ -1249,15 +1508,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>&amp;Label</source>
-            <translation>&amp;Ознака</translation>
+            <translation>&amp;Oznaka</translation>
         </message>
         <message>
             <source>The label associated with this address list entry</source>
-            <translation>Ознака повезана са овом ставком из листе адреса</translation>
+            <translation>Oznaka povezana sa ovom stavkom iz liste adresa</translation>
         </message>
         <message>
             <source>The address associated with this address list entry. This can only be modified for sending addresses.</source>
-            <translation>Адреса повезана са овом ставком из листе адреса. Ово можете променити једини у случају адреса за плаћање.</translation>
+            <translation>Adresa povezana sa ovom stavkom iz liste adresa. Ovo možete promeniti jedini u slučaju adresa za plaćanje.</translation>
         </message>
         <message>
             <source>&amp;Address</source>
@@ -1265,255 +1524,259 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>New sending address</source>
-            <translation>Нова адреса за слање</translation>
+            <translation>Nova adresa za slanje</translation>
         </message>
         <message>
             <source>Edit receiving address</source>
-            <translation>Измени адресу за примање</translation>
+            <translation>Izmeni adresu za primanje</translation>
         </message>
         <message>
             <source>Edit sending address</source>
-            <translation>Измени адресу за слање</translation>
+            <translation>Izmeni adresu za slanje</translation>
         </message>
         <message>
             <source>The entered address "%1" is not a valid Nito address.</source>
-            <translation>Унета адреса "%1" није важећа Биткоин адреса.</translation>
+            <translation>Uneta adresa "%1" nije važeća Nito adresa.</translation>
         </message>
         <message>
             <source>Address "%1" already exists as a receiving address with label "%2" and so cannot be added as a sending address.</source>
-            <translation>Адреса "%1" већ постоји као примајућа адреса са ознаком "%2" и не може бити додата као адреса за слање.</translation>
+            <translation>Adresa "%1" već postoji kao primajuća adresa sa oznakom "%2" i ne može biti dodata kao adresa za slanje.</translation>
         </message>
         <message>
             <source>The entered address "%1" is already in the address book with label "%2".</source>
-            <translation>Унета адреса "%1" већ постоји у адресару са ознаком "%2".</translation>
+            <translation>Uneta adresa "%1" već postoji u adresaru sa oznakom "%2".</translation>
         </message>
         <message>
             <source>Could not unlock wallet.</source>
-            <translation>Новчаник није могуће откључати.</translation>
+            <translation>Novčanik nije moguće otključati.</translation>
         </message>
         <message>
             <source>New key generation failed.</source>
-            <translation>Генерисање новог кључа није успело.</translation>
+            <translation>Generisanje novog ključa nije uspelo.</translation>
         </message>
     </context>
     <context>
         <name>FreespaceChecker</name>
         <message>
             <source>A new data directory will be created.</source>
-            <translation>Нови директоријум података биће креиран.</translation>
+            <translation>Novi direktorijum podataka biće kreiran.</translation>
         </message>
         <message>
             <source>name</source>
-            <translation>име</translation>
+            <translation>ime</translation>
         </message>
         <message>
             <source>Directory already exists. Add %1 if you intend to create a new directory here.</source>
-            <translation>Директоријум већ постоји. Додајте %1 ако намеравате да креирате нови директоријум овде.</translation>
+            <translation>Direktorijum već postoji. Dodajte %1 ako nameravate da kreirate novi direktorijum ovde.</translation>
         </message>
         <message>
             <source>Path already exists, and is not a directory.</source>
-            <translation>Путања већ постоји и није директоријум.</translation>
+            <translation>Putanja već postoji i nije direktorijum.</translation>
         </message>
         <message>
             <source>Cannot create data directory here.</source>
-            <translation>Не можете креирати директоријум података овде.</translation>
+            <translation>Ne možete kreirati direktorijum podataka ovde.</translation>
         </message>
     </context>
     <context>
         <name>Intro</name>
         <message>
             <source>Nito</source>
-            <translation>Биткоин</translation>
+            <translation>Nito</translation>
         </message>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB slobodnog prostora</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(of %n GB needed)</source>
             <translation>
-                <numerusform>(од потребних %n GB)</numerusform>
-                <numerusform>(од потребних %n GB)</numerusform>
-                <numerusform>(од  потребних  %n GB)</numerusform>
+                <numerusform>(od potrebnih %n GB)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
             <translation>
-                <numerusform>(%n GB потребно за цео ланац)</numerusform>
-                <numerusform>(%n GB потребно за цео ланац)</numerusform>
-                <numerusform>(%n GB потребно за цео ланац)</numerusform>
+                <numerusform>(%n GB potrebno za ceo lanac)</numerusform>
             </translation>
         </message>
         <message>
             <source>At least %1 GB of data will be stored in this directory, and it will grow over time.</source>
-            <translation>Најмање %1 GB подататака биће складиштен у овај директорјиум који ће временом порасти.</translation>
+            <translation>Najmanje %1 GB podatataka biće skladišten u ovaj direktorjium koji će vremenom porasti.</translation>
         </message>
         <message>
             <source>Approximately %1 GB of data will be stored in this directory.</source>
-            <translation>Најмање %1 GB подататака биће складиштен у овај директорјиум.</translation>
+            <translation>Najmanje %1 GB podatataka biće skladišten u ovaj direktorjium.</translation>
         </message>
         <message numerus="yes">
             <source>(sufficient to restore backups %n day(s) old)</source>
             <extracomment>Explanatory text on the capability of the current prune target.</extracomment>
             <translation>
-                <numerusform>(довољно за враћање резервних копија старих %n дана)</numerusform>
-                <numerusform>(довољно за враћање резервних копија старих %n дана)</numerusform>
-                <numerusform>(довољно за враћање резервних копија старих %n дана)</numerusform>
+                <numerusform>(dovoljno za vraćanje rezervnih kopija starih %n dana)</numerusform>
             </translation>
         </message>
         <message>
             <source>%1 will download and store a copy of the Nito block chain.</source>
-            <translation>%1 биће преузеће и складиштити копију Биткоин ланца блокова.</translation>
+            <translation>%1 biće preuzeće i skladištiti kopiju Nito lanca blokova.</translation>
         </message>
         <message>
             <source>The wallet will also be stored in this directory.</source>
-            <translation>Новчаник ће бити складиштен у овом директоријуму.</translation>
+            <translation>Novčanik će biti skladišten u ovom direktorijumu.</translation>
         </message>
         <message>
             <source>Error: Specified data directory "%1" cannot be created.</source>
-            <translation>Грешка: Одабрана датотека  "%1" не може бити креирана.</translation>
+            <translation>Greška: Odabrana datoteka  "%1" ne može biti kreirana.</translation>
         </message>
         <message>
             <source>Error</source>
-            <translation>Грешка</translation>
+            <translation>Greška</translation>
         </message>
         <message>
             <source>Welcome</source>
-            <translation>Добродошли</translation>
+            <translation>Dobrodošli</translation>
         </message>
         <message>
             <source>Welcome to %1.</source>
-            <translation>Добродошли на  %1.</translation>
+            <translation>Dobrodošli na  %1.</translation>
         </message>
         <message>
             <source>As this is the first time the program is launched, you can choose where %1 will store its data.</source>
-            <translation>Пошто је ово први пут да је програм покренут, можете изабрати где ће %1 чувати своје податке.</translation>
+            <translation>Pošto je ovo prvi put da je program pokrenut, možete izabrati gde će %1 čuvati svoje podatke.</translation>
         </message>
         <message>
             <source>Limit block chain storage to</source>
-            <translation>Ограничите складиштење блок ланца на</translation>
+            <translation>Ograničite skladištenje blok lanca na</translation>
         </message>
         <message>
             <source>Reverting this setting requires re-downloading the entire blockchain. It is faster to download the full chain first and prune it later. Disables some advanced features.</source>
-            <translation>Враћање ове опције захтева поновно преузимање целокупног блокчејна - ланца блокова. Брже је преузети цели ланац и касније га скратити. Онемогућава неке напредне опције.</translation>
+            <translation>Vraćanje ove opcije zahteva ponovno preuzimanje celokupnog blokčejna - lanca blokova. Brže je preuzeti celi lanac i kasnije ga skratiti. Onemogućava neke napredne opcije.</translation>
         </message>
         <message>
             <source> GB</source>
-            <translation>Гигабајт</translation>
+            <translation>Gigabajt</translation>
         </message>
         <message>
             <source>This initial synchronisation is very demanding, and may expose hardware problems with your computer that had previously gone unnoticed. Each time you run %1, it will continue downloading where it left off.</source>
-            <translation>Првобитна синхронизација веома је захтевна и може изложити ваш рачунар хардверским проблемима који раније нису били примећени. Сваки пут када покренете %1, преузимање ће се наставити тамо где је било прекинуто.</translation>
+            <translation>Prvobitna sinhronizacija veoma je zahtevna i može izložiti vaš računar hardverskim problemima koji ranije nisu bili primećeni. Svaki put kada pokrenete %1, preuzimanje će se nastaviti tamo gde je bilo prekinuto.</translation>
         </message>
         <message>
             <source>If you have chosen to limit block chain storage (pruning), the historical data must still be downloaded and processed, but will be deleted afterward to keep your disk usage low.</source>
-            <translation>Ако сте одлучили да ограничите складиштење ланаца блокова (тримовање), историјски подаци се ипак морају преузети и обрадити, али ће након тога бити избрисани како би се ограничила употреба диска.</translation>
+            <translation>Ako ste odlučili da ograničite skladištenje lanaca blokova (trimovanje), istorijski podaci se ipak moraju preuzeti i obraditi, ali će nakon toga biti izbrisani kako bi se ograničila upotreba diska.</translation>
         </message>
         <message>
             <source>Use the default data directory</source>
-            <translation>Користите подразумевани директоријум података</translation>
+            <translation>Koristite podrazumevani direktorijum podataka</translation>
         </message>
         <message>
             <source>Use a custom data directory:</source>
-            <translation>Користите прилагођени директоријум података:</translation>
+            <translation>Koristite prilagođeni direktorijum podataka:</translation>
+        </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Kada kliknete na OK, %1 će početi da preuzima i obrađuje ceo blok lanca (%2 GB).</translation>
+        </message>
+        <message>
+            <source>Choose data directory</source>
+            <translation>Izaberite direktorijum podataka</translation>
         </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
         <message>
             <source>version</source>
-            <translation>верзија</translation>
+            <translation>verzija</translation>
         </message>
         <message>
             <source>About %1</source>
-            <translation>О %1</translation>
+            <translation>O %1</translation>
         </message>
         <message>
             <source>Command-line options</source>
-            <translation>Опције командне линије</translation>
+            <translation>Opcije komandne linije</translation>
         </message>
     </context>
     <context>
         <name>ShutdownWindow</name>
         <message>
             <source>%1 is shutting down…</source>
-            <translation>%1 се искључује...</translation>
+            <translation>%1 se isključuje...</translation>
         </message>
         <message>
             <source>Do not shut down the computer until this window disappears.</source>
-            <translation>Немојте искључити рачунар док овај прозор не нестане.</translation>
+            <translation>Nemojte isključiti računar dok ovaj prozor ne nestane.</translation>
         </message>
     </context>
     <context>
         <name>ModalOverlay</name>
         <message>
             <source>Form</source>
-            <translation>Форма</translation>
+            <translation>Forma</translation>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Pokušaji da se potroši NITO pod uticajem još ne prikazanih transakcija neće biti prihvaćeni od strane mreže.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
-            <translation>Број преосталих блокова</translation>
+            <translation>Broj preostalih blokova</translation>
         </message>
         <message>
             <source>Unknown…</source>
-            <translation>Непознато...</translation>
+            <translation>Nepoznato...</translation>
         </message>
         <message>
             <source>calculating…</source>
-            <translation>рачунање...</translation>
+            <translation>računanje...</translation>
         </message>
         <message>
             <source>Last block time</source>
-            <translation>Време последњег блока</translation>
+            <translation>Vreme poslednjeg bloka</translation>
         </message>
         <message>
             <source>Progress</source>
-            <translation>Напредак</translation>
+            <translation>Napredak</translation>
         </message>
         <message>
             <source>Progress increase per hour</source>
-            <translation>Повећање напретка по часу</translation>
+            <translation>Povećanje napretka po času</translation>
         </message>
         <message>
             <source>Estimated time left until synced</source>
-            <translation>Оквирно време до краја синхронизације</translation>
+            <translation>Okvirno vreme do kraja sinhronizacije</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation>Сакриј</translation>
+            <translation>Sakrij</translation>
         </message>
         <message>
             <source>Esc</source>
-            <translation>Есц</translation>
+            <translation>Esc</translation>
         </message>
         <message>
             <source>%1 is currently syncing.  It will download headers and blocks from peers and validate them until reaching the tip of the block chain.</source>
-            <translation>%1 се синхронузује. Преузеће заглавља и блокове од клијената и потврдити их док не стигне на крај ланца блокова.</translation>
+            <translation>%1 se sinhronuzuje. Preuzeće zaglavlja i blokove od klijenata i potvrditi ih dok ne stigne na kraj lanca blokova.</translation>
         </message>
         <message>
             <source>Unknown. Syncing Headers (%1, %2%)…</source>
-            <translation>Непознато. Синхронизација заглавља (%1, %2%)...</translation>
+            <translation>Nepoznato. Sinhronizacija zaglavlja (%1, %2%)...</translation>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Indeks istorije novčanika</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Nepoznato...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Nedavne transakcije možda još nisu vidljive, pa je stoga balans vašeg novacnika možda pogrešan. Ovi podaci će biti tačni kad se vaš novac završi sinhronizovanje sa „ Nito “ mrežom, kao što je opisano ispod</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Nepoznato. Pred- sinhronizujem zaglavlja (%1,%2%)…</translation>
         </message>
     </context>
     <context>
@@ -1525,82 +1788,90 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
-            <translation>Налепите адресу из базе за копирање</translation>
+            <translation>Nalepite adresu iz baze za kopiranje</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Otvori Nito URI</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
         <name>OptionsDialog</name>
         <message>
             <source>Options</source>
-            <translation>Поставке</translation>
+            <translation>Postavke</translation>
         </message>
         <message>
             <source>&amp;Main</source>
-            <translation>&amp;Главни</translation>
+            <translation>&amp;Glavni</translation>
         </message>
         <message>
             <source>Automatically start %1 after logging in to the system.</source>
-            <translation>Аутоматски почети %1 након пријање на систем.</translation>
+            <translation>Automatski početi %1 nakon prijanje na sistem.</translation>
         </message>
         <message>
             <source>&amp;Start %1 on system login</source>
-            <translation>&amp;Покрени %1 приликом пријаве на систем</translation>
+            <translation>&amp;Pokreni %1 prilikom prijave na sistem</translation>
         </message>
         <message>
             <source>Enabling pruning significantly reduces the disk space required to store transactions. All blocks are still fully validated. Reverting this setting requires re-downloading the entire blockchain.</source>
-            <translation>Омогућавање смањења значајно смањује простор на диску потребан за складиштење трансакција. Сви блокови су још увек у потпуности валидирани. Враћање ове поставке захтева поновно преузимање целог блоцкцхаина.</translation>
+            <translation>Omogućavanje smanjenja značajno smanjuje prostor na disku potreban za skladištenje transakcija. Svi blokovi su još uvek u potpunosti validirani. Vraćanje ove postavke zahteva ponovno preuzimanje celog blockchaina.</translation>
         </message>
         <message>
             <source>Size of &amp;database cache</source>
-            <translation>Величина кеша базе података</translation>
+            <translation>Veličina keša baze podataka</translation>
         </message>
         <message>
             <source>Number of script &amp;verification threads</source>
-            <translation>Број скрипти и CPU за верификацију</translation>
+            <translation>Broj skripti i CPU za verifikaciju</translation>
         </message>
         <message>
             <source>IP address of the proxy (e.g. IPv4: 127.0.0.1 / IPv6: ::1)</source>
-            <translation>ИП адреса проксија (нпр. IPv4: 127.0.0.1 / IPv6: ::1)</translation>
+            <translation>IP adresa proksija (npr. IPv4: 127.0.0.1 / IPv6: ::1)</translation>
         </message>
         <message>
             <source>Shows if the supplied default SOCKS5 proxy is used to reach peers via this network type.</source>
-            <translation>Приказује се ако је испоручени уобичајени SOCKS5 проxy коришћен ради проналажења клијената преко овог типа мреже. </translation>
+            <translation>Prikazuje se ako je isporučeni uobičajeni SOCKS5 proxy korišćen radi pronalaženja klijenata preko ovog tipa mreže. </translation>
         </message>
         <message>
             <source>Minimize instead of exit the application when the window is closed. When this option is enabled, the application will be closed only after selecting Exit in the menu.</source>
-            <translation>Минимизирање уместо искључивања апликације када се прозор затвори. Када је ова опција омогућена, апликација ће бити затворена тек након одабира Излаз у менију. </translation>
+            <translation>Minimiziranje umesto isključivanja aplikacije kada se prozor zatvori. Kada je ova opcija omogućena, aplikacija će biti zatvorena tek nakon odabira Izlaz u meniju. </translation>
         </message>
         <message>
             <source>Open the %1 configuration file from the working directory.</source>
-            <translation>Отвори  %1 конфигурациони фајл из директоријума у употреби.</translation>
+            <translation>Otvori  %1 konfiguracioni fajl iz direktorijuma u upotrebi.</translation>
         </message>
         <message>
             <source>Open Configuration File</source>
-            <translation>Отвори Конфигурациону Датотеку</translation>
+            <translation>Otvori Konfiguracionu Datoteku</translation>
         </message>
         <message>
             <source>Reset all client options to default.</source>
-            <translation>Ресетуј све опције клијента на почетна подешавања.</translation>
+            <translation>Resetuj sve opcije klijenta na početna podešavanja.</translation>
         </message>
         <message>
             <source>&amp;Reset Options</source>
-            <translation>&amp;Ресет Опције</translation>
+            <translation>&amp;Reset Opcije</translation>
         </message>
         <message>
             <source>&amp;Network</source>
-            <translation>&amp;Мрежа</translation>
+            <translation>&amp;Mreža</translation>
         </message>
         <message>
             <source>Prune &amp;block storage to</source>
-            <translation>Сакрати &amp;block складиштење на</translation>
+            <translation>Sakrati &amp;block skladištenje na</translation>
         </message>
         <message>
             <source>Reverting this setting requires re-downloading the entire blockchain.</source>
-            <translation>Враћање ове опције захтева да поновно преузимање целокупонг блокчејна.</translation>
+            <translation>Vraćanje ove opcije zahteva da ponovno preuzimanje celokupong blokčejna.</translation>
         </message>
         <message>
             <source>(0 = auto, &lt;0 = leave that many cores free)</source>
-            <translation>(0 = аутоматски одреди, &lt;0 = остави слободно толико језгара)</translation>
+            <translation>(0 = automatski odredi, &lt;0 = ostavi slobodno toliko jezgara)</translation>
         </message>
         <message>
             <source>Enable R&amp;PC server</source>
@@ -1609,181 +1880,181 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>W&amp;allet</source>
-            <translation>Н&amp;овчаник</translation>
+            <translation>N&amp;ovčanik</translation>
         </message>
         <message>
             <source>Expert</source>
-            <translation>Експерт</translation>
+            <translation>Ekspert</translation>
         </message>
         <message>
             <source>Enable coin &amp;control features</source>
-            <translation>Омогући опцију контроле новчића</translation>
+            <translation>Omogući opciju kontrole novčića</translation>
         </message>
         <message>
             <source>If you disable the spending of unconfirmed change, the change from a transaction cannot be used until that transaction has at least one confirmation. This also affects how your balance is computed.</source>
-            <translation>Уколико онемогућиш трошење непотврђеног кусура, кусур трансакције неће моћи да се користи док транскација нема макар једну потврду. Ово такође утиче како ће се салдо рачунати.</translation>
+            <translation>Ukoliko onemogućiš trošenje nepotvrđenog kusura, kusur transakcije neće moći da se koristi dok transkacija nema makar jednu potvrdu. Ovo takođe utiče kako će se saldo računati.</translation>
         </message>
         <message>
             <source>&amp;Spend unconfirmed change</source>
-            <translation>&amp;Троши непотврђени кусур</translation>
+            <translation>&amp;Troši nepotvrđeni kusur</translation>
         </message>
         <message>
             <source>External Signer (e.g. hardware wallet)</source>
-            <translation>Екстерни потписник (нпр. хардверски новчаник)</translation>
+            <translation>Eksterni potpisnik (npr. hardverski novčanik)</translation>
         </message>
         <message>
             <source>&amp;External signer script path</source>
-            <translation>&amp;Путања скрипте спољног потписника</translation>
+            <translation>&amp;Putanja skripte spoljnog potpisnika</translation>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports UPnP and it is enabled.</source>
-            <translation>Аутоматски отвори Биткоин клијент порт на рутеру. Ова опција ради само уколико твој рутер подржава и има омогућен UPnP.</translation>
+            <translation>Automatski otvori Nito klijent port na ruteru. Ova opcija radi samo ukoliko tvoj ruter podržava i ima omogućen UPnP.</translation>
         </message>
         <message>
             <source>Map port using &amp;UPnP</source>
-            <translation>Мапирај порт користећи &amp;UPnP</translation>
+            <translation>Mapiraj port koristeći &amp;UPnP</translation>
         </message>
         <message>
             <source>Automatically open the Nito client port on the router. This only works when your router supports NAT-PMP and it is enabled. The external port could be random.</source>
-            <translation>Аутоматски отворите порт за Битцоин клијент на рутеру. Ово функционише само када ваш рутер подржава НАТ-ПМП и када је омогућен. Спољни порт би могао бити насумичан.</translation>
+            <translation>Automatski otvori Nito klijentski port na ruteru Ovo radi samo kada vaš ruter podržava NAT-PMP i kada je on uključen. Spoljni port može biti slučajan.</translation>
         </message>
         <message>
             <source>Map port using NA&amp;T-PMP</source>
-            <translation>Мапирајте порт користећи НА&amp;Т-ПМП</translation>
+            <translation>Mapirajte port koristeći NA&amp;T-PMP</translation>
         </message>
         <message>
             <source>Accept connections from outside.</source>
-            <translation>Прихвати спољашње концекције.</translation>
+            <translation>Prihvati spoljašnje koncekcije.</translation>
         </message>
         <message>
             <source>Allow incomin&amp;g connections</source>
-            <translation>Дозволи долазеће конекције.</translation>
+            <translation>Dozvoli dolazeće konekcije.</translation>
         </message>
         <message>
             <source>Connect to the Nito network through a SOCKS5 proxy.</source>
-            <translation>Конектуј се на Биткоин мрежу кроз SOCKS5 проксијем.</translation>
+            <translation>Konektuj se na Nito mrežu kroz SOCKS5 proksijem.</translation>
         </message>
         <message>
             <source>&amp;Connect through SOCKS5 proxy (default proxy):</source>
-            <translation>&amp;Конектуј се кроз SOCKS5 прокси (уобичајени прокси):</translation>
+            <translation>&amp;Konektuj se kroz SOCKS5 proksi (uobičajeni proksi):</translation>
         </message>
         <message>
             <source>Proxy &amp;IP:</source>
-            <translation>Прокси &amp;IP:</translation>
+            <translation>Proksi &amp;IP:</translation>
         </message>
         <message>
             <source>&amp;Port:</source>
-            <translation>&amp;Порт:</translation>
+            <translation>&amp;Port:</translation>
         </message>
         <message>
             <source>Port of the proxy (e.g. 9050)</source>
-            <translation>Прокси порт (нпр. 9050)</translation>
+            <translation>Proksi port (npr. 9050)</translation>
         </message>
         <message>
             <source>Used for reaching peers via:</source>
-            <translation>Коришћен за приступ другим чворовима преко:</translation>
+            <translation>Korišćen za pristup drugim čvorovima preko:</translation>
         </message>
         <message>
             <source>Tor</source>
-            <translation>Тор</translation>
+            <translation>Tor</translation>
         </message>
         <message>
             <source>Show the icon in the system tray.</source>
-            <translation>Прикажите икону у системској палети.</translation>
+            <translation>Prikažite ikonu u sistemskoj paleti.</translation>
         </message>
         <message>
             <source>&amp;Show tray icon</source>
-            <translation>&amp;Прикажи икону у траци</translation>
+            <translation>&amp;Prikaži ikonu u traci</translation>
         </message>
         <message>
             <source>Show only a tray icon after minimizing the window.</source>
-            <translation>Покажи само иконицу у панелу након минимизирања прозора</translation>
+            <translation>Pokaži samo ikonicu u panelu nakon minimiziranja prozora</translation>
         </message>
         <message>
             <source>&amp;Minimize to the tray instead of the taskbar</source>
-            <translation>&amp;минимизирај у доњу линију, уместо у програмску траку</translation>
+            <translation>&amp;minimiziraj u donju liniju, umesto u programsku traku</translation>
         </message>
         <message>
             <source>M&amp;inimize on close</source>
-            <translation>Минимизирај при затварању</translation>
+            <translation>Minimiziraj pri zatvaranju</translation>
         </message>
         <message>
             <source>&amp;Display</source>
-            <translation>&amp;Прикажи</translation>
+            <translation>&amp;Prikaži</translation>
         </message>
         <message>
             <source>User Interface &amp;language:</source>
-            <translation>&amp;Језик корисничког интерфејса:</translation>
+            <translation>&amp;Jezik korisničkog interfejsa:</translation>
         </message>
         <message>
             <source>The user interface language can be set here. This setting will take effect after restarting %1.</source>
-            <translation>Језик корисничког интерфејса може се овде поставити. Ово својство биће на снази након поновног покреања %1.</translation>
+            <translation>Jezik korisničkog interfejsa može se ovde postaviti. Ovo svojstvo biće na snazi nakon ponovnog pokreanja %1.</translation>
         </message>
         <message>
             <source>&amp;Unit to show amounts in:</source>
-            <translation>&amp;Јединица за приказивање износа:</translation>
+            <translation>&amp;Jedinica za prikazivanje iznosa:</translation>
         </message>
         <message>
             <source>Choose the default subdivision unit to show in the interface and when sending coins.</source>
-            <translation>Одабери уобичајену подјединицу која се приказује у интерфејсу и када се шаљу новчићи.</translation>
+            <translation>Odaberi uobičajenu podjedinicu koja se prikazuje u interfejsu i kada se šalju novčići.</translation>
         </message>
         <message>
             <source>Whether to show coin control features or not.</source>
-            <translation>Да ли да се прикажу опције контроле новчића или не.</translation>
+            <translation>Da li da se prikažu opcije kontrole novčića ili ne.</translation>
         </message>
         <message>
             <source>Connect to the Nito network through a separate SOCKS5 proxy for Tor onion services.</source>
-            <translation>Повежите се на Битцоин мрежу преко засебног СОЦКС5 проксија за Тор онион услуге.</translation>
+            <translation>Povezuje se sa mrežom Nito preko odvojenog SOCKS5 proksija za Tor onion servise</translation>
         </message>
         <message>
             <source>Use separate SOCKS&amp;5 proxy to reach peers via Tor onion services:</source>
-            <translation>Користите посебан СОЦКС&amp;5 прокси да бисте дошли до вршњака преко услуга Тор онион:</translation>
+            <translation>Koristite poseban SOCKS&amp;5 proksi da biste došli do vršnjaka preko usluga Tor onion:</translation>
         </message>
         <message>
             <source>&amp;OK</source>
-            <translation>&amp;Уреду</translation>
+            <translation>&amp;Uredu</translation>
         </message>
         <message>
             <source>&amp;Cancel</source>
-            <translation>&amp;Откажи</translation>
+            <translation>&amp;Otkaži</translation>
         </message>
         <message>
             <source>Compiled without external signing support (required for external signing)</source>
             <extracomment>"External signing" means using devices such as hardware wallets.</extracomment>
-            <translation>Састављено без подршке за спољно потписивање (потребно за спољно потписивање)</translation>
+            <translation>Sastavljeno bez podrške za spoljno potpisivanje (potrebno za spoljno potpisivanje)</translation>
         </message>
         <message>
             <source>default</source>
-            <translation>подразумевано</translation>
+            <translation>podrazumevano</translation>
         </message>
         <message>
             <source>none</source>
-            <translation>ниједно</translation>
+            <translation>nijedno</translation>
         </message>
         <message>
             <source>Confirm options reset</source>
             <extracomment>Window title text of pop-up window shown when the user has chosen to reset options.</extracomment>
-            <translation>Потврди ресет опција</translation>
+            <translation>Potvrdi reset opcija</translation>
         </message>
         <message>
             <source>Client restart required to activate changes.</source>
             <extracomment>Text explaining that the settings changed will not come into effect until the client is restarted.</extracomment>
-            <translation>Рестарт клијента захтеван како би се промене активирале.</translation>
+            <translation>Restart klijenta zahtevan kako bi se promene aktivirale.</translation>
         </message>
         <message>
             <source>Client will be shut down. Do you want to proceed?</source>
             <extracomment>Text asking the user to confirm if they would like to proceed with a client shutdown.</extracomment>
-            <translation>Клијент ће се искључити. Да ли желите да наставите?</translation>
+            <translation>Klijent će se isključiti. Da li želite da nastavite?</translation>
         </message>
         <message>
             <source>Configuration options</source>
             <extracomment>Window title text of pop-up box that allows opening up of configuration file.</extracomment>
-            <translation>Конфигурација својстава</translation>
+            <translation>Konfiguracija svojstava</translation>
         </message>
         <message>
             <source>The configuration file is used to specify advanced user options which override GUI settings. Additionally, any command-line options will override this configuration file.</source>
             <extracomment>Explanatory text about the priority order of instructions considered by client. The order from high to low being: command-line, configuration file, GUI settings.</extracomment>
-            <translation>Конфигурациона датотека се користи да одреди напредне корисничке опције које поништају подешавања у графичком корисничком интерфејсу.</translation>
+            <translation>Konfiguraciona datoteka se koristi da odredi napredne korisničke opcije koje poništaju podešavanja u grafičkom korisničkom interfejsu.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -1791,51 +2062,131 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Cancel</source>
-            <translation>Откажи</translation>
+            <translation>Otkaži</translation>
         </message>
         <message>
             <source>Error</source>
-            <translation>Грешка</translation>
+            <translation>Greška</translation>
         </message>
         <message>
             <source>The configuration file could not be opened.</source>
-            <translation>Ова конфигурациона датотека не може бити отворена.</translation>
+            <translation>Ova konfiguraciona datoteka ne može biti otvorena.</translation>
         </message>
         <message>
             <source>This change would require a client restart.</source>
-            <translation>Ова промена захтева да се рачунар поново покрене.</translation>
+            <translation>Ova promena zahteva da se računar ponovo pokrene.</translation>
         </message>
         <message>
             <source>The supplied proxy address is invalid.</source>
-            <translation>Достављена прокси адреса није валидна.</translation>
+            <translation>Dostavljena proksi adresa nije validna.</translation>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Omogući privatne Bech32x adrese za prijem</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Omogućite Legacy/P2SH prijem adrese</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Prikaži Bech32x privatne adrese primanja, privatne balanse i privatne balans kontrole nakon aktivacionog bloka.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Pokaži Legacy (P2PKH) i P2SH-SegWit u selektoru tipa adrese primaoca.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Niti za izradu dokaza za Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Auto</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Ograničiti CPU niti za kreiranje privatnih dokaza transakcija. Automatski koristi do %1 dostupnih trama.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Maksimalna veličina keša baze podataka. Veći keš može da doprinese bržem sinhronizaciju, nakon čega je korist manje izražena za većinu slučajeva upotrebe. Smanjenje veličine keša će smanjiti upotrebu memorije. Nekorištena memorija mempool je podeljena za ovaj keš.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Postaviti broj niti za proveru skripte. Negativne vrednosti odgovaraju broju jezgre koje želite da ostavite slobodno u sistem.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Ovo omogućava vam ili alatima treće strane da komuniciraju sa čvorom preko komandne linije i JSON-RPC komandi.</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Da li da postavite odbitak naknade od iznosa kao podrazumevani ili ne.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Podrazumevano oduzmi &amp;naknadu od iznosa</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>Ovo uključuje &amp;PSBT kontrole</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Da li da se prikazuju PSBT kontrole.</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Puna putanja do%1 kompatibilne skripte (npr. C:\Downloads\hwi.exe ili /Users/you/Downloads/hwi.py) Pažnja: Zlonamerni softver može da ukrade vaš novac!</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>&amp;Window</source>
+            <translation>&amp;Prozor</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>URL-ovi treće strane (npr. blok istraživač) koji se pojavljuju na kartici transakcije kao stavke konteksta. %s u URL-u zamenjuje se hashom transakcije. Više URL-ova je odvojeno vertikalnom trakom |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>URL-ovi za &amp;transakcije treće strane</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Font u tab-u Pregled: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Opcije postavljene u ovom dijalogu su prekrivene komandnom linijom:</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Trenutna podešavanja će biti rezervisana na "%1".</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1850,246 +2201,294 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <name>OverviewPage</name>
         <message>
             <source>Form</source>
-            <translation>Форма</translation>
+            <translation>Forma</translation>
         </message>
         <message>
             <source>The displayed information may be out of date. Your wallet automatically synchronizes with the Nito network after a connection is established, but this process has not completed yet.</source>
-            <translation>Приказана информација може бити застарела. Ваш новчаник се аутоматски синхронизује са Биткоин мрежом након успостављања конекције, али овај процес је још увек у току.</translation>
+            <translation>Prikazana informacija može biti zastarela. Vaš novčanik se automatski sinhronizuje sa Nito mrežom nakon uspostavljanja konekcije, ali ovaj proces je još uvek u toku.</translation>
         </message>
         <message>
             <source>Watch-only:</source>
-            <translation>Само гледање:</translation>
+            <translation>Samo gledanje:</translation>
         </message>
         <message>
             <source>Available:</source>
-            <translation>Доступно:</translation>
+            <translation>Dostupno:</translation>
         </message>
         <message>
             <source>Your current spendable balance</source>
-            <translation>Салдо који можете потрошити</translation>
+            <translation>Saldo koji možete potrošiti</translation>
         </message>
         <message>
             <source>Pending:</source>
-            <translation>На чекању:</translation>
+            <translation>Na čekanju:</translation>
         </message>
         <message>
             <source>Total of transactions that have yet to be confirmed, and do not yet count toward the spendable balance</source>
-            <translation>Укупан број трансакција које још увек нису потврђене, и не рачунају се у салдо рачуна који је могуће потрошити</translation>
+            <translation>Ukupan broj transakcija koje još uvek nisu potvrđene, i ne računaju se u saldo računa koji je moguće potrošiti</translation>
         </message>
         <message>
             <source>Immature:</source>
-            <translation>Недоспело:</translation>
+            <translation>Nedospelo:</translation>
         </message>
         <message>
             <source>Mined balance that has not yet matured</source>
-            <translation>Салдо рударења који још увек није доспео</translation>
+            <translation>Saldo rudarenja koji još uvek nije dospeo</translation>
         </message>
         <message>
             <source>Balances</source>
-            <translation>Салдо</translation>
+            <translation>Saldo</translation>
         </message>
         <message>
             <source>Total:</source>
-            <translation>Укупно:</translation>
+            <translation>Ukupno:</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Prozirnost:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privatno:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
-            <translation>Твој тренутни салдо</translation>
+            <translation>Tvoj trenutni saldo</translation>
         </message>
         <message>
             <source>Your current balance in watch-only addresses</source>
-            <translation>Твој тренутни салдо са гледај-само адресама</translation>
+            <translation>Tvoj trenutni saldo sa gledaj-samo adresama</translation>
         </message>
         <message>
             <source>Spendable:</source>
-            <translation>Могуће потрошити:</translation>
+            <translation>Moguće potrošiti:</translation>
         </message>
         <message>
             <source>Recent transactions</source>
-            <translation>Недавне трансакције</translation>
+            <translation>Nedavne transakcije</translation>
         </message>
         <message>
             <source>Unconfirmed transactions to watch-only addresses</source>
-            <translation>Трансакције за гледај-само адресе које нису потврђене</translation>
+            <translation>Transakcije za gledaj-samo adrese koje nisu potvrđene</translation>
         </message>
         <message>
             <source>Mined balance in watch-only addresses that has not yet matured</source>
-            <translation>Салдорударења у адресама које су у моду само гледање, који још увек није доспео</translation>
+            <translation>Saldorudarenja u adresama koje su u modu samo gledanje, koji još uvek nije dospeo</translation>
         </message>
         <message>
             <source>Current total balance in watch-only addresses</source>
-            <translation>Тренутни укупни салдо у адресама у опцији само-гледај</translation>
+            <translation>Trenutni ukupni saldo u adresama u opciji samo-gledaj</translation>
         </message>
         <message>
             <source>Privacy mode activated for the Overview tab. To unmask the values, uncheck Settings-&gt;Mask values.</source>
-            <translation>Режим приватности је активиран за картицу Преглед. Да бисте демаскирали вредности, поништите избор Подешавања-&gt;Маск вредности.</translation>
+            <translation>Režim privatnosti je aktiviran za karticu Pregled. Da biste demaskirali vrednosti, poništite izbor Podešavanja-&gt;Mask vrednosti.</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Skaniranje novčanika u toku. Prozračni i privatni balansi mogu i dalje biti učitani.</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Raspoloživi iznos u transparentnim UTXO izlazima</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Raspoloživi iznos u privatnim novčanicama</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Izdanja</translation>
         </message>
     </context>
     <context>
         <name>PSBTOperationsDialog</name>
         <message>
             <source>Sign Tx</source>
-            <translation>Потпиши Трансакцију</translation>
+            <translation>Potpiši Transakciju</translation>
         </message>
         <message>
             <source>Broadcast Tx</source>
-            <translation>Емитуј Трансакцију</translation>
+            <translation>Emituj Transakciju</translation>
         </message>
         <message>
             <source>Copy to Clipboard</source>
-            <translation>Копирајте у клипборд.</translation>
+            <translation>Kopirajte u klipbord.</translation>
         </message>
         <message>
             <source>Save…</source>
-            <translation>Сачувај...</translation>
+            <translation>Sačuvaj...</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation>Затвори</translation>
+            <translation>Zatvori</translation>
         </message>
         <message>
             <source>Failed to load transaction: %1</source>
-            <translation>Неуспело учитавање трансакције: %1</translation>
+            <translation>Neuspelo učitavanje transakcije: %1</translation>
         </message>
         <message>
             <source>Failed to sign transaction: %1</source>
-            <translation>Неуспело потписивање трансакције: %1</translation>
+            <translation>Neuspelo potpisivanje transakcije: %1</translation>
         </message>
         <message>
             <source>Could not sign any more inputs.</source>
-            <translation>Није могуће потписати више уноса.</translation>
+            <translation>Nije moguće potpisati više unosa.</translation>
         </message>
         <message>
             <source>Signed %1 inputs, but more signatures are still required.</source>
-            <translation>Потписано %1 поље, али је потребно још потписа.</translation>
+            <translation>Potpisano %1 polje, ali je potrebno još potpisa.</translation>
         </message>
         <message>
             <source>Signed transaction successfully. Transaction is ready to broadcast.</source>
-            <translation>Потписана трансакција је успешно. Трансакција је спремна за емитовање.</translation>
+            <translation>Potpisana transakcija je uspešno. Transakcija je spremna za emitovanje.</translation>
         </message>
         <message>
             <source>Unknown error processing transaction.</source>
-            <translation>Непозната грешка у обради трансакције.</translation>
+            <translation>Nepoznata greška u obradi transakcije.</translation>
         </message>
         <message>
             <source>Transaction broadcast successfully! Transaction ID: %1</source>
-            <translation>Трансакција је успешно емитована! Идентификација трансакције (ID): %1</translation>
+            <translation>Transakcija je uspešno emitovana! Identifikacija transakcije (ID): %1</translation>
         </message>
         <message>
             <source>Transaction broadcast failed: %1</source>
-            <translation>Неуспело емитовање трансакције: %1</translation>
+            <translation>Neuspelo emitovanje transakcije: %1</translation>
         </message>
         <message>
             <source>PSBT copied to clipboard.</source>
-            <translation>ПСБТ је копиран у међуспремник.</translation>
+            <translation>PSBT je kopiran u međuspremnik.</translation>
         </message>
         <message>
             <source>Save Transaction Data</source>
-            <translation>Сачувај Податке Трансакције</translation>
+            <translation>Sačuvaj Podatke Transakcije</translation>
         </message>
         <message>
             <source>Partially Signed Transaction (Binary)</source>
             <extracomment>Expanded name of the binary PSBT file format. See: BIP 174.</extracomment>
-            <translation>Делимично потписана трансакција (бинарна)</translation>
+            <translation>Delimično potpisana transakcija (binarna)</translation>
         </message>
         <message>
             <source>PSBT saved to disk.</source>
-            <translation>ПСБТ је сачуван на диску.</translation>
+            <translation>PSBT je sačuvan na disku.</translation>
         </message>
         <message>
             <source>own address</source>
-            <translation>сопствена адреса</translation>
+            <translation>sopstvena adresa</translation>
         </message>
         <message>
             <source>Unable to calculate transaction fee or total transaction amount.</source>
-            <translation>Није могуће израчунати накнаду за трансакцију или укупан износ трансакције.</translation>
+            <translation>Nije moguće izračunati naknadu za transakciju ili ukupan iznos transakcije.</translation>
         </message>
         <message>
             <source>Pays transaction fee: </source>
-            <translation>Плаћа накнаду за трансакцију:</translation>
+            <translation>Plaća naknadu za transakciju:</translation>
         </message>
         <message>
             <source>Total Amount</source>
-            <translation>Укупан износ</translation>
+            <translation>Ukupan iznos</translation>
         </message>
         <message>
             <source>or</source>
-            <translation>или</translation>
+            <translation>ili</translation>
         </message>
         <message>
             <source>Transaction has %1 unsigned inputs.</source>
-            <translation>Трансакција има %1 непотписана поља.</translation>
+            <translation>Transakcija ima %1 nepotpisana polja.</translation>
         </message>
         <message>
             <source>Transaction is missing some information about inputs.</source>
-            <translation>Трансакцији недостају неке информације о улазима.</translation>
+            <translation>Transakciji nedostaju neke informacije o ulazima.</translation>
         </message>
         <message>
             <source>Transaction still needs signature(s).</source>
-            <translation>Трансакција и даље треба потпис(е).</translation>
+            <translation>Transakcija i dalje treba potpis(e).</translation>
         </message>
         <message>
             <source>(But this wallet cannot sign transactions.)</source>
-            <translation>(Али овај новчаник не може да потписује трансакције.)</translation>
+            <translation>(Ali ovaj novčanik ne može da potpisuje transakcije.)</translation>
         </message>
         <message>
             <source>(But this wallet does not have the right keys.)</source>
-            <translation>(Али овај новчаник нема праве кључеве.)</translation>
+            <translation>(Ali ovaj novčanik nema prave ključeve.)</translation>
         </message>
         <message>
             <source>Transaction is fully signed and ready for broadcast.</source>
-            <translation>Трансакција је у потпуности потписана и спремна за емитовање.</translation>
+            <translation>Transakcija je u potpunosti potpisana i spremna za emitovanje.</translation>
         </message>
         <message>
             <source>Transaction status is unknown.</source>
-            <translation>Статус трансакције је непознат.</translation>
+            <translation>Status transakcije je nepoznat.</translation>
+        </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Radnje sa PSBT-om</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>Ne mogu da potpišem ulaze dok je novac zaključan.</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Upozorenje! Ovaj privatni PSBT sadrži osjetljive podatke o transakciji. Kopirajte ga ili sačuvajte samo na pouzdanom odredištu.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Pošalji %1 do %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Privatno šalje %1 na adresu %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>privatni kusur</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>Namjera potpisivanja privatne transakcije nije ispravno formatirana.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Ali novčanik nije učitavan.)</translation>
         </message>
     </context>
     <context>
         <name>PaymentServer</name>
         <message>
             <source>Payment request error</source>
-            <translation>Грешка у захтеву за плаћање</translation>
+            <translation>Greška u zahtevu za plaćanje</translation>
         </message>
         <message>
             <source>Cannot start nito: click-to-pay handler</source>
-            <translation>Не могу покренути биткоин: "кликни-да-платиш" механизам</translation>
+            <translation>Nije moguće pokrenuti obradu plaćanja klikom na nito: vezu</translation>
         </message>
         <message>
             <source>URI handling</source>
-            <translation>URI руковање</translation>
+            <translation>URI rukovanje</translation>
         </message>
         <message>
             <source>'nito://' is not a valid URI. Use 'nito:' instead.</source>
-            <translation>'nito://' није важећи URI. Уместо тога користити  'nito:'.</translation>
+            <translation>'nito://' nije važeći URI. Umesto toga koristiti  'nito:'.</translation>
         </message>
         <message>
             <source>Cannot process payment request because BIP70 is not supported.
 Due to widespread security flaws in BIP70 it's strongly recommended that any merchant instructions to switch wallets be ignored.
 If you are receiving this error you should request the merchant provide a BIP21 compatible URI.</source>
-            <translation>Није могуће обрадити захтев за плаћање јер БИП70 није подржан.
-Због широко распрострањених безбедносних пропуста у БИП70, топло се препоручује да се игноришу сва упутства трговца за промену новчаника.
-Ако добијете ову грешку, требало би да затражите од трговца да достави УРИ компатибилан са БИП21.</translation>
+            <translation>Nije moguće obraditi zahtev za plaćanje jer BIP70 nije podržan.
+Zbog široko rasprostranjenih bezbednosnih propusta u BIP70, toplo se preporučuje da se ignorišu sva uputstva trgovca za promenu novčanika.
+Ako dobijete ovu grešku, trebalo bi da zatražite od trgovca da dostavi URI kompatibilan sa BIP21.</translation>
         </message>
         <message>
             <source>URI cannot be parsed! This can be caused by an invalid Nito address or malformed URI parameters.</source>
-            <translation>URI се не може рашчланити! Ово може бити проузроковано неважећом Биткоин адресом или погрешно форматираним URI параметрима.</translation>
+            <translation>URI se ne može raščlaniti! Ovo može biti prouzrokovano nevažećom Nito adresom ili pogrešno formatiranim URI parametrima.</translation>
         </message>
         <message>
             <source>Payment request file handling</source>
-            <translation>Руковање датотеком захтева за плаћање</translation>
+            <translation>Rukovanje datotekom zahteva za plaćanje</translation>
         </message>
     </context>
     <context>
@@ -2097,37 +2496,37 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <source>User Agent</source>
             <extracomment>Title of Peers Table column which contains the peer's User Agent string.</extracomment>
-            <translation>Кориснички агент</translation>
+            <translation>Korisnički agent</translation>
         </message>
         <message>
             <source>Ping</source>
             <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
-            <translation>Пинг</translation>
+            <translation>Ping</translation>
         </message>
         <message>
             <source>Peer</source>
             <extracomment>Title of Peers Table column which contains a unique number used to identify a connection.</extracomment>
-            <translation>Пеер</translation>
+            <translation>Peer</translation>
         </message>
         <message>
             <source>Direction</source>
             <extracomment>Title of Peers Table column which indicates the direction the peer connection was initiated from.</extracomment>
-            <translation>Правац</translation>
+            <translation>Pravac</translation>
         </message>
         <message>
             <source>Sent</source>
             <extracomment>Title of Peers Table column which indicates the total amount of network information we have sent to the peer.</extracomment>
-            <translation>Послато</translation>
+            <translation>Poslato</translation>
         </message>
         <message>
             <source>Received</source>
             <extracomment>Title of Peers Table column which indicates the total amount of network information we have received from the peer.</extracomment>
-            <translation>Примљено</translation>
+            <translation>Primljeno</translation>
         </message>
         <message>
             <source>Address</source>
             <extracomment>Title of Peers Table column which contains the IP/Onion/I2P address of the connected peer.</extracomment>
-            <translation>Адреса</translation>
+            <translation>Adresa</translation>
         </message>
         <message>
             <source>Type</source>
@@ -2137,364 +2536,369 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <source>Network</source>
             <extracomment>Title of Peers Table column which states the network the peer connected through.</extracomment>
-            <translation>Мрежа</translation>
+            <translation>Mreža</translation>
         </message>
         <message>
             <source>Inbound</source>
             <extracomment>An Inbound Connection from a Peer.</extracomment>
-            <translation>Долазеће</translation>
+            <translation>Dolazeće</translation>
         </message>
         <message>
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
-            <translation>Одлазеће</translation>
+            <translation>Odlazeće</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Starost</translation>
         </message>
     </context>
     <context>
         <name>QRImageWidget</name>
         <message>
             <source>&amp;Save Image…</source>
-            <translation>&amp;Сачували слику…</translation>
+            <translation>&amp;Sačuvali sliku…</translation>
         </message>
         <message>
             <source>&amp;Copy Image</source>
-            <translation>&amp;Копирај Слику</translation>
+            <translation>&amp;Kopiraj Sliku</translation>
         </message>
         <message>
             <source>Resulting URI too long, try to reduce the text for label / message.</source>
-            <translation>Дати резултат URI  предуг, покушај да сманиш текст за ознаку / поруку.</translation>
+            <translation>Dati rezultat URI  predug, pokušaj da smaniš tekst za oznaku / poruku.</translation>
         </message>
         <message>
             <source>Error encoding URI into QR Code.</source>
-            <translation>Грешка током енкодирања URI у QR Код.</translation>
+            <translation>Greška tokom enkodiranja URI u QR Kod.</translation>
         </message>
         <message>
             <source>QR code support not available.</source>
-            <translation>QR код подршка није доступна.</translation>
+            <translation>QR kod podrška nije dostupna.</translation>
         </message>
         <message>
             <source>Save QR Code</source>
-            <translation>Упамти QR Код</translation>
+            <translation>Upamti QR Kod</translation>
         </message>
         <message>
             <source>PNG Image</source>
             <extracomment>Expanded name of the PNG file format. See: https://en.wikipedia.org/wiki/Portable_Network_Graphics.</extracomment>
-            <translation>ПНГ слика</translation>
+            <translation>PNG slika</translation>
         </message>
     </context>
     <context>
         <name>RPCConsole</name>
         <message>
             <source>N/A</source>
-            <translation>Није применљиво</translation>
+            <translation>Nije primenljivo</translation>
         </message>
         <message>
             <source>Client version</source>
-            <translation>Верзија клијента</translation>
+            <translation>Verzija klijenta</translation>
         </message>
         <message>
             <source>&amp;Information</source>
-            <translation>&amp;Информације</translation>
+            <translation>&amp;Informacije</translation>
         </message>
         <message>
             <source>General</source>
-            <translation>Опште</translation>
+            <translation>Opšte</translation>
         </message>
         <message>
             <source>To specify a non-default location of the data directory use the '%1' option.</source>
-            <translation>Да би сте одредили локацију која није унапред задата за директоријум података користите '%1' опцију.</translation>
+            <translation>Da bi ste odredili lokaciju koja nije unapred zadata za direktorijum podataka koristite '%1' opciju.</translation>
         </message>
         <message>
             <source>To specify a non-default location of the blocks directory use the '%1' option.</source>
-            <translation>Да би сте одредили локацију која није унапред задата за директоријум блокова користите '%1' опцију.</translation>
+            <translation>Da bi ste odredili lokaciju koja nije unapred zadata za direktorijum blokova koristite '%1' opciju.</translation>
         </message>
         <message>
             <source>Startup time</source>
-            <translation>Време подизања система</translation>
+            <translation>Vreme podizanja sistema</translation>
         </message>
         <message>
             <source>Network</source>
-            <translation>Мрежа</translation>
+            <translation>Mreža</translation>
         </message>
         <message>
             <source>Name</source>
-            <translation>Име</translation>
+            <translation>Ime</translation>
         </message>
         <message>
             <source>Number of connections</source>
-            <translation>Број конекција</translation>
+            <translation>Broj konekcija</translation>
         </message>
         <message>
             <source>Block chain</source>
-            <translation>Блокчејн</translation>
+            <translation>Blokčejn</translation>
         </message>
         <message>
             <source>Memory Pool</source>
-            <translation>Удружена меморија</translation>
+            <translation>Udružena memorija</translation>
         </message>
         <message>
             <source>Current number of transactions</source>
-            <translation>Тренутни број трансакција</translation>
+            <translation>Trenutni broj transakcija</translation>
         </message>
         <message>
             <source>Memory usage</source>
-            <translation>Употреба меморије</translation>
+            <translation>Upotreba memorije</translation>
         </message>
         <message>
             <source>Wallet: </source>
-            <translation>Новчаник</translation>
+            <translation>Novčanik</translation>
         </message>
         <message>
             <source>(none)</source>
-            <translation>(ниједан)</translation>
+            <translation>(nijedan)</translation>
         </message>
         <message>
             <source>&amp;Reset</source>
-            <translation>&amp;Ресетуј</translation>
+            <translation>&amp;Resetuj</translation>
         </message>
         <message>
             <source>Received</source>
-            <translation>Примљено</translation>
+            <translation>Primljeno</translation>
         </message>
         <message>
             <source>Sent</source>
-            <translation>Послато</translation>
+            <translation>Poslato</translation>
         </message>
         <message>
             <source>&amp;Peers</source>
-            <translation>&amp;Колеге</translation>
+            <translation>&amp;Kolege</translation>
         </message>
         <message>
             <source>Banned peers</source>
-            <translation>Забрањене колеге на мрежи</translation>
+            <translation>Zabranjene kolege na mreži</translation>
         </message>
         <message>
             <source>Select a peer to view detailed information.</source>
-            <translation>Одабери колегу да би видели детаљне информације</translation>
+            <translation>Odaberi kolegu da bi videli detaljne informacije</translation>
         </message>
         <message>
             <source>Version</source>
-            <translation>Верзија</translation>
+            <translation>Verzija</translation>
         </message>
         <message>
             <source>Starting Block</source>
-            <translation>Почетни блок</translation>
+            <translation>Početni blok</translation>
         </message>
         <message>
             <source>Synced Headers</source>
-            <translation>Синхронизована заглавља</translation>
+            <translation>Sinhronizovana zaglavlja</translation>
         </message>
         <message>
             <source>Synced Blocks</source>
-            <translation>Синхронизовани блокови</translation>
+            <translation>Sinhronizovani blokovi</translation>
         </message>
         <message>
             <source>The mapped Autonomous System used for diversifying peer selection.</source>
-            <translation>Мапирани аутономни систем који се користи за диверсификацију селекције колега чворова.</translation>
+            <translation>Mapirani autonomni sistem koji se koristi za diversifikaciju selekcije kolega čvorova.</translation>
         </message>
         <message>
             <source>Mapped AS</source>
-            <translation>Мапирани АС</translation>
+            <translation>Mapirani AS</translation>
         </message>
         <message>
             <source>User Agent</source>
-            <translation>Кориснички агент</translation>
+            <translation>Korisnički agent</translation>
         </message>
         <message>
             <source>Node window</source>
-            <translation>Ноде прозор</translation>
+            <translation>Node prozor</translation>
         </message>
         <message>
             <source>Current block height</source>
-            <translation>Тренутна висина блока</translation>
+            <translation>Trenutna visina bloka</translation>
         </message>
         <message>
             <source>Open the %1 debug log file from the current data directory. This can take a few seconds for large log files.</source>
-            <translation>Отворите %1 датотеку са записима о отклоњеним грешкама из тренутног директоријума датотека. Ово може потрајати неколико секунди за велике датотеке записа.</translation>
+            <translation>Otvorite %1 datoteku sa zapisima o otklonjenim greškama iz trenutnog direktorijuma datoteka. Ovo može potrajati nekoliko sekundi za velike datoteke zapisa.</translation>
         </message>
         <message>
             <source>Decrease font size</source>
-            <translation>Смањи величину фонта</translation>
+            <translation>Smanji veličinu fonta</translation>
         </message>
         <message>
             <source>Increase font size</source>
-            <translation>Увећај величину фонта</translation>
+            <translation>Uvećaj veličinu fonta</translation>
         </message>
         <message>
             <source>Permissions</source>
-            <translation>Дозволе</translation>
+            <translation>Dozvole</translation>
         </message>
         <message>
             <source>The direction and type of peer connection: %1</source>
-            <translation>Смер и тип конекције клијената: %1</translation>
+            <translation>Smer i tip konekcije klijenata: %1</translation>
         </message>
         <message>
             <source>Direction/Type</source>
-            <translation>Смер/Тип</translation>
+            <translation>Smer/Tip</translation>
         </message>
         <message>
             <source>The network protocol this peer is connected through: IPv4, IPv6, Onion, I2P, or CJDNS.</source>
-            <translation>Мрежни протокол који је овај пеер повезан преко: ИПв4, ИПв6, Онион, И2П или ЦЈДНС.</translation>
+            <translation>Mrežni protokol koji je ovaj peer povezan preko: IPv4, IPv6, Onion, I2P ili CJDNS.</translation>
         </message>
         <message>
             <source>Services</source>
-            <translation>Услуге</translation>
+            <translation>Usluge</translation>
         </message>
         <message>
             <source>High bandwidth BIP152 compact block relay: %1</source>
-            <translation>Висок проток ”BIP152” преноса компактних блокова: %1</translation>
+            <translation>Visok protok ”BIP152” prenosa kompaktnih blokova: %1</translation>
         </message>
         <message>
             <source>High Bandwidth</source>
-            <translation>Висок проток</translation>
+            <translation>Visok protok</translation>
         </message>
         <message>
             <source>Connection Time</source>
-            <translation>Време конекције</translation>
+            <translation>Vreme konekcije</translation>
         </message>
         <message>
             <source>Elapsed time since a novel block passing initial validity checks was received from this peer.</source>
-            <translation>Прошло је време од када је нови блок који је прошао почетне провере валидности примљен од овог равноправног корисника.</translation>
+            <translation>Prošlo je vreme od kada je novi blok koji je prošao početne provere validnosti primljen od ovog ravnopravnog korisnika.</translation>
         </message>
         <message>
             <source>Last Block</source>
-            <translation>Последњи блок</translation>
+            <translation>Poslednji blok</translation>
         </message>
         <message>
             <source>Elapsed time since a novel transaction accepted into our mempool was received from this peer.</source>
             <extracomment>Tooltip text for the Last Transaction field in the peer details area.</extracomment>
-            <translation>Прошло је време од када је нова трансакција прихваћена у наш мемпул примљена од овог партнера</translation>
+            <translation>Prošlo je vreme od kada je nova transakcija prihvaćena u naš mempul primljena od ovog partnera</translation>
         </message>
         <message>
             <source>Last Send</source>
-            <translation>Последње послато</translation>
+            <translation>Poslednje poslato</translation>
         </message>
         <message>
             <source>Last Receive</source>
-            <translation>Последње примљено</translation>
+            <translation>Poslednje primljeno</translation>
         </message>
         <message>
             <source>Ping Time</source>
-            <translation>Пинг време</translation>
+            <translation>Ping vreme</translation>
         </message>
         <message>
             <source>The duration of a currently outstanding ping.</source>
-            <translation>Трајање тренутно неразрешеног пинга.</translation>
+            <translation>Trajanje trenutno nerazrešenog pinga.</translation>
         </message>
         <message>
             <source>Ping Wait</source>
-            <translation>Чекање на пинг</translation>
+            <translation>Čekanje na ping</translation>
         </message>
         <message>
             <source>Min Ping</source>
-            <translation>Мин Пинг</translation>
+            <translation>Min Ping</translation>
         </message>
         <message>
             <source>Time Offset</source>
-            <translation>Помак времена</translation>
+            <translation>Pomak vremena</translation>
         </message>
         <message>
             <source>Last block time</source>
-            <translation>Време последњег блока</translation>
+            <translation>Vreme poslednjeg bloka</translation>
         </message>
         <message>
             <source>&amp;Open</source>
-            <translation>&amp;Отвори</translation>
+            <translation>&amp;Otvori</translation>
         </message>
         <message>
             <source>&amp;Console</source>
-            <translation>&amp;Конзола</translation>
+            <translation>&amp;Konzola</translation>
         </message>
         <message>
             <source>&amp;Network Traffic</source>
-            <translation>&amp;Мрежни саобраћај</translation>
+            <translation>&amp;Mrežni saobraćaj</translation>
         </message>
         <message>
             <source>Totals</source>
-            <translation>Укупно</translation>
+            <translation>Ukupno</translation>
         </message>
         <message>
             <source>Debug log file</source>
-            <translation>Дебугуј лог фајл</translation>
+            <translation>Debuguj log fajl</translation>
         </message>
         <message>
             <source>Clear console</source>
-            <translation>Очисти конзолу</translation>
+            <translation>Očisti konzolu</translation>
         </message>
         <message>
             <source>In:</source>
-            <translation>Долазно:</translation>
+            <translation>Dolazno:</translation>
         </message>
         <message>
             <source>Out:</source>
-            <translation>Одлазно:</translation>
+            <translation>Odlazno:</translation>
         </message>
         <message>
             <source>Inbound: initiated by peer</source>
             <extracomment>Explanatory text for an inbound peer connection.</extracomment>
-            <translation>Долазни: покренут од стране вршњака</translation>
+            <translation>Dolazni: pokrenut od strane vršnjaka</translation>
         </message>
         <message>
             <source>Outbound Full Relay: default</source>
             <extracomment>Explanatory text for an outbound peer connection that relays all network information. This is the default behavior for outbound connections.</extracomment>
-            <translation>Одлазни пуни релеј: подразумевано</translation>
+            <translation>Odlazni puni relej: podrazumevano</translation>
         </message>
         <message>
             <source>Outbound Block Relay: does not relay transactions or addresses</source>
             <extracomment>Explanatory text for an outbound peer connection that relays network information about blocks and not transactions or addresses.</extracomment>
-            <translation>Оутбоунд Блоцк Релаи: не преноси трансакције или адресе</translation>
+            <translation>Outbound Block Relai: ne prenosi transakcije ili adrese</translation>
         </message>
         <message>
             <source>Outbound Manual: added using RPC %1 or %2/%3 configuration options</source>
             <extracomment>Explanatory text for an outbound peer connection that was established manually through one of several methods. The numbered arguments are stand-ins for the methods available to establish manual connections.</extracomment>
-            <translation>Изворно упутство: додато је коришћење ”RPC” %1 или %2 / %3 конфигурационих опција</translation>
+            <translation>Izvorno uputstvo: dodato je korišćenje ”RPC” %1 ili %2 / %3 konfiguracionih opcija</translation>
         </message>
         <message>
             <source>Outbound Feeler: short-lived, for testing addresses</source>
             <extracomment>Explanatory text for a short-lived outbound peer connection that is used to test the aliveness of known addresses.</extracomment>
-            <translation>Оутбоунд Феелер: краткотрајан, за тестирање адреса</translation>
+            <translation>Outbound Feeler: kratkotrajan, za testiranje adresa</translation>
         </message>
         <message>
             <source>Outbound Address Fetch: short-lived, for soliciting addresses</source>
             <extracomment>Explanatory text for a short-lived outbound peer connection that is used to request addresses from a peer.</extracomment>
-            <translation>Дохваћање излазне адресе: краткотрајно, за тражење адреса</translation>
+            <translation>Dohvaćanje izlazne adrese: kratkotrajno, za traženje adresa</translation>
         </message>
         <message>
             <source>we selected the peer for high bandwidth relay</source>
-            <translation>одабрали смо клијента за висок пренос података</translation>
+            <translation>odabrali smo klijenta za visok prenos podataka</translation>
         </message>
         <message>
             <source>the peer selected us for high bandwidth relay</source>
-            <translation>клијент нас је одабрао за висок пренос података</translation>
+            <translation>klijent nas je odabrao za visok prenos podataka</translation>
         </message>
         <message>
             <source>no high bandwidth relay selected</source>
-            <translation>није одабран проток за висок пренос података</translation>
+            <translation>nije odabran protok za visok prenos podataka</translation>
         </message>
         <message>
             <source>&amp;Copy address</source>
             <extracomment>Context menu action to copy the address of a peer.</extracomment>
-            <translation>&amp;Копирај адресу</translation>
+            <translation>&amp;Kopiraj adresu</translation>
         </message>
         <message>
             <source>&amp;Disconnect</source>
-            <translation>&amp;Прекини везу</translation>
+            <translation>&amp;Prekini vezu</translation>
         </message>
         <message>
             <source>1 &amp;hour</source>
-            <translation>1 &amp;Сат</translation>
+            <translation>1 &amp;Sat</translation>
         </message>
         <message>
             <source>1 d&amp;ay</source>
-            <translation>1 дан</translation>
+            <translation>1 dan</translation>
         </message>
         <message>
             <source>1 &amp;week</source>
-            <translation>1 &amp;недеља</translation>
+            <translation>1 &amp;nedelja</translation>
         </message>
         <message>
             <source>1 &amp;year</source>
-            <translation>1 &amp;година</translation>
+            <translation>1 &amp;godina</translation>
         </message>
         <message>
             <source>&amp;Copy IP/Netmask</source>
@@ -2503,19 +2907,19 @@ If you are receiving this error you should request the merchant provide a BIP21 
         </message>
         <message>
             <source>&amp;Unban</source>
-            <translation>&amp;Уклони забрану</translation>
+            <translation>&amp;Ukloni zabranu</translation>
         </message>
         <message>
             <source>Network activity disabled</source>
-            <translation>Активност мреже онемогућена</translation>
+            <translation>Aktivnost mreže onemogućena</translation>
         </message>
         <message>
             <source>Executing command without any wallet</source>
-            <translation>Извршење команде без новчаника</translation>
+            <translation>Izvršenje komande bez novčanika</translation>
         </message>
         <message>
             <source>Executing command using "%1" wallet</source>
-            <translation>Извршење команде коришћењем  "%1" новчаника</translation>
+            <translation>Izvršenje komande korišćenjem  "%1" novčanika</translation>
         </message>
         <message>
             <source>Welcome to the %1 RPC console.
@@ -2526,64 +2930,186 @@ For more information on using this console, type %6.
 
 %7WARNING: Scammers have been active, telling users to type commands here, stealing their wallet contents. Do not use this console without fully understanding the ramifications of a command.%8</source>
             <extracomment>RPC console welcome message. Placeholders %7 and %8 are style tags for the warning content, and they are not space separated from the rest of the text intentionally.</extracomment>
-            <translation>Добродошли у %1 "RPC” конзолу.
-Користи тастере за горе и доле да наводиш историју, и %2 да очистиш екран.
-Користи %3 и %4 да увећаш и смањиш величину фонта.
-Унеси %5 за преглед доступних комади.
-За више информација о коришћењу конзоле, притисни %6
-%7 УПОЗОРЕЊЕ: Преваранти су се активирали, говорећи корисницима да уносе команде овде, и тако краду садржај новчаника. Не користи ову конзолу без потпуног схватања комплексности ове команде. %8</translation>
+            <translation>Dobro došli u RPC konzolu za %1.
+Koristite strelice nagore i nadole za kretanje kroz istoriju, a %2 za brisanje sadržaja ekrana.
+Pomoću %3 i %4 možete povećati ili smanjiti veličinu slova.
+Unesite %5 za pregled dostupnih komandi.
+Za više informacija o korišćenju ove konzole unesite %6.
+
+%7UPOZORENjE! Prevaranti nagovaraju korisnike da ovde unose komande i tako im kradu sredstva iz novčanika. Ne koristite ovu konzolu ako ne razumete u potpunosti posledice izvršavanja komande.%8</translation>
         </message>
         <message>
             <source>Executing…</source>
             <extracomment>A console message indicating an entered command is currently being executed.</extracomment>
-            <translation>Обрада...</translation>
+            <translation>Obrada...</translation>
         </message>
         <message>
             <source>(peer: %1)</source>
-            <translation>(клијент: %1)</translation>
+            <translation>(klijent: %1)</translation>
         </message>
         <message>
             <source>via %1</source>
-            <translation>преко %1</translation>
+            <translation>preko %1</translation>
         </message>
         <message>
             <source>Yes</source>
-            <translation>Да</translation>
+            <translation>Da</translation>
         </message>
         <message>
             <source>No</source>
-            <translation>Не</translation>
+            <translation>Ne</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>За</translation>
+            <translation>Za</translation>
         </message>
         <message>
             <source>From</source>
-            <translation>Од</translation>
+            <translation>Od</translation>
         </message>
         <message>
             <source>Ban for</source>
-            <translation>Забрани за</translation>
+            <translation>Zabrani za</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation>Никада</translation>
+            <translation>Nikada</translation>
         </message>
         <message>
             <source>Unknown</source>
-            <translation>Непознато</translation>
+            <translation>Nepoznato</translation>
+        </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Direktorijum podataka</translation>
+        </message>
+        <message>
+            <source>Blocksdir</source>
+            <translation>Fascikla sa blokovima</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>Verzija transportnog sloja:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transport</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>BIP324 sesija ID niza u heksi, ako postoji.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Sesija ID</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Da li prenosimo transakcije ovom vršnjaku.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Rele transakcija</translation>
+        </message>
+        <message>
+            <source>Last Transaction</source>
+            <translation>Poslednja transakcija</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Da li ćemo preneti adrese na ovaj par.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Prosleđivanje adresa</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Ukupan broj adresa koje su primile od ovog vršnjaka koje su obrađene (isključuje adrese koje su bile odbačene zbog ograničenja stope).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Adrese su obrađene</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Ukupan broj adresa dobijenih od ovog vršnjaka koji su odbačeni (ne obrađeni) zbog ograničenja stope.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Adrese ograničene brzinom</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>detekcija: vršnjak može biti v1 ili v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: nekriptirani, protokol za prenos u običnom tekstu</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: BIP324 šifrovani transportni protokol</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Prozor čvora — [%1]</translation>
         </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
         <message>
             <source>&amp;Amount:</source>
-            <translation>&amp;Износ:</translation>
+            <translation>&amp;Iznos:</translation>
         </message>
         <message>
             <source>&amp;Label:</source>
-            <translation>&amp;Ознака</translation>
+            <translation>&amp;Oznaka</translation>
         </message>
         <message>
             <source>&amp;Message:</source>
@@ -2591,87 +3117,87 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>An optional message to attach to the payment request, which will be displayed when the request is opened. Note: The message will not be sent with the payment over the Nito network.</source>
-            <translation>Опциона порука коју можеш прикачити уз захтев за плаћање, која ће бити приказана када захтев буде отворен. Напомена: Порука неће бити послата са уплатом на Биткоин мрежи.</translation>
+            <translation>Opciona poruka koju možeš prikačiti uz zahtev za plaćanje, koja će biti prikazana kada zahtev bude otvoren. Napomena: Poruka neće biti poslata sa uplatom na Nito mreži.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address.</source>
-            <translation>Опционална ознака за поистовећивање са новом примајућом адресом.</translation>
+            <translation>Opcionalna oznaka za poistovećivanje sa novom primajućom adresom.</translation>
         </message>
         <message>
             <source>Use this form to request payments. All fields are &lt;b&gt;optional&lt;/b&gt;.</source>
-            <translation>Користи ову форму како би захтевао уплату. Сва поља су &lt;b&gt;опционална&lt;/b&gt;.</translation>
+            <translation>Koristi ovu formu kako bi zahtevao uplatu. Sva polja su &lt;b&gt;opcionalna&lt;/b&gt;.</translation>
         </message>
         <message>
             <source>An optional amount to request. Leave this empty or zero to not request a specific amount.</source>
-            <translation>Опциони износ за захтев. Остави празно или нула уколико не желиш прецизирати износ.</translation>
+            <translation>Opcioni iznos za zahtev. Ostavi prazno ili nula ukoliko ne želiš precizirati iznos.</translation>
         </message>
         <message>
             <source>An optional label to associate with the new receiving address (used by you to identify an invoice).  It is also attached to the payment request.</source>
-            <translation>Опционална ознака за поистовећивање са новом адресом примаоца (користите је за идентификацију рачуна). Она је такође придодата захтеву за плаћање.</translation>
+            <translation>Opcionalna oznaka za poistovećivanje sa novom adresom primaoca (koristite je za identifikaciju računa). Ona je takođe pridodata zahtevu za plaćanje.</translation>
         </message>
         <message>
             <source>An optional message that is attached to the payment request and may be displayed to the sender.</source>
-            <translation>Опциона порука која је придодата захтеву за плаћање и може бити приказана пошиљаоцу.</translation>
+            <translation>Opciona poruka koja je pridodata zahtevu za plaćanje i može biti prikazana pošiljaocu.</translation>
         </message>
         <message>
             <source>&amp;Create new receiving address</source>
-            <translation>&amp;Направи нову адресу за примање</translation>
+            <translation>&amp;Napravi novu adresu za primanje</translation>
         </message>
         <message>
             <source>Clear all fields of the form.</source>
-            <translation>Очисти сва поља форме.</translation>
+            <translation>Očisti sva polja forme.</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Очисти</translation>
+            <translation>Očisti</translation>
         </message>
         <message>
             <source>Requested payments history</source>
-            <translation>Историја захтева за плаћање</translation>
+            <translation>Istorija zahteva za plaćanje</translation>
         </message>
         <message>
             <source>Show the selected request (does the same as double clicking an entry)</source>
-            <translation>Прикажи селектовани захтев (има исту сврху као и дупли клик на одговарајући унос)</translation>
+            <translation>Prikaži selektovani zahtev (ima istu svrhu kao i dupli klik na odgovarajući unos)</translation>
         </message>
         <message>
             <source>Show</source>
-            <translation>Прикажи</translation>
+            <translation>Prikaži</translation>
         </message>
         <message>
             <source>Remove the selected entries from the list</source>
-            <translation>Уклони одабрани унос из листе</translation>
+            <translation>Ukloni odabrani unos iz liste</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation>Уклони</translation>
+            <translation>Ukloni</translation>
         </message>
         <message>
             <source>Copy &amp;URI</source>
-            <translation>Копирај &amp;URI</translation>
+            <translation>Kopiraj &amp;URI</translation>
         </message>
         <message>
             <source>&amp;Copy address</source>
-            <translation>&amp;Копирај адресу</translation>
+            <translation>&amp;Kopiraj adresu</translation>
         </message>
         <message>
             <source>Copy &amp;label</source>
-            <translation>Копирај &amp;означи</translation>
+            <translation>Kopiraj &amp;označi</translation>
         </message>
         <message>
             <source>Copy &amp;message</source>
-            <translation>Копирај &amp;поруку</translation>
+            <translation>Kopiraj &amp;poruku</translation>
         </message>
         <message>
             <source>Copy &amp;amount</source>
-            <translation>Копирај &amp;износ</translation>
+            <translation>Kopiraj &amp;iznos</translation>
         </message>
         <message>
             <source>Could not unlock wallet.</source>
-            <translation>Новчаник није могуће откључати.</translation>
+            <translation>Novčanik nije moguće otključati.</translation>
         </message>
         <message>
             <source>Could not generate new %1 address</source>
-            <translation>Немогуће је генерисати нову %1 адресу</translation>
+            <translation>Nemoguće je generisati novu %1 adresu</translation>
         </message>
         <message>
             <source>Bech32x</source>
@@ -2683,38 +3209,58 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Generiše P2SH-omočenu SegWit adresu koja počinje sa 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Generiše nasleđenu adresu koja počinje sa 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Pravi izvornu SegWit adresu.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network privatne transakcije se aktiviraju na bloku %1. Tekući blok:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) je nadogradnja na Bech32, podrška za novčanik je i dalje ograničena.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Generiše Bech32x Orchard adresu koja počinje sa nito1x.</translation>
         </message>
     </context>
     <context>
         <name>ReceiveRequestDialog</name>
         <message>
             <source>Request payment to …</source>
-            <translation>Захтевај уплату ка ...</translation>
+            <translation>Zahtevaj uplatu ka ...</translation>
         </message>
         <message>
             <source>Address:</source>
-            <translation>Адреса:</translation>
+            <translation>Adresa:</translation>
         </message>
         <message>
             <source>Amount:</source>
@@ -2722,11 +3268,11 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Label:</source>
-            <translation>Етикета</translation>
+            <translation>Etiketa</translation>
         </message>
         <message>
             <source>Message:</source>
-            <translation>Порука:</translation>
+            <translation>Poruka:</translation>
         </message>
         <message>
             <source>Wallet:</source>
@@ -2734,38 +3280,38 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Copy &amp;URI</source>
-            <translation>Копирај &amp;URI</translation>
+            <translation>Kopiraj &amp;URI</translation>
         </message>
         <message>
             <source>Copy &amp;Address</source>
-            <translation>Копирај &amp;Адресу</translation>
+            <translation>Kopiraj &amp;Adresu</translation>
         </message>
         <message>
             <source>&amp;Verify</source>
-            <translation>&amp;Верификуј</translation>
+            <translation>&amp;Verifikuj</translation>
         </message>
         <message>
             <source>Verify this address on e.g. a hardware wallet screen</source>
-            <translation>Верификуј ову адресу на пример на екрану хардвер новчаника</translation>
+            <translation>Verifikuj ovu adresu na primer na ekranu hardver novčanika</translation>
         </message>
         <message>
             <source>&amp;Save Image…</source>
-            <translation>&amp;Сачували слику…</translation>
+            <translation>&amp;Sačuvali sliku…</translation>
         </message>
         <message>
             <source>Payment information</source>
-            <translation>Информације о плаћању</translation>
+            <translation>Informacije o plaćanju</translation>
         </message>
         <message>
             <source>Request payment to %1</source>
-            <translation>Захтевај уплату ка %1</translation>
+            <translation>Zahtevaj uplatu ka %1</translation>
         </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
         <message>
             <source>Date</source>
-            <translation>Датум</translation>
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Label</source>
@@ -2781,42 +3327,42 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>(no message)</source>
-            <translation>(нема поруке)</translation>
+            <translation>(nema poruke)</translation>
         </message>
         <message>
             <source>(no amount requested)</source>
-            <translation>(нема захтеваног износа)</translation>
+            <translation>(nema zahtevanog iznosa)</translation>
         </message>
         <message>
             <source>Requested</source>
-            <translation>Захтевано</translation>
+            <translation>Zahtevano</translation>
         </message>
     </context>
     <context>
         <name>SendCoinsDialog</name>
         <message>
             <source>Send Coins</source>
-            <translation>Пошаљи новчиће</translation>
+            <translation>Pošalji novčiće</translation>
         </message>
         <message>
             <source>Coin Control Features</source>
-            <translation>Опција контроле новчића</translation>
+            <translation>Opcija kontrole novčića</translation>
         </message>
         <message>
             <source>automatically selected</source>
-            <translation>аутоматски одабрано</translation>
+            <translation>automatski odabrano</translation>
         </message>
         <message>
             <source>Insufficient funds!</source>
-            <translation>Недовољно средстава!</translation>
+            <translation>Nedovoljno sredstava!</translation>
         </message>
         <message>
             <source>Quantity:</source>
-            <translation>Количина:</translation>
+            <translation>Količina:</translation>
         </message>
         <message>
             <source>Bytes:</source>
-            <translation>Бајта:</translation>
+            <translation>Bajta:</translation>
         </message>
         <message>
             <source>Amount:</source>
@@ -2828,11 +3374,11 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>After Fee:</source>
-            <translation>Након накнаде:</translation>
+            <translation>Nakon naknade:</translation>
         </message>
         <message>
             <source>Change:</source>
-            <translation>Кусур:</translation>
+            <translation>Kusur:</translation>
         </message>
         <message>
             <source>If this is activated, but the change address is empty or invalid, change will be sent to a newly generated address.</source>
@@ -2844,7 +3390,7 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Koristi privatne Bech32x beleške. Ostavite polje nepotvrđeno da biste trošili transparentne UTXO-e.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2852,63 +3398,63 @@ For more information on using this console, type %6.
         </message>
         <message>
             <source>Transaction Fee:</source>
-            <translation>Провизија за трансакцију:</translation>
+            <translation>Provizija za transakciju:</translation>
         </message>
         <message>
             <source>Using the fallbackfee can result in sending a transaction that will take several hours or days (or never) to confirm. Consider choosing your fee manually or wait until you have validated the complete chain.</source>
-            <translation>Коришћење безбедносне накнаде може резултовати у времену потребно за потврду трансакције од неколико сати или дана (или никад). Размислите о ручном одабиру провизије или сачекајте док нисте потврдили комплетан ланац.</translation>
+            <translation>Korišćenje bezbednosne naknade može rezultovati u vremenu potrebno za potvrdu transakcije od nekoliko sati ili dana (ili nikad). Razmislite o ručnom odabiru provizije ili sačekajte dok niste potvrdili kompletan lanac.</translation>
         </message>
         <message>
             <source>Warning: Fee estimation is currently not possible.</source>
-            <translation>Упозорење: Процена провизије тренутно није могућа.</translation>
+            <translation>Upozorenje: Procena provizije trenutno nije moguća.</translation>
         </message>
         <message>
             <source>per kilobyte</source>
-            <translation>по килобајту</translation>
+            <translation>po kilobajtu</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation>Сакриј</translation>
+            <translation>Sakrij</translation>
         </message>
         <message>
             <source>Recommended:</source>
-            <translation>Препоручено:</translation>
+            <translation>Preporučeno:</translation>
         </message>
         <message>
             <source>Custom:</source>
-            <translation>Прилагођено:</translation>
+            <translation>Prilagođeno:</translation>
         </message>
         <message>
             <source>Send to multiple recipients at once</source>
-            <translation>Пошаљи већем броју примаоца одједанпут</translation>
+            <translation>Pošalji većem broju primaoca odjedanput</translation>
         </message>
         <message>
             <source>Add &amp;Recipient</source>
-            <translation>Додај &amp;Примаоца</translation>
+            <translation>Dodaj &amp;Primaoca</translation>
         </message>
         <message>
             <source>Clear all fields of the form.</source>
-            <translation>Очисти сва поља форме.</translation>
+            <translation>Očisti sva polja forme.</translation>
         </message>
         <message>
             <source>Inputs…</source>
-            <translation>Поља...</translation>
+            <translation>Polja...</translation>
         </message>
         <message>
             <source>Choose…</source>
-            <translation>Одабери...</translation>
+            <translation>Odaberi...</translation>
         </message>
         <message>
             <source>Hide transaction fee settings</source>
-            <translation>Сакријте износ накнаде за трансакцију</translation>
+            <translation>Sakrijte iznos naknade za transakciju</translation>
         </message>
         <message>
             <source>Specify a custom fee per kB (1,000 bytes) of the transaction's virtual size.
 
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
-            <translation>Одредити прилагођену провизију по kB (1,000 битова) виртуелне величине трансакције.
+            <translation>Odrediti prilagođenu proviziju po kB (1,000 bitova) virtuelne veličine transakcije.
 
-Напомена: С обзиром да се провизија рачуна на основу броја бајтова, провизија за "100 сатошија по kB" за величину трансакције од 500 бајтова (пола од 1 kB) ће аутоматски износити само 50 сатошија.</translation>
+Napomena: S obzirom da se provizija računa na osnovu broja bajtova, provizija za "100 satošija po kB" za veličinu transakcije od 500 bajtova (pola od 1 kB) će automatski iznositi samo 50 satošija.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -2916,39 +3462,39 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>A too low fee might result in a never confirming transaction (read the tooltip)</source>
-            <translation>Сувише ниска провизија може резултовати да трансакција никада не  буде потврђена (прочитајте опис)</translation>
+            <translation>Suviše niska provizija može rezultovati da transakcija nikada ne  bude potvrđena (pročitajte opis)</translation>
         </message>
         <message>
             <source>(Smart fee not initialized yet. This usually takes a few blocks…)</source>
-            <translation>(Паметна провизија још није покренута. Ово уобичајено траје неколико блокова...)</translation>
+            <translation>(Pametna provizija još nije pokrenuta. Ovo uobičajeno traje nekoliko blokova...)</translation>
         </message>
         <message>
             <source>Confirmation time target:</source>
-            <translation>Циљно време потврде:</translation>
+            <translation>Ciljno vreme potvrde:</translation>
         </message>
         <message>
             <source>Enable Replace-By-Fee</source>
-            <translation>Омогући Замени-за-Провизију</translation>
+            <translation>Omogući Zameni-za-Proviziju</translation>
         </message>
         <message>
             <source>With Replace-By-Fee (BIP-125) you can increase a transaction's fee after it is sent. Without this, a higher fee may be recommended to compensate for increased transaction delay risk.</source>
-            <translation>Са Замени-за-Провизију (BIP-125) се може повећати висина провизије за трансакцију након што је послата. Без овога, виша провизија може бити препоручена да се смањи ризик од кашњења трансакције. </translation>
+            <translation>Sa Zameni-za-Proviziju (BIP-125) se može povećati visina provizije za transakciju nakon što je poslata. Bez ovoga, viša provizija može biti preporučena da se smanji rizik od kašnjenja transakcije. </translation>
         </message>
         <message>
             <source>Clear &amp;All</source>
-            <translation>Очисти &amp;Све</translation>
+            <translation>Očisti &amp;Sve</translation>
         </message>
         <message>
             <source>Balance:</source>
-            <translation>Салдо:</translation>
+            <translation>Saldo:</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Prozirnost:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privatno:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2956,77 +3502,77 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Confirm the send action</source>
-            <translation>Потврди акцију слања</translation>
+            <translation>Potvrdi akciju slanja</translation>
         </message>
         <message>
             <source>S&amp;end</source>
-            <translation>&amp;Пошаљи</translation>
+            <translation>&amp;Pošalji</translation>
         </message>
         <message>
             <source>Copy quantity</source>
-            <translation>Копирај количину</translation>
+            <translation>Kopiraj količinu</translation>
         </message>
         <message>
             <source>Copy amount</source>
-            <translation>Копирај износ</translation>
+            <translation>Kopiraj iznos</translation>
         </message>
         <message>
             <source>Copy fee</source>
-            <translation>Копирај провизију</translation>
+            <translation>Kopiraj proviziju</translation>
         </message>
         <message>
             <source>Copy after fee</source>
-            <translation>Копирај након провизије</translation>
+            <translation>Kopiraj nakon provizije</translation>
         </message>
         <message>
             <source>Copy bytes</source>
-            <translation>Копирај бајтове</translation>
+            <translation>Kopiraj bajtove</translation>
         </message>
         <message>
             <source>Copy change</source>
-            <translation>Копирај кусур</translation>
+            <translation>Kopiraj kusur</translation>
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Privatni balans</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Prozirna balansa</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
-            <translation>%1 (%2 блокова)</translation>
+            <translation>%1 (%2 blokova)</translation>
         </message>
         <message>
             <source>Sign on device</source>
             <extracomment>"device" usually means a hardware wallet.</extracomment>
-            <translation>Потпиши на уређају</translation>
+            <translation>Potpiši na uređaju</translation>
         </message>
         <message>
             <source>Connect your hardware wallet first.</source>
-            <translation>Повежи прво свој хардвер новчаник.</translation>
+            <translation>Poveži prvo svoj hardver novčanik.</translation>
         </message>
         <message>
             <source>Set external signer script path in Options -&gt; Wallet</source>
             <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
-            <translation>Подси екстерну скрипту за потписивање у : Options -&gt; Wallet</translation>
+            <translation>Podsi eksternu skriptu za potpisivanje u : Options -&gt; Wallet</translation>
         </message>
         <message>
             <source>Cr&amp;eate Unsigned</source>
-            <translation>Креирај непотписано</translation>
+            <translation>Kreiraj nepotpisano</translation>
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>Креира делимично потписану Биткоин трансакцију (PSBT) за коришћење са нпр. офлајн %1 новчаником, или PSBT компатибилним хардверским новчаником. </translation>
+            <translation>Kreira delimično potpisanu Nito transakciju (PSBT) za korišćenje sa npr. oflajn %1 novčanikom, ili PSBT kompatibilnim hardverskim novčanikom.</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
-            <translation>%1 до '%2'</translation>
+            <translation>%1 do '%2'</translation>
         </message>
         <message>
             <source>%1 to %2</source>
-            <translation>%1 до %2</translation>
+            <translation>%1 do %2</translation>
         </message>
         <message>
             <source>To review recipient list click "Show Details…"</source>
@@ -3034,17 +3580,17 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Sign failed</source>
-            <translation>Потписивање је неуспело</translation>
+            <translation>Potpisivanje je neuspelo</translation>
         </message>
         <message>
             <source>External signer not found</source>
             <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
-            <translation>Екстерни потписник није пронађен</translation>
+            <translation>Eksterni potpisnik nije pronađen</translation>
         </message>
         <message>
             <source>External signer failure</source>
             <extracomment>"External signer" means using devices such as hardware wallets.</extracomment>
-            <translation>Грешка при екстерном потписивању</translation>
+            <translation>Greška pri eksternom potpisivanju</translation>
         </message>
         <message>
             <source>Save Transaction Data</source>
@@ -3062,20 +3608,20 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>External balance:</source>
-            <translation>Екстерни баланс (стање):</translation>
+            <translation>Eksterni balans (stanje):</translation>
         </message>
         <message>
             <source>or</source>
-            <translation>или</translation>
+            <translation>ili</translation>
         </message>
         <message>
             <source>You can increase the fee later (signals Replace-By-Fee, BIP-125).</source>
-            <translation>Можете повећати провизију касније (сигнали Замени-са-Провизијом, BIP-125).</translation>
+            <translation>Možete povećati proviziju kasnije (signali Zameni-sa-Provizijom, BIP-125).</translation>
         </message>
         <message>
             <source>Please, review your transaction proposal. This will produce a Partially Signed Nito Transaction (PSBT) which you can save or copy and then sign with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
             <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can only create a PSBT. This string is displayed when private keys are disabled and an external signer is not available.</extracomment>
-            <translation>Молимо, проверите ваш предлог трансакције. Ово ће произвести делимично потписану Биткоин трансакцију (PSBT) коју можете копирати и онда потписати са нпр. офлајн %1 новчаником, или PSBT компатибилним хардверским новчаником.</translation>
+            <translation>Molimo, proverite vaš predlog transakcije. Ovo će proizvesti delimično potpisanu Nito transakciju (PSBT) koju možete kopirati i onda potpisati sa npr. oflajn %1 novčanikom, ili PSBT kompatibilnim hardverskim novčanikom.</translation>
         </message>
         <message>
             <source>Do you want to create this transaction?</source>
@@ -3085,43 +3631,43 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>Please, review your transaction.</source>
             <extracomment>Text to prompt a user to review the details of the transaction they are attempting to send.</extracomment>
-            <translation>Молим, размотрите вашу трансакцију.</translation>
+            <translation>Molim, razmotrite vašu transakciju.</translation>
         </message>
         <message>
             <source>Transaction fee</source>
-            <translation>Провизија за трансакцију</translation>
+            <translation>Provizija za transakciju</translation>
         </message>
         <message>
             <source>Not signalling Replace-By-Fee, BIP-125.</source>
-            <translation>Не сигнализира Замени-са-Провизијом, BIP-125.</translation>
+            <translation>Ne signalizira Zameni-sa-Provizijom, BIP-125.</translation>
         </message>
         <message>
             <source>Total Amount</source>
-            <translation>Укупан износ</translation>
+            <translation>Ukupan iznos</translation>
         </message>
         <message>
             <source>Confirm send coins</source>
-            <translation>Потврдите слање новчића</translation>
+            <translation>Potvrdite slanje novčića</translation>
         </message>
         <message>
             <source>Watch-only balance:</source>
-            <translation>Само-гледање Стање:</translation>
+            <translation>Samo-gledanje Stanje:</translation>
         </message>
         <message>
             <source>The recipient address is not valid. Please recheck.</source>
-            <translation>Адреса примаоца није валидна. Молим проверите поново.</translation>
+            <translation>Adresa primaoca nije validna. Molim proverite ponovo.</translation>
         </message>
         <message>
             <source>The amount to pay must be larger than 0.</source>
-            <translation>Овај износ за плаћање мора бити већи од 0.</translation>
+            <translation>Ovaj iznos za plaćanje mora biti veći od 0.</translation>
         </message>
         <message>
             <source>The amount exceeds your balance.</source>
-            <translation>Овај износ је већи од вашег салда.</translation>
+            <translation>Ovaj iznos je veći od vašeg salda.</translation>
         </message>
         <message>
             <source>The total exceeds your balance when the %1 transaction fee is included.</source>
-            <translation>Укупни износ премашује ваш салдо, када се %1 провизија за трансакцију укључи у износ.</translation>
+            <translation>Ukupni iznos premašuje vaš saldo, kada se %1 provizija za transakciju uključi u iznos.</translation>
         </message>
         <message>
             <source>Duplicate address found: addresses should only be used once each.</source>
@@ -3129,18 +3675,16 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Израда трансакције није успела!</translation>
+            <translation>Izrada transakcije nije uspela!</translation>
         </message>
         <message>
             <source>A fee higher than %1 is considered an absurdly high fee.</source>
-            <translation>Провизија већа од %1 се сматра апсурдно високом провизијом.</translation>
+            <translation>Provizija veća od %1 se smatra apsurdno visokom provizijom.</translation>
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Procenjeno da će početi potvrdu u %n blokova.</numerusform>
             </translation>
         </message>
         <message>
@@ -3169,7 +3713,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Cancel</source>
-            <translation>Откажи</translation>
+            <translation>Otkaži</translation>
         </message>
         <message>
             <source>Private notes</source>
@@ -3201,15 +3745,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Izaberite najviše %1 potvrđene privatne beleške.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Smanjenje broja privatnih primalaca.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Priprema privatne transakcije ...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3287,64 +3831,111 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Immediate maximum unavailable</source>
             <translation>Najveći iznos za slanje odmah nije dostupan</translation>
         </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Kada postoji manje količine transakcija nego prostora u blokovima, rudari kao i releji čvorova mogu da nametnu minimalnu naknadu. Plaćanje samo ove minimalne naknade je samo u redu, ali morate biti svesni da ovo može da rezultuje u nikada ne potvrdi transakciju kada postoji više potražnje za Nito transakcija nego što mreža može da procesira.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 iz novčanika '%2'</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Molim vas da pregledate svoju transakciju. Možete da kreirate i šaljete ovu transakciju ili da kreirate delimično potpisanu Nito transakciju (PSBT), koju možete sačuvati ili kopirati, a zatim potpisati, npr., nesaveznim novac› › ijećnikom%1 ili hardverskim novč› ićnikom kompatibilnim sa PSBT.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Izvor finansiranja</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Da biste pregledali listu primalaca kliknite na „Pokaži detalje...“</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>Novčanik ima mnogo malih UTXO-a. Iznos je smanjen na najveću vrednost koja se uklapa u jednu standardnu transakciju. Pošalji ponovo nakon potvrde da bi nastavio sa konsolidacijom.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
         <message>
             <source>A&amp;mount:</source>
-            <translation>&amp;Износ:</translation>
+            <translation>&amp;Iznos:</translation>
         </message>
         <message>
             <source>Pay &amp;To:</source>
-            <translation>Плати &amp;За:</translation>
+            <translation>Plati &amp;Za:</translation>
         </message>
         <message>
             <source>&amp;Label:</source>
-            <translation>&amp;Ознака</translation>
+            <translation>&amp;Oznaka</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
-            <translation>Одабери претходно коришћену адресу</translation>
+            <translation>Odaberi prethodno korišćenu adresu</translation>
         </message>
         <message>
             <source>The Nito address to send the payment to</source>
-            <translation>Биткоин адреса на коју се шаље уплата</translation>
+            <translation>Nito adresa na koju se šalje uplata</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
-            <translation>Налепите адресу из базе за копирање</translation>
+            <translation>Nalepite adresu iz baze za kopiranje</translation>
         </message>
         <message>
             <source>Remove this entry</source>
-            <translation>Уклоните овај унос</translation>
+            <translation>Uklonite ovaj unos</translation>
         </message>
         <message>
             <source>The amount to send in the selected unit</source>
-            <translation>Износ који ће бити послат у одабрану јединицу</translation>
+            <translation>Iznos koji će biti poslat u odabranu jedinicu</translation>
         </message>
         <message>
             <source>The fee will be deducted from the amount being sent. The recipient will receive less NITO than you enter in the amount field. If multiple recipients are selected, the fee is split equally.</source>
-            <translation>Провизија ће бити одузета од износа који је послат. Примаоц ће добити мање биткоина него што је унесено у поље за износ. Уколико је одабрано више примаоца, провизија се дели равномерно.</translation>
+            <translation>Provizija će biti oduzeta od iznosa koji je poslat. Primaoc će dobiti manje bitkoina nego što je uneseno u polje za iznos. Ukoliko je odabrano više primaoca, provizija se deli ravnomerno.</translation>
         </message>
         <message>
             <source>S&amp;ubtract fee from amount</source>
-            <translation>&amp;Одузми провизију од износа</translation>
+            <translation>&amp;Oduzmi proviziju od iznosa</translation>
         </message>
         <message>
             <source>Use available balance</source>
-            <translation>Користи расположиви салдо</translation>
+            <translation>Koristi raspoloživi saldo</translation>
         </message>
         <message>
             <source>Message:</source>
-            <translation>Порука:</translation>
+            <translation>Poruka:</translation>
         </message>
         <message>
             <source>Enter a label for this address to add it to the list of used addresses</source>
-            <translation>Унесите ознаку за ову адресу да бисте је додали на листу коришћених адреса</translation>
+            <translation>Unesite oznaku za ovu adresu da biste je dodali na listu korišćenih adresa</translation>
         </message>
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Порука која је приложена биткоину: URI која ће бити сачувана уз трансакцију ради референце. Напомена: Ова порука се шаље преко Биткоин мреже.</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Poruka koja je priložena Nito: URI, koja će biti pohranjena sa transakcijom za vašu referenciju. Napomena: Ova poruka neće biti poslata preko Nito mreže.</translation>
         </message>
     </context>
     <context>
@@ -3374,139 +3965,151 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <name>SignVerifyMessageDialog</name>
         <message>
             <source>Signatures - Sign / Verify a Message</source>
-            <translation>Потписи - Потпиши / Потврди поруку</translation>
+            <translation>Potpisi - Potpiši / Potvrdi poruku</translation>
         </message>
         <message>
             <source>You can sign messages/agreements with your addresses to prove you can receive NITO sent to them. Be careful not to sign anything vague or random, as phishing attacks may try to trick you into signing your identity over to them. Only sign fully-detailed statements you agree to.</source>
-            <translation>Можете потписати поруку/споразум са вашом адресом да би сте доказали да можете примити биткоин послат ка њима. Будите опрезни да не потписујете ништа нејасно или случајно, јер се може десити напад крађе идентитета, да потпишете ваш идентитет нападачу. Потпишите само потпуно детаљне изјаве са којима се слажете.</translation>
+            <translation>Možete potpisati poruku/sporazum sa vašom adresom da bi ste dokazali da možete primiti bitkoin poslat ka njima. Budite oprezni da ne potpisujete ništa nejasno ili slučajno, jer se može desiti napad krađe identiteta, da potpišete vaš identitet napadaču. Potpišite samo potpuno detaljne izjave sa kojima se slažete.</translation>
         </message>
         <message>
             <source>The Nito address to sign the message with</source>
-            <translation>Биткоин адреса са којом ћете потписати поруку</translation>
+            <translation>Nito adresa sa kojom ćete potpisati poruku</translation>
         </message>
         <message>
             <source>Choose previously used address</source>
-            <translation>Одабери претходно коришћену адресу</translation>
+            <translation>Odaberi prethodno korišćenu adresu</translation>
         </message>
         <message>
             <source>Paste address from clipboard</source>
-            <translation>Налепите адресу из базе за копирање</translation>
+            <translation>Nalepite adresu iz baze za kopiranje</translation>
         </message>
         <message>
             <source>Enter the message you want to sign here</source>
-            <translation>Унесите поруку коју желите да потпишете овде</translation>
+            <translation>Unesite poruku koju želite da potpišete ovde</translation>
         </message>
         <message>
             <source>Signature</source>
-            <translation>Потпис</translation>
+            <translation>Potpis</translation>
         </message>
         <message>
             <source>Copy the current signature to the system clipboard</source>
-            <translation>Копирајте тренутни потпис у системску базу за копирање</translation>
+            <translation>Kopirajte trenutni potpis u sistemsku bazu za kopiranje</translation>
         </message>
         <message>
             <source>Sign the message to prove you own this Nito address</source>
-            <translation>Потпишите поруку да докажете да сте власник ове Биткоин адресе</translation>
+            <translation>Potpišite poruku da dokažete da ste vlasnik ove Nito adrese</translation>
         </message>
         <message>
             <source>Sign &amp;Message</source>
-            <translation>Потпис &amp;Порука</translation>
+            <translation>Potpis &amp;Poruka</translation>
         </message>
         <message>
             <source>Reset all sign message fields</source>
-            <translation>Поништите сва поља за потписивање поруке</translation>
+            <translation>Poništite sva polja za potpisivanje poruke</translation>
         </message>
         <message>
             <source>Clear &amp;All</source>
-            <translation>Очисти &amp;Све</translation>
+            <translation>Očisti &amp;Sve</translation>
         </message>
         <message>
             <source>&amp;Verify Message</source>
-            <translation>&amp;Потврди поруку</translation>
+            <translation>&amp;Potvrdi poruku</translation>
         </message>
         <message>
             <source>Enter the receiver's address, message (ensure you copy line breaks, spaces, tabs, etc. exactly) and signature below to verify the message. Be careful not to read more into the signature than what is in the signed message itself, to avoid being tricked by a man-in-the-middle attack. Note that this only proves the signing party receives with the address, it cannot prove sendership of any transaction!</source>
-            <translation>Унесите адресу примаоца, поруку (осигурајте да тачно копирате прекиде линија, размаке, картице итд) и потпишите испод да потврдите поруку. Будите опрезни да не убаците више у потпис од онога што је у потписаној поруци, да би сте избегли напад посредника. Имајте на уму да потпис само доказује да потписник прима са потписаном адресом, а не може да докаже слање било које трансакције!</translation>
+            <translation>Unesite adresu primaoca, poruku (osigurajte da tačno kopirate prekide linija, razmake, kartice itd) i potpišite ispod da potvrdite poruku. Budite oprezni da ne ubacite više u potpis od onoga što je u potpisanoj poruci, da bi ste izbegli napad posrednika. Imajte na umu da potpis samo dokazuje da potpisnik prima sa potpisanom adresom, a ne može da dokaže slanje bilo koje transakcije!</translation>
         </message>
         <message>
             <source>The Nito address the message was signed with</source>
-            <translation>Биткоин адреса са којом је потписана порука</translation>
+            <translation>Nito adresa sa kojom je potpisana poruka</translation>
         </message>
         <message>
             <source>The signed message to verify</source>
-            <translation>Потписана порука за потврду</translation>
+            <translation>Potpisana poruka za potvrdu</translation>
         </message>
         <message>
             <source>The signature given when the message was signed</source>
-            <translation>Потпис који је дат приликом потписивања поруке</translation>
+            <translation>Potpis koji je dat prilikom potpisivanja poruke</translation>
         </message>
         <message>
             <source>Verify the message to ensure it was signed with the specified Nito address</source>
-            <translation>Потврдите поруку да осигурате да је потписана са одговарајућом Биткоин адресом</translation>
+            <translation>Potvrdite poruku da osigurate da je potpisana sa odgovarajućom Nito adresom</translation>
         </message>
         <message>
             <source>Verify &amp;Message</source>
-            <translation>Потврди &amp;Поруку</translation>
+            <translation>Potvrdi &amp;Poruku</translation>
         </message>
         <message>
             <source>Reset all verify message fields</source>
-            <translation>Поништите сва поља за потврду поруке</translation>
+            <translation>Poništite sva polja za potvrdu poruke</translation>
         </message>
         <message>
             <source>Click "Sign Message" to generate signature</source>
-            <translation>Притисни "Потпиши поруку" за израду потписа</translation>
+            <translation>Pritisni "Potpiši poruku" za izradu potpisa</translation>
         </message>
         <message>
             <source>The entered address is invalid.</source>
-            <translation>Унесена адреса није важећа.</translation>
+            <translation>Unesena adresa nije važeća.</translation>
         </message>
         <message>
             <source>Please check the address and try again.</source>
-            <translation>Молим проверите адресу и покушајте поново.</translation>
+            <translation>Molim proverite adresu i pokušajte ponovo.</translation>
         </message>
         <message>
             <source>The entered address does not refer to a key.</source>
-            <translation>Унесена адреса се не односи на кључ.</translation>
+            <translation>Unesena adresa se ne odnosi na ključ.</translation>
         </message>
         <message>
             <source>Wallet unlock was cancelled.</source>
-            <translation>Откључавање новчаника је отказано.</translation>
+            <translation>Otključavanje novčanika je otkazano.</translation>
         </message>
         <message>
             <source>No error</source>
-            <translation>Нема грешке</translation>
+            <translation>Nema greške</translation>
         </message>
         <message>
             <source>Private key for the entered address is not available.</source>
-            <translation>Приватни кључ за унесену адресу није доступан.</translation>
+            <translation>Privatni ključ za unesenu adresu nije dostupan.</translation>
         </message>
         <message>
             <source>Message signing failed.</source>
-            <translation>Потписивање поруке није успело.</translation>
+            <translation>Potpisivanje poruke nije uspelo.</translation>
         </message>
         <message>
             <source>Message signed.</source>
-            <translation>Порука је потписана.</translation>
+            <translation>Poruka je potpisana.</translation>
         </message>
         <message>
             <source>The signature could not be decoded.</source>
-            <translation>Потпис не може бити декодиран.</translation>
+            <translation>Potpis ne može biti dekodiran.</translation>
         </message>
         <message>
             <source>Please check the signature and try again.</source>
-            <translation>Молим проверите потпис и покушајте поново.</translation>
+            <translation>Molim proverite potpis i pokušajte ponovo.</translation>
         </message>
         <message>
             <source>The signature did not match the message digest.</source>
-            <translation>Потпис се не подудара са прегледом порука.</translation>
+            <translation>Potpis se ne podudara sa pregledom poruka.</translation>
         </message>
         <message>
             <source>Message verification failed.</source>
-            <translation>Провера поруке није успела.</translation>
+            <translation>Provera poruke nije uspela.</translation>
         </message>
         <message>
             <source>Message verified.</source>
-            <translation>Порука је проверена.</translation>
+            <translation>Poruka je proverena.</translation>
+        </message>
+        <message>
+            <source>&amp;Sign Message</source>
+            <translation>&amp;Potpiši poruku</translation>
+        </message>
+        <message>
+            <source>Alt+A</source>
+            <translation>Alt+A</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
         </message>
     </context>
     <context>
@@ -3514,6 +4117,10 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>press q to shutdown</source>
             <translation>pritisni q za gašenje</translation>
+        </message>
+        <message>
+            <source>(press q to shutdown and continue later)</source>
+            <translation>(pritisnite q da biste isključili i nastavili kasnije)</translation>
         </message>
     </context>
     <context>
@@ -3528,25 +4135,25 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <source>abandoned</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an abandoned transaction.</extracomment>
-            <translation>напуштено</translation>
+            <translation>napušteno</translation>
         </message>
         <message>
             <source>%1/unconfirmed</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in at least one block, but less than 6 blocks.</extracomment>
-            <translation>%1/непотврђено</translation>
+            <translation>%1/nepotvrđeno</translation>
         </message>
         <message>
             <source>%1 confirmations</source>
             <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents a transaction confirmed in 6 or more blocks.</extracomment>
-            <translation>%1 порврде</translation>
+            <translation>%1 porvrde</translation>
         </message>
         <message>
             <source>Status</source>
-            <translation>Статус</translation>
+            <translation>Status</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation>Датум</translation>
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Source</source>
@@ -3558,7 +4165,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>From</source>
-            <translation>Од</translation>
+            <translation>Od</translation>
         </message>
         <message>
             <source>unknown</source>
@@ -3566,11 +4173,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>To</source>
-            <translation>За</translation>
+            <translation>Za</translation>
         </message>
         <message>
             <source>own address</source>
-            <translation>сопствена адреса</translation>
+            <translation>sopstvena adresa</translation>
         </message>
         <message>
             <source>watch-only</source>
@@ -3582,14 +4189,12 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Credit</source>
-            <translation>Заслуге</translation>
+            <translation>Zasluge</translation>
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>dozreva u%n blokova više</numerusform>
             </translation>
         </message>
         <message>
@@ -3610,11 +4215,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transaction fee</source>
-            <translation>Провизија за трансакцију</translation>
+            <translation>Provizija za transakciju</translation>
         </message>
         <message>
             <source>Net amount</source>
-            <translation>Нето износ</translation>
+            <translation>Neto iznos</translation>
         </message>
         <message>
             <source>Message</source>
@@ -3622,19 +4227,19 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Comment</source>
-            <translation>Коментар</translation>
+            <translation>Komentar</translation>
         </message>
         <message>
             <source>Transaction ID</source>
-            <translation>ID Трансакције</translation>
+            <translation>ID Transakcije</translation>
         </message>
         <message>
             <source>Transaction total size</source>
-            <translation>Укупна величина трансакције</translation>
+            <translation>Ukupna veličina transakcije</translation>
         </message>
         <message>
             <source>Transaction virtual size</source>
-            <translation>Виртуелна величина трансакције</translation>
+            <translation>Virtuelna veličina transakcije</translation>
         </message>
         <message>
             <source>Output index</source>
@@ -3646,11 +4251,11 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Generated coins must mature %1 blocks before they can be spent. When you generated this block, it was broadcast to the network to be added to the block chain. If it fails to get into the chain, its state will change to "not accepted" and it won't be spendable. This may occasionally happen if another node generates a block within a few seconds of yours.</source>
-            <translation>Генерисани новчићи морају доспети %1 блокова пре него што могу бити потрошени. Када генеришете овај блок, он се емитује у мрежу, да би био придодат на ланац блокова. Укупно не успе да се придода на ланац, његово стање се мења у "није прихваћен" и неће га бити могуће потрошити. Ово се може повремено десити уколико други чвор генерише блок у периоду од неколико секунди од вашег.</translation>
+            <translation>Generisani novčići moraju dospeti %1 blokova pre nego što mogu biti potrošeni. Kada generišete ovaj blok, on se emituje u mrežu, da bi bio pridodat na lanac blokova. Ukupno ne uspe da se pridoda na lanac, njegovo stanje se menja u "nije prihvaćen" i neće ga biti moguće potrošiti. Ovo se može povremeno desiti ukoliko drugi čvor generiše blok u periodu od nekoliko sekundi od vašeg.</translation>
         </message>
         <message>
             <source>Debug information</source>
-            <translation>Информације о оклањању грешака</translation>
+            <translation>Informacije o oklanjanju grešaka</translation>
         </message>
         <message>
             <source>Transaction</source>
@@ -3662,7 +4267,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Amount</source>
-            <translation>Износ</translation>
+            <translation>Iznos</translation>
         </message>
         <message>
             <source>true</source>
@@ -3674,41 +4279,88 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Izvorna adresa nedostupna</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 Unosne adrese</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Prikaži input adrese</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Sakrivaj ulazne adrese</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Neke ulazne adrese su nedostupne.</translation>
+        </message>
+        <message>
+            <source>conflicted with a transaction with %1 confirmations</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that conflicts with a confirmed transaction.</extracomment>
+            <translation>postoji neusaglašenost sa transakcijom sa %1 potvrda</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/nepotvrdivo, u memorijskom bazu</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/nepotvrdivo, nije u memorijskom bazu</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privatnost</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x privatna transakcija</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Privatni kredit</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Indeks izlaza (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Privatni debit</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Privatna vrednost balansa</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>više primalaca</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (Sertifikat nije proveren)</translation>
         </message>
     </context>
     <context>
         <name>TransactionDescDialog</name>
         <message>
             <source>This pane shows a detailed description of the transaction</source>
-            <translation>Овај одељак приказује детањан приказ трансакције</translation>
+            <translation>Ovaj odeljak prikazuje detanjan prikaz transakcije</translation>
         </message>
         <message>
             <source>Details for %1</source>
-            <translation>Детаљи за %1</translation>
+            <translation>Detalji za %1</translation>
         </message>
     </context>
     <context>
         <name>TransactionTableModel</name>
         <message>
             <source>Date</source>
-            <translation>Датум</translation>
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Type</source>
@@ -3720,15 +4372,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Unconfirmed</source>
-            <translation>Непотврђено</translation>
+            <translation>Nepotvrđeno</translation>
         </message>
         <message>
             <source>Abandoned</source>
-            <translation>Напуштено</translation>
+            <translation>Napušteno</translation>
         </message>
         <message>
             <source>Confirming (%1 of %2 recommended confirmations)</source>
-            <translation>Потврђивање у току (%1 од %2 препоручене потврде)</translation>
+            <translation>Potvrđivanje u toku (%1 od %2 preporučene potvrde)</translation>
         </message>
         <message>
             <source>Confirmed (%1 confirmations)</source>
@@ -3736,15 +4388,15 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Conflicted</source>
-            <translation>Неуслагашен</translation>
+            <translation>Neuslagašen</translation>
         </message>
         <message>
             <source>Immature (%1 confirmations, will be available after %2)</source>
-            <translation>Није доспео (%1 потврде, биће доступан након %2)</translation>
+            <translation>Nije dospeo (%1 potvrde, biće dostupan nakon %2)</translation>
         </message>
         <message>
             <source>Generated but not accepted</source>
-            <translation>Генерисан али није прихваћен</translation>
+            <translation>Generisan ali nije prihvaćen</translation>
         </message>
         <message>
             <source>Received with</source>
@@ -3752,7 +4404,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Received from</source>
-            <translation>Примљено од</translation>
+            <translation>Primljeno od</translation>
         </message>
         <message>
             <source>Sent to</source>
@@ -3760,7 +4412,7 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Mined</source>
-            <translation>Рударено</translation>
+            <translation>Rudareno</translation>
         </message>
         <message>
             <source>watch-only</source>
@@ -3772,31 +4424,31 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Transaction status. Hover over this field to show number of confirmations.</source>
-            <translation>Статус трансакције. Пређи мишем преко поља за приказ броја трансакција.</translation>
+            <translation>Status transakcije. Pređi mišem preko polja za prikaz broja transakcija.</translation>
         </message>
         <message>
             <source>Date and time that the transaction was received.</source>
-            <translation>Датум и време пријема трансакције</translation>
+            <translation>Datum i vreme prijema transakcije</translation>
         </message>
         <message>
             <source>Type of transaction.</source>
-            <translation>Тип трансакције.</translation>
+            <translation>Tip transakcije.</translation>
         </message>
         <message>
             <source>Whether or not a watch-only address is involved in this transaction.</source>
-            <translation>Без обзира да ли је у ову трансакције укључена или није - адреса само за гледање.</translation>
+            <translation>Bez obzira da li je u ovu transakcije uključena ili nije - adresa samo za gledanje.</translation>
         </message>
         <message>
             <source>User-defined intent/purpose of the transaction.</source>
-            <translation>Намена / сврха трансакције коју одређује корисник.</translation>
+            <translation>Namena / svrha transakcije koju određuje korisnik.</translation>
         </message>
         <message>
             <source>Amount removed from or added to balance.</source>
-            <translation>Износ одбијен или додат салду.</translation>
+            <translation>Iznos odbijen ili dodat saldu.</translation>
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Bech32x privatna beleška</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3804,50 +4456,58 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x za transparentno</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Privatno primljeno</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>privatno poslato</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>interni transfer</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>sopstveni novčanik</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Mnogi primaoci</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
         <name>TransactionView</name>
         <message>
             <source>All</source>
-            <translation>Све</translation>
+            <translation>Sve</translation>
         </message>
         <message>
             <source>Today</source>
-            <translation>Данас</translation>
+            <translation>Danas</translation>
         </message>
         <message>
             <source>This week</source>
-            <translation>Oве недеље</translation>
+            <translation>Ove nedelje</translation>
         </message>
         <message>
             <source>This month</source>
-            <translation>Овог месеца</translation>
+            <translation>Ovog meseca</translation>
         </message>
         <message>
             <source>Last month</source>
-            <translation>Претходног месеца</translation>
+            <translation>Prethodnog meseca</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation>Ове године</translation>
+            <translation>Ove godine</translation>
         </message>
         <message>
             <source>Received with</source>
@@ -3859,55 +4519,55 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Mined</source>
-            <translation>Рударено</translation>
+            <translation>Rudareno</translation>
         </message>
         <message>
             <source>Other</source>
-            <translation>Други</translation>
+            <translation>Drugi</translation>
         </message>
         <message>
             <source>Enter address, transaction id, or label to search</source>
-            <translation>Унесите адресу, ознаку трансакције, или назив за претрагу</translation>
+            <translation>Unesite adresu, oznaku transakcije, ili naziv za pretragu</translation>
         </message>
         <message>
             <source>Min amount</source>
-            <translation>Минимални износ</translation>
+            <translation>Minimalni iznos</translation>
         </message>
         <message>
             <source>Range…</source>
-            <translation>Опсег:</translation>
+            <translation>Opseg:</translation>
         </message>
         <message>
             <source>&amp;Copy address</source>
-            <translation>&amp;Копирај адресу</translation>
+            <translation>&amp;Kopiraj adresu</translation>
         </message>
         <message>
             <source>Copy &amp;label</source>
-            <translation>Копирај &amp;означи</translation>
+            <translation>Kopiraj &amp;označi</translation>
         </message>
         <message>
             <source>Copy &amp;amount</source>
-            <translation>Копирај &amp;износ</translation>
+            <translation>Kopiraj &amp;iznos</translation>
         </message>
         <message>
             <source>Copy transaction &amp;ID</source>
-            <translation>Копирај трансакцију &amp;ID</translation>
+            <translation>Kopiraj transakciju &amp;ID</translation>
         </message>
         <message>
             <source>Copy &amp;raw transaction</source>
-            <translation>Копирајте &amp;необрађену трансакцију</translation>
+            <translation>Kopirajte &amp;neobrađenu transakciju</translation>
         </message>
         <message>
             <source>Copy full transaction &amp;details</source>
-            <translation>Копирајте све детаље трансакције</translation>
+            <translation>Kopirajte sve detalje transakcije</translation>
         </message>
         <message>
             <source>&amp;Show transaction details</source>
-            <translation>&amp;Прикажи детаље транакције</translation>
+            <translation>&amp;Prikaži detalje tranakcije</translation>
         </message>
         <message>
             <source>Increase transaction &amp;fee</source>
-            <translation>Повећај провизију трансакције</translation>
+            <translation>Povećaj proviziju transakcije</translation>
         </message>
         <message>
             <source>&amp;Edit address label</source>
@@ -3915,24 +4575,24 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Export Transaction History</source>
-            <translation>Извези Детаље Трансакције</translation>
+            <translation>Izvezi Detalje Transakcije</translation>
         </message>
         <message>
             <source>Comma separated file</source>
             <extracomment>Expanded name of the CSV file format. See: https://en.wikipedia.org/wiki/Comma-separated_values.</extracomment>
-            <translation>CSV фајл</translation>
+            <translation>CSV fajl</translation>
         </message>
         <message>
             <source>Confirmed</source>
-            <translation>Потврђено</translation>
+            <translation>Potvrđeno</translation>
         </message>
         <message>
             <source>Watch-only</source>
-            <translation>Само-гледање</translation>
+            <translation>Samo-gledanje</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation>Датум</translation>
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Type</source>
@@ -3944,31 +4604,44 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Address</source>
-            <translation>Адреса</translation>
+            <translation>Adresa</translation>
         </message>
         <message>
             <source>Exporting Failed</source>
-            <translation>Извоз Неуспешан</translation>
+            <translation>Izvoz Neuspešan</translation>
         </message>
         <message>
             <source>There was an error trying to save the transaction history to %1.</source>
-            <translation>Десила се грешка приликом покушаја да се сними историја трансакција на %1.</translation>
+            <translation>Desila se greška prilikom pokušaja da se snimi istorija transakcija na %1.</translation>
         </message>
         <message>
             <source>Exporting Successful</source>
-            <translation>Извоз Успешан</translation>
+            <translation>Izvoz Uspešan</translation>
         </message>
         <message>
             <source>The transaction history was successfully saved to %1.</source>
-            <translation>Историја трансакција је успешно снимљена на %1.</translation>
+            <translation>Istorija transakcija je uspešno snimljena na %1.</translation>
         </message>
         <message>
             <source>Range:</source>
-            <translation>Опсег:</translation>
+            <translation>Opseg:</translation>
         </message>
         <message>
             <source>to</source>
-            <translation>до</translation>
+            <translation>do</translation>
+        </message>
+        <message>
+            <source>A&amp;bandon transaction</source>
+            <translation>Napuštanje transakcije (&amp;B)</translation>
+        </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Pokaži u %1</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
         </message>
     </context>
     <context>
@@ -3979,71 +4652,79 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Error</source>
-            <translation>Грешка</translation>
+            <translation>Greška</translation>
         </message>
         <message>
             <source>Unable to decode PSBT from clipboard (invalid base64)</source>
-            <translation>Није могуће декодирати PSBT из клипборд-а (неважећи base64)</translation>
+            <translation>Nije moguće dekodirati PSBT iz klipbord-a (nevažeći base64)</translation>
         </message>
         <message>
             <source>Load Transaction Data</source>
-            <translation>Учитај Податке Трансакције</translation>
+            <translation>Učitaj Podatke Transakcije</translation>
         </message>
         <message>
             <source>Partially Signed Transaction (*.psbt)</source>
-            <translation>Делимично Потписана Трансакција (*.psbt)</translation>
+            <translation>Delimično Potpisana Transakcija (*.psbt)</translation>
         </message>
         <message>
             <source>PSBT file must be smaller than 100 MiB</source>
-            <translation>PSBT фајл мора бити мањи од 100 MiB</translation>
+            <translation>PSBT fajl mora biti manji od 100 MiB</translation>
         </message>
         <message>
             <source>Unable to decode PSBT</source>
-            <translation>Немогуће декодирати PSBT</translation>
+            <translation>Nemoguće dekodirati PSBT</translation>
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Uvoz ili kreiranje novčanika</translation>
+        </message>
+        <message>
+            <source>No wallet has been loaded.
+Go to File &gt; Open Wallet to load a wallet.
+- OR -</source>
+            <translation>Nijedan novčanik nije učitan.
+Idite na datoteku &gt; Otvori novčanik da biste učitali novčanik.
+ili -</translation>
         </message>
     </context>
     <context>
         <name>WalletModel</name>
         <message>
             <source>Send Coins</source>
-            <translation>Пошаљи новчиће</translation>
+            <translation>Pošalji novčiće</translation>
         </message>
         <message>
             <source>Fee bump error</source>
-            <translation>Изненадна грешка у накнади</translation>
+            <translation>Iznenadna greška u naknadi</translation>
         </message>
         <message>
             <source>Increasing transaction fee failed</source>
-            <translation>Повећавање провизије за трансакцију није успело</translation>
+            <translation>Povećavanje provizije za transakciju nije uspelo</translation>
         </message>
         <message>
             <source>Do you want to increase the fee?</source>
             <extracomment>Asks a user if they would like to manually increase the fee of a transaction that has already been created.</extracomment>
-            <translation>Да ли желиш да увећаш накнаду?</translation>
+            <translation>Da li želiš da uvećaš naknadu?</translation>
         </message>
         <message>
             <source>Current fee:</source>
-            <translation>Тренутна провизија:</translation>
+            <translation>Trenutna provizija:</translation>
         </message>
         <message>
             <source>Increase:</source>
-            <translation>Увећај:</translation>
+            <translation>Uvećaj:</translation>
         </message>
         <message>
             <source>New fee:</source>
-            <translation>Нова провизија:</translation>
+            <translation>Nova provizija:</translation>
         </message>
         <message>
             <source>Confirm fee bump</source>
-            <translation>Потврдите ударну провизију</translation>
+            <translation>Potvrdite udarnu proviziju</translation>
         </message>
         <message>
             <source>Can't draft transaction.</source>
-            <translation>Није могуће саставити трансакцију.</translation>
+            <translation>Nije moguće sastaviti transakciju.</translation>
         </message>
         <message>
             <source>PSBT copied</source>
@@ -4051,27 +4732,35 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Can't sign transaction.</source>
-            <translation>Није могуће потписати трансакцију.</translation>
+            <translation>Nije moguće potpisati transakciju.</translation>
         </message>
         <message>
             <source>Could not commit transaction</source>
-            <translation>Трансакција није могућа</translation>
+            <translation>Transakcija nije moguća</translation>
         </message>
         <message>
             <source>default wallet</source>
-            <translation>подразумевани новчаник</translation>
+            <translation>podrazumevani novčanik</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Nito.network privatne transakcije se aktiviraju na bloku %1. Tekući blok:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Nito.network privatne transakcije nisu aktivne na ovoj mreži.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>Izrada transakcije nije uspela!</translation>
+        </message>
+        <message>
+            <source>Warning: This may pay the additional fee by reducing change outputs or adding inputs, when necessary. It may add a new change output if one does not already exist. These changes may potentially leak privacy.</source>
+            <translation>Upozorenje: To može da plati dodatnu naknadu smanjenjem izlaza promene ili dodavanjem ulazaka, kada je to potrebno. Može da dodaje novi izlaz promene ako već ne postoji. Ove promene mogu potencijalno da propuštaju privatnost.</translation>
+        </message>
+        <message>
+            <source>Can't display address</source>
+            <translation>Ne mogu da prikažem adresu</translation>
         </message>
     </context>
     <context>
@@ -4082,44 +4771,44 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         </message>
         <message>
             <source>Export the data in the current tab to a file</source>
-            <translation>Извези податке из одабране картице у датотеку</translation>
+            <translation>Izvezi podatke iz odabrane kartice u datoteku</translation>
         </message>
         <message>
             <source>Backup Wallet</source>
-            <translation>Резервна копија новчаника</translation>
+            <translation>Rezervna kopija novčanika</translation>
         </message>
         <message>
             <source>Wallet Data</source>
             <extracomment>Name of the wallet data file format.</extracomment>
-            <translation>Подаци Новчаника</translation>
+            <translation>Podaci Novčanika</translation>
         </message>
         <message>
             <source>Backup Failed</source>
-            <translation>Резервна копија није успела</translation>
+            <translation>Rezervna kopija nije uspela</translation>
         </message>
         <message>
             <source>There was an error trying to save the wallet data to %1.</source>
-            <translation>Десила се грешка приликом покушаја да се сними датотека новчаника на %1.</translation>
+            <translation>Desila se greška prilikom pokušaja da se snimi datoteka novčanika na %1.</translation>
         </message>
         <message>
             <source>Backup Successful</source>
-            <translation>Резервна копија је успела</translation>
+            <translation>Rezervna kopija je uspela</translation>
         </message>
         <message>
             <source>The wallet data was successfully saved to %1.</source>
-            <translation>Датотека новчаника је успешно снимљена на %1.</translation>
+            <translation>Datoteka novčanika je uspešno snimljena na %1.</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation>Откажи</translation>
+            <translation>Otkaži</translation>
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Fraza za oporavak</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Prikaži frazu za povratak</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4156,6 +4845,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>Fraza o oporavku kontroliše sredstva koja su dobijena iz njenog dokumentovanog obima. Zadržati wallet.dat rezervne kopije za V3 ili uvezene transparentne ključeve. Samo otkrijte frazu na privatnom mestu i skladištite je oflajn.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Ovaj novčanik zahteva BIP39 pasošnu frazu koju ste sačuvali odvojeno. Passphrase nije prikazan ovde. Ponovno vraćanje sa samo resetovanjem fraze otvara drugačiji novčanik.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Napišite ove reči u redu. Svako sa ovom frazom može potrošiti sredstva koja pokriva. Novčanik nadogradjen sa V3 i dalje zahteva svoju wallet.dat rezervnu kopiju za starije transparentne ključeve.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 ključna fraza je potrebna: ključna fraza se ne prikazuje ili čuva sa ovim rečima. Potrebna vam je tačna pasoša sačuvana odvojeno; samo fraza oporavka otvara drugačiji novčanik.</translation>
         </message>
     </context>
     <context>
@@ -4406,7 +5111,7 @@ Continue?</translation>
         </message>
         <message>
             <source>The transaction amount is too small to pay the fee</source>
-            <translation>Износ трансакције је сувише мали да се плати трансакција</translation>
+            <translation>Iznos transakcije je suviše mali da se plati transakcija</translation>
         </message>
         <message>
             <source>The wallet will avoid paying less than the minimum relay fee.</source>
@@ -4668,6 +5373,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>Novčanik je zaključan.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4709,6 +5418,26 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Sakrij detalje...</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>Nisam mogao da pročitam postavku „%1 “,%2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>

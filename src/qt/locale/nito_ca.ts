@@ -165,7 +165,7 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message>
             <source>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</source>
-            <translation>Warning: If you encrypt your wallet and lose your passphrase, you will &lt;b&gt;LOSE ALL OF YOUR NITO&lt;/b&gt;!</translation>
+            <translation>Avís: Si xifreu la cartera i perdeu la contrasenya, &lt;b&gt;Perdre tot el seu NITO&lt;/b&gt;!</translation>
         </message>
         <message>
             <source>Are you sure you wish to encrypt your wallet?</source>
@@ -185,7 +185,7 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message>
             <source>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</source>
-            <translation>Remember that encrypting your wallet cannot fully protect your NITO from being stolen by malware infecting your computer.</translation>
+            <translation>Recordeu que xifrar la cartera no pot protegir completament el seu NITO de ser robat per malware que infecta el seu ordinador.</translation>
         </message>
         <message>
             <source>Wallet to be encrypted</source>
@@ -273,6 +273,10 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
             <source>Internal error</source>
             <translation>Error intern</translation>
         </message>
+        <message>
+            <source>An internal error occurred. %1 will attempt to continue safely. This is an unexpected bug which can be reported as described below.</source>
+            <translation>S'ha produït un error intern. %1 intentarà continuar amb seguretat. Es tracta d’un error inesperat que es pot informar tal com es descriu a continuació.</translation>
+        </message>
     </context>
     <context>
         <name>QObject</name>
@@ -346,37 +350,37 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message numerus="yes">
             <source>%n second(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n segons</numerusform>
+                <numerusform>%n segon(s)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n minute(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n minuts</numerusform>
+                <numerusform>%n minuts</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n hour(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n hores</numerusform>
+                <numerusform>%n hores</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n day(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n dies</numerusform>
+                <numerusform>%n dies</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>%n week(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n setmanes</numerusform>
+                <numerusform>%n setmanes</numerusform>
             </translation>
         </message>
         <message>
@@ -385,17 +389,108 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message numerus="yes">
             <source>%n year(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n any</numerusform>
+                <numerusform>%n anys</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Ctrl+W</source>
+            <translation>Ctrl+W</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv4 network in peer info</extracomment>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <comment>network name</comment>
+            <extracomment>Name of IPv6 network in peer info</extracomment>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Onion</source>
+            <comment>network name</comment>
+            <extracomment>Name of Tor network in peer info</extracomment>
+            <translation>Onion</translation>
+        </message>
+        <message>
+            <source>I2P</source>
+            <comment>network name</comment>
+            <extracomment>Name of I2P network in peer info</extracomment>
+            <translation>I2P</translation>
+        </message>
+        <message>
+            <source>CJDNS</source>
+            <comment>network name</comment>
+            <extracomment>Name of CJDNS network in peer info</extracomment>
+            <translation>CJDNS</translation>
+        </message>
+        <message>
+            <source>Manual</source>
+            <extracomment>Peer connection type established manually through one of several methods.</extracomment>
+            <translation>Manual</translation>
+        </message>
+        <message>
+            <source>%1 d</source>
+            <translation>%1 d</translation>
+        </message>
+        <message>
+            <source>%1 h</source>
+            <translation>%1 h</translation>
+        </message>
+        <message>
+            <source>%1 m</source>
+            <translation>%1 m</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>%1 ms</source>
+            <translation>%1 ms</translation>
+        </message>
+        <message>
+            <source>%1 B</source>
+            <translation>%1 B</translation>
+        </message>
+        <message>
+            <source>%1 kB</source>
+            <translation>%1 kB</translation>
+        </message>
+        <message>
+            <source>%1 MB</source>
+            <translation>%1 MB</translation>
+        </message>
+        <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
+            <source>Embedded "%1"</source>
+            <translation>"%1" incrustat</translation>
+        </message>
+        <message>
+            <source>Default system font "%1"</source>
+            <translation>Tipus de lletra per defecte del sistema"%1"</translation>
+        </message>
+        <message>
+            <source>Custom…</source>
+            <translation>Personalitzat…</translation>
         </message>
     </context>
     <context>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Overview</translation>
+            <translation>&amp;Visió general</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -540,7 +635,7 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
-            <translation>&amp;Settings</translation>
+            <translation>&amp;Configuració</translation>
         </message>
         <message>
             <source>&amp;Help</source>
@@ -869,11 +964,28 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Mostra la frase de recuperació...</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Mostra la frase de recuperació BIP39 de la cartera</translation>
+        </message>
+        <message>
+            <source>Ctrl+Q</source>
+            <translation>Ctrl+Q</translation>
+        </message>
+        <message>
+            <source>Ctrl+M</source>
+            <translation>Ctrl+M</translation>
+        </message>
+        <message>
+            <source>This wallet is running on %1. Its coins have no value.</source>
+            <extracomment>%1 is the network name, such as Testnet</extracomment>
+            <translation>Aquesta cartera s' està executant a%1. Les seves monedes no tenen valor.</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
         </message>
         <message>
             <source>Nito Core update available</source>
@@ -1019,7 +1131,7 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message>
             <source>Can vary +/- %1 satoshi(s) per input.</source>
-            <translation>Pot variar en +/- %1 satoshi(s) per entrada.</translation>
+            <translation>Pot variar en +/- %1 nitoshi(s) per entrada.</translation>
         </message>
         <message>
             <source>(no label)</source>
@@ -1032,6 +1144,14 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         <message>
             <source>(change)</source>
             <translation>(canvia)</translation>
+        </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>bech32x</source>
+            <translation>bech32x</translation>
         </message>
     </context>
     <context>
@@ -1064,7 +1184,7 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Restaurar cartera</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1072,19 +1192,19 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Recuperar els fons disponibles per a la cartera &lt;b&gt;%1&lt;/b&gt; des de la frase de recuperació...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Restauració de la cartera &lt;b&gt;%1&lt;/b&gt; des del fitxer de còpia de seguretat...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Reestablir cartera ha fallat</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Avís al restaurar la cartera</translation>
         </message>
         <message>
             <source>More than one external signer found. Please connect only one at a time.</source>
@@ -1172,7 +1292,7 @@ El procés de migració crearà una còpia de seguretat de la cartera abans de m
         <message>
             <source>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</source>
             <extracomment>Descriptive text of the open wallet progress window which indicates to the user which wallet is currently being opened.</extracomment>
-            <translation>Opening Wallet &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>S'està obrint la cartera &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
     </context>
     <context>
@@ -1190,6 +1310,21 @@ El procés de migració crearà una còpia de seguretat de la cartera abans de m
         <message>
             <source>Wallet restored successfully.</source>
             <translation>La cartera s’ha restaurat correctament.</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
+            <translation>Reestablir cartera ha fallat</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
+            <translation>Avís al restaurar la cartera</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
+            <translation>Missatge al restaurar la cartera</translation>
         </message>
     </context>
     <context>
@@ -1243,8 +1378,7 @@ El procés de migració crearà una còpia de seguretat de la cartera abans de m
         </message>
         <message>
             <source>Disable private keys for this wallet. Wallets with private keys disabled will have no private keys and cannot have an HD seed or imported private keys. This is ideal for watch-only wallets.</source>
-            <translation>Deshabilita les claus privades per a aquesta cartera. Carteres amb claus privades deshabilitades no tindran cap clau privada i no podran tenir cap llavor HD o importar claus privades.
-Això és ideal per a carteres de mode només lectura.</translation>
+            <translation>Deshabilita les claus privades per a aquesta cartera. Carteres amb claus privades deshabilitades no tindran cap clau privada i no podran tenir cap llavor HD o importar claus privades. Això és ideal per a carteres de mode només lectura.</translation>
         </message>
         <message>
             <source>Disable Private Keys</source>
@@ -1281,43 +1415,97 @@ Això és ideal per a carteres de mode només lectura.</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>La frase de recuperació</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Restauració</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
-            <translation>Restore from recovery phrase</translation>
+            <translation>Restaura des de la frase de recuperació</translation>
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>paraula1 paraula2 ... paraula12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Crea o restaura la cartera</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Crea una cartera nova o restaura una cartera existent.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Proporcionar un nom de cartera, i després triar com continuar.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Restaura aquesta cartera d'un fitxer de còpia de seguretat existent wallet.dat. Això manté l'historial de la cartera emmagatzemada en aquest arxiu.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Recuperar el fitxer wallet.dat</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
             <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+        </message>
+        <message>
+            <source>Create this wallet from a BIP39 recovery phrase. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens.</source>
+            <translation>Crea aquesta cartera a partir d'una frase de recuperació BIP39. L'historial complet de transaccions derivades de la cadena i els fons actuals es restauren automàticament abans d'obrir la cartera.</translation>
+        </message>
+        <message>
+            <source>Enter 12 or 24 BIP39 English words separated by spaces. Complete chain-derived transaction history and current spendable funds are restored automatically before the wallet opens. Existing chains require the wallet history indexes and unpruned block data.</source>
+            <translation>Introdueix 12 o 24 paraules en anglès BIP39 separades per espais. L'historial complet de transaccions derivades de la cadena i els fons actuals es restauren automàticament abans d'obrir la cartera. Les cadenes existents requereixen els índexs d'historial de cartera i les dades de blocs no trencats.</translation>
+        </message>
+        <message>
+            <source>Add a separate BIP39 passphrase to the recovery phrase. This is not the wallet.dat encryption password.</source>
+            <translation>Afegeix una contrasenya BIP39 separada a la frase de recuperació. Aquesta no és la contrasenya de xifratge wallet.dat.</translation>
+        </message>
+        <message>
+            <source>Use an optional BIP39 passphrase</source>
+            <translation>Usa una contrasenya BIP39 opcional</translation>
+        </message>
+        <message>
+            <source>This passphrase is an additional secret associated with your recovery phrase.
+Enter it exactly: a different value opens a different wallet.</source>
+            <translation>Aquesta frase és un secret addicional associat amb la seva frase de recuperació.
+Introdueix-ho exactament: un valor diferent obre una cartera diferent.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase</source>
+            <translation>Frase de contrasenya BIP39</translation>
+        </message>
+        <message>
+            <source>Confirm BIP39 passphrase</source>
+            <translation>Confirma la contrasenya BIP39</translation>
+        </message>
+        <message>
+            <source>Show</source>
+            <translation>Mostra</translation>
+        </message>
+        <message>
+            <source>This is separate from the password that encrypts wallet.dat. Spaces, capitalization, and all characters are significant.</source>
+            <translation>Això és separat de la contrasenya que xifra wallet.dat. Espai, capitalització i tots els personatges són significatius.</translation>
+        </message>
+        <message>
+            <source>I have saved this BIP39 passphrase exactly and separately from the recovery phrase.</source>
+            <translation>He guardat aquesta expressió de BIP39 exactament i separat de la frase de recuperació.</translation>
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation>Amaga</translation>
+        </message>
+        <message>
+            <source>The BIP39 passphrase confirmation does not match.</source>
+            <translation>La confirmació de la frase de pas BIP39 no coincideix.</translation>
+        </message>
+        <message>
+            <source>Confirm that you saved the BIP39 passphrase exactly and separately.</source>
+            <translation>Confirmi que has guardat la contrasenya BIP39 de forma exacta i separada.</translation>
         </message>
     </context>
     <context>
@@ -1402,23 +1590,23 @@ Això és ideal per a carteres de mode només lectura.</translation>
         <name>Intro</name>
         <message numerus="yes">
             <source>%n GB of space available</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n GB d'espai lliure disponible</numerusform>
+                <numerusform>%n GB d'espai lliure disponibles</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(of %n GB needed)</source>
             <translation>
-                <numerusform>(Un GB necessari)</numerusform>
-                <numerusform>(de %n GB necessàris)</numerusform>
+                <numerusform>(de %n GB necessari)</numerusform>
+                <numerusform>(de %n GB necessaris)</numerusform>
             </translation>
         </message>
         <message numerus="yes">
             <source>(%n GB needed for full chain)</source>
             <translation>
-                <numerusform>(Un GB necessari per a la cadena completa)</numerusform>
-                <numerusform>(Un GB necessari per a la cadena completa)</numerusform>
+                <numerusform>(%n GB necessaris per a la cadena completa)</numerusform>
+                <numerusform>(%n GB necessaris per a la cadena completa)</numerusform>
             </translation>
         </message>
         <message>
@@ -1489,6 +1677,22 @@ Això és ideal per a carteres de mode només lectura.</translation>
             <source>Use a custom data directory:</source>
             <translation>Utilitza un directori de dades personalitzat:</translation>
         </message>
+        <message>
+            <source>When you click OK, %1 will begin to download and process the full block chain (%2 GB) .</source>
+            <translation>Quan feu clic a OK, %1 començarà a descarregar i processar la cadena de blocs completa (%2 GB).</translation>
+        </message>
+        <message>
+            <source> GB</source>
+            <translation> GB</translation>
+        </message>
+        <message>
+            <source>Nito</source>
+            <translation>Nito</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
+        </message>
     </context>
     <context>
         <name>HelpMessageDialog</name>
@@ -1524,7 +1728,7 @@ Això és ideal per a carteres de mode només lectura.</translation>
         </message>
         <message>
             <source>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</source>
-            <translation>Attempting to spend NITO affected by not-yet-displayed transactions will not be accepted by the network.</translation>
+            <translation>Intentar gastar NITO afectat per transaccions que encara no s'hagin mostrat no serà acceptat per la xarxa.</translation>
         </message>
         <message>
             <source>Number of blocks left</source>
@@ -1568,15 +1772,23 @@ Això és ideal per a carteres de mode només lectura.</translation>
         </message>
         <message>
             <source>Wallet history index</source>
-            <translation>Wallet history index</translation>
+            <translation>Índex d'història de la cartera</translation>
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Desconegut...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
-            <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+            <translation>Les transaccions recents poden no ser visibles encara, i per tant el saldo de la cartera pot ser incorrecte. Aquesta informació serà correcta una vegada que la cartera hagi acabat de sincronitzar amb la xarxa Nito, com es detalla a continuació.</translation>
+        </message>
+        <message>
+            <source>Esc</source>
+            <translation>Esc</translation>
+        </message>
+        <message>
+            <source>Unknown. Pre-syncing Headers (%1, %2%)…</source>
+            <translation>Desconegut. Sincronització de les capçaleres (%1, %2%)...</translation>
         </message>
     </context>
     <context>
@@ -1589,6 +1801,14 @@ Això és ideal per a carteres de mode només lectura.</translation>
             <source>Paste address from clipboard</source>
             <extracomment>Tooltip text for button that allows you to paste an address that is in your clipboard.</extracomment>
             <translation>Enganxa l'adreça del porta-retalls</translation>
+        </message>
+        <message>
+            <source>Open Nito URI</source>
+            <translation>Obre l’URI de Nito</translation>
+        </message>
+        <message>
+            <source>URI:</source>
+            <translation>URI:</translation>
         </message>
     </context>
     <context>
@@ -1853,31 +2073,132 @@ Això és ideal per a carteres de mode només lectura.</translation>
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Habilita les adreces de recepció Bech32x privades</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Habilita les adreces de recepció Legacy/P2SH</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Mostra les adreces de recepció privades Bech32x, els saldos privats i els controls de saldo privat després del bloc d' activació.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Mostra Legacy (P2PKH) i P2SH- SegWit en el selector de tipus d' adreça de recepció.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
-            <translation>Threads for Orchard proofs</translation>
+            <translation>Fils per a proves Orchard</translation>
         </message>
         <message>
             <source>Automatic</source>
-            <translation>Automatic</translation>
+            <translation>Automàtic</translation>
         </message>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
-            <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+            <translation>Limitar els fils de CPU per crear proves de transaccions privades. Utilitza automàticament fins a %1 de fils disponibles.</translation>
+        </message>
+        <message>
+            <source>GB</source>
+            <translation>GB</translation>
+        </message>
+        <message>
+            <source>Maximum database cache size. A larger cache can contribute to faster sync, after which the benefit is less pronounced for most use cases. Lowering the cache size will reduce memory usage. Unused mempool memory is shared for this cache.</source>
+            <extracomment>Tooltip text for Options window setting that sets the size of the database cache. Explains the corresponding effects of increasing/decreasing this value.</extracomment>
+            <translation>Mida màxima del cau de la base de dades. Un caché més gran pot contribuir a una sincronització més ràpida, després de la qual cosa el benefici és menys pronunciat per a la majoria de casos d'ús. La reducció de la mida de la memòria cau reduirà l'ús de la memória. La memòria mempool no utilitzada es comparteix per a aquesta memòria cache.</translation>
+        </message>
+        <message>
+            <source>MiB</source>
+            <translation>MiB</translation>
+        </message>
+        <message>
+            <source>Set the number of script verification threads. Negative values correspond to the number of cores you want to leave free to the system.</source>
+            <extracomment>Tooltip text for Options window setting that sets the number of script verification threads. Explains that negative values mean to leave these many cores free to the system.</extracomment>
+            <translation>Estableix el nombre de fils de verificació de l'script.  Els valors negatius corresponen al nombre de nuclis que voleu deixar lliures al sistema.</translation>
+        </message>
+        <message>
+            <source>This allows you or a third party tool to communicate with the node through command-line and JSON-RPC commands.</source>
+            <extracomment>Tooltip text for Options window setting that enables the RPC server.</extracomment>
+            <translation>Això us permet a vosaltres o a una eina de tercers comunicar-vos amb el node mitjançant ordres de línia d'ordres i JSON-RPC.</translation>
+        </message>
+        <message>
+            <source>Enable R&amp;PC server</source>
+            <extracomment>An Options window setting to enable the RPC server.</extracomment>
+            <translation>Activa el servidor R&amp;PC</translation>
+        </message>
+        <message>
+            <source>Whether to set subtract fee from amount as default or not.</source>
+            <extracomment>Tooltip text for Options window setting that sets subtracting the fee from a sending amount as default.</extracomment>
+            <translation>Si s'ha d'establir la quota de resta de l'import per defecte o no.</translation>
+        </message>
+        <message>
+            <source>Subtract &amp;fee from amount by default</source>
+            <extracomment>An Options window setting to set subtracting the fee from a sending amount as default.</extracomment>
+            <translation>D&amp;edueix la comissió de l'import per defecte</translation>
+        </message>
+        <message>
+            <source>Expert</source>
+            <translation>Expert</translation>
+        </message>
+        <message>
+            <source>Enable &amp;PSBT controls</source>
+            <extracomment>An options window setting to enable PSBT controls.</extracomment>
+            <translation>Activa els controls &amp;PSBT</translation>
+        </message>
+        <message>
+            <source>Whether to show PSBT controls.</source>
+            <extracomment>Tooltip text for options window setting that enables PSBT controls.</extracomment>
+            <translation>Si voleu mostrar els controls PSBT.</translation>
+        </message>
+        <message>
+            <source>Full path to a %1 compatible script (e.g. C:\Downloads\hwi.exe or /Users/you/Downloads/hwi.py). Beware: malware can steal your coins!</source>
+            <translation>Camí complet a %1 script compatible amb Nito Core (per exemple, C:\Downloads\hwi.exe o /Users/you/Downloads/hwi.py). Aneu amb compte: el programari maliciós pot robar-vos les monedes!</translation>
+        </message>
+        <message>
+            <source>&amp;Port:</source>
+            <translation>El &amp;Port:</translation>
+        </message>
+        <message>
+            <source>IPv4</source>
+            <translation>IPv4</translation>
+        </message>
+        <message>
+            <source>IPv6</source>
+            <translation>IPv6</translation>
+        </message>
+        <message>
+            <source>Tor</source>
+            <translation>Tor</translation>
+        </message>
+        <message>
+            <source>Third-party URLs (e.g. a block explorer) that appear in the transactions tab as context menu items. %s in the URL is replaced by transaction hash. Multiple URLs are separated by vertical bar |.</source>
+            <translation>URL de terceres parts (p. ex. explorador de blocs) que apareix en la pestanya de transaccions com elements del menú contextual. %s en l'URL es reemplaçat pel resum de la transacció. Diferents URL estan separades per una barra vertical |.</translation>
+        </message>
+        <message>
+            <source>&amp;Third-party transaction URLs</source>
+            <translation>&amp;URL de transaccions de tercers</translation>
+        </message>
+        <message>
+            <source>Font in the Overview tab: </source>
+            <translation>Tipus de lletra a la pestanya Visió general: </translation>
+        </message>
+        <message>
+            <source>Options set in this dialog are overridden by the command line:</source>
+            <translation>Les opcions configurades en aquest diàleg són sobreescrites per la línia de comandes:</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
+            <translation>Es farà una còpia de seguretat de la configuració actual a "%1".</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continua</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
         </message>
         <message>
             <source>Check GitHub for updates at startup</source>
@@ -1960,15 +2281,39 @@ Això és ideal per a carteres de mode només lectura.</translation>
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparència en:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>S' està escanejant la cartera. Els saldos transparents i privats encara poden estar carregant.</translation>
+        </message>
+        <message>
+            <source>Balances</source>
+            <translation>Balanços</translation>
+        </message>
+        <message>
+            <source>Total:</source>
+            <translation>En total:</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in transparent UTXOs</source>
+            <translation>Saldo disponible en UTXO transparents</translation>
+        </message>
+        <message>
+            <source>Spendable balance held in private notes</source>
+            <translation>Saldo disponible en notes privades</translation>
+        </message>
+        <message>
+            <source>GitHub</source>
+            <translation>GitHub</translation>
+        </message>
+        <message>
+            <source>Releases</source>
+            <translation>Llançaments</translation>
         </message>
     </context>
     <context>
@@ -2086,6 +2431,42 @@ Això és ideal per a carteres de mode només lectura.</translation>
             <source>Transaction status is unknown.</source>
             <translation>L'estat de la transacció és desconegut.</translation>
         </message>
+        <message>
+            <source>PSBT Operations</source>
+            <translation>Operacions PSBT</translation>
+        </message>
+        <message>
+            <source>Cannot sign inputs while wallet is locked.</source>
+            <translation>No es poden signar les entrades mentre la cartera està bloquejada.</translation>
+        </message>
+        <message>
+            <source>Transaction broadcast successfully! Transaction ID: %1</source>
+            <translation>La transacció s'ha emès correctament! ID de la transacció: %1</translation>
+        </message>
+        <message>
+            <source>Warning: This private PSBT contains sensitive transaction details. Copy or save it only to a trusted destination.</source>
+            <translation>Atenció! Aquesta PSBT privada conté dades sensibles de la transacció. Copieu-la o deseu-la només en una destinació de confiança.</translation>
+        </message>
+        <message>
+            <source>Sends %1 to %2</source>
+            <translation>Envia %1 a %2</translation>
+        </message>
+        <message>
+            <source>Sends %1 privately to %2</source>
+            <translation>Envia %1 de manera privada a %2</translation>
+        </message>
+        <message>
+            <source>private change</source>
+            <translation>canvi privat</translation>
+        </message>
+        <message>
+            <source>Private signing intent is malformed.</source>
+            <translation>El format de la intenció de signar la transacció privada no és vàlid.</translation>
+        </message>
+        <message>
+            <source>(But no wallet is loaded.)</source>
+            <translation>(Cap cartera ha estat carregada.)</translation>
+        </message>
     </context>
     <context>
         <name>PaymentServer</name>
@@ -2173,6 +2554,16 @@ Si rebeu aquest error, haureu de sol·licitar al comerciant que proporcioni un U
             <source>Outbound</source>
             <extracomment>An Outbound Connection to a Peer.</extracomment>
             <translation>Sortint</translation>
+        </message>
+        <message>
+            <source>Age</source>
+            <extracomment>Title of Peers Table column which indicates the duration (length of time) since the peer connection started.</extracomment>
+            <translation>Edat</translation>
+        </message>
+        <message>
+            <source>Ping</source>
+            <extracomment>Title of Peers Table column which indicates the current latency of the connection with the peer.</extracomment>
+            <translation>Ping</translation>
         </message>
     </context>
     <context>
@@ -2587,6 +2978,140 @@ No utilitzeu aquesta consola sense entendre completament les ramificacions d'una
             <source>No</source>
             <translation>No</translation>
         </message>
+        <message>
+            <source>General</source>
+            <translation>General</translation>
+        </message>
+        <message>
+            <source>N/A</source>
+            <translation>N/A</translation>
+        </message>
+        <message>
+            <source>Datadir</source>
+            <translation>Datàtic</translation>
+        </message>
+        <message>
+            <source>Totals</source>
+            <translation>Totals</translation>
+        </message>
+        <message>
+            <source>The transport layer version: %1</source>
+            <translation>La versió de la capa de transport:%1</translation>
+        </message>
+        <message>
+            <source>Transport</source>
+            <translation>Transporta</translation>
+        </message>
+        <message>
+            <source>The BIP324 session ID string in hex, if any.</source>
+            <translation>La cadena d' identificació de sessió BIP324 en hexadecimal, si n' hi ha.</translation>
+        </message>
+        <message>
+            <source>Session ID</source>
+            <translation>Sessió ID</translation>
+        </message>
+        <message>
+            <source>Whether we relay transactions to this peer.</source>
+            <translation>Si reenviem transaccions a aquest parell.</translation>
+        </message>
+        <message>
+            <source>Transaction Relay</source>
+            <translation>Retransmissió de transaccions</translation>
+        </message>
+        <message>
+            <source>Min Ping</source>
+            <translation>Ping mínim</translation>
+        </message>
+        <message>
+            <source>Whether we relay addresses to this peer.</source>
+            <extracomment>Tooltip text for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Si ens envia adreces a aquest peer.</translation>
+        </message>
+        <message>
+            <source>Address Relay</source>
+            <extracomment>Text title for the Address Relay field in the peer details area, which displays whether we relay addresses to this peer (Yes/No).</extracomment>
+            <translation>Direcció Relay</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</source>
+            <extracomment>Tooltip text for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>El nombre total d'adreces rebudes d'aquest parell que es van processar (exclou les adreces que es van deixar caure a causa de la limitació de tarifes).</translation>
+        </message>
+        <message>
+            <source>Addresses Processed</source>
+            <extracomment>Text title for the Addresses Processed field in the peer details area, which displays the total number of addresses received from this peer that were processed (excludes addresses that were dropped due to rate-limiting).</extracomment>
+            <translation>Adreces processades</translation>
+        </message>
+        <message>
+            <source>The total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</source>
+            <extracomment>Tooltip text for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>El nombre total d'adreces rebudes d'aquest col·laborador que van ser eliminades (no processades) a causa de la limitació de tarifes.</translation>
+        </message>
+        <message>
+            <source>Addresses Rate-Limited</source>
+            <extracomment>Text title for the Addresses Rate-Limited field in the peer details area, which displays the total number of addresses received from this peer that were dropped (not processed) due to rate-limiting.</extracomment>
+            <translation>Adreces limitades per freqüència</translation>
+        </message>
+        <message>
+            <source>detecting: peer could be v1 or v2</source>
+            <extracomment>Explanatory text for "detecting" transport type.</extracomment>
+            <translation>Detecció: el peer podria ser v1 o v2</translation>
+        </message>
+        <message>
+            <source>v1: unencrypted, plaintext transport protocol</source>
+            <extracomment>Explanatory text for v1 transport type.</extracomment>
+            <translation>v1: protocol de transport sense xifrat, de text simple</translation>
+        </message>
+        <message>
+            <source>v2: BIP324 encrypted transport protocol</source>
+            <extracomment>Explanatory text for v2 transport type.</extracomment>
+            <translation>v2: protocol de transport encriptat BIP324</translation>
+        </message>
+        <message>
+            <source>Ctrl++</source>
+            <extracomment>Main shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl++</translation>
+        </message>
+        <message>
+            <source>Ctrl+=</source>
+            <extracomment>Secondary shortcut to increase the RPC console font size.</extracomment>
+            <translation>Ctrl+=</translation>
+        </message>
+        <message>
+            <source>Ctrl+-</source>
+            <extracomment>Main shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+-</translation>
+        </message>
+        <message>
+            <source>Ctrl+_</source>
+            <extracomment>Secondary shortcut to decrease the RPC console font size.</extracomment>
+            <translation>Ctrl+_</translation>
+        </message>
+        <message>
+            <source>&amp;Copy IP/Netmask</source>
+            <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
+            <translation>&amp;Copia IP/ Màscara de xarxa</translation>
+        </message>
+        <message>
+            <source>Ctrl+I</source>
+            <translation>Ctrl+I</translation>
+        </message>
+        <message>
+            <source>Ctrl+T</source>
+            <translation>Ctrl+T</translation>
+        </message>
+        <message>
+            <source>Ctrl+N</source>
+            <translation>Ctrl+N</translation>
+        </message>
+        <message>
+            <source>Ctrl+P</source>
+            <translation>Ctrl+P</translation>
+        </message>
+        <message>
+            <source>Node window - [%1]</source>
+            <translation>Finestra de node - [%1]</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -2696,27 +3221,47 @@ No utilitzeu aquesta consola sense entendre completament les ramificacions d'una
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Genera una adreça SegWit embolicada per P2SH que comença amb 3.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Genera una adreça heretada començant per 1.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Genera una adreça nativa segwit.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Les transaccions privades de Nito.network s'activen al bloc %1. Bloc actual:%2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
+        </message>
+        <message>
+            <source>Bech32 (SegWit)</source>
+            <translation>Bech32 (SegWit)</translation>
+        </message>
+        <message>
+            <source>Bech32m (Taproot)</source>
+            <translation>Bech32m (Taproot)</translation>
+        </message>
+        <message>
+            <source>Bech32m (BIP-350) is an upgrade to Bech32, wallet support is still limited.</source>
+            <translation>Bech32m (BIP-350) és una actualització a Bech32, el suport de cartera encara és limitat.</translation>
+        </message>
+        <message>
+            <source>Bech32x (Orchard)</source>
+            <translation>Bech32x (Orchard)</translation>
+        </message>
+        <message>
+            <source>Generates a Bech32x Orchard receiving address starting with nito1x.</source>
+            <translation>Genera una adreça de recepció de Bech32x Orchard que comença amb nito1x.</translation>
         </message>
     </context>
     <context>
@@ -2755,8 +3300,7 @@ No utilitzeu aquesta consola sense entendre completament les ramificacions d'una
         </message>
         <message>
             <source>&amp;Verify</source>
-            <translation>&amp;Verifica
-</translation>
+            <translation>&amp;Verifica</translation>
         </message>
         <message>
             <source>Verify this address on e.g. a hardware wallet screen</source>
@@ -2854,7 +3398,7 @@ No utilitzeu aquesta consola sense entendre completament les ramificacions d'una
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Gastar Bech32x notes privades. Deixeu sense marcar per gastar UTXO transparents.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -2913,7 +3457,8 @@ No utilitzeu aquesta consola sense entendre completament les ramificacions d'una
 
 Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satoshis per kvB" for a transaction size of 500 virtual bytes (half of 1 kvB) would ultimately yield a fee of only 50 satoshis.</source>
             <translation>Especifiqueu una tarifa personalitzada per kB (1.000 bytes) de la mida virtual de la transacció.
-Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per kvB" per a una mida de transacció de 500 bytes virtuals (la meitat d'1 kvB) donaria finalment una tarifa de només 50 satoshis.</translation>
+
+Nota: Com que la tarifa es calcula per byte, una taxa de "100 nitoshis per kvB" per a una mida de transacció de 500 bytes virtuals (meitat d'1 kvB) finalment produiria una tarifa de només 50 nitoshis.</translation>
         </message>
         <message>
             <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for nito transactions than the network can process.</source>
@@ -2949,11 +3494,11 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparència en:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -2993,11 +3538,11 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Balanç privat</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Balanç transparent</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3023,7 +3568,7 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message>
             <source>Creates a Partially Signed Nito Transaction (PSBT) for use with e.g. an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
-            <translation>Crea una transacció nito parcialment signada (PSBT) per a utilitzar, per exemple,  amb una cartera %1 fora de línia o amb una cartera compatible amb PSBT.</translation>
+            <translation>Crea una transacció Nito parcialment signada (PSBT) per a usar- la amb, per exemple, una cartera%1 desconnectada, o una cartera de maquinari compatible amb PSBT. Name</translation>
         </message>
         <message>
             <source>%1 to '%2'</source>
@@ -3143,9 +3688,9 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message numerus="yes">
             <source>Estimated to begin confirmation within %n block(s).</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Es preveu que comenci la confirmació dins del %n blocs.</numerusform>
+                <numerusform>Es preveu que comenci la confirmació dins del %n blocs.</numerusform>
             </translation>
         </message>
         <message>
@@ -3206,15 +3751,15 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message>
             <source>Select at most %1 confirmed private notes.</source>
-            <translation>Select at most %1 confirmed private notes.</translation>
+            <translation>Seleccioneu com a màxim%1 notes privades confirmades.</translation>
         </message>
         <message>
             <source>Reduce the number of private recipients.</source>
-            <translation>Reduce the number of private recipients.</translation>
+            <translation>Redueix el nombre de destinataris privats.</translation>
         </message>
         <message>
             <source>Preparing private transaction…</source>
-            <translation>Preparing private transaction…</translation>
+            <translation>Preparació de la transacció privada...</translation>
         </message>
         <message>
             <source>Consolidating private notes (%1/%2)…</source>
@@ -3292,6 +3837,54 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
             <source>Immediate maximum unavailable</source>
             <translation>Màxim per a l’enviament immediat no disponible</translation>
         </message>
+        <message>
+            <source>Bytes:</source>
+            <translation>Bytes:</translation>
+        </message>
+        <message>
+            <source>per kilobyte</source>
+            <translation>per quilòmetre</translation>
+        </message>
+        <message>
+            <source>When there is less transaction volume than space in the blocks, miners as well as relaying nodes may enforce a minimum fee. Paying only this minimum fee is just fine, but be aware that this can result in a never confirming transaction once there is more demand for Nito transactions than the network can process.</source>
+            <translation>Quan hi ha menys volum de transacció que espai en els blocs, els miners, així com els nodes de retransmissió, poden imposar una tarifa mínima. Pagar només aquesta tarifa mínima està bé, però tingueu en compte que això pot resultar en una transacció que mai no es confirma una vegada hi ha més demanda de transaccions Nito que la xarxa pot processar.</translation>
+        </message>
+        <message>
+            <source>%1 from wallet '%2'</source>
+            <translation>%1 de la cartera '%2'</translation>
+        </message>
+        <message>
+            <source>Do you want to create this transaction?</source>
+            <extracomment>Message displayed when attempting to create a transaction. Cautionary text to prompt the user to verify that the displayed transaction details represent the transaction the user intends to create.</extracomment>
+            <translation>Voleu crear aquesta transacció?</translation>
+        </message>
+        <message>
+            <source>Please, review your transaction. You can create and send this transaction or create a Partially Signed Nito Transaction (PSBT), which you can save or copy and then sign with, e.g., an offline %1 wallet, or a PSBT-compatible hardware wallet.</source>
+            <extracomment>Text to inform a user attempting to create a transaction of their current options. At this stage, a user can send their transaction or create a PSBT. This string is displayed when both private keys and PSBT controls are enabled.</extracomment>
+            <translation>Si us plau, reviseu la vostra transacció. Podeu crear i enviar aquesta transacció o crear una Transacció de Nito parcialment signada (PSBT), que podeu guardar o copiar i després signar amb, per exemple, una cartera %1 fora de línia o una cartera de maquinari compatible amb PSBT.</translation>
+        </message>
+        <message>
+            <source>Funding source</source>
+            <translation>Font de finançament</translation>
+        </message>
+        <message>
+            <source>%1 kvB</source>
+            <comment>PSBT transaction creation</comment>
+            <extracomment>When reviewing a newly created PSBT (via Send flow), the transaction fee is shown, with "virtual size" of the transaction displayed for context</extracomment>
+            <translation>%1 kvB</translation>
+        </message>
+        <message>
+            <source>To review recipient list click "Show Details..."</source>
+            <translation>Per revisar la llista de destinataris, feu clic a "Mostra els detalls ..."</translation>
+        </message>
+        <message>
+            <source>The wallet has many small UTXOs. The amount was reduced to the largest value that fits in one standard transaction. Send again after confirmation to continue consolidating.</source>
+            <translation>La cartera té molts petits UTXOs. La quantitat es va reduir al valor més gran que encaixa en una transacció estàndard. Enviar de nou després de la confirmació per continuar consolidant.</translation>
+        </message>
+        <message>
+            <source>%1/kvB</source>
+            <translation>%1/kvB</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsEntry</name>
@@ -3354,6 +3947,14 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         <message>
             <source>A message that was attached to the nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
             <translation>Un missatge que s'ha adjuntat al nito: URI que s'emmagatzemarà amb la transacció per a la vostra referència. Nota: el missatge no s'enviarà a través de la xarxa Nito.</translation>
+        </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
+        <message>
+            <source>A message that was attached to the Nito: URI which will be stored with the transaction for your reference. Note: This message will not be sent over the Nito network.</source>
+            <translation>Un missatge que va ser adjuntat al Nito: URI que s'emmagatzemarà amb la transacció per a la seva referència. Nota: Aquest missatge no s'enviarà a través de la xarxa Nito.</translation>
         </message>
     </context>
     <context>
@@ -3525,12 +4126,20 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
             <source>Message verified.</source>
             <translation>Missatge verificat.</translation>
         </message>
+        <message>
+            <source>Alt+P</source>
+            <translation>Alt+P</translation>
+        </message>
     </context>
     <context>
         <name>SplashScreen</name>
         <message>
             <source>(press q to shutdown and continue later)</source>
             <translation>(premeu q per apagar i continuar més tard)</translation>
+        </message>
+        <message>
+            <source>press q to shutdown</source>
+            <translation>premeu q per a apagar</translation>
         </message>
     </context>
     <context>
@@ -3601,9 +4210,9 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>madura en %n bloc més</numerusform>
+                <numerusform>madura en %n blocs més</numerusform>
             </translation>
         </message>
         <message>
@@ -3688,23 +4297,65 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message>
             <source>Source address unavailable</source>
-            <translation>Source address unavailable</translation>
+            <translation>Adreça d' origen no disponible</translation>
         </message>
         <message>
             <source>%1 input addresses</source>
-            <translation>%1 input addresses</translation>
+            <translation>%1 adreces d'entrada</translation>
         </message>
         <message>
             <source>Show input addresses</source>
-            <translation>Show input addresses</translation>
+            <translation>Mostra les adreces d'entrada</translation>
         </message>
         <message>
             <source>Hide input addresses</source>
-            <translation>Hide input addresses</translation>
+            <translation>Oculta les adreces d' entrada</translation>
         </message>
         <message>
             <source>Some input addresses are unavailable.</source>
-            <translation>Some input addresses are unavailable.</translation>
+            <translation>Algunes adreces d'entrada no estan disponibles.</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is in the memory pool.</extracomment>
+            <translation>0/no confirmat, en memòria</translation>
+        </message>
+        <message>
+            <source>0/unconfirmed, not in memory pool</source>
+            <extracomment>Text explaining the current status of a transaction, shown in the status field of the details window for this transaction. This status represents an unconfirmed transaction that is not in the memory pool.</extracomment>
+            <translation>0/no confirmat, no a la memòria</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privadesa</translation>
+        </message>
+        <message>
+            <source>Bech32x private transaction</source>
+            <translation>Bech32x Transacció privada</translation>
+        </message>
+        <message>
+            <source>Private credit</source>
+            <translation>Crèdit privat</translation>
+        </message>
+        <message>
+            <source>Output index (vout)</source>
+            <translation>Índex de sortida (vout)</translation>
+        </message>
+        <message>
+            <source>Private debit</source>
+            <translation>Deute privat</translation>
+        </message>
+        <message>
+            <source>Private value balance</source>
+            <translation>Balanç de valor privat</translation>
+        </message>
+        <message>
+            <source>multiple recipients</source>
+            <translation>múltiples destinataris</translation>
+        </message>
+        <message>
+            <source>%1 (Certificate was not verified)</source>
+            <translation>%1 (No s'ha verificat el certificat)</translation>
         </message>
     </context>
     <context>
@@ -3810,7 +4461,7 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Nota privada Bech32x</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3818,23 +4469,31 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x a transparent</translation>
         </message>
         <message>
             <source>Private received</source>
-            <translation>Private received</translation>
+            <translation>Rebut en privat</translation>
         </message>
         <message>
             <source>Private sent</source>
-            <translation>Private sent</translation>
+            <translation>Enviat privat</translation>
         </message>
         <message>
             <source>Internal transfer</source>
-            <translation>Internal transfer</translation>
+            <translation>Transferència interna</translation>
         </message>
         <message>
             <source>own wallet</source>
-            <translation>own wallet</translation>
+            <translation>cartera pròpia</translation>
+        </message>
+        <message>
+            <source>Multiple recipients</source>
+            <translation>Múltiples receptors</translation>
+        </message>
+        <message>
+            <source>(n/a)</source>
+            <translation>(n/a)</translation>
         </message>
     </context>
     <context>
@@ -3988,6 +4647,15 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
             <source>to</source>
             <translation>a</translation>
         </message>
+        <message>
+            <source>Show in %1</source>
+            <extracomment>Transactions table context menu action to show the selected transaction in a third-party block explorer. %1 is a stand-in argument for the URL of the explorer.</extracomment>
+            <translation>Mostra en %1</translation>
+        </message>
+        <message>
+            <source>ID</source>
+            <translation>ID</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -4025,7 +4693,11 @@ Ves a Arxiu &gt; Obrir Cartera per a carregar cartera.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Importació o creació d'una cartera</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>Error</translation>
         </message>
     </context>
     <context>
@@ -4098,15 +4770,15 @@ Ves a Arxiu &gt; Obrir Cartera per a carregar cartera.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Les transaccions privades de Nito.network s'activen al bloc %1. Bloc actual:%2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Les transaccions privades de Nito.network no són actives en aquesta xarxa.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
-            <translation>Transaction creation failed!</translation>
+            <translation>La creació de la transacció ha fallat!</translation>
         </message>
     </context>
     <context>
@@ -4150,11 +4822,11 @@ Ves a Arxiu &gt; Obrir Cartera per a carregar cartera.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Frase de recuperació</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Mostra la frase de recuperació</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
@@ -4191,6 +4863,22 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>The recovery phrase controls the funds derived from its documented scope. Keep wallet.dat backups for V3 or imported transparent keys. Only reveal the phrase in a private place and store it offline.</source>
+            <translation>La frase de recuperació controla els fons derivats del seu àmbit documentat. Mantingui les còpies de seguretat de wallet.dat per a les claus transparents importades o V3. Només revela la frase en un lloc privat i deseu- la fora de línia.</translation>
+        </message>
+        <message>
+            <source>This wallet requires the BIP39 passphrase you saved separately. The passphrase is not shown here. Restoring with the recovery phrase alone opens a different wallet.</source>
+            <translation>Aquesta cartera requereix la contrasenya BIP39 que heu guardat per separat. La frase de contrasenya no es mostra aquí. Restaurar amb la frase de recuperació sol obre una cartera diferent.</translation>
+        </message>
+        <message>
+            <source>Write these words down in order. Anyone with this phrase can spend the funds it covers. A wallet upgraded from V3 still requires its wallet.dat backup for older transparent keys.</source>
+            <translation>Escriu aquestes paraules en ordre. Qualsevol amb aquesta frase pot gastar els fons que cobreix. Una cartera actualitzada de V3 encara requereix el seu backup wallet.dat per a claus transparents més antigues.</translation>
+        </message>
+        <message>
+            <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
+            <translation>BIP39 paraula de pas exigida: la paraula de passaport no es mostra ni s'emmagatzema amb aquestes paraules. Necessiteu la frase de passaport exacta guardada per separat; la frase de recuperació sola obre una cartera diferent.</translation>
         </message>
     </context>
     <context>
@@ -4920,6 +5608,10 @@ Continue?</translation>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
         </message>
+        <message>
+            <source>Wallet is locked.</source>
+            <translation>La cartera està tancada.</translation>
+        </message>
     </context>
     <context>
         <name>QPlatformTheme</name>
@@ -4961,6 +5653,33 @@ Continue?</translation>
         <message>
             <source>Hide Details...</source>
             <translation>Amaga els detalls...</translation>
+        </message>
+    </context>
+    <context>
+        <name>OptionsModel</name>
+        <message>
+            <source>Could not read setting "%1", %2.</source>
+            <translation>No s'ha pogut llegir la configuració "%1", %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrafficGraphWidget</name>
+        <message>
+            <source>kB/s</source>
+            <translation>kB/s</translation>
+        </message>
+    </context>
+    <context>
+        <name>WalletControllerActivity</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>%1
+%2%</source>
+            <translation>%1
+%2%</translation>
         </message>
     </context>
 </TS>
