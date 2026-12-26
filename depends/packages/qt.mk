@@ -5,7 +5,7 @@ $(package)_fallback_download_path=https://ftp.fau.de/qtproject/archive/qt/6.8/$(
 $(package)_file_name=qt-everywhere-opensource-src-$($(package)_version).tar.xz
 $(package)_sha256_hash=1da37a32a583e7856d6fc13357c8ff6ad3ef7b877b8d276713b85026426d5246
 $(package)_patches=md4c_reference_definition_init.patch mingw_no_cpp_winrt_warning.patch qhttpheaders_compare_views.patch qmimemagicrule_compare_views.patch static_xcb_dependencies.patch macos_modern_apis.patch CVE-2026-78253.patch CVE-2026-76151.patch CVE-2026-19248.patch
-$(package)_linux_dependencies=freetype fontconfig libxcb libxkbcommon libxcb_util libxcb_util_render libxcb_util_keysyms libxcb_util_image libxcb_util_wm libxcb_util_cursor
+$(package)_linux_dependencies=openssl_headers freetype fontconfig libxcb libxkbcommon libxcb_util libxcb_util_render libxcb_util_keysyms libxcb_util_image libxcb_util_wm libxcb_util_cursor
 ifeq ($(canonical_host),$(build))
 $(package)_darwin_dependencies=native_qt
 endif
@@ -30,7 +30,14 @@ $(package)_config_opts += $(if $(filter linux,$(host_os)),-no-pch)
 $(package)_config_opts += -no-dbus
 $(package)_config_opts += -no-icu
 $(package)_config_opts += -no-opengl
+# Windows and macOS have native TLS backends. On Linux, Qt resolves the
+# distribution's OpenSSL 3 at runtime and uses its system trust store.
+ifeq ($(host_os),linux)
+$(package)_config_opts += -openssl-runtime
+$(package)_cmake_opts += -DOPENSSL_INCLUDE_DIR=$(host_prefix)/qt-openssl/include
+else
 $(package)_config_opts += -no-openssl
+endif
 $(package)_config_opts += -no-feature-printsupport
 $(package)_config_opts += -no-feature-sql
 $(package)_config_opts += -qt-harfbuzz
@@ -284,7 +291,7 @@ define $(package)_postprocess_cmds
       qt_system_private="-lm -ldl -lpthread"; \
       ;; \
     mingw32) \
-      qt_system_private="-lversion -lwinmm -lws2_32 -ldwmapi -limm32 -lole32 -loleaut32 -luuid -luxtheme -lgdi32 -luser32 -lshell32 -ladvapi32 -lsetupapi -lcomdlg32 -lshlwapi -lshcore -lcrypt32 -liphlpapi -lnetapi32 -lwtsapi32 -lwinspool -lbcrypt -ldnsapi -ldwrite -ld2d1 -ld3d9 -ld3d11 -ldxgi -lsynchronization -lauthz -luserenv -lruntimeobject -lsecur32 -lwinhttp"; \
+      qt_system_private="-lversion -lwinmm -lws2_32 -ldwmapi -limm32 -lole32 -loleaut32 -luuid -luxtheme -lgdi32 -luser32 -lshell32 -ladvapi32 -lsetupapi -lcomdlg32 -lshlwapi -lshcore -lcrypt32 -liphlpapi -lnetapi32 -lwtsapi32 -lwinspool -lbcrypt -lncrypt -ldnsapi -ldwrite -ld2d1 -ld3d9 -ld3d11 -ldxgi -lsynchronization -lauthz -luserenv -lruntimeobject -lsecur32 -lwinhttp"; \
       ;; \
   esac && \
   qt_private_libs="$$$$qt_link_group_open$$$$qt_object_private$$$$qt_plugin_libs$$$$qt_libs $$$$qt_link_group_close $$$$qt_system_private" && \
