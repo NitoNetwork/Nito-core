@@ -193,7 +193,7 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         </message>
         <message>
             <source>Your wallet is about to be encrypted. </source>
-            <translation>Your wallet is about to be encrypted. </translation>
+            <translation>Ihre Wallet wird jetzt verschlüsselt. </translation>
         </message>
         <message>
             <source>Your wallet is now encrypted. </source>
@@ -405,7 +405,7 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         <message numerus="yes">
             <source>%n day(s)</source>
             <translation>
-                <numerusform>%nTag</numerusform>
+                <numerusform>%n Tag</numerusform>
                 <numerusform>%n Tage</numerusform>
             </translation>
         </message>
@@ -423,7 +423,7 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         <message numerus="yes">
             <source>%n year(s)</source>
             <translation>
-                <numerusform>%nJahr</numerusform>
+                <numerusform>%n Jahr</numerusform>
                 <numerusform>%n Jahre</numerusform>
             </translation>
         </message>
@@ -432,7 +432,7 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         <name>NitoGUI</name>
         <message>
             <source>&amp;Overview</source>
-            <translation>&amp;Uebersicht</translation>
+            <translation>Übe&amp;rsicht</translation>
         </message>
         <message>
             <source>Show general overview of wallet</source>
@@ -440,7 +440,7 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         </message>
         <message>
             <source>&amp;Transactions</source>
-            <translation>Und Überträgen </translation>
+            <translation>&amp;Transaktionen</translation>
         </message>
         <message>
             <source>Create a new wallet</source>
@@ -616,7 +616,7 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
             <extracomment>A substring of the tooltip.</extracomment>
             <translation>
                 <numerusform>%n aktive Verbindung zum Nito-Netzwerk</numerusform>
-                <numerusform>%n aktive Verbindung(en) zum Nito-Netzwerk</numerusform>
+                <numerusform>%n aktive Verbindungen zum Nito-Netzwerk</numerusform>
             </translation>
         </message>
         <message>
@@ -719,15 +719,15 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         </message>
         <message>
             <source>Show Recovery Phrase…</source>
-            <translation type="unfinished" />
+            <translation>Wiederherstellungsphrase anzeigen…</translation>
         </message>
         <message>
             <source>Show the wallet's BIP39 recovery phrase</source>
-            <translation>Show the wallet's BIP39 recovery phrase</translation>
+            <translation>Die BIP39-Wiederherstellungsphrase der Wallet anzeigen</translation>
         </message>
         <message>
             <source>Open Wallet</source>
-            <translation>Open Wallet</translation>
+            <translation>Wallet öffnen</translation>
         </message>
         <message>
             <source>&amp;Settings</source>
@@ -902,11 +902,11 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Wallet wiederherstellen</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Wallet &lt;b&gt;%1&lt;/b&gt; wird aus der Wiederherstellungsphrase wiederhergestellt…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -914,15 +914,15 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Wallet &lt;b&gt;%1&lt;/b&gt; wird aus der Sicherungsdatei wiederhergestellt...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Wiederherstellung der Wallet fehlgeschlagen</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Warnung bei der Wiederherstellung der Wallet</translation>
         </message>
     </context>
     <context>
@@ -1009,7 +1009,7 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         <message>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
-            <translation>Wallet wiederherstellen...</translation>
+            <translation>Wallet wiederherstellen</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
@@ -1019,17 +1019,17 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         <message>
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
-            <translation>Wallet Wiederherstellung fehlgeschlagen</translation>
+            <translation>Wiederherstellung der Wallet fehlgeschlagen</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
-            <translation>Wallet Wiederherstellungs Warnung</translation>
+            <translation>Warnung bei der Wiederherstellung der Wallet</translation>
         </message>
         <message>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation>Wallet Wiederherstellungs Nachricht</translation>
+            <translation>Wallet-Wiederherstellung</translation>
         </message>
     </context>
     <context>
@@ -1120,15 +1120,15 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         </message>
         <message>
             <source>Create this wallet from a BIP39 recovery phrase. The wallet restores currently spendable funds first; full visible history can be rebuilt from the Transactions page after it opens.</source>
-            <translation>Create this wallet from a BIP39 recovery phrase. The wallet restores currently spendable funds first; full visible history can be rebuilt from the Transactions page after it opens.</translation>
+            <translation>Diese Wallet aus einer BIP39-Wiederherstellungsphrase erstellen. Zunächst wird das derzeit verfügbare Guthaben wiederhergestellt. Nach dem Öffnen der Wallet können Sie unter „Transaktionen“ den gesamten sichtbaren Verlauf neu aufbauen.</translation>
         </message>
         <message>
             <source>Recovery phrase</source>
-            <translation type="unfinished" />
+            <translation>Wiederherstellungsphrase</translation>
         </message>
         <message>
             <source>Restore</source>
-            <translation type="unfinished" />
+            <translation>Wiederherstellen</translation>
         </message>
         <message>
             <source>Restore from recovery phrase</source>
@@ -1136,31 +1136,31 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         </message>
         <message>
             <source>word1 word2 ... word12/24</source>
-            <translation type="unfinished" />
+            <translation>Wort1 Wort2 ... Wort12/24</translation>
         </message>
         <message>
             <source>Create or Restore Wallet</source>
-            <translation>Create or Restore Wallet</translation>
+            <translation>Wallet erstellen oder wiederherstellen</translation>
         </message>
         <message>
             <source>Create a new wallet or restore an existing wallet.</source>
-            <translation>Create a new wallet or restore an existing wallet.</translation>
+            <translation>Erstellen Sie eine neue Wallet oder stellen Sie eine bestehende Wallet wieder her.</translation>
         </message>
         <message>
             <source>Provide a wallet name, then choose how to continue.</source>
-            <translation>Provide a wallet name, then choose how to continue.</translation>
+            <translation>Geben Sie einen Namen für die Wallet ein und wählen Sie dann, wie Sie fortfahren möchten.</translation>
         </message>
         <message>
             <source>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</source>
-            <translation>Restore this wallet from an existing wallet.dat backup file. This keeps the wallet history stored in that file.</translation>
+            <translation>Diese Wallet aus einer vorhandenen Sicherungsdatei (wallet.dat) wiederherstellen. Der in der Datei gespeicherte Transaktionsverlauf bleibt erhalten.</translation>
         </message>
         <message>
             <source>Restore from wallet.dat file</source>
-            <translation>Restore from wallet.dat file</translation>
+            <translation>Aus wallet.dat wiederherstellen</translation>
         </message>
         <message>
             <source>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</source>
-            <translation>Enter 12 or 24 BIP39 English words separated by spaces. This restores currently spendable funds. Older spent transaction history is not imported during seed restore; use the Transactions page after the wallet opens if you want to rebuild visible history.</translation>
+            <translation>Geben Sie 12 oder 24 englische BIP39-Wörter ein, getrennt durch Leerzeichen. Damit wird das derzeit verfügbare Guthaben wiederhergestellt. Der Verlauf früherer Ausgaben wird bei der Wiederherstellung aus dem Seed nicht importiert. Nach dem Öffnen der Wallet können Sie den sichtbaren Verlauf unter „Transaktionen“ neu aufbauen.</translation>
         </message>
     </context>
     <context>
@@ -1427,7 +1427,7 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         </message>
         <message>
             <source>Unknown...</source>
-            <translation>Unknown...</translation>
+            <translation>Unbekannt...</translation>
         </message>
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
@@ -1585,7 +1585,7 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         <message>
             <source>Enable &amp;PSBT controls</source>
             <extracomment>An options window setting to enable PSBT controls.</extracomment>
-            <translation>&amp;PBST-Kontrollen aktivieren</translation>
+            <translation>&amp;PSBT-Kontrollen aktivieren</translation>
         </message>
         <message>
             <source>Whether to show PSBT controls.</source>
@@ -1781,19 +1781,19 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         </message>
         <message>
             <source>Enable private Bech32x receiving addresses</source>
-            <translation>Enable private Bech32x receiving addresses</translation>
+            <translation>Private Bech32x-Empfangsadressen aktivieren</translation>
         </message>
         <message>
             <source>Enable Legacy/P2SH receiving addresses</source>
-            <translation type="unfinished" />
+            <translation>Legacy- und P2SH-Empfangsadressen aktivieren</translation>
         </message>
         <message>
             <source>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</source>
-            <translation>Show Bech32x private receiving addresses, private balances and private balance controls after the activation block.</translation>
+            <translation>Bech32x-Empfangsadressen, private Salden und private Saldensteuerungen nach dem Aktivierungsblock anzeigen.</translation>
         </message>
         <message>
             <source>Show Legacy (P2PKH) and P2SH-SegWit in the receiving address type selector.</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH) und P2SH-SegWit bei der Auswahl des Empfangsadresstyps anzeigen.</translation>
         </message>
         <message>
             <source>Threads for Orchard proofs</source>
@@ -1863,11 +1863,11 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparent:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Your current total balance</source>
@@ -1903,7 +1903,7 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         </message>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
-            <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+            <translation>Wallet-Scan läuft. Transparente und private Salden werden möglicherweise noch geladen.</translation>
         </message>
     </context>
     <context>
@@ -2778,31 +2778,31 @@ Für weitere Informationen über diese Konsole, tippe %6.
         </message>
         <message>
             <source>Generates a private Bech32x receiving address starting with nito1x.</source>
-            <translation>Generates a private Bech32x receiving address starting with nito1x.</translation>
+            <translation>Erzeugt eine private Bech32x-Empfangsadresse, die mit nito1x beginnt.</translation>
         </message>
         <message>
             <source>Generates a P2SH-wrapped SegWit address starting with 3.</source>
-            <translation type="unfinished" />
+            <translation>Erzeugt eine in P2SH eingebettete SegWit-Adresse, die mit 3 beginnt.</translation>
         </message>
         <message>
             <source>Generates a legacy address starting with 1.</source>
-            <translation type="unfinished" />
+            <translation>Erzeugt eine Legacy-Adresse, die mit 1 beginnt.</translation>
         </message>
         <message>
             <source>Generates a native segwit address.</source>
-            <translation type="unfinished" />
+            <translation>Erzeugt eine native SegWit-Adresse.</translation>
         </message>
         <message>
             <source>Legacy (P2PKH)</source>
-            <translation type="unfinished" />
+            <translation>Legacy (P2PKH)</translation>
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Private Transaktionen auf Nito.network werden ab Block %1 aktiviert. Aktueller Block: %2.</translation>
         </message>
         <message>
             <source>P2SH-SegWit</source>
-            <translation type="unfinished" />
+            <translation>P2SH-SegWit</translation>
         </message>
     </context>
     <context>
@@ -2935,7 +2935,7 @@ Für weitere Informationen über diese Konsole, tippe %6.
         </message>
         <message>
             <source>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</source>
-            <translation>Spend Bech32x private notes. Leave unchecked to spend transparent UTXOs.</translation>
+            <translation>Private Bech32x-Notizen ausgeben. Deaktiviert lassen, um transparente UTXOs auszugeben.</translation>
         </message>
         <message>
             <source>Use private balance</source>
@@ -3035,11 +3035,11 @@ Hinweis: Da die Gebühr auf Basis der Bytes berechnet wird, führt eine Gebühre
         </message>
         <message>
             <source>Transparent:</source>
-            <translation type="unfinished" />
+            <translation>Transparent:</translation>
         </message>
         <message>
             <source>Private:</source>
-            <translation>Private:</translation>
+            <translation>Privat:</translation>
         </message>
         <message>
             <source>Available:</source>
@@ -3079,11 +3079,11 @@ Hinweis: Da die Gebühr auf Basis der Bytes berechnet wird, führt eine Gebühre
         </message>
         <message>
             <source>Private balance</source>
-            <translation>Private balance</translation>
+            <translation>Privates Guthaben</translation>
         </message>
         <message>
             <source>Transparent balance</source>
-            <translation type="unfinished" />
+            <translation>Transparentes Guthaben</translation>
         </message>
         <message>
             <source>%1 (%2 blocks)</source>
@@ -3700,8 +3700,8 @@ Hinweis: Da die Gebühr auf Basis der Bytes berechnet wird, führt eine Gebühre
         <message numerus="yes">
             <source>matures in %n more block(s)</source>
             <translation>
-                <numerusform>reift noch %n weiteren Block</numerusform>
-                <numerusform>reift noch %n weitere Blöcken</numerusform>
+                <numerusform>reift nach %n weiterem Block</numerusform>
+                <numerusform>reift nach %n weiteren Blöcken</numerusform>
             </translation>
         </message>
         <message>
@@ -3916,7 +3916,7 @@ Hinweis: Da die Gebühr auf Basis der Bytes berechnet wird, führt eine Gebühre
         </message>
         <message>
             <source>Bech32x private note</source>
-            <translation>Bech32x private note</translation>
+            <translation>Private Bech32x-Note</translation>
         </message>
         <message>
             <source>Transparent to Bech32x</source>
@@ -3924,7 +3924,7 @@ Hinweis: Da die Gebühr auf Basis der Bytes berechnet wird, führt eine Gebühre
         </message>
         <message>
             <source>Bech32x to transparent</source>
-            <translation>Bech32x to transparent</translation>
+            <translation>Bech32x zu transparent</translation>
         </message>
         <message>
             <source>Private received</source>
@@ -4140,7 +4140,7 @@ Gehen Sie zu Datei &gt; Wallet Öffnen, um eine Wallet zu laden.
         </message>
         <message>
             <source>Import or create a wallet</source>
-            <translation>Import or create a wallet</translation>
+            <translation>Wallet importieren oder erstellen</translation>
         </message>
     </context>
     <context>
@@ -4213,11 +4213,11 @@ Gehen Sie zu Datei &gt; Wallet Öffnen, um eine Wallet zu laden.
         </message>
         <message>
             <source>Nito.network private transactions activate at block %1. Current block: %2.</source>
-            <translation>Nito.network private transactions activate at block %1. Current block: %2.</translation>
+            <translation>Private Transaktionen auf Nito.network werden ab Block %1 aktiviert. Aktueller Block: %2.</translation>
         </message>
         <message>
             <source>Nito.network private transactions are not active on this network.</source>
-            <translation>Nito.network private transactions are not active on this network.</translation>
+            <translation>Private Transaktionen auf Nito.network sind in diesem Netzwerk nicht aktiviert.</translation>
         </message>
         <message>
             <source>Transaction creation failed!</source>
@@ -4265,47 +4265,47 @@ Gehen Sie zu Datei &gt; Wallet Öffnen, um eine Wallet zu laden.
         </message>
         <message>
             <source>Recovery Phrase</source>
-            <translation>Recovery Phrase</translation>
+            <translation>Wiederherstellungsphrase</translation>
         </message>
         <message>
             <source>Show Recovery Phrase</source>
-            <translation>Show Recovery Phrase</translation>
+            <translation>Wiederherstellungsphrase anzeigen</translation>
         </message>
         <message>
             <source>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</source>
-            <translation>Write these words down in order. Anyone with this phrase can spend funds derived from this wallet seed.</translation>
+            <translation>Schreiben Sie diese Wörter in der angegebenen Reihenfolge auf. Wer diese Phrase kennt, kann das aus diesem Wallet-Seed abgeleitete Guthaben ausgeben.</translation>
         </message>
         <message>
             <source>Rebuild &amp;Transaction History</source>
-            <translation>Rebuild &amp;Transaction History</translation>
+            <translation>Transaktions&amp;verlauf neu aufbauen</translation>
         </message>
         <message>
             <source>Rebuild this wallet's full sent and received transaction history from its recovery phrase</source>
-            <translation>Rebuild this wallet's full sent and received transaction history from its recovery phrase</translation>
+            <translation>Baut den vollständigen Sende- und Empfangsverlauf dieses Wallets aus seiner Wiederherstellungsphrase neu auf</translation>
         </message>
         <message>
             <source>Rebuild Transaction History</source>
-            <translation>Rebuild Transaction History</translation>
+            <translation>Transaktionsverlauf neu aufbauen</translation>
         </message>
         <message>
             <source>This will scan the blockchain to rebuild the wallet's full sent and received transaction history. Available funds stay spendable during the rebuild, but the transaction list may change when it completes.
 
 Continue?</source>
-            <translation>This will scan the blockchain to rebuild the wallet's full sent and received transaction history. Available funds stay spendable during the rebuild, but the transaction list may change when it completes.
+            <translation>Dadurch wird die Blockchain durchsucht, um den vollständigen Sende- und Empfangsverlauf des Wallets neu aufzubauen. Verfügbare Guthaben bleiben währenddessen ausgabefähig, aber die Transaktionsliste kann sich nach Abschluss ändern.
 
-Continue?</translation>
+Fortfahren?</translation>
         </message>
         <message>
             <source>Wallet transaction history was rebuilt through block %1.</source>
-            <translation>Wallet transaction history was rebuilt through block %1.</translation>
+            <translation>Der Wallet-Transaktionsverlauf wurde bis Block %1 neu aufgebaut.</translation>
         </message>
         <message>
             <source>Wallet transaction history was already complete through block %1.</source>
-            <translation>Wallet transaction history was already complete through block %1.</translation>
+            <translation>Der Wallet-Transaktionsverlauf war bereits bis Block %1 vollständig.</translation>
         </message>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
-            <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+            <translation>Die Wiederherstellungsphrase ermöglicht die vollständige Kontrolle über das Guthaben dieser Wallet. Zeigen Sie die Phrase nur an einem geschützten Ort an und bewahren Sie sie offline auf.</translation>
         </message>
     </context>
     <context>
@@ -4679,7 +4679,7 @@ Die Sicherung der Wallet kann nicht wiederhergestellt werden.</translation>
         </message>
         <message>
             <source>Dump file %s does not exist.</source>
-            <translation>Speicherauszugsdatei %sexistiert nicht.</translation>
+            <translation>Speicherauszugsdatei %s existiert nicht.</translation>
         </message>
         <message>
             <source>Error committing db txn for wallet transactions removal</source>
@@ -4900,7 +4900,7 @@ Berechnet: %s, erwartet: %s</translation>
         </message>
         <message>
             <source>Invalid amount for %s=&lt;amount&gt;: '%s' (must be at least %s)</source>
-            <translation>Ungültiger Betrag für %s=&lt;amount&gt;: '%s' (muss mindestens %ssein)</translation>
+            <translation>Ungültiger Betrag für %s=&lt;amount&gt;: '%s' (muss mindestens %s sein)</translation>
         </message>
         <message>
             <source>Invalid amount for %s=&lt;amount&gt;: '%s'</source>
@@ -5049,7 +5049,7 @@ Verifikations-Error: %s</translation>
         </message>
         <message>
             <source>The specified config file %s does not exist</source>
-            <translation>Die angegebene Konfigurationsdatei %sexistiert nicht</translation>
+            <translation>Die angegebene Konfigurationsdatei %s existiert nicht</translation>
         </message>
         <message>
             <source>The transaction amount is too small to pay the fee</source>
@@ -5213,107 +5213,107 @@ Verifikations-Error: %s</translation>
         </message>
         <message>
             <source>A wallet restored from a recovery phrase cannot use an external signer.</source>
-            <translation>A wallet restored from a recovery phrase cannot use an external signer.</translation>
+            <translation>Eine aus einer Wiederherstellungsphrase wiederhergestellte Wallet kann keinen externen Unterzeichner verwenden.</translation>
         </message>
         <message>
             <source>A wallet restored from a recovery phrase must have private keys enabled.</source>
-            <translation>A wallet restored from a recovery phrase must have private keys enabled.</translation>
+            <translation>Für die Wiederherstellung einer Wallet aus einer Wiederherstellungsphrase müssen private Schlüssel aktiviert sein.</translation>
         </message>
         <message>
             <source>BIP39 mnemonic entropy is not valid Nito HD seed key material.</source>
-            <translation>BIP39 mnemonic entropy is not valid Nito HD seed key material.</translation>
+            <translation>Die Entropie der BIP39-Wiederherstellungsphrase eignet sich nicht als Schlüsselmaterial für einen Nito-HD-Seed.</translation>
         </message>
         <message>
             <source>Current spendable balance discovered.</source>
-            <translation>Current spendable balance discovered.</translation>
+            <translation>Derzeit verfügbares Guthaben ermittelt.</translation>
         </message>
         <message>
             <source>Discovering current spendable balance...</source>
-            <translation>Discovering current spendable balance...</translation>
+            <translation>Derzeit verfügbares Guthaben wird ermittelt...</translation>
         </message>
         <message>
             <source>Expected a BIP39 English mnemonic with 12 or 24 words, got %u words.</source>
-            <translation>Expected a BIP39 English mnemonic with 12 or 24 words, got %u words.</translation>
+            <translation>Die BIP39-Wiederherstellungsphrase muss 12 oder 24 englische Wörter enthalten. Eingegeben wurden %u Wörter.</translation>
         </message>
         <message>
             <source>Invalid BIP39 mnemonic checksum.</source>
-            <translation>Invalid BIP39 mnemonic checksum.</translation>
+            <translation>Ungültige Prüfsumme der BIP39-Wiederherstellungsphrase.</translation>
         </message>
         <message>
             <source>Nito.network mnemonic export requires 16-byte or 32-byte BIP39 entropy.</source>
-            <translation>Nito.network mnemonic export requires 16-byte or 32-byte BIP39 entropy.</translation>
+            <translation>Für den Export der Wiederherstellungsphrase benötigt Nito.network 16 oder 32 Byte BIP39-Entropie.</translation>
         </message>
         <message>
             <source>Nito.network mnemonic export requires a 32-byte HD seed metadata key.</source>
-            <translation>Nito.network mnemonic export requires a 32-byte HD seed metadata key.</translation>
+            <translation>Für den Export der Wiederherstellungsphrase benötigt Nito.network einen 32 Byte langen Schlüssel für die Metadaten des HD-Seeds.</translation>
         </message>
         <message>
             <source>Nito.network mnemonic metadata requires 12-word or 24-word BIP39 entropy.</source>
-            <translation>Nito.network mnemonic metadata requires 12-word or 24-word BIP39 entropy.</translation>
+            <translation>Die Metadaten der Nito.network-Wiederherstellungsphrase erfordern die BIP39-Entropie einer Phrase mit 12 oder 24 Wörtern.</translation>
         </message>
         <message>
             <source>Nito.network mnemonic seed metadata checksum is invalid.</source>
-            <translation>Nito.network mnemonic seed metadata checksum is invalid.</translation>
+            <translation>Die Prüfsumme der Seed-Metadaten der Nito.network-Wiederherstellungsphrase ist ungültig.</translation>
         </message>
         <message>
             <source>Preparing wallet recovery...</source>
-            <translation type="unfinished" />
+            <translation>Wiederherstellung der Wallet wird vorbereitet...</translation>
         </message>
         <message>
             <source>Restoring private balance...</source>
-            <translation>Restoring private balance...</translation>
+            <translation>Privates Guthaben wird wiederhergestellt...</translation>
         </message>
         <message>
             <source>This descriptor wallet does not contain exportable Nito.network seed metadata. Create a new wallet from a recovery phrase before using dumpmnemonic.</source>
-            <translation>This descriptor wallet does not contain exportable Nito.network seed metadata. Create a new wallet from a recovery phrase before using dumpmnemonic.</translation>
+            <translation>Diese Deskriptor-Wallet enthält keine exportierbaren Nito.network-Seed-Metadaten. Erstellen Sie eine neue Wallet aus einer Wiederherstellungsphrase, bevor Sie dumpmnemonic verwenden.</translation>
         </message>
         <message>
             <source>Unable to access the Nito.network wallet seed. Unlock the wallet or restore from the recovery phrase.</source>
-            <translation>Unable to access the Nito.network wallet seed. Unlock the wallet or restore from the recovery phrase.</translation>
+            <translation>Zugriff auf den Seed der Nito.network-Wallet fehlgeschlagen. Entsperren Sie die Wallet oder stellen Sie sie mit der Wiederherstellungsphrase wieder her.</translation>
         </message>
         <message>
             <source>Unknown BIP39 English mnemonic word: %s</source>
-            <translation>Unknown BIP39 English mnemonic word: %s</translation>
+            <translation>Unbekanntes Wort in der englischen BIP39-Wiederherstellungsphrase: %s</translation>
         </message>
         <message>
             <source>Wallet created but could not be unlocked to restore the recovery phrase.</source>
-            <translation>Wallet created but could not be unlocked to restore the recovery phrase.</translation>
+            <translation>Die Wallet wurde erstellt, konnte aber zur Wiederherstellung aus der Wiederherstellungsphrase nicht entsperrt werden.</translation>
         </message>
         <message>
             <source>Wallet created but recovery phrase restore failed: %s</source>
-            <translation>Wallet created but recovery phrase restore failed: %s</translation>
+            <translation>Die Wallet wurde erstellt, aber die Wiederherstellung aus der Wiederherstellungsphrase ist fehlgeschlagen: %s</translation>
         </message>
         <message>
             <source>Wallet recovery complete.</source>
-            <translation type="unfinished" />
+            <translation>Wiederherstellung der Wallet abgeschlossen.</translation>
         </message>
         <message>
             <source>Wallet restored from recovery phrase but could not be opened.</source>
-            <translation>Wallet restored from recovery phrase but could not be opened.</translation>
+            <translation>Die Wallet wurde aus der Wiederherstellungsphrase wiederhergestellt, konnte aber nicht geöffnet werden.</translation>
         </message>
         <message>
             <source>Wallet restored from recovery phrase, but current UTXO discovery could not complete. Current transparent balance may be incomplete until you rescan.</source>
-            <translation>Wallet restored from recovery phrase, but current UTXO discovery could not complete. Current transparent balance may be incomplete until you rescan.</translation>
+            <translation>Die Wallet wurde aus der Wiederherstellungsphrase wiederhergestellt, aber die Suche nach aktuellen UTXOs konnte nicht abgeschlossen werden. Das transparente Guthaben ist bis zu einem erneuten Scan möglicherweise unvollständig.</translation>
         </message>
         <message>
             <source>Wallet restored from recovery phrase, but current UTXO discovery could not start because another rescan is already running.</source>
-            <translation>Wallet restored from recovery phrase, but current UTXO discovery could not start because another rescan is already running.</translation>
+            <translation>Die Wallet wurde aus der Wiederherstellungsphrase wiederhergestellt, aber die Suche nach aktuellen UTXOs konnte nicht gestartet werden, weil bereits ein anderer Scan läuft.</translation>
         </message>
         <message>
             <source>Wallet restored from recovery phrase, but current UTXO discovery was aborted. Current transparent balance may be incomplete until you rescan.</source>
-            <translation>Wallet restored from recovery phrase, but current UTXO discovery was aborted. Current transparent balance may be incomplete until you rescan.</translation>
+            <translation>Die Wallet wurde aus der Wiederherstellungsphrase wiederhergestellt, aber die Suche nach aktuellen UTXOs wurde abgebrochen. Das transparente Guthaben ist bis zu einem erneuten Scan möglicherweise unvollständig.</translation>
         </message>
         <message>
             <source>Wallet restored from recovery phrase, but current UTXO discovery was skipped because the chain height is not available yet. Keep the node running until it is synced, then rescan.</source>
-            <translation>Wallet restored from recovery phrase, but current UTXO discovery was skipped because the chain height is not available yet. Keep the node running until it is synced, then rescan.</translation>
+            <translation>Die Wallet wurde aus der Wiederherstellungsphrase wiederhergestellt. Die Suche nach aktuellen UTXOs wurde übersprungen, weil die aktuelle Blockhöhe noch nicht verfügbar ist. Lassen Sie den Knoten laufen, bis er synchronisiert ist, und starten Sie dann einen erneuten Scan.</translation>
         </message>
         <message>
             <source>Wallet restored from recovery phrase, but private balance recovery could not complete. Current private balance may be incomplete until the wallet rescans private notes.</source>
-            <translation>Wallet restored from recovery phrase, but private balance recovery could not complete. Current private balance may be incomplete until the wallet rescans private notes.</translation>
+            <translation>Die Wallet wurde aus der Wiederherstellungsphrase wiederhergestellt, aber die Wiederherstellung des privaten Guthabens konnte nicht abgeschlossen werden. Das private Guthaben ist möglicherweise unvollständig, bis die Wallet die privaten Notes erneut überprüft hat.</translation>
         </message>
         <message>
             <source>Wallet restored from recovery phrase, but private balance recovery was aborted. Current private balance may be incomplete until the wallet rescans private notes.</source>
-            <translation>Wallet restored from recovery phrase, but private balance recovery was aborted. Current private balance may be incomplete until the wallet rescans private notes.</translation>
+            <translation>Die Wallet wurde aus der Wiederherstellungsphrase wiederhergestellt, aber die Wiederherstellung des privaten Guthabens wurde abgebrochen. Das private Guthaben ist möglicherweise unvollständig, bis die Wallet die privaten Notes erneut überprüft hat.</translation>
         </message>
         <message>
             <source>No spendable private notes are available.</source>
@@ -5345,27 +5345,27 @@ Verifikations-Error: %s</translation>
         </message>
         <message>
             <source>Rebuilding transaction history...</source>
-            <translation>Rebuilding transaction history...</translation>
+            <translation>Transaktionsverlauf wird neu aufgebaut...</translation>
         </message>
         <message>
             <source>The transparent history index is not available. Restart Nito Core with -transparenthistoryindex=1 before rebuilding wallet history.</source>
-            <translation>The transparent history index is not available. Restart Nito Core with -transparenthistoryindex=1 before rebuilding wallet history.</translation>
+            <translation>Der transparente Verlaufsindex ist nicht verfügbar. Starten Sie Nito Core mit -transparenthistoryindex=1 neu, bevor Sie den Wallet-Verlauf neu aufbauen.</translation>
         </message>
         <message>
             <source>The transparent history index is being prepared. Progress: %.1f%% (%d/%d). Try again in a few minutes.</source>
-            <translation>The transparent history index is being prepared. Progress: %.1f%% (%d/%d). Try again in a few minutes.</translation>
+            <translation>Der transparente Verlaufsindex wird vorbereitet. Fortschritt: %.1f%% (%d/%d). Versuchen Sie es in einigen Minuten erneut.</translation>
         </message>
         <message>
             <source>The private wallet index is not available. Restart Nito Core with private wallet indexing enabled (-orchardindex=1) before rebuilding private transaction history.</source>
-            <translation>The private wallet index is not available. Restart Nito Core with private wallet indexing enabled (-orchardindex=1) before rebuilding private transaction history.</translation>
+            <translation>Der private Wallet-Index ist nicht verfügbar. Starten Sie Nito Core mit aktivierter privater Wallet-Indexierung (-orchardindex=1) neu, bevor Sie den privaten Transaktionsverlauf neu aufbauen.</translation>
         </message>
         <message>
             <source>The private wallet index is being prepared. Progress: %.1f%% (%d/%d). Try again in a few minutes before rebuilding private transaction history.</source>
-            <translation>The private wallet index is being prepared. Progress: %.1f%% (%d/%d). Try again in a few minutes before rebuilding private transaction history.</translation>
+            <translation>Der private Wallet-Index wird vorbereitet. Fortschritt: %.1f%% (%d/%d). Versuchen Sie es in einigen Minuten erneut, bevor Sie den privaten Transaktionsverlauf neu aufbauen.</translation>
         </message>
         <message>
             <source>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</source>
-            <translation>Private receiving address metadata is not available yet for this encrypted wallet. Unlock the wallet once or restore it from the recovery phrase to prepare private receiving addresses.</translation>
+            <translation>Metadaten für private Empfangsadressen sind für dieses verschlüsselte Wallet noch nicht verfügbar. Entsperren Sie das Wallet einmal oder stellen Sie es aus der Wiederherstellungsphrase wieder her, um private Empfangsadressen vorzubereiten.</translation>
         </message>
         <message>
             <source>Private transaction would exceed the maximum Orchard action count.</source>
