@@ -1038,6 +1038,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>זוהו כמה התקני חתימה חיצוניים. יש לחבר התקן אחד בלבד בכל פעם.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -1070,6 +1074,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
             <translation>שחזור ארנק</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>הארנק שוחזר בהצלחה.</translation>
         </message>
     </context>
     <context>
@@ -3021,6 +3029,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Create Unsigned</source>
             <translation>יצירת לא חתומה</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ביטול</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>הצגת פרטים...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>הסתרת פרטים...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -4333,5 +4353,47 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>אישור</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ביטול</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>סגירה</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;כן</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;לא</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>איפוס</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>הפסקה</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>הצגת פרטים...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>הסתרת פרטים...</translation>
+        </message>
     </context>
 </TS>

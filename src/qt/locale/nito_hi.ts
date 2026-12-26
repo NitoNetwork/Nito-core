@@ -701,6 +701,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>हस्ताक्षर करने के लिए एक से अधिक बाहरी डिवाइस मिले हैं। कृपया एक बार में केवल एक डिवाइस जोड़ें।</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -804,6 +808,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;रद्द करें</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;ठीक है</translation>
+        </message>
     </context>
     <context>
         <name>PSBTOperationsDialog</name>
@@ -827,6 +843,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>or</source>
             <translation>और</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
         </message>
     </context>
     <context>
@@ -2057,6 +2077,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Create Unsigned</source>
             <translation>अहस्ताक्षरित बनाएं</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>विवरण दिखाएँ...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>विवरण छिपाएँ...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -2713,6 +2745,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -3029,6 +3065,55 @@ The wallet might have been tampered with or created with malicious intent.
         <message>
             <source>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</source>
             <translation>Recent transactions may not yet be visible, and therefore your wallet's balance might be incorrect. This information will be correct once your wallet has finished synchronizing with the Nito network, as detailed below.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ठीक है</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>हाँ (&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>नहीं (&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>रीसेट करें</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>रोकें</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>विवरण दिखाएँ...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>विवरण छिपाएँ...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>वॉलेट सफलतापूर्वक बहाल कर दिया गया है।</translation>
         </message>
     </context>
 </TS>

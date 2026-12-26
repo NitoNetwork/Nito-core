@@ -445,12 +445,28 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limita los hilos de CPU para generar pruebas de transacciones privadas. El modo automático usa hasta %1 hilos disponibles.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Cancelar</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
+        </message>
     </context>
     <context>
         <name>PSBTOperationsDialog</name>
         <message>
             <source>Sends %1 to %2</source>
             <translation>Envía %1 a %2</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Cerrar</translation>
         </message>
     </context>
     <context>
@@ -489,6 +505,18 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
         <message>
             <source>Node window - [%1]</source>
             <translation>Ventana de nodo - [%1]</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Restablecer</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Sí</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>No</translation>
         </message>
     </context>
     <context>
@@ -1023,6 +1051,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -1074,11 +1106,11 @@ Continue?</translation>
         <name>CreateWalletActivity</name>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Restaurar monedero</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Restaurando el monedero &lt;b&gt;%1&lt;/b&gt; desde la frase de recuperación…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1086,15 +1118,19 @@ Continue?</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Restaurando el monedero &lt;b&gt;%1&lt;/b&gt; desde el archivo de copia de seguridad...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Fallo al restaurar monedero</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Advertencia al restaurar monedero</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Se han detectado varios firmantes externos. Conecte un solo dispositivo a la vez.</translation>
         </message>
     </context>
     <context>
@@ -1145,5 +1181,97 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Cerrar</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Sí</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;No</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Restablecer</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Interrumpir</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostrar detalles...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ocultar detalles...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>El monedero se ha restaurado correctamente.</translation>
+        </message>
+        <message>
+            <source>Restore Wallet</source>
+            <translation>Restaurar monedero</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Restaurando monedero &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>Restore wallet failed</source>
+            <translation>Fallo al restaurar monedero</translation>
+        </message>
+        <message>
+            <source>Restore wallet warning</source>
+            <translation>Advertencia al restaurar monedero</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <translation>Mensaje al restaurar monedero</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostrar detalles...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ocultar detalles...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Enviar</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Crear sin firmar</translation>
+        </message>
     </context>
 </TS>

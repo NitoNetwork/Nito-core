@@ -1057,6 +1057,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Našlo sa viacero externých podpisovacích zariadení. Pripojte vždy iba jedno zariadenie.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1112,6 +1116,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Správa o obnovení peňaženky</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Peňaženka bola úspešne obnovená.</translation>
         </message>
     </context>
     <context>
@@ -1855,6 +1863,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -3436,6 +3448,18 @@ Poznámka: Keďže poplatok je počítaný za bajt, poplatok pri sadzbe "100 sat
         <message>
             <source>Create Unsigned</source>
             <translation>Vytvoriť bez podpisu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Zobraziť podrobnosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skryť podrobnosti...</translation>
         </message>
     </context>
     <context>
@@ -5088,6 +5112,48 @@ S peňaženkou mohlo byť manipulované alebo mohla byť vytvorená s úmyselne 
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavrieť</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Áno</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nie</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Obnoviť pôvodné nastavenia</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Prerušiť</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Zobraziť podrobnosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skryť podrobnosti...</translation>
         </message>
     </context>
 </TS>

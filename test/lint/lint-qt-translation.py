@@ -397,11 +397,56 @@ def private_send_errors(path, root):
                 yield f"{label}: changed Qt placeholders"
 
 
+def dialog_translation_errors(path, root):
+    """Qt looks up standard button labels in its own contexts, even in Nito dialogs."""
+    required = {
+        "QPlatformTheme": {"OK", "Cancel", "Close", "&Yes", "&No", "Reset", "Abort"},
+        "QMessageBox": {"Show Details...", "Hide Details..."},
+        "OptionsDialog": {"Cancel", "&Cancel", "&OK"},
+        "PSBTOperationsDialog": {"Close"},
+        "RPCConsole": {"&Reset", "Yes", "No"},
+        "SendCoinsDialog": {"Cancel"},
+        "SendConfirmationDialog": {"Send", "Create Unsigned", "Cancel", "Show Details...", "Hide Details..."},
+        "WalletView": {"Cancel"},
+        "CreateWalletActivity": {"More than one external signer found. Please connect only one at a time."},
+        "RestoreWalletActivity": {"Wallet restored successfully."},
+    }
+    if path.name in TOP_TRANSLATION_FILES:
+        for context in ("CreateWalletActivity", "RestoreWalletActivity"):
+            required[context].update({"Restore Wallet", "Restore wallet failed", "Restore wallet warning"})
+        required["CreateWalletActivity"].update({
+            "Restoring available funds for Wallet <b>%1</b> from recovery phrase...",
+            "Restoring Wallet <b>%1</b> from backup file...",
+        })
+        required["RestoreWalletActivity"].update({"Restoring Wallet <b>%1</b>…", "Restore wallet message"})
+    if locale_base(path) == "de":
+        required["NitoGUI"] = {"&Overview"}
+    messages = {
+        (context.findtext("name"), message.findtext("source")): message.find("translation")
+        for context in root.findall("context") if context.findtext("name") in required
+        for message in context.findall("message") if not message.findtext("comment")
+    }
+    for context, sources in required.items():
+        for source in sorted(sources):
+            entry = messages.get((context, source))
+            label = f"{path}: {context}: {source}"
+            if entry is None or entry.get("type") or not (entry.text or "").strip():
+                yield f"{label}: missing or inactive translation"
+            elif source == "&Overview" and entry.text.replace("&", "") != "Übersicht":
+                yield f"{label}: expected Übersicht with an umlaut"
+            elif "<b>%1</b>" in source and entry.text.count("<b>%1</b>") != 1:
+                yield f"{label}: missing or repeated wallet name"
+            elif (locale_base(path) != "en" and entry.text.strip() == source
+                  and source not in {"OK", "&OK", "No", "&No", "&Reset"}):
+                yield f"{label}: untranslated dialog text"
+
+
 def check_translation_messages():
     offenders = []
     for path in sorted(Path("src/qt/locale").glob("*.ts")):
         tree = ET.parse(path)
         offenders.extend(private_send_errors(path, tree.getroot()))
+        offenders.extend(dialog_translation_errors(path, tree.getroot()))
         for context in tree.getroot().findall("context"):
             context_name = context.findtext("name", default="")
             seen = {}

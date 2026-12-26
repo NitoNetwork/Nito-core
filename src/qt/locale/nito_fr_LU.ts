@@ -1081,15 +1081,15 @@ La signature n'est possible qu'avec les adresses de type "patrimoine".</translat
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Restaurer le porte-monnaie</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Restauration du porte-monnaie &lt;b&gt;%1&lt;/b&gt; depuis la phrase de récupération…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restauration des fonds disponibles du wallet &lt;b&gt;%1&lt;/b&gt; depuis la phrase de récupération...</translation>
+            <translation>Restauration des fonds disponibles du porte-monnaie &lt;b&gt;%1&lt;/b&gt; depuis la phrase de récupération...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
@@ -1102,6 +1102,10 @@ La signature n'est possible qu'avec les adresses de type "patrimoine".</translat
         <message>
             <source>Restore wallet warning</source>
             <translation>Avertissement de restauration du porte-monnaie</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Plusieurs signataires externes ont été détectés. Veuillez ne connecter qu’un seul appareil à la fois.</translation>
         </message>
     </context>
     <context>
@@ -1189,27 +1193,31 @@ Le processus de migration créera une sauvegarde du porte-monnaie avant la migra
         <message>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
-            <translation>Restaurer le portefeuille</translation>
+            <translation>Restaurer le porte-monnaie</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
-            <translation>Restauration du Portefeuille&lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>Restauration du porte-monnaie &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
-            <translation>Échec de la restauration du portefeuille</translation>
+            <translation>Échec de la restauration du porte-monnaie</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
-            <translation>Avertissement de la récupération du Portefeuille</translation>
+            <translation>Avertissement de restauration du porte-monnaie</translation>
         </message>
         <message>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation>Message du Portefeuille restauré</translation>
+            <translation>Message de restauration du porte-monnaie</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Le porte-monnaie a été restauré avec succès.</translation>
         </message>
     </context>
     <context>
@@ -3613,6 +3621,18 @@ Note : Les frais étant calculés par octet, un taux de frais de « 100 satoshi
             <source>Create Unsigned</source>
             <translation>Créer une transaction non signée</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Afficher les détails...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Masquer les détails...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -5498,6 +5518,48 @@ Impossible de restaurer la sauvegarde du portefeuille.</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Valeur incorrecte pour -orchardthreads. Utilisez 0 pour le mode automatique ou une valeur de 1 à 16 pour fixer la limite.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Fermer</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Oui</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Non</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Réinitialiser</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Abandonner</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Afficher les détails...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Masquer les détails...</translation>
         </message>
     </context>
 </TS>

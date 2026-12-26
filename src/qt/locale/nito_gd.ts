@@ -300,6 +300,18 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Sguir dheth</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Sguir dheth</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Ceart ma-thà</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -802,6 +814,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Sguir dheth</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -875,6 +891,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Chaidh barrachd air aon uidheam soidhnidh taobh a-muigh a lorg. Na ceangail ach aon uidheam aig an aon àm.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -904,6 +924,100 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>Bha an abairt-fhaire a chuir thu a-steach gus an sporan a dhì-chrioptachadh ceàrr.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Ceart ma-thà</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Sguir dheth</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Dùin</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Tha</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Chan eil</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ath-shuidhich</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Sguir dheth</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Seall am mion-fhiosrachadh...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Falaich am mion-fhiosrachadh...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Chaidh an sporan aiseag.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Dùin</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Ath-shuidhich</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Tha</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Chan eil</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Sguir dheth</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Seall am mion-fhiosrachadh...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Falaich am mion-fhiosrachadh...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Cuir air falbh</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Cruthaich gun ainm-sgrìobhte</translation>
         </message>
     </context>
 </TS>

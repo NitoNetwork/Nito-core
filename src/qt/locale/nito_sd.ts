@@ -278,12 +278,28 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>رد ڪريو</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;رد ڪريو</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;ٺيڪ</translation>
+        </message>
     </context>
     <context>
         <name>PSBTOperationsDialog</name>
         <message>
             <source>or</source>
             <translation>يہ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>بند ڪريو</translation>
         </message>
     </context>
     <context>
@@ -307,6 +323,14 @@
         <message>
             <source>Unknown</source>
             <translation>نامعلوم</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;ٻيهر سيٽ ڪريو</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ها</translation>
         </message>
     </context>
     <context>
@@ -857,6 +881,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>رد ڪريو</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -899,6 +927,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>هڪ کان وڌيڪ ٻاهريان صحيح ڪرڻ وارا اوزار مليا آهن. مهرباني ڪري هڪ وقت ۾ رڳو هڪ اوزار ڳنڍيو.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -935,6 +967,78 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>والٽ جي رمزبندي کولڻ لاءِ داخل ڪيل ڳجهو جملو غلط هو.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ٺيڪ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>رد ڪريو</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>بند ڪريو</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;ها</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;نه</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>ٻيهر سيٽ ڪريو</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>روڪيو</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>تفصيل ڏيکاريو...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>تفصيل لڪايو...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>والٽ ڪاميابيءَ سان بحال ٿيو.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>رد ڪريو</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>تفصيل ڏيکاريو...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>تفصيل لڪايو...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>موڪليو</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>صحيح کان سواءِ ٺاهيو</translation>
         </message>
     </context>
 </TS>

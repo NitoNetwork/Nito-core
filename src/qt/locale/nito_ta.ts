@@ -853,6 +853,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>ஒன்றுக்கும் மேற்பட்ட வெளிப்புறக் கையொப்பச் சாதனங்கள் கண்டறியப்பட்டன. ஒரே நேரத்தில் ஒரு சாதனத்தை மட்டும் இணைக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -2565,6 +2569,22 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Send</source>
             <translation>அனுப்புவும்</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்து</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>விவரங்களைக் காட்டு...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>விவரங்களை மறை...</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>கையொப்பமிடாமல் உருவாக்கு</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -3707,5 +3727,54 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>சரி</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்து</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;ஆம்</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;இல்லை</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>மீட்டமை</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>நிறுத்து</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>விவரங்களைக் காட்டு...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>விவரங்களை மறை...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>பணப்பை வெற்றிகரமாக மீட்டெடுக்கப்பட்டது.</translation>
+        </message>
     </context>
 </TS>

@@ -322,6 +322,10 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Жокко чыгаруу</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -365,6 +369,18 @@
         <message>
             <source>Clear console</source>
             <translation>Консолду тазалоо</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Баштапкы абалга келтирүү</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ооба</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Жок</translation>
         </message>
     </context>
     <context>
@@ -963,6 +979,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Жокко чыгаруу</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -1004,6 +1024,10 @@ Continue?</translation>
         <message>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Бир нече тышкы кол коюу түзмөгү табылды. Бир убакта бир гана түзмөктү туташтырыңыз.</translation>
         </message>
     </context>
     <context>
@@ -1049,6 +1073,85 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>Капчыктын шифрин чечүү үчүн киргизилген жашыруун сөз айкашы туура эмес.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Макул</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Жокко чыгаруу</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Жабуу</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ооба</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Жок</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Баштапкы абалга келтирүү</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Токтотуу</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Чоо-жайын көрсөтүү...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Чоо-жайын жашыруу...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Капчык ийгиликтүү калыбына келтирилди.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Жабуу</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Жокко чыгаруу</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Чоо-жайын көрсөтүү...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Чоо-жайын жашыруу...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Жөнөтүү</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Кол койбостон түзүү</translation>
         </message>
     </context>
 </TS>

@@ -398,6 +398,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Sent</source>
             <translation>મોકલેલ</translation>
         </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;રીસેટ કરો</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>હા</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>ના</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -797,6 +809,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>રદ કરો</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1029,6 +1045,18 @@ Continue?</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>રદ કરો</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;રદ કરો</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;ઠીક છે</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletDialog</name>
@@ -1103,8 +1131,91 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>સહી કરવા માટે એક કરતાં વધુ બાહ્ય ઉપકરણો મળ્યાં છે. કૃપા કરીને એક સમયે માત્ર એક જ ઉપકરણ જોડો.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ઠીક છે</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>રદ કરો</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>બંધ કરો</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>હા (&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>ના (&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>રીસેટ કરો</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>અટકાવો</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>વિગતો બતાવો...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>વિગતો છુપાવો...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>વૉલેટ સફળતાપૂર્વક પુનઃસ્થાપિત થયું છે.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>બંધ કરો</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>રદ કરો</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>વિગતો બતાવો...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>વિગતો છુપાવો...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>મોકલો</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>સહી વિના બનાવો</translation>
+        </message>
     </context>
 </TS>

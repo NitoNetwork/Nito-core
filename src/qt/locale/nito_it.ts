@@ -1057,27 +1057,31 @@ E' possibile firmare solo con indirizzi di tipo "legacy".</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Ripristina Portafoglio</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Ripristino del portafoglio &lt;b&gt;%1&lt;/b&gt; dalla frase di recupero…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Ripristino dei fondi disponibili del wallet &lt;b&gt;%1&lt;/b&gt; dalla frase di recupero...</translation>
+            <translation>Ripristino dei fondi disponibili del portafoglio &lt;b&gt;%1&lt;/b&gt; dalla frase di recupero...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Ripristino del portafoglio &lt;b&gt;%1&lt;/b&gt; dal file di backup...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Ripristino del portafoglio non riuscito</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Avviso di ripristino del portafoglio</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Sono stati rilevati più dispositivi di firma esterni. Collegare un solo dispositivo alla volta.</translation>
         </message>
     </context>
     <context>
@@ -1174,7 +1178,7 @@ Il processo di migrazione creerà un backup del portafoglio prima della migrazio
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
-            <translation>Ripristinando Portafoglio  &lt;b&gt;%1&lt;/b&gt;…</translation>
+            <translation>Ripristino del portafoglio &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
@@ -1190,6 +1194,10 @@ Il processo di migrazione creerà un backup del portafoglio prima della migrazio
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Messaggio di ripristino del portafoglio</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Portafoglio ripristinato correttamente.</translation>
         </message>
     </context>
     <context>
@@ -2025,6 +2033,10 @@ Inseriscila esattamente: un valore diverso apre un portafoglio diverso.</transla
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limita i thread della CPU per generare le prove delle transazioni private. La modalità automatica usa fino a %1 thread disponibili.</translation>
         </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2833,6 +2845,10 @@ Per ulteriori informazioni su come usare la console, premi %6.
         <message>
             <source>Unknown</source>
             <translation>Sconosciuto</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>No</translation>
         </message>
     </context>
     <context>
@@ -5639,7 +5655,7 @@ Non in grado di ripristinare il backup del portafoglio.</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5653,12 +5669,31 @@ Non in grado di ripristinare il backup del portafoglio.</translation>
             <translation>Chiudi</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Sì</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Sì</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>No</translation>
+            <source>&amp;No</source>
+            <translation>&amp;No</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Reimposta</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Interrompi</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostra dettagli...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Nascondi dettagli...</translation>
         </message>
     </context>
 </TS>

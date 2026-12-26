@@ -311,6 +311,18 @@
             <source>N/A</source>
             <translation>Hapana</translation>
         </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Dzorera marongero ekutanga</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Hongu</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Kwete</translation>
+        </message>
     </context>
     <context>
         <name>RecentRequestsTableModel</name>
@@ -864,6 +876,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanzura</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -910,6 +926,18 @@ Continue?</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanzura</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Kanzura</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Zvakanaka</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -936,6 +964,10 @@ Continue?</translation>
         <message>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Pawanikwa midziyo inopfuura mumwe yekusaina kubva kunze. Batanidzai mudziyo mumwe chete panguva.</translation>
         </message>
     </context>
     <context>
@@ -988,6 +1020,85 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>Mashoko epachivande awakanyora kuti uvhure chikwama anga asiri iwo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Zvakanaka</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanzura</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Vhara</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Hongu</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Kwete</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Dzorera marongero ekutanga</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Misa</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Ratidza mashoko akazara...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Viga mashoko akazara...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Chikwama chadzorerwa zvakanaka.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Vhara</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanzura</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Ratidza mashoko akazara...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Viga mashoko akazara...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Tumira</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Gadzira usina kusaina</translation>
         </message>
     </context>
 </TS>

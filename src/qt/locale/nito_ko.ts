@@ -905,6 +905,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>지갑 마이그레이션</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>지갑을 마이그레이션합니다</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1078,11 +1086,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>지갑 복원하기</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>복구 문구로 지갑 &lt;b&gt;%1&lt;/b&gt; 복원 중…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1090,15 +1098,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>백업 파일에서 지갑 &lt;b&gt;%1&lt;/b&gt; 복원 중...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>지갑 복원 실패</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>지갑 복원 경고</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>외부 서명 장치가 여러 개 감지되었습니다. 한 번에 한 대만 연결해 주세요.</translation>
         </message>
     </context>
     <context>
@@ -1144,22 +1156,26 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
-            <translation>지갑 복구 중 &lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>지갑 &lt;b&gt;%1&lt;/b&gt; 복원 중…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
-            <translation>지갑 복구 실패</translation>
+            <translation>지갑 복원 실패</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
-            <translation>경고 (지갑 복구)</translation>
+            <translation>지갑 복원 경고</translation>
         </message>
         <message>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation>지갑 복구 관련 메세지</translation>
+            <translation>지갑 복원 메시지</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>지갑이 성공적으로 복원되었습니다.</translation>
         </message>
     </context>
     <context>
@@ -1978,6 +1994,10 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>비공개 거래의 증명을 생성할 때 사용하는 CPU 스레드 수를 제한합니다. 자동 모드에서는 사용 가능한 스레드를 최대 %1개까지 사용합니다.</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <translation>현재 설정은 "%1"에 백업됩니다.</translation>
         </message>
     </context>
     <context>
@@ -5117,7 +5137,7 @@ Continue?</source>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>확인</translation>
@@ -5131,12 +5151,82 @@ Continue?</source>
             <translation>닫기</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>예</translation>
+            <source>&amp;Yes</source>
+            <translation>예(&amp;Y)</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>아니요</translation>
+            <source>&amp;No</source>
+            <translation>아니요(&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>초기화</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>중단</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>세부 정보 표시...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>세부 정보 숨기기...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>지갑 마이그레이션</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>지갑 &lt;i&gt;%1&lt;/i&gt;을(를) 마이그레이션하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>마이그레이션하면 이 지갑이 하나 이상의 디스크립터 지갑으로 변환됩니다. 새로 지갑을 백업해야 합니다.
+이 지갑에 조회 전용 스크립트가 있으면 해당 스크립트가 포함된 새 지갑이 생성됩니다.
+지출 조건을 파악할 수 있지만 감시하지 않는 스크립트가 있으면 해당 스크립트가 포함된 별도의 새 지갑이 생성됩니다.
+
+마이그레이션을 시작하기 전에 지갑 백업이 생성됩니다. 백업 파일의 이름은 &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak이며 이 지갑의 디렉터리에 저장됩니다. 마이그레이션에 문제가 발생하면 “지갑 복원하기” 기능을 사용해 백업에서 지갑을 복원할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>지갑 마이그레이션</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>지갑 &lt;b&gt;%1&lt;/b&gt; 마이그레이션 중…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>지갑 '%1' 마이그레이션이 완료되었습니다.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>조회 전용 스크립트를 '%1'이라는 새 지갑으로 이전했습니다.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>지출 조건을 파악할 수 있지만 감시하지 않는 스크립트를 '%1'이라는 새 지갑으로 이전했습니다.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>지갑 마이그레이션 실패</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>지갑 마이그레이션 성공</translation>
         </message>
     </context>
 </TS>

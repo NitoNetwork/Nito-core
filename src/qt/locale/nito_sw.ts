@@ -561,6 +561,10 @@ Kutia sahihi kunawezekana tu kwa anwani za aina ya 'urithi'.</translation>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
             <translation>Rejesha onyo la pochi</translation>
         </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Pochi imerejeshwa.</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -1177,6 +1181,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ghairi</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -1465,6 +1473,18 @@ Continue?</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ghairi</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Ghairi</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Sawa</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletActivity</name>
@@ -1492,6 +1512,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Vifaa kadhaa vya nje vya kutia sahihi vimepatikana. Tafadhali unganisha kifaa kimoja tu kwa wakati mmoja.</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1510,5 +1534,92 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Sawa</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ghairi</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Funga</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ndiyo</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Hapana</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Weka upya</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Sitisha</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Onyesha maelezo...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ficha maelezo...</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Funga</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Weka upya</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ndiyo</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Hapana</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Ghairi</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Onyesha maelezo...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ficha maelezo...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Tuma</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Unda bila saini</translation>
+        </message>
     </context>
 </TS>

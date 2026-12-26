@@ -253,6 +253,18 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ပယ်ဖျက်မည်</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;ပယ်ဖျက်မည်</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;ကောင်းပြီ</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -602,6 +614,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ပယ်ဖျက်မည်</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -912,6 +928,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>ပြင်ပ လက်မှတ်ထိုးကိရိယာ တစ်ခုထက်ပို၍ တွေ့ရှိပါသည်။ တစ်ကြိမ်လျှင် ကိရိယာတစ်ခုသာ ချိတ်ဆက်ပါ။</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -956,6 +976,100 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>ပိုက်ဆံအိတ်၏ ကုဒ်ဝှက်ထားမှုကို ဖြည်ရန် ထည့်သွင်းခဲ့သော လျှို့ဝှက်စကားစု မှားနေသည်။</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ကောင်းပြီ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ပယ်ဖျက်မည်</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ပိတ်မည်</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>ဟုတ်သည်(&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>မဟုတ်ပါ(&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>မူလအတိုင်း ပြန်သတ်မှတ်မည်</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>ရပ်မည်</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>အသေးစိတ် ပြမည်...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>အသေးစိတ် ဖျောက်မည်...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>ပိုက်ဆံအိတ်ကို အောင်မြင်စွာ ပြန်လည်ရယူပြီးပါပြီ။</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>ပိတ်မည်</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;မူလအတိုင်း ပြန်သတ်မှတ်မည်</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ဟုတ်သည်</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>မဟုတ်ပါ</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>ပယ်ဖျက်မည်</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>အသေးစိတ် ပြမည်...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>အသေးစိတ် ဖျောက်မည်...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>ပို့မည်</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>လက်မှတ်မထိုးဘဲ ဖန်တီးမည်</translation>
         </message>
     </context>
 </TS>

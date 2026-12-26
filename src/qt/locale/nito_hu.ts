@@ -1095,6 +1095,10 @@ Aláírni csak régi típusú, egyessel kezdődő címekkel lehet.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Több külső aláíróeszköz található. Egyszerre csak egy eszközt csatlakoztasson.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1206,6 +1210,10 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Tárcavisszaállítás üzenete</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>A tárca visszaállítása sikerült.</translation>
         </message>
     </context>
     <context>
@@ -1982,6 +1990,10 @@ A migrációs folyamat készít biztonsági mentést a tárcáról migrálás el
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -3637,6 +3649,18 @@ Megjegyzés: Mivel a díj bájtonként van kiszámítva, egy "100 satoshi kvB-nk
         <message>
             <source>Create Unsigned</source>
             <translation>Aláíratlan létrehozása</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Részletek megjelenítése...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Részletek elrejtése...</translation>
         </message>
     </context>
     <context>
@@ -5530,6 +5554,48 @@ A tárca biztonsági mentésének visszaállítása sikertelen.</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Igen</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nem</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Alaphelyzetbe állítás</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Megszakítás</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Részletek megjelenítése...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Részletek elrejtése...</translation>
         </message>
     </context>
 </TS>

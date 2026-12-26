@@ -824,6 +824,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>ഒന്നിലധികം ബാഹ്യ ഒപ്പിടൽ ഉപകരണങ്ങൾ കണ്ടെത്തി. ഒരേസമയം ഒരു ഉപകരണം മാത്രം ബന്ധിപ്പിക്കുക.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -843,6 +847,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
             <translation>വാലറ്റ് പുനഃസ്ഥാപിക്കുക</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>വാലറ്റ് വിജയകരമായി പുനഃസ്ഥാപിച്ചു.</translation>
         </message>
     </context>
     <context>
@@ -1136,6 +1144,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>റദ്ദാക്കുക</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;റദ്ദാക്കുക</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;ശരി</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1335,6 +1355,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Last block time</source>
             <translation>അവസാന ബ്ലോക്കിന്റെ സമയം </translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;പുനഃസജ്ജമാക്കുക</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>അതെ</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>ഇല്ല</translation>
         </message>
     </context>
     <context>
@@ -1860,6 +1892,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>റദ്ദാക്കുക</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -2118,5 +2154,70 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ശരി</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>റദ്ദാക്കുക</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>അടയ്ക്കുക</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;അതെ</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;ഇല്ല</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>പുനഃസജ്ജമാക്കുക</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>നിർത്തുക</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>വിശദാംശങ്ങൾ കാണിക്കുക...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>വിശദാംശങ്ങൾ മറയ്ക്കുക...</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>റദ്ദാക്കുക</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>വിശദാംശങ്ങൾ കാണിക്കുക...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>വിശദാംശങ്ങൾ മറയ്ക്കുക...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>അയയ്ക്കുക</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>ഒപ്പിടാതെ സൃഷ്ടിക്കുക</translation>
+        </message>
     </context>
 </TS>

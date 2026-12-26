@@ -208,6 +208,14 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Fagilé</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Fagilé</translation>
+        </message>
     </context>
     <context>
         <name>RPCConsole</name>
@@ -218,6 +226,18 @@
         <message>
             <source>1 &amp;year</source>
             <translation>okan ati &amp;odun</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Dá padà sí ìpilẹ̀</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Bẹ́ẹ̀ ni</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Rárá</translation>
         </message>
     </context>
     <context>
@@ -750,6 +770,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Fagilé</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -839,6 +863,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>A rí ẹ̀rọ ìfọwọ́sí òde tó ju ẹyọ kan lọ. Jọ̀wọ́ so ẹ̀rọ kan ṣoṣo pọ̀ lẹ́ẹ̀kan.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -890,6 +918,85 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>Gbólóhùn aṣínà tí o tẹ̀ láti ṣí àpò owó kò tọ́.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Ó dáa</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Fagilé</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Pa á dé</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Bẹ́ẹ̀ ni</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Rárá</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Dá padà sí ìpilẹ̀</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Dá dúró</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Fi àlàyé hàn...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Fi àlàyé pamọ́...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>A ti mú àpò owó padà ní àṣeyọrí.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Pa á dé</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Fagilé</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Fi àlàyé hàn...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Fi àlàyé pamọ́...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Fi ránṣẹ́</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Ṣẹ̀dá láìfọwọ́ sí i</translation>
         </message>
     </context>
 </TS>

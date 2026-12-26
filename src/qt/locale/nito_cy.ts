@@ -834,6 +834,18 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Canslo</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Canslo</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Iawn</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -885,6 +897,18 @@
         <message>
             <source>&amp;Open</source>
             <translation>&amp;Agor</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>A&amp;ilosod</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ie</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Na</translation>
         </message>
     </context>
     <context>
@@ -1434,6 +1458,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Canslo</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -1632,8 +1660,91 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Canfuwyd mwy nag un ddyfais lofnodi allanol. Cysylltwch un ddyfais yn unig ar y tro.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Iawn</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Canslo</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Cau</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ie</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Na</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ailosod</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Atal</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Dangos manylion...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Cuddio manylion...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Mae’r waled wedi’i hadfer yn llwyddiannus.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Cau</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Canslo</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Dangos manylion...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Cuddio manylion...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Anfon</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Creu heb lofnod</translation>
+        </message>
     </context>
 </TS>

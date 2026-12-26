@@ -1044,27 +1044,31 @@ Ondertekenen is alleen mogelijk met adressen van het type 'legacy'.</translation
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Wallet herstellen</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Wallet &lt;b&gt;%1&lt;/b&gt; wordt hersteld met de herstelzin…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>De beschikbare middelen van wallet &lt;b&gt;%1&lt;/b&gt; worden hersteld met de herstelzin...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Wallet &lt;b&gt;%1&lt;/b&gt; wordt hersteld vanuit het back-upbestand...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Herstellen van de wallet mislukt</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Waarschuwing bij het herstellen van de wallet</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Er zijn meerdere externe ondertekenaars gevonden. Sluit slechts één apparaat tegelijk aan.</translation>
         </message>
     </context>
     <context>
@@ -1166,17 +1170,21 @@ Het migratieproces maakt voorafgaand aan het migreren een backup van de wallet. 
         <message>
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
-            <translation>Wallet herstellen mislukt</translation>
+            <translation>Herstellen van de wallet mislukt</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
-            <translation>Wallet herstellen waarschuwing</translation>
+            <translation>Waarschuwing bij het herstellen van de wallet</translation>
         </message>
         <message>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation>Wallet herstellen melding</translation>
+            <translation>Wallet herstellen</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>De wallet is succesvol hersteld.</translation>
         </message>
     </context>
     <context>
@@ -2773,6 +2781,10 @@ Voor meer informatie over het gebruik van deze console, type %6.
         <message>
             <source>Unknown</source>
             <translation>Onbekend</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Opnieuw instellen</translation>
         </message>
     </context>
     <context>
@@ -5501,7 +5513,7 @@ Kan mislukte migratie niet opschonen</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5515,12 +5527,31 @@ Kan mislukte migratie niet opschonen</translation>
             <translation>Sluiten</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Ja</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ja</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Nee</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Nee</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Opnieuw instellen</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Afbreken</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Details weergeven...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Details verbergen...</translation>
         </message>
     </context>
 </TS>

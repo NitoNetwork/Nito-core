@@ -1093,11 +1093,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>還原錢包</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>正在使用復原詞還原錢包 &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1105,15 +1105,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>正在從備份檔還原錢包 &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>還原錢包失敗</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>還原錢包警告</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>偵測到多個外部簽署裝置。請一次只連接一個裝置。</translation>
         </message>
     </context>
     <context>
@@ -1192,27 +1196,31 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
-            <translation>恢復錢包</translation>
+            <translation>還原錢包</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
-            <translation>正在恢復錢包&lt;b&gt;%1&lt;/b&gt;...</translation>
+            <translation>正在還原錢包 &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
-            <translation>恢復錢包失敗</translation>
+            <translation>還原錢包失敗</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
-            <translation>恢復錢包警告</translation>
+            <translation>還原錢包警告</translation>
         </message>
         <message>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation>恢復錢包訊息</translation>
+            <translation>還原錢包</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>錢包已成功還原。</translation>
         </message>
     </context>
     <context>
@@ -3597,11 +3605,23 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <name>SendConfirmationDialog</name>
         <message>
             <source>Send</source>
-            <translation>發</translation>
+            <translation>傳送</translation>
         </message>
         <message>
             <source>Create Unsigned</source>
-            <translation>產生未簽名</translation>
+            <translation>建立未簽署的交易</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>顯示詳情...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>隱藏詳情...</translation>
         </message>
     </context>
     <context>
@@ -5479,5 +5499,47 @@ Unable to restore backup of wallet.</source>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>確定</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>關閉</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>是(&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>否(&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>重設</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>終止</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>顯示詳情...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>隱藏詳情...</translation>
+        </message>
     </context>
 </TS>

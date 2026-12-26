@@ -1090,6 +1090,10 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1139,6 +1143,10 @@
         <message>
             <source>or</source>
             <translation>abo</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zawrzij</translation>
         </message>
     </context>
     <context>
@@ -1311,6 +1319,10 @@
         <message>
             <source>From</source>
             <translation>Z</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Prziwrōć sztandardowe</translation>
         </message>
     </context>
     <context>
@@ -2278,8 +2290,84 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Znodło sie wiyncyj jak jedno zewnyntrzne urzōndzynie do podpisowaniŏ. Podłōncz ino jedno urzōndzynie narŏz.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Pociep</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zawrzij</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ja</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Niy</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Prziwrōć sztandardowe</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Przerwij</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Pokŏż detajle...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skryj detajle...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Portfel ôstoł prziwrōcōny.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Pociep</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Pokŏż detajle...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skryj detajle...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Poślij</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Stwōrz bez podpisu</translation>
+        </message>
     </context>
 </TS>

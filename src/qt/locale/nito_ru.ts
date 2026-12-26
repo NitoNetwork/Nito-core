@@ -1114,11 +1114,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Восстановить кошелёк</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Восстановление кошелька &lt;b&gt;%1&lt;/b&gt; из фразы восстановления…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1126,15 +1126,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Восстановление кошелька &lt;b&gt;%1&lt;/b&gt; из файла резервной копии...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Не удалось восстановить кошелек</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Предупреждение при восстановлении кошелька</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Обнаружено несколько внешних устройств для подписи. Подключайте только одно устройство за раз.</translation>
         </message>
     </context>
     <context>
@@ -1181,7 +1185,7 @@ The migration process will create a backup of the wallet before migrating. This 
         </message>
         <message>
             <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
-            <translation>Скрипты Watchonly были перенесены в новый кошелек под названием  '%1'.</translation>
+            <translation>Скрипты только для наблюдения перенесены в новый кошелёк «%1».</translation>
         </message>
         <message>
             <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
@@ -1242,6 +1246,14 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
             <translation>Предупреждение при восстановлении кошелька</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Кошелёк успешно восстановлен.</translation>
+        </message>
+        <message>
+            <source>Restore wallet message</source>
+            <translation>Восстановление кошелька</translation>
         </message>
     </context>
     <context>
@@ -2087,6 +2099,10 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Ограничивает число потоков процессора для создания доказательств приватных транзакций. В автоматическом режиме используется до %1 доступных потоков.</translation>
+        </message>
+        <message>
+            <source>Current settings will be backed up at "%1".</source>
+            <translation>Резервная копия текущих настроек будет сохранена в «%1».</translation>
         </message>
     </context>
     <context>
@@ -5705,7 +5721,7 @@ Unable to restore backup of wallet.</source>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>ОК</translation>
@@ -5719,12 +5735,31 @@ Unable to restore backup of wallet.</source>
             <translation>Закрыть</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Да</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Да</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Нет</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Нет</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Сбросить</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Прервать</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Показать подробности...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Скрыть подробности...</translation>
         </message>
     </context>
 </TS>

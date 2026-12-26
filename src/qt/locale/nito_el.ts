@@ -1069,6 +1069,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Εντοπίστηκαν περισσότερες από μία εξωτερικές συσκευές υπογραφής. Συνδέστε μόνο μία συσκευή κάθε φορά.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1180,6 +1184,10 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Μύνημα επαναφοράς πορτοφολιού</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Το πορτοφόλι αποκαταστάθηκε με επιτυχία.</translation>
         </message>
     </context>
     <context>
@@ -3436,6 +3444,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Create Unsigned</source>
             <translation>Δημιουργία Ανυπόγραφου</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ακύρωση</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Εμφάνιση λεπτομερειών...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Απόκρυψη λεπτομερειών...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -4887,6 +4907,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ΟΚ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ακύρωση</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ναι</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Όχι</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Επαναφορά</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Διακοπή</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Εμφάνιση λεπτομερειών...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Απόκρυψη λεπτομερειών...</translation>
         </message>
     </context>
 </TS>

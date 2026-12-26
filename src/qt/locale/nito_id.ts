@@ -502,6 +502,18 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
             <source>&amp;Settings</source>
             <translation>&amp;Pengaturan</translation>
         </message>
+        <message>
+            <source>Close Wallet…</source>
+            <translation>Tutup Dompet…</translation>
+        </message>
+        <message>
+            <source>Close All Wallets…</source>
+            <translation>Tutup Semua Dompet…</translation>
+        </message>
+        <message>
+            <source>Close wallet</source>
+            <translation>Tutup dompet</translation>
+        </message>
     </context>
     <context>
         <name>CoinControlDialog</name>
@@ -531,11 +543,11 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Pulihkan Dompet</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Memulihkan dompet &lt;b&gt;%1&lt;/b&gt; dari frasa pemulihan…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -543,15 +555,19 @@ Tanda tangan hanya bisa digunakan dengan tipe alamat 'warisan'</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Memulihkan dompet &lt;b&gt;%1&lt;/b&gt; dari berkas cadangan...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Pemulihan dompet gagal</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Peringatan pemulihan dompet</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Terdeteksi beberapa perangkat penandatangan eksternal. Hubungkan hanya satu perangkat pada satu waktu.</translation>
         </message>
     </context>
     <context>
@@ -574,11 +590,11 @@ If this wallet contains any watchonly scripts, a new wallet will be created whic
 If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
 
 The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
-            <translation>Memindahkan dompet akan mengubah dompet ini menjadi satu atau beberapa dompet deskriptor. Cadangan dompet baru perlu dibuat.
-Jika dompet ini berisi skrip yang hanya bisa dilihat, dompet baru akan dibuat yang berisi skrip tersebut.
-Jika dompet ini berisi skrip yang dapat dipecahkan tetapi tidak dapat ditonton, dompet yang berbeda dan baru akan dibuat yang berisi skrip tersebut.
+            <translation>Migrasi akan mengubah dompet ini menjadi satu atau beberapa dompet berbasis deskriptor. Anda perlu membuat cadangan dompet yang baru.
+Jika dompet ini berisi skrip yang hanya dipantau, dompet baru akan dibuat untuk menyimpan skrip tersebut.
+Jika dompet ini berisi skrip yang ketentuan pembelanjaannya dapat ditentukan tetapi tidak dipantau, dompet baru yang terpisah akan dibuat untuk menyimpan skrip tersebut.
 
-Proses migrasi akan mencadangkan dompet sebelum melakukan pemindahan. Fail cadangan ini akan diberi nama -.legacy.bak dan dapat ditemukan di direktori untuk dompet ini. Jika terjadi gagal pemindahan, cadangan dapat dipulihkan dengan fungsi "Pulihkan Dompet".</translation>
+Sebelum migrasi dimulai, cadangan dompet akan dibuat. Berkas cadangan bernama &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak dapat ditemukan di direktori dompet ini. Jika terjadi kesalahan saat migrasi, Anda dapat memulihkan cadangan melalui fitur “Pulihkan Dompet”.</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
@@ -594,7 +610,7 @@ Proses migrasi akan mencadangkan dompet sebelum melakukan pemindahan. Fail cadan
         </message>
         <message>
             <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
-            <translation>Skrip hanya lihat telah dimigrasikan ke dompet yang baru '%1'.</translation>
+            <translation>Skrip yang hanya dipantau telah dimigrasikan ke dompet baru bernama '%1'.</translation>
         </message>
         <message>
             <source>Migration failed</source>
@@ -603,6 +619,14 @@ Proses migrasi akan mencadangkan dompet sebelum melakukan pemindahan. Fail cadan
         <message>
             <source>Migration Successful</source>
             <translation>Migrasi berhasil</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>Apakah Anda yakin ingin memigrasikan dompet &lt;i&gt;%1&lt;/i&gt;?</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Skrip yang ketentuan pembelanjaannya dapat ditentukan tetapi tidak dipantau telah dimigrasikan ke dompet baru bernama '%1'.</translation>
         </message>
     </context>
     <context>
@@ -652,6 +676,10 @@ Proses migrasi akan mencadangkan dompet sebelum melakukan pemindahan. Fail cadan
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Pesan pemulihan dompet</translation>
         </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Dompet berhasil dipulihkan.</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -670,6 +698,10 @@ Proses migrasi akan mencadangkan dompet sebelum melakukan pemindahan. Fail cadan
         <message>
             <source>Are you sure you wish to close all wallets?</source>
             <translation>Apakah anda yakin ingin menutup seluruh dompet ?</translation>
+        </message>
+        <message>
+            <source>Close wallet</source>
+            <translation>Tutup dompet</translation>
         </message>
     </context>
     <context>
@@ -1261,6 +1293,30 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Batasi jumlah utas CPU untuk membuat bukti transaksi privat. Mode otomatis menggunakan hingga %1 utas yang tersedia.</translation>
         </message>
+        <message>
+            <source>Confirm options reset</source>
+            <translation>Konfirmasi pengaturan ulang opsi</translation>
+        </message>
+        <message>
+            <source>Client restart required to activate changes.</source>
+            <translation>Klien harus dimulai ulang agar perubahan berlaku.</translation>
+        </message>
+        <message>
+            <source>Client will be shut down. Do you want to proceed?</source>
+            <translation>Klien akan ditutup. Apakah Anda ingin melanjutkan?</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Batal</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>O&amp;K</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -1305,6 +1361,10 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
         <message>
             <source>PSBT Operations</source>
             <translation>Operasi PBST</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
         </message>
     </context>
     <context>
@@ -1395,6 +1455,18 @@ Masukkan secara persis: nilai yang berbeda membuka dompet yang berbeda.</transla
             <source>v2: BIP324 encrypted transport protocol</source>
             <extracomment>Explanatory text for v2 transport type.</extracomment>
             <translation>v2: BIP324 protokol transportasi terenkripsi</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Atur ulang</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ya</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Tidak</translation>
         </message>
     </context>
     <context>
@@ -1887,6 +1959,10 @@ Lanjutkan?</translation>
             <source>BIP39 passphrase required: the passphrase is not displayed or stored with these words. You need the exact passphrase saved separately; the recovery phrase alone opens a different wallet.</source>
             <translation>Frasa sandi BIP39 diperlukan: frasa sandi tidak ditampilkan atau disimpan bersama kata-kata ini. Anda memerlukan frasa sandi persis yang disimpan secara terpisah; frasa pemulihan saja membuka dompet yang berbeda.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -2357,7 +2433,7 @@ Tidak dapat memulihkan cadangan dompet..</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -2371,12 +2447,31 @@ Tidak dapat memulihkan cadangan dompet..</translation>
             <translation>Tutup</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Ya</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ya</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Tidak</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Tidak</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Atur ulang</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Hentikan</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Tampilkan Detail...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Sembunyikan Detail...</translation>
         </message>
     </context>
 </TS>

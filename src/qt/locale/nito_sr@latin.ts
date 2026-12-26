@@ -1036,6 +1036,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Otkriveno je više spoljnih potpisnika. Povežite samo jedan uređaj istovremeno.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1083,6 +1087,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
             <translation>Поврати Новчаник</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Novčanik je uspešno vraćen.</translation>
         </message>
     </context>
     <context>
@@ -3311,11 +3319,23 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <name>SendConfirmationDialog</name>
         <message>
             <source>Send</source>
-            <translation>Пошаљи</translation>
+            <translation>Pošalji</translation>
         </message>
         <message>
             <source>Create Unsigned</source>
-            <translation>Креирај непотписано</translation>
+            <translation>Napravi bez potpisa</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Otkaži</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Prikaži detalje...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Sakrij detalje...</translation>
         </message>
     </context>
     <context>
@@ -4615,6 +4635,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>U redu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Otkaži</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Da</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ne</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Resetuj</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Prekini</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Prikaži detalje...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Sakrij detalje...</translation>
         </message>
     </context>
 </TS>

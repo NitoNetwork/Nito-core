@@ -714,7 +714,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Close wallet</source>
-            <translation>卸载钱包</translation>
+            <translation>关闭钱包</translation>
         </message>
         <message>
             <source>Restore Wallet…</source>
@@ -1098,11 +1098,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>恢复钱包</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>正在使用恢复短语恢复钱包 &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1110,15 +1110,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>正在从备份文件恢复钱包 &lt;b&gt;%1&lt;/b&gt;...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>恢复钱包失败</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>恢复钱包警告</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>检测到多个外部签名器。请一次只连接一个设备。</translation>
         </message>
     </context>
     <context>
@@ -1215,7 +1219,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
-            <translation>恢复钱包&lt;b&gt;%1&lt;/b&gt;…</translation>
+            <translation>正在恢复钱包 &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
@@ -1230,14 +1234,18 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation>恢复钱包消息</translation>
+            <translation>恢复钱包</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>钱包已成功恢复。</translation>
         </message>
     </context>
     <context>
         <name>WalletController</name>
         <message>
             <source>Close wallet</source>
-            <translation>卸载钱包</translation>
+            <translation>关闭钱包</translation>
         </message>
         <message>
             <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
@@ -5731,7 +5739,7 @@ Unable to restore backup of wallet.</source>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>确定</translation>
@@ -5745,12 +5753,31 @@ Unable to restore backup of wallet.</source>
             <translation>关闭</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>是</translation>
+            <source>&amp;Yes</source>
+            <translation>是(&amp;Y)</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>否</translation>
+            <source>&amp;No</source>
+            <translation>否(&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>重置</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>中止</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>显示详情...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>隐藏详情...</translation>
         </message>
     </context>
 </TS>

@@ -1035,6 +1035,10 @@ Potpisivanje je moguće samo sa 'legacy' adresama. </translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Pronađeno je više vanjskih uređaja za potpisivanje. Istodobno povežite samo jedan uređaj.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -3364,6 +3368,18 @@ Napomena: Budući da se naknada računa po bajtu, naknada od "100 satošija po k
             <source>Create Unsigned</source>
             <translation>Kreiraj nepotpisano</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Prikaži pojedinosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Sakrij pojedinosti...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -4957,6 +4973,55 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>U redu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Da</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ne</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Vrati zadane postavke</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Prekini</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Prikaži pojedinosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Sakrij pojedinosti...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Novčanik je uspješno vraćen.</translation>
         </message>
     </context>
 </TS>

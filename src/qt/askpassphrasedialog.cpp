@@ -24,7 +24,6 @@ AskPassphraseDialog::AskPassphraseDialog(Mode _mode, QWidget *parent, SecureStri
     m_passphrase_out(passphrase_out)
 {
     ui->setupUi(this);
-    GUIUtil::PolishDialogButtonBox(ui->buttonBox);
 
     ui->passEdit1->setMinimumSize(ui->passEdit1->sizeHint());
     ui->passEdit2->setMinimumSize(ui->passEdit2->sizeHint());
@@ -108,7 +107,6 @@ void AskPassphraseDialog::accept()
                  QMessageBox::Yes|QMessageBox::Cancel,
                  this);
         box.setDefaultButton(QMessageBox::Cancel);
-        GUIUtil::PolishMessageBox(&box);
         QMessageBox::StandardButton retval = static_cast<QMessageBox::StandardButton>(box.exec());
         if(retval == QMessageBox::Yes)
         {

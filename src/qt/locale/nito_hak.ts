@@ -1114,6 +1114,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>偵測到多個外部簽署裝置。每次請只連接一個裝置。</translation>
+        </message>
     </context>
     <context>
         <name>MigrateWalletActivity</name>
@@ -1212,6 +1216,10 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>恢復錢包訊息</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>錢包已成功還原。</translation>
         </message>
     </context>
     <context>
@@ -3586,6 +3594,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Create Unsigned</source>
             <translation>產生未簽名</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>顯示詳情...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>隱藏詳情...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -5402,5 +5422,47 @@ Unable to restore backup of wallet.</source>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>確定</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>關閉</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>是(&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>否(&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>重設</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>中止</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>顯示詳情...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>隱藏詳情...</translation>
+        </message>
     </context>
 </TS>

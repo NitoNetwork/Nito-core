@@ -1082,11 +1082,11 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>ウォレットを復元</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>リカバリーフレーズからウォレット &lt;b&gt;%1&lt;/b&gt; を復元しています…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1094,15 +1094,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>バックアップファイルからウォレット &lt;b&gt;%1&lt;/b&gt; を復元しています...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>ウォレットの復元に失敗しました</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>ウォレットの復元に関する警告</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>外部署名デバイスが複数検出されました。一度に接続するのは1台だけにしてください。</translation>
         </message>
     </context>
     <context>
@@ -1215,6 +1219,10 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>ウォレットの復元に関するメッセージ</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>ウォレットを正常に復元しました。</translation>
         </message>
     </context>
     <context>
@@ -2037,6 +2045,10 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>プライベート取引の証明生成に使う CPU スレッド数を制限します。自動設定では利用可能なスレッドを最大 %1 個使用します。</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>OK(&amp;O)</translation>
         </message>
     </context>
     <context>
@@ -5672,7 +5684,7 @@ Unable to restore backup of wallet.</source>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5686,12 +5698,31 @@ Unable to restore backup of wallet.</source>
             <translation>閉じる</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>はい</translation>
+            <source>&amp;Yes</source>
+            <translation>はい(&amp;Y)</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>いいえ</translation>
+            <source>&amp;No</source>
+            <translation>いいえ(&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>リセット</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>中止</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>詳細を表示...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>詳細を非表示...</translation>
         </message>
     </context>
 </TS>

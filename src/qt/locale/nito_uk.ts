@@ -1126,27 +1126,31 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Відновити гаманець</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Відновлення гаманця &lt;b&gt;%1&lt;/b&gt; за фразою відновлення…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Відновлення доступних коштів гаманця &lt;b&gt;%1&lt;/b&gt; за фразою відновлення...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Відновлення гаманця &lt;b&gt;%1&lt;/b&gt; з файлу резервної копії...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Помилка відновлення гаманця</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Попередження відновлення гаманця</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Виявлено кілька зовнішніх пристроїв для підписування. Підключайте лише один пристрій за раз.</translation>
         </message>
     </context>
     <context>
@@ -1258,6 +1262,10 @@ The migration process will create a backup of the wallet before migrating. This 
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Повідомлення під час відновлення гаманця</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Гаманець успішно відновлено.</translation>
         </message>
     </context>
     <context>
@@ -2104,6 +2112,10 @@ Enter it exactly: a different value opens a different wallet.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Обмежує кількість потоків процесора для створення доказів приватних транзакцій. В автоматичному режимі використовується до %1 доступних потоків.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -5800,7 +5812,7 @@ Unable to restore backup of wallet.</source>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5814,12 +5826,31 @@ Unable to restore backup of wallet.</source>
             <translation>Закрити</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Так</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Так</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Ні</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Ні</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Скинути</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Перервати</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Показати подробиці...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Приховати подробиці...</translation>
         </message>
     </context>
 </TS>

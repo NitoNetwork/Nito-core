@@ -964,6 +964,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>បានរកឃើញឧបករណ៍ចុះហត្ថលេខាខាងក្រៅច្រើនជាងមួយ។ សូមភ្ជាប់ឧបករណ៍តែមួយក្នុងមួយពេល។</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1027,6 +1031,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>សារស្ដារកាបូប</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>កាបូបត្រូវបានស្ដារឡើងវិញដោយជោគជ័យ។</translation>
         </message>
     </context>
     <context>
@@ -1565,6 +1573,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>បោះប&amp;ង់</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;យល់ព្រម</translation>
         </message>
     </context>
     <context>
@@ -2705,6 +2721,22 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Send</source>
             <translation>បញ្ចូន</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>បោះបង់</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>បង្ហាញព័ត៌មានលម្អិត...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>លាក់ព័ត៌មានលម្អិត...</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>បង្កើតដោយមិនចុះហត្ថលេខា</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -3606,6 +3638,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>យល់ព្រម</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>បោះបង់</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>បិទ</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>បាទ/ចាស (&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>ទេ (&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>កំណត់ឡើងវិញ</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>បញ្ឈប់</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>បង្ហាញព័ត៌មានលម្អិត...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>លាក់ព័ត៌មានលម្អិត...</translation>
         </message>
     </context>
 </TS>

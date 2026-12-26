@@ -182,6 +182,18 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Nullañ</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Nullañ</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Mat eo</translation>
+        </message>
     </context>
     <context>
         <name>SendCoinsDialog</name>
@@ -672,6 +684,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Nullañ</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -792,6 +808,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Meur a drobarzhell diavaez evit sinañ zo bet kavet. Kevreit un drobarzhell hepken war un dro.</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -836,6 +856,100 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>N’eo ket reizh ar frazenn-tremen enanket evit ezrinegañ ar yalc’h.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Mat eo</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Nullañ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Serriñ</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ya</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nann</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Adderaouekaat</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Paouez</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Diskouez ar munudoù...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Kuzhat ar munudoù...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Adassavet eo bet ar yalc’h gant berzh.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Serriñ</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Adderaouekaat</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Ya</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nann</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Nullañ</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Diskouez ar munudoù...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Kuzhat ar munudoù...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Kas</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Krouiñ hep sinañ</translation>
         </message>
     </context>
 </TS>

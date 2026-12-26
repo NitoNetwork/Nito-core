@@ -1061,11 +1061,11 @@ Solo es posible firmar con direcciones de tipo "legacy".</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Restaurar monedero</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Restaurando el monedero &lt;b&gt;%1&lt;/b&gt; desde la frase de recuperación…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1073,15 +1073,19 @@ Solo es posible firmar con direcciones de tipo "legacy".</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Restaurando el monedero &lt;b&gt;%1&lt;/b&gt; desde el archivo de copia de seguridad...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Fallo al restaurar monedero</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Advertencia al restaurar monedero</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Se han detectado varios firmantes externos. Conecte un solo dispositivo a la vez.</translation>
         </message>
     </context>
     <context>
@@ -1194,6 +1198,10 @@ El proceso de migración creará una copia de seguridad del monedero antes de mi
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Mensaje al restaurar monedero</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>El monedero se ha restaurado correctamente.</translation>
         </message>
     </context>
     <context>
@@ -2854,6 +2862,10 @@ Para obtener más información sobre cómo usar esta consola, escribe %6.
         <message>
             <source>Unknown</source>
             <translation>Desconocido</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>No</translation>
         </message>
     </context>
     <context>
@@ -5664,7 +5676,7 @@ No se puede restaurar la copia de seguridad del monedero.</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5678,12 +5690,31 @@ No se puede restaurar la copia de seguridad del monedero.</translation>
             <translation>Cerrar</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Sí</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Sí</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>No</translation>
+            <source>&amp;No</source>
+            <translation>&amp;No</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Restablecer</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Interrumpir</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostrar detalles...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ocultar detalles...</translation>
         </message>
     </context>
 </TS>

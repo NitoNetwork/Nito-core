@@ -1085,6 +1085,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Открити са няколко външни устройства за подписване. Свързвайте само по едно устройство наведнъж.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1176,6 +1180,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Съобщение портфейлът е възстановен</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Портфейлът е възстановен успешно.</translation>
         </message>
     </context>
     <context>
@@ -2278,6 +2286,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Unknown</source>
             <translation>Неизвестен</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Нулиране</translation>
         </message>
     </context>
     <context>
@@ -3654,6 +3666,71 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ОК</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Да</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Не</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Нулиране</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Прекъсване</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Показване на подробности...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Скриване на подробности...</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Показване на подробности...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Скриване на подробности...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Изпрати</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Създай без подпис</translation>
         </message>
     </context>
 </TS>

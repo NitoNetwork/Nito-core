@@ -1024,6 +1024,10 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Useita ulkoisia allekirjoituslaitteita havaittiin. Liitä vain yksi laite kerrallaan.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1074,6 +1078,10 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
             <translation>Lompakon palauttaminen epäonnistui</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Lompakon palauttaminen onnistui.</translation>
         </message>
     </context>
     <context>
@@ -1805,6 +1813,10 @@ Allekirjoitus on mahdollista vain 'legacy'-tyyppisillä osoitteilla.</translatio
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -3250,6 +3262,18 @@ Jos saat tämän virheen, pyydä kauppiasta antamaan BIP21-yhteensopiva URI.</tr
         <message>
             <source>Create Unsigned</source>
             <translation>Luo allekirjoittamaton</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Näytä tiedot...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Piilota tiedot...</translation>
         </message>
     </context>
     <context>
@@ -4706,6 +4730,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulje</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Kyllä</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ei</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Palauta oletukset</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Keskeytä</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Näytä tiedot...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Piilota tiedot...</translation>
         </message>
     </context>
 </TS>

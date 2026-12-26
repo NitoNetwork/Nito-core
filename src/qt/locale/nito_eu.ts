@@ -867,6 +867,10 @@ Sinatzea 'legacy' motako helbideekin soilik da posible</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Sinatzeko kanpoko gailu bat baino gehiago aurkitu da. Konektatu gailu bakarra aldi bakoitzean.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1342,6 +1346,10 @@ Sinatzea 'legacy' motako helbideekin soilik da posible</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Utzi</translation>
         </message>
     </context>
     <context>
@@ -2595,6 +2603,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Utzi</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -2833,6 +2845,78 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Ados</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Utzi</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Itxi</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Bai</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ez</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Berrezarri</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Eten</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Erakutsi xehetasunak...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ezkutatu xehetasunak...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Diru-zorroa behar bezala leheneratu da.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Utzi</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Erakutsi xehetasunak...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ezkutatu xehetasunak...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Bidali</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Sortu sinatu gabe</translation>
         </message>
     </context>
 </TS>

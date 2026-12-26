@@ -45,7 +45,6 @@
 #include <QDateTime>
 #include <QDesktopServices>
 #include <QDialog>
-#include <QDialogButtonBox>
 #include <QDoubleValidator>
 #include <QFileDialog>
 #include <QFont>
@@ -908,60 +907,6 @@ void PolishProgressDialog(QProgressDialog* dialog)
     // The default minimumDuration value is 4 seconds, and it could make users
     // think that the GUI is frozen.
     dialog->setMinimumDuration(0);
-}
-
-static QString StandardButtonText(QDialogButtonBox::StandardButton button)
-{
-    switch (button) {
-    case QDialogButtonBox::Ok:
-        return QCoreApplication::translate("GUIUtil", "OK");
-    case QDialogButtonBox::Cancel:
-        return QCoreApplication::translate("GUIUtil", "Cancel");
-    case QDialogButtonBox::Close:
-        return QCoreApplication::translate("GUIUtil", "Close");
-    case QDialogButtonBox::Yes:
-        return QCoreApplication::translate("GUIUtil", "Yes");
-    case QDialogButtonBox::No:
-        return QCoreApplication::translate("GUIUtil", "No");
-    default:
-        return {};
-    }
-}
-
-void PolishDialogButtonBox(QDialogButtonBox* button_box)
-{
-    if (!button_box) return;
-
-    for (const auto button : {
-             QDialogButtonBox::Ok,
-             QDialogButtonBox::Cancel,
-             QDialogButtonBox::Close,
-             QDialogButtonBox::Yes,
-             QDialogButtonBox::No,
-         }) {
-        if (QAbstractButton* widget = button_box->button(button)) {
-            const QString text = StandardButtonText(button);
-            if (!text.isEmpty()) widget->setText(text);
-        }
-    }
-}
-
-void PolishMessageBox(QMessageBox* message_box)
-{
-    if (!message_box) return;
-
-    auto set_button_text = [&](QMessageBox::StandardButton button, QDialogButtonBox::StandardButton dialog_button) {
-        if (QAbstractButton* widget = message_box->button(button)) {
-            const QString text = StandardButtonText(dialog_button);
-            if (!text.isEmpty()) widget->setText(text);
-        }
-    };
-
-    set_button_text(QMessageBox::Ok, QDialogButtonBox::Ok);
-    set_button_text(QMessageBox::Cancel, QDialogButtonBox::Cancel);
-    set_button_text(QMessageBox::Close, QDialogButtonBox::Close);
-    set_button_text(QMessageBox::Yes, QDialogButtonBox::Yes);
-    set_button_text(QMessageBox::No, QDialogButtonBox::No);
 }
 
 void CenterDialogOnParent(QWidget* dialog, QWidget* parent)

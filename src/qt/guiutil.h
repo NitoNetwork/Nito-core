@@ -42,7 +42,6 @@ class QAbstractButton;
 class QAbstractItemView;
 class QAction;
 class QDateTime;
-class QDialogButtonBox;
 class QDialog;
 class QFont;
 class QKeySequence;
@@ -316,10 +315,6 @@ namespace GUIUtil
 
     // Fix known bugs in QProgressDialog class.
     void PolishProgressDialog(QProgressDialog* dialog);
-
-    // Translate Qt standard dialog buttons through the Nito translation catalog.
-    void PolishDialogButtonBox(QDialogButtonBox* button_box);
-    void PolishMessageBox(QMessageBox* message_box);
 
     // Center transient progress windows on their owning top-level widget.
     void CenterDialogOnParent(QWidget* dialog, QWidget* parent);

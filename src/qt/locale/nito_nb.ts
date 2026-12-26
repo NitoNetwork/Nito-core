@@ -1012,6 +1012,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Fant flere eksterne signeringsenheter. Koble til bare én om gangen.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1052,6 +1056,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
             <translation>Gjenopprett lommebok</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Lommeboken er gjenopprettet.</translation>
         </message>
     </context>
     <context>
@@ -1735,6 +1743,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -3185,6 +3197,22 @@ Hvis du får denne feilen burde du be forretningsdrivende om å tilby en BIP21 k
         <message>
             <source>Create Unsigned</source>
             <translation>Lag usignert</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Vis detaljer...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skjul detaljer...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Send betaling</translation>
         </message>
     </context>
     <context>
@@ -4668,6 +4696,48 @@ Mangler løsningsdata for å estimere transaksjonsstørrelse</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Lukk</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ja</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nei</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Tilbakestill</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Vis detaljer...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skjul detaljer...</translation>
         </message>
     </context>
 </TS>

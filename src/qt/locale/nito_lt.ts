@@ -842,6 +842,10 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Rasti keli išoriniai pasirašymo įrenginiai. Vienu metu prijunkite tik vieną.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -2583,6 +2587,22 @@ Pasirašymas galimas tik su 'legacy' tipo adresais.</translation>
             <source>Create Unsigned</source>
             <translation>Sukurti nepasirašytą</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Rodyti išsamią informaciją...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Slėpti išsamią informaciją...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Siųsti</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -3583,5 +3603,54 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Gerai</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Užverti</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Taip</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ne</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Atkurti numatytąsias nuostatas</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Nutraukti</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Rodyti išsamią informaciją...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Slėpti išsamią informaciją...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Piniginė sėkmingai atkurta.</translation>
+        </message>
     </context>
 </TS>

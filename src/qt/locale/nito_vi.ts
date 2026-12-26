@@ -684,6 +684,10 @@
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Đã phát hiện nhiều thiết bị ký bên ngoài. Vui lòng chỉ kết nối một thiết bị mỗi lần.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -731,6 +735,10 @@
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Tin nhắn khôi phục ví</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Đã khôi phục ví thành công.</translation>
         </message>
     </context>
     <context>
@@ -1092,6 +1100,18 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Hủy</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Đồng ý</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -1121,6 +1141,10 @@
         <message>
             <source>(But no wallet is loaded.)</source>
             <translation>(Nhưng không có ví nào được tải.)</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
         </message>
     </context>
     <context>
@@ -1188,6 +1212,18 @@
             <source>&amp;Copy IP/Netmask</source>
             <extracomment>Context menu action to copy the IP/Netmask of a banned peer. IP/Netmask is the combination of a peer's IP address and its Netmask. For IP address, see: https://en.wikipedia.org/wiki/IP_address.</extracomment>
             <translation>&amp;Sao chép IP/Netmask</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Đặt lại</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Có</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Không</translation>
         </message>
     </context>
     <context>
@@ -1477,6 +1513,22 @@
             <source>Send</source>
             <translation>Gửi</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Hiện chi tiết...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ẩn chi tiết...</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Tạo giao dịch chưa ký</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -1686,6 +1738,10 @@ Continue?</translation>
         <message>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
         </message>
     </context>
     <context>
@@ -2066,6 +2122,48 @@ Không thể khôi phục bản sao lưu của ví.</translation>
         <message>
             <source>Wallet scan in progress. Transparent and private balances may still be loading.</source>
             <translation>Wallet scan in progress. Transparent and private balances may still be loading.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Đồng ý</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Có</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Không</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Đặt lại</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Dừng</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Hiện chi tiết...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ẩn chi tiết...</translation>
         </message>
     </context>
 </TS>

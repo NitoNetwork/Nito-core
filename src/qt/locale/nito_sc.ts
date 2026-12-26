@@ -401,6 +401,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -699,6 +703,18 @@ Continue?</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Annulla</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletDialog</name>
@@ -773,6 +789,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Sunt istados agatados prus dispositivos esternos de firma. Connete unu ebbia a sa borta.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -824,6 +844,100 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>Sa frase segreta insertada pro detzifrare su portafògiu est isballiada.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Serra</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Eja</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nono</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Torra a impostare</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Interrumpe</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mustra sos detàllios...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Cua sos detàllios...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Su portafògiu est istadu recuperadu cun sussetzu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Serra</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Torra a impostare</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Eja</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Nono</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mustra sos detàllios...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Cua sos detàllios...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Imbia</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Crea chene firma</translation>
         </message>
     </context>
 </TS>

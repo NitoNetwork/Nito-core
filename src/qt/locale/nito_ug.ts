@@ -363,6 +363,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>بىكار قىلىش</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;بىكار قىلىش</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;جەزملەش</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -715,6 +727,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>بىكار قىلىش</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1025,6 +1041,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>بىردىن ئارتۇق سىرتقى ئىمزا قويۇش ئۈسكۈنىسى بايقالدى. بىر قېتىمدا پەقەت بىرلا ئۈسكۈنىنى ئۇلاڭ.</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1043,5 +1063,99 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>جەزملەش</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>بىكار قىلىش</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>تاقاش</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>ھەئە(&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>ياق(&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>ئەسلىگە قايتۇرۇش</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>توختىتىش</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>تەپسىلاتىنى كۆرسەت...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>تەپسىلاتىنى يوشۇر...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>ھەميان مۇۋەپپەقىيەتلىك ئەسلىگە كەلتۈرۈلدى.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>تاقاش</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;ئەسلىگە قايتۇرۇش</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ھەئە</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>ياق</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>بىكار قىلىش</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>تەپسىلاتىنى كۆرسەت...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>تەپسىلاتىنى يوشۇر...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>يوللاش</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>ئىمزا قويماي قۇرۇش</translation>
+        </message>
     </context>
 </TS>

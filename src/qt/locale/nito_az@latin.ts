@@ -984,6 +984,10 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Birdən çox xarici imzalama cihazı aşkarlandı. Hər dəfə yalnız bir cihaz qoşun.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1044,6 +1048,10 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Cüzdanın bərpası ismarıcı</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Cüzdan uğurla bərpa edildi.</translation>
         </message>
     </context>
     <context>
@@ -1387,6 +1395,10 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Oldu</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1476,6 +1488,14 @@ Daxil olma, yalnız 'qanuni' tipli ünvanlar ilə mümkündür.</translation>
             <source>&amp;Copy address</source>
             <extracomment>Context menu action to copy the address of a peer.</extracomment>
             <translation>&amp;Ünvanı kopyalayın</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Bəli</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Xeyr</translation>
         </message>
     </context>
     <context>
@@ -2209,6 +2229,71 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Oldu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ləğv et</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bağla</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Bəli</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Xeyr</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Sıfırla</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Dayandır</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Təfərrüatları göstər...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Təfərrüatları gizlət...</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Ləğv et</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Təfərrüatları göstər...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Təfərrüatları gizlət...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Göndər</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>İmzasız yarat</translation>
         </message>
     </context>
 </TS>

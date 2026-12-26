@@ -181,6 +181,10 @@
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Kutholwe amadivayisi angaphandle okusayina angaphezu kweyodwa. Sicela uxhume idivayisi eyodwa kuphela ngesikhathi.</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletDialog</name>
@@ -756,6 +760,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Khansela</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -833,6 +841,18 @@ Continue?</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Khansela</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>K&amp;hansela</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Kulungile</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -884,6 +904,100 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>Ibinzana eliyimfihlo elifakelwe ukususa ukubethela kwesikhwama belingalungile.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Kulungile</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Khansela</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Vala</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Yebo</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Cha</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Setha kabusha</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Misa</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Bonisa imininingwane...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Fihla imininingwane...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Isikhwama semali sibuyiselwe ngempumelelo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Vala</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Setha kabusha</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Yebo</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Cha</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Khansela</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Bonisa imininingwane...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Fihla imininingwane...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Thumela</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Dala ngaphandle kokusayina</translation>
         </message>
     </context>
 </TS>

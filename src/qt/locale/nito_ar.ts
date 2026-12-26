@@ -912,6 +912,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>ترحيل المحفظة</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>ترحيل محفظة</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1081,15 +1089,15 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Too many external signers found</source>
-            <translation>‫تم العثور على موقّعين خارجيين كُثر (Too Many)‬</translation>
+            <translation>تم اكتشاف عدد كبير جدًا من أجهزة التوقيع الخارجية</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>استعادة المحفظة</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>جارٍ استعادة المحفظة &lt;b&gt;%1&lt;/b&gt; من عبارة الاسترداد…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1097,15 +1105,19 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>جارٍ استعادة المحفظة &lt;b&gt;%1&lt;/b&gt; من ملف النسخة الاحتياطية...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>‫تعذر استعادة المحفظة‬</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>‫تحذير استعادة المحفظة‬</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>تم اكتشاف أكثر من جهاز توقيع خارجي. يرجى توصيل جهاز واحد فقط في كل مرة.</translation>
         </message>
     </context>
     <context>
@@ -1160,6 +1172,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>‫رسالة استعادة محفظة‬</translation>
         </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>تمت استعادة المحفظة بنجاح.</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -1178,6 +1194,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Are you sure you wish to close all wallets?</source>
             <translation>هل أنت متأكد من رغبتك في اغلاق جميع المحافظ؟</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>هل تريد بالتأكيد إغلاق المحفظة &lt;i&gt;%1&lt;/i&gt;؟</translation>
         </message>
     </context>
     <context>
@@ -1885,7 +1905,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Current settings will be backed up at "%1".</source>
             <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
-            <translation>‫سيتم النسخ الاحتياطي للاعدادات على “%1”.‬".</translation>
+            <translation>سيتم حفظ نسخة احتياطية من الإعدادات الحالية في «%1».</translation>
         </message>
         <message>
             <source>Client will be shut down. Do you want to proceed?</source>
@@ -5014,5 +5034,98 @@ Continue?</source>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>موافق</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;نعم</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;لا</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>إعادة تعيين</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>إيقاف</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>إظهار التفاصيل...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>إخفاء التفاصيل...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>ترحيل المحفظة</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>هل تريد بالتأكيد ترحيل المحفظة &lt;i&gt;%1&lt;/i&gt;؟</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>سيحوّل الترحيل هذه المحفظة إلى محفظة واحدة أو أكثر تعتمد على الواصفات. ستحتاج إلى إنشاء نسخة احتياطية جديدة للمحفظة.
+إذا كانت هذه المحفظة تحتوي على نصوص برمجية للمراقبة فقط، فسيتم إنشاء محفظة جديدة تحتوي على تلك النصوص.
+إذا كانت تحتوي على نصوص برمجية يمكن تحديد شروط إنفاقها ولكنها غير خاضعة للمراقبة، فسيتم إنشاء محفظة جديدة أخرى تحتوي على هذه النصوص.
+
+قبل بدء الترحيل، سيتم إنشاء نسخة احتياطية من المحفظة. ستجد ملف النسخة الاحتياطية باسم &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak في مجلد هذه المحفظة. إذا حدث خطأ أثناء الترحيل، يمكنك استعادة النسخة الاحتياطية باستخدام وظيفة «استعادة المحفظة».</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>ترحيل المحفظة</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>جارٍ ترحيل المحفظة &lt;b&gt;%1&lt;/b&gt;…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>تم ترحيل المحفظة «%1» بنجاح.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>تم ترحيل النصوص البرمجية للمراقبة فقط إلى محفظة جديدة باسم «%1».</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>تم ترحيل النصوص البرمجية التي يمكن تحديد شروط إنفاقها ولكنها غير خاضعة للمراقبة إلى محفظة جديدة باسم «%1».</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>فشل الترحيل</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>نجح الترحيل</translation>
+        </message>
     </context>
 </TS>

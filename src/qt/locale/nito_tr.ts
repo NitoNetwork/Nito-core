@@ -840,6 +840,14 @@ Cüzdan kilidini aç.</translation>
             <source>Show the wallet's BIP39 recovery phrase</source>
             <translation>Show the wallet's BIP39 recovery phrase</translation>
         </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Cüzdanı Taşı</translation>
+        </message>
+        <message>
+            <source>Migrate a wallet</source>
+            <translation>Bir cüzdanı taşı</translation>
+        </message>
     </context>
     <context>
         <name>UnitDisplayStatusBarControl</name>
@@ -1001,11 +1009,11 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Cüzdanı Geri Yükle</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Kurtarma ifadesi kullanılarak &lt;b&gt;%1&lt;/b&gt; cüzdanı geri yükleniyor…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1013,15 +1021,19 @@ Cüzdan kilidini aç.</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Yedek dosyasından &lt;b&gt;%1&lt;/b&gt; cüzdanı geri yükleniyor...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Cüzdan geri yüklenemedi</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Cüzdanı geri yükleme uyarısı</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Birden fazla harici imzalama cihazı algılandı. Lütfen aynı anda yalnızca bir cihaz bağlayın.</translation>
         </message>
     </context>
     <context>
@@ -1067,7 +1079,7 @@ Cüzdan kilidini aç.</translation>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
-            <translation>Cüzdan Onarılıyor&lt;b&gt;%1&lt;/b&gt;</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; cüzdanı geri yükleniyor…</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
@@ -1077,12 +1089,16 @@ Cüzdan kilidini aç.</translation>
         <message>
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
-            <translation>Cüzdan uyarısını geri yükle</translation>
+            <translation>Cüzdanı geri yükleme uyarısı</translation>
         </message>
         <message>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation>Cüzdan onarım mesajı</translation>
+            <translation>Cüzdanı geri yükleme</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Cüzdan başarıyla geri yüklendi.</translation>
         </message>
     </context>
     <context>
@@ -4574,7 +4590,7 @@ Cüzdan yedeği geri yüklenemiyor.</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>Tamam</translation>
@@ -4588,12 +4604,82 @@ Cüzdan yedeği geri yüklenemiyor.</translation>
             <translation>Kapat</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Evet</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Evet</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Hayır</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Hayır</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Sıfırla</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Durdur</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Ayrıntıları Göster...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ayrıntıları Gizle...</translation>
+        </message>
+    </context>
+    <context>
+        <name>MigrateWalletActivity</name>
+        <message>
+            <source>Migrate wallet</source>
+            <translation>Cüzdanı taşı</translation>
+        </message>
+        <message>
+            <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
+            <translation>&lt;i&gt;%1&lt;/i&gt; cüzdanını taşımak istediğinizden emin misiniz?</translation>
+        </message>
+        <message>
+            <source>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
+            <translation>Taşıma işlemi bu cüzdanı bir veya daha fazla tanımlayıcı tabanlı cüzdana dönüştürecektir. Cüzdanın yeni bir yedeğini almanız gerekecektir.
+Bu cüzdanda yalnızca izlemeye yönelik betikler varsa bu betikleri içeren yeni bir cüzdan oluşturulacaktır.
+Harcama koşulları belirlenebilen ancak izlenmeyen betikler varsa bu betikleri içeren ayrı bir yeni cüzdan oluşturulacaktır.
+
+Taşıma işlemi başlamadan önce cüzdanın bir yedeği oluşturulacaktır. &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak adlı yedek dosyasını bu cüzdanın dizininde bulabilirsiniz. Taşıma sırasında bir hata oluşursa “Cüzdanı Geri Yükle” işlevini kullanarak cüzdanı yedekten geri yükleyebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Migrate Wallet</source>
+            <translation>Cüzdanı Taşı</translation>
+        </message>
+        <message>
+            <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>&lt;b&gt;%1&lt;/b&gt; cüzdanı taşınıyor…</translation>
+        </message>
+        <message>
+            <source>The wallet '%1' was migrated successfully.</source>
+            <translation>'%1' cüzdanı başarıyla taşındı.</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Yalnızca izlemeye yönelik betikler '%1' adlı yeni bir cüzdana taşındı.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Harcama koşulları belirlenebilen ancak izlenmeyen betikler '%1' adlı yeni bir cüzdana taşındı.</translation>
+        </message>
+        <message>
+            <source>Migration failed</source>
+            <translation>Taşıma başarısız oldu</translation>
+        </message>
+        <message>
+            <source>Migration Successful</source>
+            <translation>Taşıma başarılı</translation>
         </message>
     </context>
 </TS>

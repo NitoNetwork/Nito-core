@@ -924,6 +924,10 @@ Das Signieren ist nur mit Adressen vom Typ 'Legacy' möglich.</translation>
             <source>Restore wallet warning</source>
             <translation>Warnung bei der Wiederherstellung der Wallet</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Mehrere externe Unterzeichner wurden erkannt. Bitte schließen Sie jeweils nur ein Gerät an.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1030,6 +1034,10 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Wallet-Wiederherstellung</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Die Wallet wurde erfolgreich wiederhergestellt.</translation>
         </message>
     </context>
     <context>
@@ -1806,6 +1814,10 @@ Während des Migrationsprozesses wird vor der Migration ein Backup der Wallet er
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Begrenzt die CPU-Threads für die Erstellung von Beweisen für private Transaktionen. Im automatischen Modus werden bis zu %1 verfügbare Threads genutzt.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -3469,6 +3481,18 @@ Hinweis: Da die Gebühr auf Basis der Bytes berechnet wird, führt eine Gebühre
         <message>
             <source>Create Unsigned</source>
             <translation>Unsigniert erstellen</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Abbrechen</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Details anzeigen...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Details ausblenden...</translation>
         </message>
     </context>
     <context>
@@ -5378,6 +5402,48 @@ Verifikations-Error: %s</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Ungültiger Wert für -orchardthreads. Verwenden Sie 0 für die automatische Auswahl oder einen Wert von 1 bis 16 als feste Obergrenze.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Abbrechen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Schließen</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ja</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nein</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Zurücksetzen</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Abbrechen</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Details anzeigen...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Details ausblenden...</translation>
         </message>
     </context>
 </TS>

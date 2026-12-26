@@ -949,6 +949,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Au fost găsite mai multe dispozitive externe de semnare. Conectați un singur dispozitiv odată.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -999,6 +1003,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Mesaj restaurare portofel</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Portofelul a fost restaurat cu succes.</translation>
         </message>
     </context>
     <context>
@@ -1658,6 +1666,10 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -2731,7 +2743,23 @@ Semnarea este posibilă numai cu adrese de tip "legacy".</translation>
         <name>SendConfirmationDialog</name>
         <message>
             <source>Send</source>
-            <translation>Trimis</translation>
+            <translation>Trimite</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulează</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Arată detaliile...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ascunde detaliile...</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Creează fără semnătură</translation>
         </message>
     </context>
     <context>
@@ -3886,6 +3914,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulează</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închide</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Da</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nu</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Resetează</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Abandonează</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Arată detaliile...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ascunde detaliile...</translation>
         </message>
     </context>
 </TS>

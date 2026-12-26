@@ -18,6 +18,7 @@
 #include <optional>
 
 #include <QApplication>
+#include <QTranslator>
 
 class NitoGUI;
 class ClientModel;
@@ -32,6 +33,16 @@ namespace interfaces {
 class Init;
 } // namespace interfaces
 
+
+/** Keep the application and Qt catalogs installed for the lifetime of the GUI. */
+class NitoTranslations
+{
+public:
+    void load(const QString& locale);
+
+private:
+    QTranslator m_qt_base, m_qt_locale, m_nito_base, m_nito_locale;
+};
 
 /** Main Nito application object */
 class NitoApplication: public QApplication

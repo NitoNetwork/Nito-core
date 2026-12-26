@@ -1064,6 +1064,10 @@ Försök igen.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Flera externa signerare hittades. Anslut bara en enhet åt gången.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1165,6 +1169,10 @@ Om den här plånboken innehåller lösbara</translation>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Återskapa plånboksmeddelande</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Plånboken har återställts.</translation>
         </message>
     </context>
     <context>
@@ -1871,6 +1879,10 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Ok</translation>
         </message>
     </context>
     <context>
@@ -3197,6 +3209,18 @@ Om den här plånboken innehåller lösbara</translation>
         <message>
             <source>Create Unsigned</source>
             <translation>Skapa osignerad</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Visa detaljer...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Dölj detaljer...</translation>
         </message>
     </context>
     <context>
@@ -4589,6 +4613,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Ok</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Stäng</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ja</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nej</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Nollställ</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Visa detaljer...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Dölj detaljer...</translation>
         </message>
     </context>
 </TS>

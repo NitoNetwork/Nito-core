@@ -659,6 +659,10 @@
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>බාහිර අත්සන් කිරීමේ උපාංග කිහිපයක් හමු විය. වරකට එක් උපාංගයක් පමණක් සම්බන්ධ කරන්න.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -688,6 +692,10 @@
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>පසුම්බිය ප්‍රතිස්ථාපනය කිරීමේ පණිවිඩය </translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>පසුම්බිය සාර්ථකව ප්‍රතිසාධනය කරන ලදී.</translation>
         </message>
     </context>
     <context>
@@ -1036,6 +1044,10 @@
             <source>or</source>
             <translation>හෝ</translation>
         </message>
+        <message>
+            <source>Close</source>
+            <translation>වසන්න</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -1074,6 +1086,18 @@
         <message>
             <source>From</source>
             <translation>වෙතින්</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;යළි සකසන්න</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ඔව්</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>නැත</translation>
         </message>
     </context>
     <context>
@@ -1909,5 +1933,70 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>හරි</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>අවලංගු කරන්න</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>වසන්න</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;ඔව්</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;නැත</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>යළි සකසන්න</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>නවත්වන්න</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>විස්තර පෙන්වන්න...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>විස්තර සඟවන්න...</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>අවලංගු කරන්න</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>විස්තර පෙන්වන්න...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>විස්තර සඟවන්න...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>යවන්න</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>අත්සන් නොකර සාදන්න</translation>
+        </message>
     </context>
 </TS>

@@ -1008,6 +1008,10 @@ Podpisovanje je možno le s podedovanimi ("legacy") naslovi.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Najdenih je več zunanjih naprav za podpisovanje. Hkrati priključite samo eno napravo.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1068,6 +1072,10 @@ Podpisovanje je možno le s podedovanimi ("legacy") naslovi.</translation>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Obnova denarnice - sporočilo</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Denarnica je bila uspešno obnovljena.</translation>
         </message>
     </context>
     <context>
@@ -3480,6 +3488,18 @@ Opomba: Ker se provizija izračuna na bajt, bi provizija "100 satoshijev na kvB"
             <source>Create Unsigned</source>
             <translation>Ustvari nepodpisano</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Pokaži podrobnosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skrij podrobnosti...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -5181,6 +5201,48 @@ Obnovitev varnostne kopije denarnice ni bila mogoča.</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>V redu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zapri</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Da</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ne</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ponastavi</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Prekini</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Pokaži podrobnosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skrij podrobnosti...</translation>
         </message>
     </context>
 </TS>

@@ -982,27 +982,31 @@ Registrarse solo es posible utilizando  una direccion tipo "Legal"</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Restaurar billetera</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Restaurando la billetera &lt;b&gt;%1&lt;/b&gt; desde la frase de recuperación…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restaurando los fondos disponibles del monedero &lt;b&gt;%1&lt;/b&gt; desde la frase de recuperación...</translation>
+            <translation>Restaurando los fondos disponibles de la billetera &lt;b&gt;%1&lt;/b&gt; desde la frase de recuperación...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Restaurando la billetera &lt;b&gt;%1&lt;/b&gt; desde el archivo de copia de seguridad...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Error al restaurar la billetera</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Advertencia al restaurar billetera</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Se han detectado varios firmantes externos. Conecte un solo dispositivo a la vez.</translation>
         </message>
     </context>
     <context>
@@ -1111,6 +1115,10 @@ El proceso de migración creará una copia de seguridad de la billetera antes de
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Mensaje al restaurar billetera</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>La billetera se ha restaurado correctamente.</translation>
         </message>
     </context>
     <context>
@@ -2545,6 +2553,10 @@ Escribe %5 para ver un resumen de los comandos disponibles. Para más informaci�
             <source>Unknown</source>
             <translation>Desconocido</translation>
         </message>
+        <message>
+            <source>No</source>
+            <translation>No</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -3292,6 +3304,18 @@ Nota: Dado que la comisión se calcula por byte, una tasa de "100 satoshis por k
         <message>
             <source>Create Unsigned</source>
             <translation>Crear sin firmar</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostrar detalles...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ocultar detalles...</translation>
         </message>
     </context>
     <context>
@@ -5026,6 +5050,48 @@ No se puede restaurar la copia de seguridad de la billetera.</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Valor no válido para -orchardthreads. Usa 0 para la selección automática o un valor de 1 a 16 para fijar el límite.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Cerrar</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Sí</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;No</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Restablecer</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Interrumpir</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostrar detalles...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ocultar detalles...</translation>
         </message>
     </context>
 </TS>

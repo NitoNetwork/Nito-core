@@ -918,6 +918,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
             <translation>Обновување на паричникот</translation>
         </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Паричникот е успешно обновен.</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -1120,6 +1124,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1199,6 +1207,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>No</source>
             <translation>Не</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Ресетирај</translation>
         </message>
     </context>
     <context>
@@ -1755,6 +1767,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -1957,6 +1973,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Пронајдени се повеќе надворешни уреди за потпишување. Поврзете само еден уред во исто време.</translation>
+        </message>
     </context>
     <context>
         <name>ModalOverlay</name>
@@ -1975,5 +1995,77 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Во ред</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Да</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Не</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ресетирај</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Прекини</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Прикажи детали...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Скриј детали...</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Прикажи детали...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Скриј детали...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Испрати</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Создај без потпис</translation>
+        </message>
     </context>
 </TS>

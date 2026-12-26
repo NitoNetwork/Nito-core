@@ -653,6 +653,10 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Í lagi</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -694,6 +698,10 @@
         <message>
             <source>or</source>
             <translation>ella</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Lat aftur</translation>
         </message>
     </context>
     <context>
@@ -1959,6 +1967,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Fleiri uttanhýsis eindir til at undirskriva við vórðu funnar. Bind bert eina eind í senn til.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1988,6 +2000,78 @@ Continue?</translation>
         <message>
             <source>The passphrase entered for the wallet decryption was incorrect.</source>
             <translation>Loyniorðingin, sum varð skrivað fyri at avkota pengapungin, var skeiv.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Í lagi</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avlýs</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Lat aftur</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ja</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Nei</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Endurstilla</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Steðga</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Vís smálutir...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Fjal smálutir...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Pengamappan er endurstovnað.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Avlýs</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Vís smálutir...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Fjal smálutir...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Send flyting</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Stovna uttan undirskrift</translation>
         </message>
     </context>
 </TS>

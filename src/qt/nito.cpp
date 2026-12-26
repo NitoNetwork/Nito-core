@@ -130,47 +130,42 @@ static QString GetLangTerritory()
     return lang_territory;
 }
 
-/** Set up translations */
-static void initTranslations(QTranslator &qtTranslatorBase, QTranslator &qtTranslator, QTranslator &translatorBase, QTranslator &translator)
+// Keep Qt's exact lookup keys in lupdate even on systems without QtBase catalogs.
+// Qt creates these buttons itself, including in its static dialog functions.
+[[maybe_unused]] static constexpr const char* STANDARD_DIALOG_STRINGS[]{
+    QT_TRANSLATE_NOOP("QPlatformTheme", "OK"),
+    QT_TRANSLATE_NOOP("QPlatformTheme", "Cancel"),
+    QT_TRANSLATE_NOOP("QPlatformTheme", "Close"),
+    QT_TRANSLATE_NOOP("QPlatformTheme", "&Yes"),
+    QT_TRANSLATE_NOOP("QPlatformTheme", "&No"),
+    QT_TRANSLATE_NOOP("QPlatformTheme", "Reset"),
+    QT_TRANSLATE_NOOP("QPlatformTheme", "Abort"),
+    QT_TRANSLATE_NOOP("QMessageBox", "Show Details..."),
+    QT_TRANSLATE_NOOP("QMessageBox", "Hide Details..."),
+};
+
+void NitoTranslations::load(const QString& locale)
 {
-    // Remove old translators
-    QApplication::removeTranslator(&qtTranslatorBase);
-    QApplication::removeTranslator(&qtTranslator);
-    QApplication::removeTranslator(&translatorBase);
-    QApplication::removeTranslator(&translator);
-
-    // Get desired locale (e.g. "de_DE")
-    // 1) System default language
-    QString lang_territory = GetLangTerritory();
-
-    // Convert to "de" only by truncating "_DE"
-    QString lang = lang_territory;
-    lang.truncate(lang_territory.lastIndexOf('_'));
-
-    // Load language files for configured locale:
-    // - First load the translator for the base language, without territory
-    // - Then load the more specific locale translator
-
-    const QString translation_path{QLibraryInfo::path(QLibraryInfo::TranslationsPath)};
-    // Load e.g. qtbase_de.qm
-    if (qtTranslatorBase.load("qtbase_" + lang, translation_path)) {
-        QApplication::installTranslator(&qtTranslatorBase);
+    // The network-specific settings can select a different language at startup.
+    for (auto* translator : {&m_nito_locale, &m_nito_base, &m_qt_locale, &m_qt_base}) {
+        QApplication::removeTranslator(translator);
     }
 
-    // Load e.g. qtbase_de_DE.qm
-    if (qtTranslator.load("qtbase_" + lang_territory, translation_path)) {
-        QApplication::installTranslator(&qtTranslator);
-    }
-
-    // Load e.g. nito_de.qm (shortcut "de" needs to be defined in nito.qrc)
-    if (translatorBase.load(lang, ":/translations/")) {
-        QApplication::installTranslator(&translatorBase);
-    }
-
-    // Load e.g. nito_de_DE.qm (shortcut "de_DE" needs to be defined in nito.qrc)
-    if (translator.load(lang_territory, ":/translations/")) {
-        QApplication::installTranslator(&translator);
-    }
+    const QString language{locale.section('_', 0, 0)};
+    const auto load_qt = [](QTranslator& translator, const QString& name) {
+        const QString file{"qtbase_" + name + ".qm"};
+        // Prefer the bundled catalog. macOS and system Qt also provide these on disk.
+        if (translator.load(file, ":/qttranslations/") ||
+            translator.load(file, QLibraryInfo::path(QLibraryInfo::TranslationsPath))) {
+            QApplication::installTranslator(&translator);
+        }
+    };
+    // Qt searches in reverse installation order. Regional overrides take
+    // precedence over the language, and Nito over the generic Qt vocabulary.
+    load_qt(m_qt_base, language);
+    if (locale != language) load_qt(m_qt_locale, locale);
+    if (m_nito_base.load(language, ":/translations/")) QApplication::installTranslator(&m_nito_base);
+    if (locale != language && m_nito_locale.load(locale, ":/translations/")) QApplication::installTranslator(&m_nito_locale);
 }
 
 static bool ErrorSettingsRead(const bilingual_str& error, const std::vector<std::string>& details)
@@ -598,8 +593,8 @@ int GuiMain(int argc, char* argv[])
 
     /// 4. Initialization of translations, so that intro dialog is in user's language
     // Now that QSettings are accessible, initialize translations
-    QTranslator qtTranslatorBase, qtTranslator, translatorBase, translator;
-    initTranslations(qtTranslatorBase, qtTranslator, translatorBase, translator);
+    NitoTranslations translations;
+    translations.load(GetLangTerritory());
 
     // Show help message immediately after parsing command-line options (for "-lang") and setting locale,
     // but before showing splash screen.
@@ -650,7 +645,7 @@ int GuiMain(int argc, char* argv[])
     // Use this network's colours from now on
     SetupNitoTheme(app, Params().GetChainType());
     // Re-initialize translations after changing application name (language in network-specific settings can be different)
-    initTranslations(qtTranslatorBase, qtTranslator, translatorBase, translator);
+    translations.load(GetLangTerritory());
 
 #ifdef ENABLE_WALLET
     /// 8. URI IPC sending

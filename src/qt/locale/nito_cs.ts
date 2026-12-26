@@ -1066,6 +1066,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Bylo nalezeno více externích podpisových zařízení. Připojte vždy jen jedno zařízení.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1126,6 +1130,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Obnovení peněženky</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Peněženka byla úspěšně obnovena.</translation>
         </message>
     </context>
     <context>
@@ -3516,6 +3524,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Create Unsigned</source>
             <translation>Vytvořit bez podpisu</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Zobrazit podrobnosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skrýt podrobnosti...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -5331,6 +5351,48 @@ Nelze obnovit zálohu peněženky.</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavřít</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ano</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ne</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Obnovit výchozí nastavení</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Přerušit</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Zobrazit podrobnosti...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Skrýt podrobnosti...</translation>
         </message>
     </context>
 </TS>

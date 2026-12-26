@@ -1047,6 +1047,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>సంతకం చేయడానికి ఒకటి కంటే ఎక్కువ బాహ్య పరికరాలు కనుగొనబడ్డాయి. దయచేసి ఒకేసారి ఒక పరికరాన్ని మాత్రమే కనెక్ట్ చేయండి.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1107,6 +1111,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>వాలెట్ సందేశాన్ని పునరుద్ధరించండి</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>వాలెట్ విజయవంతంగా పునరుద్ధరించబడింది.</translation>
         </message>
     </context>
     <context>
@@ -2266,6 +2274,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>From</source>
             <translation>నుండి</translation>
         </message>
+        <message>
+            <source>Yes</source>
+            <translation>అవును</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>కాదు</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -3292,6 +3308,71 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>సరే</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయండి</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయండి</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;అవును</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;కాదు</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>రీసెట్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>నిలిపివేయండి</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>వివరాలు చూపండి...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>వివరాలు దాచండి...</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయండి</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>వివరాలు చూపండి...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>వివరాలు దాచండి...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>పంపు</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>సంతకం చేయకుండా సృష్టించు</translation>
         </message>
     </context>
 </TS>

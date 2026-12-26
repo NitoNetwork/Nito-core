@@ -1040,6 +1040,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Откривено је више спољних потписника. Повежите само један уређај истовремено.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1087,6 +1091,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
             <translation>Поврати Новчаник</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Новчаник је успешно враћен.</translation>
         </message>
     </context>
     <context>
@@ -3325,6 +3333,18 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Create Unsigned</source>
             <translation>Креирај непотписано</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Прикажи детаље...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Сакриј детаље...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -4623,6 +4643,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>У реду</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Да</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Не</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ресетуј</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Прекини</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Прикажи детаље...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Сакриј детаље...</translation>
         </message>
     </context>
 </TS>

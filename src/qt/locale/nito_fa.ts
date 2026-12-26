@@ -848,6 +848,10 @@
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>بیش از یک دستگاه امضای خارجی شناسایی شد. لطفاً هر بار فقط یک دستگاه را متصل کنید.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -910,6 +914,10 @@
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>بازیابی پیام کیف پول</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>کیف پول با موفقیت بازیابی شد.</translation>
         </message>
     </context>
     <context>
@@ -3024,6 +3032,22 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
             <source>Send</source>
             <translation>ارسال</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>لغو</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>نمایش جزئیات...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>پنهان کردن جزئیات...</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>ایجاد تراکنش بدون امضا</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -4313,6 +4337,48 @@ The wallet might have been tampered with or created with malicious intent.
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>تأیید</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>لغو</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>بستن</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;بله</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;خیر</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>بازنشانی</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>توقف</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>نمایش جزئیات...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>پنهان کردن جزئیات...</translation>
         </message>
     </context>
 </TS>

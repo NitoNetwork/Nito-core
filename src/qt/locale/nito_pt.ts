@@ -1073,11 +1073,11 @@ Assinar só é possível com endereços do tipo "legado".</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Restaurar carteira</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>A restaurar a carteira &lt;b&gt;%1&lt;/b&gt; a partir da frase de recuperação…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
@@ -1085,15 +1085,19 @@ Assinar só é possível com endereços do tipo "legado".</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>A restaurar a carteira &lt;b&gt;%1&lt;/b&gt; a partir do ficheiro de cópia de segurança...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Falha ao restaurar a carteira</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Aviso de restaurar carteira</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Foram detetados vários dispositivos de assinatura externos. Ligue apenas um dispositivo de cada vez.</translation>
         </message>
     </context>
     <context>
@@ -1140,7 +1144,7 @@ O processo de migração criará um backup da carteira antes da migração. Este
         </message>
         <message>
             <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
-            <translation>Os guiões solucionáveis mas não observados foram migrados para uma nova pasta chamada '%1'.</translation>
+            <translation>Os scripts cujas condições de gasto podem ser determinadas, mas que não são monitorizados, foram migrados para uma nova carteira chamada «%1».</translation>
         </message>
         <message>
             <source>Migration failed</source>
@@ -1149,6 +1153,10 @@ O processo de migração criará um backup da carteira antes da migração. Este
         <message>
             <source>Migration Successful</source>
             <translation>Êxito na migração</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Os scripts apenas de observação foram migrados para uma nova carteira chamada «%1».</translation>
         </message>
     </context>
     <context>
@@ -1203,6 +1211,10 @@ O processo de migração criará um backup da carteira antes da migração. Este
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Mensagem de restaurar a carteira</translation>
         </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>A carteira foi restaurada com sucesso.</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -1224,7 +1236,7 @@ O processo de migração criará um backup da carteira antes da migração. Este
         </message>
         <message>
             <source>Are you sure you wish to close all wallets?</source>
-            <translation>Você tem certeza que deseja fechar todas as carteira?</translation>
+            <translation>Tem a certeza de que pretende fechar todas as carteiras?</translation>
         </message>
     </context>
     <context>
@@ -1968,7 +1980,7 @@ Introduza-a exatamente: um valor diferente abre uma carteira diferente.</transla
         <message>
             <source>Current settings will be backed up at "%1".</source>
             <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
-            <translation>Configuração atuais serão copiadas em "%1".</translation>
+            <translation>Será guardada uma cópia de segurança das definições atuais em «%1».</translation>
         </message>
         <message>
             <source>Client will be shut down. Do you want to proceed?</source>
@@ -2036,6 +2048,10 @@ Introduza-a exatamente: um valor diferente abre uma carteira diferente.</transla
         <message>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limita as tarefas do processador usadas para gerar provas de transações privadas. O modo automático utiliza até %1 tarefas disponíveis.</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
         </message>
     </context>
     <context>
@@ -5514,7 +5530,7 @@ A pasta de blocos especificados "%s" não existe.</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5528,12 +5544,31 @@ A pasta de blocos especificados "%s" não existe.</translation>
             <translation>Fechar</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Sim</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Sim</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Não</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Não</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Repor</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Interromper</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostrar detalhes...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ocultar detalhes...</translation>
         </message>
     </context>
 </TS>

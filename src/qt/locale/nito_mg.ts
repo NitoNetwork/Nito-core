@@ -294,6 +294,10 @@
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Nahitana fitaovana ivelany fanaovan-tsonia mihoatra ny iray. Fitaovana iray ihany no ampifandraiso isaky ny mandeha.</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletDialog</name>
@@ -451,6 +455,18 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Aoka ihany</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Aoka ihany</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Eny</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -466,6 +482,18 @@
             <source>&amp;Copy address</source>
             <extracomment>Context menu action to copy the address of a peer.</extracomment>
             <translation>&amp;Adikao ny adiresy</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>A&amp;vereno amin’ny laoniny</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Eny</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Tsia</translation>
         </message>
     </context>
     <context>
@@ -844,6 +872,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Aoka ihany</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1063,5 +1095,84 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Eny</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Aoka ihany</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Hidio</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Eny</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Tsia</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Avereno amin’ny laoniny</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Atsaharo</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Asehoy ny antsipiriany...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Afeno ny antsipiriany...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Tafaverina soa aman-tsara ny kitapom-bola.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Hidio</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Aoka ihany</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Asehoy ny antsipiriany...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Afeno ny antsipiriany...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Alefaso</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Mamoròna tsy misy sonia</translation>
+        </message>
     </context>
 </TS>

@@ -705,6 +705,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Jooji</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -972,6 +976,18 @@ Continue?</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Jooji</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Jooji</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Hagaag</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletDialog</name>
@@ -1046,6 +1062,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Waxaa la helay dhowr qalab oo dibadda ah oo wax lagu saxiixo. Fadlan hal qalab mar ku xir.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -1071,5 +1091,99 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Hagaag</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Jooji</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Xir</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Haa</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Maya</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Dib u deji</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Jooji</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Muuji faahfaahinta...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Qari faahfaahinta...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Jeebka si guul leh ayaa loo soo celiyey.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Xir</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Dib u deji</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Haa</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Maya</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Jooji</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Muuji faahfaahinta...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Qari faahfaahinta...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Dir</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Samee adigoon saxeexin</translation>
+        </message>
     </context>
 </TS>

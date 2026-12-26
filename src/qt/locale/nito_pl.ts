@@ -1032,31 +1032,35 @@ Podpisywanie jest możliwe tylko z adresami typu 'legacy'.</translation>
         </message>
         <message>
             <source>Too many external signers found</source>
-            <translation>Znaleziono zbyt wiele zewnętrznych podpisów</translation>
+            <translation>Wykryto zbyt wiele zewnętrznych urządzeń do podpisywania</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
-            <translation type="unfinished" />
+            <translation>Przywróć portfel</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</translation>
+            <translation>Przywracanie portfela &lt;b&gt;%1&lt;/b&gt; z frazy odzyskiwania…</translation>
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</translation>
+            <translation>Przywracanie dostępnych środków portfela &lt;b&gt;%1&lt;/b&gt; z frazy odzyskiwania...</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</source>
-            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from backup file...</translation>
+            <translation>Przywracanie portfela &lt;b&gt;%1&lt;/b&gt; z pliku kopii zapasowej...</translation>
         </message>
         <message>
             <source>Restore wallet failed</source>
-            <translation>Restore wallet failed</translation>
+            <translation>Odtworzenie portfela nieudane</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
-            <translation>Restore wallet warning</translation>
+            <translation>Ostrzeżenie przy odtworzeniu portfela</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Wykryto kilka zewnętrznych urządzeń do podpisywania. Podłącz tylko jedno urządzenie naraz.</translation>
         </message>
     </context>
     <context>
@@ -1083,11 +1087,11 @@ If this wallet contains any watchonly scripts, a new wallet will be created whic
 If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
 
 The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
-            <translation>Migracja portfela przekonwertuje ten portfel na jeden lub więcej portfeli opisowych. Należy utworzyć nową kopię zapasową portfela.
-Jeśli ten portfel zawiera jakiekolwiek skrypty tylko do odczytu, zostanie utworzony nowy portfel, który zawiera te skrypty tylko do odczytu.
-Jeśli ten portfel zawiera jakiekolwiek skrypty rozwiązywalne, ale nie obserwowane, zostanie utworzony inny i nowy portfel, który zawiera te skrypty.
+            <translation>Podczas migracji ten portfel zostanie przekształcony w jeden lub kilka portfeli deskryptorowych. Trzeba będzie utworzyć nową kopię zapasową portfela.
+Jeśli portfel zawiera skrypty tylko do obserwacji, zostanie utworzony nowy portfel zawierający te skrypty.
+Jeśli zawiera skrypty, dla których można określić warunki wydania środków, ale które nie są obserwowane, zostanie utworzony oddzielny nowy portfel zawierający te skrypty.
 
-Proces migracji utworzy kopię zapasową portfela przed migracją. Plik kopii zapasowej będzie nosił nazwę &lt;nazwa portfela&gt;-&lt;znacznik czasu&gt;.legacy.bak i można go znaleźć w katalogu tego portfela. W przypadku nieprawidłowej migracji kopię zapasową można przywrócić za pomocą funkcji "Przywróć portfel".</translation>
+Przed rozpoczęciem migracji zostanie utworzona kopia zapasowa portfela. Plik kopii zapasowej o nazwie &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak znajdziesz w katalogu tego portfela. Jeśli migracja przebiegnie nieprawidłowo, możesz przywrócić kopię zapasową za pomocą funkcji „Przywróć portfel”.</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
@@ -1108,6 +1112,14 @@ Proces migracji utworzy kopię zapasową portfela przed migracją. Plik kopii za
         <message>
             <source>Migration Successful</source>
             <translation>Przeniesienie powiodło się</translation>
+        </message>
+        <message>
+            <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Skrypty tylko do obserwacji zostały przeniesione do nowego portfela o nazwie „%1”.</translation>
+        </message>
+        <message>
+            <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
+            <translation>Skrypty, dla których można określić warunki wydania środków, ale które nie są obserwowane, zostały przeniesione do nowego portfela o nazwie „%1”.</translation>
         </message>
     </context>
     <context>
@@ -1162,6 +1174,10 @@ Proces migracji utworzy kopię zapasową portfela przed migracją. Plik kopii za
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Wiadomość przy odtwarzaniu portfela</translation>
         </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Portfel został pomyślnie przywrócony.</translation>
+        </message>
     </context>
     <context>
         <name>WalletController</name>
@@ -1183,7 +1199,7 @@ Proces migracji utworzy kopię zapasową portfela przed migracją. Plik kopii za
         </message>
         <message>
             <source>Are you sure you wish to close all wallets?</source>
-            <translation>Na pewno zamknąć wszystkie portfe?</translation>
+            <translation>Czy na pewno chcesz zamknąć wszystkie portfele?</translation>
         </message>
     </context>
     <context>
@@ -1992,6 +2008,10 @@ Wprowadź je dokładnie: inna wartość otwiera inny portfel.</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Ogranicza liczbę wątków procesora używanych do tworzenia dowodów transakcji prywatnych. Tryb automatyczny wykorzystuje do %1 dostępnych wątków.</translation>
         </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>O&amp;K</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2784,6 +2804,10 @@ Jeśli pojawia się ten błąd, poproś sprzedawcę o podanie URI zgodnego z BIP
         <message>
             <source>Unknown</source>
             <translation>Nieznany</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Przywróć ustawienia domyślne</translation>
         </message>
     </context>
     <context>
@@ -5292,7 +5316,7 @@ Kontynuować?</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5306,12 +5330,31 @@ Kontynuować?</translation>
             <translation>Zamknij</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Tak</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Tak</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Nie</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Nie</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Przywróć ustawienia domyślne</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Przerwij</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Pokaż szczegóły...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Ukryj szczegóły...</translation>
         </message>
     </context>
 </TS>

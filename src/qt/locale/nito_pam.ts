@@ -573,6 +573,14 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselan</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -618,6 +626,10 @@
         <message>
             <source>own address</source>
             <translation>sariling address</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
         </message>
     </context>
     <context>
@@ -669,6 +681,18 @@
         <message>
             <source>From</source>
             <translation>Menibat</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>I&amp;balik king dati</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Wa</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ali</translation>
         </message>
     </context>
     <context>
@@ -1463,6 +1487,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselan</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -1744,8 +1772,84 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Atlang mas dakal king metung a panlabas a gamit pamirma. Isuglung ing metung mu king balang pamagkabit.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselan</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Wa</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ali</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ibalik king dati</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Ituknang</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Ipakit la reng detalye...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Isalikut la reng detalye...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Mibalik nang masalese ing pitaka.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselan</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Ipakit la reng detalye...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Isalikut la reng detalye...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Ipadala</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Gawang alang pirma</translation>
+        </message>
     </context>
 </TS>

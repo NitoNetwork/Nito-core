@@ -1001,6 +1001,10 @@ Kirish faqat 'legacy' turidagi manzillar uchun.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Bir nechta tashqi imzolash qurilmasi topildi. Bir vaqtning o‘zida faqat bitta qurilmani ulang.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1678,6 +1682,14 @@ Kirish faqat 'legacy' turidagi manzillar uchun.</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Bekor qilish</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Xo‘p</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1771,6 +1783,10 @@ Kirish faqat 'legacy' turidagi manzillar uchun.</translation>
         <message>
             <source>or</source>
             <translation>ёки</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Yopish</translation>
         </message>
     </context>
     <context>
@@ -1967,6 +1983,10 @@ Kirish faqat 'legacy' turidagi manzillar uchun.</translation>
         <message>
             <source>Unknown</source>
             <translation>Номаълум</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Asl sozlamalarga qaytarish</translation>
         </message>
     </context>
     <context>
@@ -2908,6 +2928,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Bekor qilish</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -3110,6 +3134,78 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Xo‘p</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Bekor qilish</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Yopish</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Ha</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Yo‘q</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Asl sozlamalarga qaytarish</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>To‘xtatish</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Tafsilotlarni ko‘rsatish...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Tafsilotlarni yashirish...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Hamyon muvaffaqiyatli tiklandi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Bekor qilish</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Tafsilotlarni ko‘rsatish...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Tafsilotlarni yashirish...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Yuborish</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Imzosiz yaratish</translation>
         </message>
     </context>
 </TS>

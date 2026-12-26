@@ -834,6 +834,10 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Aimsíodh níos mó ná gléas sínithe seachtrach amháin. Ná ceangail ach gléas amháin ag an am.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -2755,6 +2759,18 @@ Ní féidir síniú ach le seoltaí 'oidhreachta'.</translation>
             <source>Create Unsigned</source>
             <translation>Cruthaigh Gan Sín</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cealaigh</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Taispeáin sonraí...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Folaigh sonraí...</translation>
+        </message>
     </context>
     <context>
         <name>SignVerifyMessageDialog</name>
@@ -4067,5 +4083,54 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Ceart go leor</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cealaigh</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Dún</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Tá</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Níl</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Athshocraigh</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Tobscoir</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Taispeáin sonraí...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Folaigh sonraí...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>D’éirigh le hathchóiriú an sparáin.</translation>
+        </message>
     </context>
 </TS>

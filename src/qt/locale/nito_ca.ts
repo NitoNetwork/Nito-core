@@ -1066,6 +1066,10 @@ Només és possible firmar amb adreces del tipus "legacy".</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>S’ha detectat més d’un dispositiu de signatura extern. Connecteu-ne només un cada vegada.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1162,6 +1166,10 @@ El procés de migració crearà una còpia de seguretat de la cartera abans de m
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
             <translation>Restaurant cartera &lt;b&gt;%1&lt;/b&gt;...</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>La cartera s’ha restaurat correctament.</translation>
         </message>
     </context>
     <context>
@@ -2547,6 +2555,10 @@ No utilitzeu aquesta consola sense entendre completament les ramificacions d'una
             <source>Unknown</source>
             <translation>Desconegut</translation>
         </message>
+        <message>
+            <source>No</source>
+            <translation>No</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -3325,6 +3337,18 @@ Nota: atès que la tarifa es calcula per byte, una tarifa de "100 satoshis per k
         <message>
             <source>Create Unsigned</source>
             <translation>Creació sense firmar</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostra els detalls...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Amaga els detalls...</translation>
         </message>
     </context>
     <context>
@@ -4867,6 +4891,48 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>D’acord</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Sí</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;No</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Restableix</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Interromp</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Mostra els detalls...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Amaga els detalls...</translation>
         </message>
     </context>
 </TS>

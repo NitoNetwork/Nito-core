@@ -19,7 +19,6 @@ TransactionDescDialog::TransactionDescDialog(const QModelIndex &idx, QWidget *pa
     ui(new Ui::TransactionDescDialog)
 {
     ui->setupUi(this);
-    GUIUtil::PolishDialogButtonBox(ui->buttonBox);
     setWindowTitle(tr("Details for %1").arg(idx.data(TransactionTableModel::TxHashRole).toString()));
     QString desc = idx.data(TransactionTableModel::LongDescriptionRole).toString();
     const QString expanded_desc = idx.data(TransactionTableModel::ExpandedInputAddressesRole).toString();

@@ -329,7 +329,6 @@ void WalletView::showHDSeedMnemonic()
         QMessageBox::Ok | QMessageBox::Cancel,
         this);
     confirmation.setDefaultButton(QMessageBox::Cancel);
-    GUIUtil::PolishMessageBox(&confirmation);
     const auto confirmed = static_cast<QMessageBox::StandardButton>(confirmation.exec());
     if (confirmed != QMessageBox::Ok) return;
 
@@ -364,7 +363,6 @@ void WalletView::showHDSeedMnemonic()
     layout->addWidget(phrase);
 
     auto* buttons = new QDialogButtonBox(QDialogButtonBox::Close, &dialog);
-    GUIUtil::PolishDialogButtonBox(buttons);
     connect(buttons, &QDialogButtonBox::rejected, &dialog, &QDialog::reject);
     layout->addWidget(buttons);
 

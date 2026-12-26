@@ -934,6 +934,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>აღმოჩენილია ხელმოწერის რამდენიმე გარე მოწყობილობა. ერთდროულად მხოლოდ ერთი მოწყობილობა დააკავშირეთ.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1465,6 +1469,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;კარგი</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1963,6 +1971,14 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Unknown</source>
             <translation>უცნობი</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>დიახ</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>არა</translation>
         </message>
     </context>
     <context>
@@ -2563,6 +2579,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Create Unsigned</source>
             <translation>შექმენით ხელმოუწერელი</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>გაუქმება</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>დეტალების ჩვენება...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>დეტალების დამალვა...</translation>
         </message>
     </context>
     <context>
@@ -3529,6 +3557,55 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>კარგი</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>გაუქმება</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>დახურვა</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;დიახ</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;არა</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>საწყის პარამეტრებზე დაბრუნება</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>შეწყვეტა</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>დეტალების ჩვენება...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>დეტალების დამალვა...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>საფულე წარმატებით აღდგა.</translation>
         </message>
     </context>
 </TS>

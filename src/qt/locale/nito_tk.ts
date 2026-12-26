@@ -1067,6 +1067,10 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Birden köp daşarky gol çekiji enjam tapyldy. Bir gezekde diňe bir enjam birikdiriň.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1127,6 +1131,10 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Gapjygy dikeltme habary</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Gapjyk üstünlikli dikeldildi.</translation>
         </message>
     </context>
     <context>
@@ -1908,6 +1916,10 @@ Diňe "miras" görnüşli salgylar bilen gol çekmek mümkin.</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>Bo&amp;lýar</translation>
+        </message>
     </context>
     <context>
         <name>OptionsModel</name>
@@ -2444,6 +2456,14 @@ Size bu ýalňyşlyk gelýän bolsa, siz täjirden BIP21-e gabat gelýän URI-ni
             <source>&amp;Copy address</source>
             <extracomment>Context menu action to copy the address of a peer.</extracomment>
             <translation>&amp;Salgyny göçür</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Hawa</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ýok</translation>
         </message>
     </context>
     <context>
@@ -3204,6 +3224,71 @@ Continue?</translation>
         <message>
             <source>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</source>
             <translation>Invalid value for -orchardthreads. Use 0 for automatic selection or 1 to 16 for a fixed limit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Bolýar</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ýatyr</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Ýap</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Hawa</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ýok</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Başdaka geçir</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Bes et</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Jikme-jiklikleri görkez...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Jikme-jiklikleri gizle...</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Ýatyr</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Jikme-jiklikleri görkez...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Jikme-jiklikleri gizle...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Iber</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Gol çekmezden döret</translation>
         </message>
     </context>
 </TS>

@@ -879,6 +879,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Pronađeno je više vanjskih uređaja za potpisivanje. Povežite samo jedan uređaj istovremeno.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -1394,6 +1398,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Otkaži</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Otkaži</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>U r&amp;edu</translation>
+        </message>
     </context>
     <context>
         <name>OverviewPage</name>
@@ -1439,6 +1455,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Last block time</source>
             <translation>Vrijeme zadnjeg bloka</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Vrati na početne postavke</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Da</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Ne</translation>
         </message>
     </context>
     <context>
@@ -1955,6 +1983,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Otkaži</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -2301,5 +2333,84 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>U redu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Otkaži</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Da</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Ne</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Vrati na početne postavke</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Prekini</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Prikaži detalje...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Sakrij detalje...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Novčanik je uspješno vraćen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Otkaži</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Prikaži detalje...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Sakrij detalje...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Pošalji</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Kreiraj bez potpisa</translation>
+        </message>
     </context>
 </TS>

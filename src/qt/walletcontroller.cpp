@@ -573,7 +573,7 @@ void CreateWalletActivity::create()
         QMessageBox::critical(nullptr, tr("Can't list signers"), e.what());
     }
     if (signers.size() > 1) {
-        QMessageBox::critical(nullptr, tr("Too many external signers found"), QString::fromStdString("More than one external signer found. Please connect only one at a time."));
+        QMessageBox::critical(nullptr, tr("Too many external signers found"), tr("More than one external signer found. Please connect only one at a time."));
         signers.clear();
     }
     m_create_wallet_dialog->setSigners(signers);
@@ -751,7 +751,7 @@ void RestoreWalletActivity::finish()
         QMessageBox::warning(m_parent_widget, tr("Restore wallet warning"), QString::fromStdString(Join(m_warning_message, Untranslated("\n")).translated));
     } else {
         //: Title of message box which is displayed when the wallet is successfully restored.
-        QMessageBox::information(m_parent_widget, tr("Restore wallet message"), QString::fromStdString(Untranslated("Wallet restored successfully \n").translated));
+        QMessageBox::information(m_parent_widget, tr("Restore wallet message"), tr("Wallet restored successfully."));
     }
 
     if (m_wallet_model && m_progress_dialog) m_progress_dialog->close();

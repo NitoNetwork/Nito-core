@@ -708,6 +708,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ರದ್ದುಮಾಡಿ</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -785,6 +789,18 @@ Continue?</translation>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ರದ್ದುಮಾಡಿ</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;ರದ್ದುಮಾಡಿ</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;ಸರಿ</translation>
+        </message>
     </context>
     <context>
         <name>CreateWalletDialog</name>
@@ -859,6 +875,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>ಸಹಿ ಮಾಡಲು ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಬಾಹ್ಯ ಸಾಧನಗಳು ಕಂಡುಬಂದಿವೆ. ದಯವಿಟ್ಟು ಒಂದು ಬಾರಿಗೆ ಒಂದೇ ಸಾಧನವನ್ನು ಸಂಪರ್ಕಿಸಿ.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -884,5 +904,99 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>ಸರಿ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ರದ್ದುಮಾಡಿ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ಮುಚ್ಚಿ</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>ಹೌದು (&amp;Y)</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>ಇಲ್ಲ (&amp;N)</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>ಮರುಹೊಂದಿಸಿ</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>ನಿಲ್ಲಿಸಿ</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>ವಿವರಗಳನ್ನು ತೋರಿಸಿ...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>ವಿವರಗಳನ್ನು ಮರೆಮಾಡಿ...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>ವಾಲೆಟ್ ಅನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>ಮುಚ್ಚಿ</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;ಮರುಹೊಂದಿಸಿ</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>ಹೌದು</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>ಇಲ್ಲ</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>ರದ್ದುಮಾಡಿ</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>ವಿವರಗಳನ್ನು ತೋರಿಸಿ...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>ವಿವರಗಳನ್ನು ಮರೆಮಾಡಿ...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>ಕಳುಹಿಸಿ</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>ಸಹಿ ಮಾಡದೆ ರಚಿಸಿ</translation>
+        </message>
     </context>
 </TS>

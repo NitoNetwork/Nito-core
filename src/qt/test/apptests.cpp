@@ -20,8 +20,10 @@
 #include <QAction>
 #include <QByteArray>
 #include <QColor>
+#include <QDialogButtonBox>
 #include <QImage>
 #include <QLineEdit>
+#include <QMessageBox>
 #include <QPalette>
 #include <QPushButton>
 #include <QRegularExpression>
@@ -105,6 +107,44 @@ void TestRpcCommand(RPCConsole* console)
     QCOMPARE(FindInConsole(output, pattern), QString("regtest"));
 }
 } // namespace
+
+void AppTests::translatedDialogButtons()
+{
+    NitoTranslations translations;
+    // Reuse the same translators, as at startup when network settings override
+    // the initial locale. Check the actual widgets, not just the TS entries.
+    struct Labels {
+        const char* locale;
+        const char* yes;
+        const char* cancel;
+        const char* close;
+        const char* reset;
+        const char* abort;
+    };
+    for (const auto& test : {
+             Labels{"fr_FR", "Oui", "Annuler", "Fermer", "Réinitialiser", "Abandonner"},
+             Labels{"de", "Ja", "Abbrechen", "Schließen", "Zurücksetzen", "Abbrechen"},
+             Labels{"de_AT", "Ja", "Abbrechen", "Schließen", "Zurücksetzen", "Abbrechen"},
+             Labels{"de_CH", "Ja", "Abbrechen", "Schliessen", "Zurücksetzen", "Abbrechen"},
+             Labels{"en", "Yes", "Cancel", "Close", "Reset", "Abort"},
+         }) {
+        translations.load(QString::fromLatin1(test.locale));
+        QMessageBox confirm;
+        confirm.setStandardButtons(QMessageBox::Yes | QMessageBox::Cancel);
+        confirm.setDefaultButton(QMessageBox::Yes);
+        QCOMPARE(confirm.button(QMessageBox::Yes)->text().remove('&'), QString::fromUtf8(test.yes));
+        QCOMPARE(confirm.button(QMessageBox::Cancel)->text(), QString::fromUtf8(test.cancel));
+        QCOMPARE(confirm.defaultButton(), confirm.button(QMessageBox::Yes));
+
+        QDialogButtonBox form(QDialogButtonBox::Close | QDialogButtonBox::Cancel);
+        QCOMPARE(form.button(QDialogButtonBox::Close)->text(), QString::fromUtf8(test.close));
+        QCOMPARE(form.button(QDialogButtonBox::Cancel)->text(), QString::fromUtf8(test.cancel));
+        QMessageBox settings;
+        settings.setStandardButtons(QMessageBox::Reset | QMessageBox::Abort);
+        QCOMPARE(settings.button(QMessageBox::Reset)->text(), QString::fromUtf8(test.reset));
+        QCOMPARE(settings.button(QMessageBox::Abort)->text(), QString::fromUtf8(test.abort));
+    }
+}
 
 //! Verify Nito's themes: every network, light and dark, is independent of the
 //! system palette and keeps all text readable.

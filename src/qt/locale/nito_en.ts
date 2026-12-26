@@ -523,7 +523,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+8" />
             <source>Close Wallet…</source>
-            <translation type="unfinished" />
+            <translation>Close Wallet…</translation>
         </message>
         <message>
             <location line="+3" />
@@ -533,7 +533,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+10" />
             <source>Close All Wallets…</source>
-            <translation type="unfinished" />
+            <translation>Close All Wallets…</translation>
         </message>
         <message>
             <location line="+121" />
@@ -706,7 +706,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+4" />
             <source>Close wallet</source>
-            <translation type="unfinished" />
+            <translation>Close wallet</translation>
         </message>
         <message>
             <location line="+7" />
@@ -723,17 +723,17 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+3" />
             <source>Close all wallets</source>
-            <translation type="unfinished" />
+            <translation>Close all wallets</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Migrate Wallet</source>
-            <translation type="unfinished" />
+            <translation>Migrate Wallet</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Migrate a wallet</source>
-            <translation type="unfinished" />
+            <translation>Migrate a wallet</translation>
         </message>
         <message>
             <location line="+4" />
@@ -1171,7 +1171,7 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <location line="+3" />
             <source>Too many external signers found</source>
-            <translation type="unfinished" />
+            <translation>Too many external signers found</translation>
         </message>
         <message>
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase…</source>
@@ -1188,6 +1188,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
         <message>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
+        </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>More than one external signer found. Please connect only one at a time.</translation>
         </message>
     </context>
     <context>
@@ -1623,12 +1627,12 @@ Enter it exactly: a different value opens a different wallet.</translation>
         <message>
             <location line="+63" />
             <source>Migrate wallet</source>
-            <translation type="unfinished" />
+            <translation>Migrate wallet</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
-            <translation type="unfinished" />
+            <translation>Are you sure you wish to migrate the wallet &lt;i&gt;%1&lt;/i&gt;?</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1637,42 +1641,46 @@ If this wallet contains any watchonly scripts, a new wallet will be created whic
 If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
 
 The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
-            <translation type="unfinished" />
+            <translation>Migrating the wallet will convert this wallet to one or more descriptor wallets. A new wallet backup will need to be made.
+If this wallet contains any watchonly scripts, a new wallet will be created which contains those watchonly scripts.
+If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
+
+The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</translation>
         </message>
         <message>
             <location line="+23" />
             <source>Migrate Wallet</source>
-            <translation type="unfinished" />
+            <translation>Migrate Wallet</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
-            <translation type="unfinished" />
+            <translation>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <location line="+6" />
             <source>The wallet '%1' was migrated successfully.</source>
-            <translation type="unfinished" />
+            <translation>The wallet '%1' was migrated successfully.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
-            <translation type="unfinished" />
+            <translation>Watchonly scripts have been migrated to a new wallet named '%1'.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
-            <translation type="unfinished" />
+            <translation>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</translation>
         </message>
         <message>
             <location line="+14" />
             <source>Migration failed</source>
-            <translation type="unfinished" />
+            <translation>Migration failed</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Migration Successful</source>
-            <translation type="unfinished" />
+            <translation>Migration Successful</translation>
         </message>
     </context>
     <context>
@@ -2228,19 +2236,19 @@ The migration process will create a backup of the wallet before migrating. This 
             <location line="+81" />
             <source>Client restart required to activate changes.</source>
             <extracomment>Text explaining that the settings changed will not come into effect until the client is restarted.</extracomment>
-            <translation type="unfinished" />
+            <translation>Client restart required to activate changes.</translation>
         </message>
         <message>
             <location line="-77" />
             <source>Current settings will be backed up at "%1".</source>
             <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
-            <translation type="unfinished" />
+            <translation>Current settings will be backed up at "%1".</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Client will be shut down. Do you want to proceed?</source>
             <extracomment>Text asking the user to confirm if they would like to proceed with a client shutdown.</extracomment>
-            <translation type="unfinished" />
+            <translation>Client will be shut down. Do you want to proceed?</translation>
         </message>
         <message>
             <location line="+20" />
@@ -2262,7 +2270,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+1" />
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Cancel</translation>
         </message>
         <message>
             <location line="+9" />
@@ -2454,7 +2462,7 @@ The migration process will create a backup of the wallet before migrating. This 
         <message>
             <location line="+7" />
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Close</translation>
         </message>
         <message>
             <location filename="../psbtoperationsdialog.cpp" line="+60" />
@@ -3144,7 +3152,7 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location line="+211" />
             <source>&amp;Reset</source>
-            <translation type="unfinished" />
+            <translation>&amp;Reset</translation>
         </message>
         <message>
             <location line="+80" />
@@ -3445,12 +3453,12 @@ If you are receiving this error you should request the merchant provide a BIP21 
         <message>
             <location filename="../rpcconsole.h" line="-1" />
             <source>Yes</source>
-            <translation type="unfinished" />
+            <translation>Yes</translation>
         </message>
         <message>
             <location line="+0" />
             <source>No</source>
-            <translation type="unfinished" />
+            <translation>No</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3989,31 +3997,35 @@ For more information on using this console, type %6.
             <location filename="../walletcontroller.cpp" line="+50" />
             <source>Restore Wallet</source>
             <extracomment>Title of progress window which is displayed when wallets are being restored.</extracomment>
-            <translation type="unfinished" />
+            <translation>Restore Wallet</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
             <extracomment>Descriptive text of the restore wallets progress window which indicates to the user that wallets are currently being restored.</extracomment>
-            <translation type="unfinished" />
+            <translation>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <location line="+19" />
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
-            <translation type="unfinished" />
+            <translation>Restore wallet failed</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Restore wallet warning</source>
             <extracomment>Title of message box which is displayed when the wallet is restored with some warning.</extracomment>
-            <translation type="unfinished" />
+            <translation>Restore wallet warning</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
-            <translation type="unfinished" />
+            <translation>Restore wallet message</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Wallet restored successfully.</translation>
         </message>
     </context>
     <context>
@@ -5631,27 +5643,27 @@ Note:  Since the fee is calculated on a per-byte basis, a fee rate of "100 satos
         <message>
             <location filename="../walletcontroller.cpp" line="-346" />
             <source>Close wallet</source>
-            <translation type="unfinished" />
+            <translation>Close wallet</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</source>
-            <translation type="unfinished" />
+            <translation>Are you sure you wish to close the wallet &lt;i&gt;%1&lt;/i&gt;?</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Closing the wallet for too long can result in having to resync the entire chain if pruning is enabled.</source>
-            <translation type="unfinished" />
+            <translation>Closing the wallet for too long can result in having to resync the entire chain if pruning is enabled.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Close all wallets</source>
-            <translation type="unfinished" />
+            <translation>Close all wallets</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Are you sure you wish to close all wallets?</source>
-            <translation type="unfinished" />
+            <translation>Are you sure you wish to close all wallets?</translation>
         </message>
     </context>
     <context>
@@ -5880,7 +5892,7 @@ Continue?</translation>
         <message>
             <location line="+37" />
             <source>Cancel</source>
-            <translation type="unfinished" />
+            <translation>Cancel</translation>
         </message>
         <message>
             <source>Recovery Phrase</source>
@@ -7302,7 +7314,7 @@ Unable to restore backup of wallet.</source>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -7316,12 +7328,31 @@ Unable to restore backup of wallet.</source>
             <translation>Close</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Yes</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Yes</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>No</translation>
+            <source>&amp;No</source>
+            <translation>&amp;No</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Reset</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Abort</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Show Details...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Hide Details...</translation>
         </message>
     </context>
 </TS>

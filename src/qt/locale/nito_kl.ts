@@ -312,6 +312,18 @@
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Taamaatiinnaruk</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>&amp;Taamaatiinnaruk</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;Ajunngilaq</translation>
+        </message>
     </context>
     <context>
         <name>ReceiveCoinsDialog</name>
@@ -425,7 +437,7 @@
         </message>
         <message>
             <source>Cancel</source>
-            <translation>Cancel</translation>
+            <translation>Taamaatiinnaruk</translation>
         </message>
         <message>
             <source>Inputs…</source>
@@ -876,6 +888,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Taamaatiinnaruk</translation>
+        </message>
     </context>
     <context>
         <name>WalletModel</name>
@@ -965,6 +981,10 @@ Continue?</translation>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Atsiornermut atortorissaarutit avataaneersut arlallit nassaarineqarput. Ataasiakkaarlugit atassusikkit.</translation>
+        </message>
     </context>
     <context>
         <name>WalletFrame</name>
@@ -975,5 +995,99 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>Ajunngilaq</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Taamaatiinnaruk</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Matuguk</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Aap</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Naamik</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Aaqqissuuteqqiguk</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Unitsiguk</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Paasissutissat sukumiisut takutikkit...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Paasissutissat sukumiisut toqqukkit...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Aningaasivik iluatsittumik utertinneqarpoq.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Matuguk</translation>
+        </message>
+    </context>
+    <context>
+        <name>RPCConsole</name>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Aaqqissuuteqqiguk</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Aap</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Naamik</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Taamaatiinnaruk</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Paasissutissat sukumiisut takutikkit...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Paasissutissat sukumiisut toqqukkit...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Nassiuguk</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Atsiorneqarani pilersiguk</translation>
+        </message>
     </context>
 </TS>

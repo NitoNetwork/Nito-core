@@ -1078,7 +1078,7 @@ Il n’est possible de signer qu’avec les adresses de type « legacy ».</tr
         </message>
         <message>
             <source>Restoring available funds for Wallet &lt;b&gt;%1&lt;/b&gt; from recovery phrase...</source>
-            <translation>Restauration des fonds disponibles du wallet &lt;b&gt;%1&lt;/b&gt; depuis la phrase de récupération...</translation>
+            <translation>Restauration des fonds disponibles du porte-monnaie &lt;b&gt;%1&lt;/b&gt; depuis la phrase de récupération...</translation>
         </message>
         <message>
             <source>Restore Wallet</source>
@@ -1112,6 +1112,10 @@ Il n’est possible de signer qu’avec les adresses de type « legacy ».</tr
             <source>Restore wallet warning</source>
             <translation>Avertissement de restauration du porte-monnaie</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Plusieurs signataires externes ont été détectés. Veuillez ne connecter qu’un seul appareil à la fois.</translation>
+        </message>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
@@ -1137,11 +1141,11 @@ If this wallet contains any watchonly scripts, a new wallet will be created whic
 If this wallet contains any solvable but not watched scripts, a different and new wallet will be created which contains those scripts.
 
 The migration process will create a backup of the wallet before migrating. This backup file will be named &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak and can be found in the directory for this wallet. In the event of an incorrect migration, the backup can be restored with the "Restore Wallet" functionality.</source>
-            <translation>La migration du porte-monnaie le convertira en un ou plusieurs porte-monnaie de descripteurs. Une nouvelle sauvegarde du porte-monnaie devra être effectuée.
-Si ce porte-monnaie contient des scripts juste-regarder, un nouveau porte-monnaie sera créé qui comprendra ces scripts juste-regarder. 
-Si ce porte-monnaie comprend des scripts solubles, mais non surveillés, un nouveau porte-monnaie différent sera créé comportant ces scripts.
+            <translation>La migration convertira ce porte-monnaie en un ou plusieurs porte-monnaie à descripteurs. Vous devrez ensuite effectuer une nouvelle sauvegarde.
+Si ce porte-monnaie contient des scripts en lecture seule, un nouveau porte-monnaie sera créé pour les accueillir.
+S’il contient des scripts dont les conditions de dépense sont connues mais qui ne sont pas surveillés, un autre porte-monnaie sera créé pour ces scripts.
 
-Le processus de migration créera une sauvegarde du porte-monnaie avant migration. Ce fichier de sauvegarde sera nommé &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak et se trouvera dans le dossier de ce porte-monnaie. En cas de migration erronée, la sauvegarde peut être restaurée avec la fonction « Restaurer le porte-monnaie ».</translation>
+Avant la migration, une sauvegarde du porte-monnaie sera créée dans son dossier sous le nom &lt;wallet name&gt;-&lt;timestamp&gt;.legacy.bak. En cas de problème lors de la migration, vous pourrez récupérer cette sauvegarde avec la fonction « Restaurer le porte-monnaie ».</translation>
         </message>
         <message>
             <source>Migrate Wallet</source>
@@ -1149,7 +1153,7 @@ Le processus de migration créera une sauvegarde du porte-monnaie avant migratio
         </message>
         <message>
             <source>Migrating Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
-            <translation>Migration du porte-monnaie&lt;b&gt;%1&lt;/b&gt;…</translation>
+            <translation>Migration du porte-monnaie &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
         <message>
             <source>The wallet '%1' was migrated successfully.</source>
@@ -1157,11 +1161,11 @@ Le processus de migration créera une sauvegarde du porte-monnaie avant migratio
         </message>
         <message>
             <source>Watchonly scripts have been migrated to a new wallet named '%1'.</source>
-            <translation>Les scripts juste-regarder ont été migrés vers un nouveau porte-monnaie nommé « %1 ».</translation>
+            <translation>Les scripts en lecture seule ont été transférés dans un nouveau porte-monnaie nommé « %1 ».</translation>
         </message>
         <message>
             <source>Solvable but not watched scripts have been migrated to a new wallet named '%1'.</source>
-            <translation>Les scripts solubles, mais non surveillés ont été migrés vers un nouveau porte-monnaie nommé « %1 ».</translation>
+            <translation>Les scripts dont les conditions de dépense sont connues mais qui ne sont pas surveillés ont été transférés dans un nouveau porte-monnaie nommé « %1 ».</translation>
         </message>
         <message>
             <source>Migration failed</source>
@@ -1207,7 +1211,7 @@ Le processus de migration créera une sauvegarde du porte-monnaie avant migratio
         <message>
             <source>Restore wallet failed</source>
             <extracomment>Title of message box which is displayed when the wallet could not be restored.</extracomment>
-            <translation>Échec de restauration du porte-monnaie</translation>
+            <translation>Échec de la restauration du porte-monnaie</translation>
         </message>
         <message>
             <source>Restore wallet warning</source>
@@ -1218,6 +1222,14 @@ Le processus de migration créera une sauvegarde du porte-monnaie avant migratio
             <source>Restore wallet message</source>
             <extracomment>Title of message box which is displayed when the wallet is successfully restored.</extracomment>
             <translation>Message de restauration du porte-monnaie</translation>
+        </message>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Le porte-monnaie a été restauré avec succès.</translation>
+        </message>
+        <message>
+            <source>Restoring Wallet &lt;b&gt;%1&lt;/b&gt;…</source>
+            <translation>Restauration du porte-monnaie &lt;b&gt;%1&lt;/b&gt;…</translation>
         </message>
     </context>
     <context>
@@ -2008,7 +2020,7 @@ Saisissez-la exactement : une valeur différente ouvre un wallet différent.</tr
         <message>
             <source>Current settings will be backed up at "%1".</source>
             <extracomment>Text explaining to the user that the client's current settings will be backed up at a specific location. %1 is a stand-in argument for the backup location's path.</extracomment>
-            <translation>Les paramètres actuels vont être restaurés à "%1".</translation>
+            <translation>Les paramètres actuels seront sauvegardés dans « %1 ».</translation>
         </message>
         <message>
             <source>Client will be shut down. Do you want to proceed?</source>
@@ -5737,7 +5749,7 @@ Impossible de restaurer la sauvegarde du porte-monnaie</translation>
         </message>
     </context>
     <context>
-    <name>GUIUtil</name>
+        <name>QPlatformTheme</name>
         <message>
             <source>OK</source>
             <translation>OK</translation>
@@ -5751,12 +5763,31 @@ Impossible de restaurer la sauvegarde du porte-monnaie</translation>
             <translation>Fermer</translation>
         </message>
         <message>
-            <source>Yes</source>
-            <translation>Oui</translation>
+            <source>&amp;Yes</source>
+            <translation>&amp;Oui</translation>
         </message>
         <message>
-            <source>No</source>
-            <translation>Non</translation>
+            <source>&amp;No</source>
+            <translation>&amp;Non</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Réinitialiser</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Abandonner</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Afficher les détails...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Masquer les détails...</translation>
         </message>
     </context>
 </TS>

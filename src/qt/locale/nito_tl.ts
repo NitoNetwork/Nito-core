@@ -934,6 +934,10 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Restore wallet warning</source>
             <translation>Restore wallet warning</translation>
         </message>
+        <message>
+            <source>More than one external signer found. Please connect only one at a time.</source>
+            <translation>Mahigit sa isang panlabas na aparato para sa paglagda ang nakita. Mangyaring magkonekta ng isang aparato lamang sa bawat pagkakataon.</translation>
+        </message>
     </context>
     <context>
         <name>OpenWalletActivity</name>
@@ -1331,6 +1335,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</source>
             <translation>Limit CPU threads for creating private transaction proofs. Automatic uses up to %1 available threads.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>&amp;Cancel</source>
+            <translation>K&amp;anselahin</translation>
+        </message>
+        <message>
+            <source>&amp;OK</source>
+            <translation>&amp;OK</translation>
+        </message>
     </context>
     <context>
         <name>PeerTableModel</name>
@@ -1350,6 +1366,18 @@ Signing is only possible with addresses of the type 'legacy'.</source>
             <source>&amp;Copy address</source>
             <extracomment>Context menu action to copy the address of a peer.</extracomment>
             <translation>&amp;Kopyahin ang ♦address♦</translation>
+        </message>
+        <message>
+            <source>&amp;Reset</source>
+            <translation>&amp;Ibalik sa default</translation>
+        </message>
+        <message>
+            <source>Yes</source>
+            <translation>Oo</translation>
+        </message>
+        <message>
+            <source>No</source>
+            <translation>Hindi</translation>
         </message>
     </context>
     <context>
@@ -1864,6 +1892,10 @@ Continue?</translation>
             <source>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</source>
             <translation>The recovery phrase gives full control over this wallet's funds. Only reveal it in a private place and store it offline.</translation>
         </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
     </context>
     <context>
         <name>nito-core</name>
@@ -2076,5 +2108,84 @@ Continue?</translation>
     </context>
     <context>
         <name>LoadWalletsActivity</name>
+    </context>
+    <context>
+        <name>QPlatformTheme</name>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>&amp;Yes</source>
+            <translation>&amp;Oo</translation>
+        </message>
+        <message>
+            <source>&amp;No</source>
+            <translation>&amp;Hindi</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ibalik sa default</translation>
+        </message>
+        <message>
+            <source>Abort</source>
+            <translation>Ihinto</translation>
+        </message>
+    </context>
+    <context>
+        <name>QMessageBox</name>
+        <message>
+            <source>Show Details...</source>
+            <translation>Ipakita ang mga detalye...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Itago ang mga detalye...</translation>
+        </message>
+    </context>
+    <context>
+        <name>RestoreWalletActivity</name>
+        <message>
+            <source>Wallet restored successfully.</source>
+            <translation>Matagumpay na naibalik ang wallet.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PSBTOperationsDialog</name>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+    </context>
+    <context>
+        <name>SendConfirmationDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Show Details...</source>
+            <translation>Ipakita ang mga detalye...</translation>
+        </message>
+        <message>
+            <source>Hide Details...</source>
+            <translation>Itago ang mga detalye...</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Ipadala</translation>
+        </message>
+        <message>
+            <source>Create Unsigned</source>
+            <translation>Gumawa nang walang pirma</translation>
+        </message>
     </context>
 </TS>
